@@ -1,0 +1,127 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p17",
+  "version": "1.0.0",
+  "title": "Certified Exact Integer-Lattice Lower Bounds and Machine-Checked Lean 4 Proofs for Heilbronn's Problem in Convex Regions at n = 13 and n = 14",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-26",
+  "mirrored_utc": "2026-11-27T00:13:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24571208",
+    "version_doi": "10.5281/zenodo.24571208",
+    "concept_doi": null,
+    "record_url": "https://zenodo.org/records/24571208",
+    "doi_url": "https://doi.org/10.5281/zenodo.24571208",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24571208.svg"
+  },
+  "archive": {
+    "filename": "gcy-p17-heilbronn-convex-13-14-v1.zip",
+    "size_bytes": 31723,
+    "sha256": "8cc83f6fd78c1615a784bcd344c316cb9cfac5b8f5a93c34debcff35624c0086",
+    "md5": "1dd814883e06efb42ace0e52914c5f21",
+    "download_url": "https://zenodo.org/records/24571208/files/gcy-p17-heilbronn-convex-13-14-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p17-heilbronn-convex-13-14-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 9,
+    "sha256sums_entries": 8,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/HeilbronnConvex1314Certified.lean"
+    ],
+    "target_declarations": 27,
+    "constants_replayed": 248,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 2,
+    "planted_python_controls_rejected": 8
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 && python -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 && python -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~7s (full Lean) / <1s (--skip-lean)",
+    "sha256sums_entries": 8,
+    "total_inner_files": 9,
+    "crlf_preserved_files": 0,
+    "notes": "Zero assert statements; enforces exact 8-file manifest and 0 extra files."
+  },
+  "inner_files": [
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 34962,
+      "sha256": "8b865a0aced27958b286b70ca7d1856eca84f05dcb3c552ea660b9cb2776cbe6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4317,
+      "sha256": "e09de9c60d862d25d09344d07b5a387871523842a2ee561626c661555b89a3e4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 803,
+      "sha256": "d7567c6dbcd686343cc1a9816c288029913373743b73ab7594a90486ffe25da8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/heilbronn_13_14_exact_certificates.json",
+      "size_bytes": 3048,
+      "sha256": "534f3c7749f49008bef4116feecfc57ccbed12961821a2ce6d3cf12f48cc6441",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 4239,
+      "sha256": "784896a62da71ee58fe43120710745271347925e51c579dddb0baa852f0a1ce8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HeilbronnConvex1314Certified.lean",
+      "size_bytes": 26456,
+      "sha256": "6a575fa3f334d9c5222de3c882270fb43edfb8ef5e97108c814c61559c9e0648",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HeilbronnConvex1314Certified_planted_fail_n13.lean",
+      "size_bytes": 500,
+      "sha256": "bc5e27034d47f51bf2134ff1f85643331d6ec8c9368b54a1b704b2b4efab4b00",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HeilbronnConvex1314Certified_planted_fail_n14.lean",
+      "size_bytes": 500,
+      "sha256": "4ad890de9faf3e4ec20e1deefe3cc2bb4802aeaacb67b3fd14190e8ca660a146",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 21477,
+      "sha256": "08e31d3fffa5bf1369f481f1d05e046d4cebdfa3fbbe5e74df424cc187cbf15a",
+      "line_ending": "LF"
+    }
+  ]
+}

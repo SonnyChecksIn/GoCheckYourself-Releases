@@ -1,0 +1,35 @@
+{
+  "bound": "343/2000",
+  "T": "1643/10000",
+  "y0": "12/100",
+  "Y": "819391/1000000",
+  "X": 6000350665532,
+  "J": 12000000,
+  "y1": "1/8",
+  "height_file": "STEP5.json",
+  "block": true,
+  "tables": false,
+  "band": false,
+  "rows": 11308993,
+  "original_sha256": {
+    "STEP3.json": "0878f4a4ab42bf1841df15f323d4e7eb0bc13d85ad625366c675ef6c146ce7f7",
+    "STEP4.json": "46cf526d853ac167801ee208a99570e023681a8e04aa48383820968a99fae293",
+    "STEP5.json": "d7d4fa1651cc91d36c1f92416b1910e23b81084bdd09da19624b59e7d4251cd7",
+    "STEP6.json": "c1df9365e59b533a18b3a7fbd0fd4c870022cad402a7fdcbe23619cf4983b03e",
+    "STEP7.json": "7d0f9eb977c2b9325dbc68e79c29bff03228f22ef2e6ab64355a31e55a21583a",
+    "CORRECTION-CAP.json": "af21ceb2b19ab2e7e79412fbaf010da863ddf9d756fc49182d2786b3677cd909"
+  },
+  "N_start": 691008,
+  "handover": 1028000,
+  "trimmed": [
+    "CORRECTION-CAP.json",
+    "STEP4.json",
+    "STEP5.json",
+    "STEP6.json",
+    "STEP7.json"
+  ],
+  "pinned_sources_sha256": {
+    "finite_sharp_sha256": "ee5727c12ea891b7eeecaaf8e09fe52124ad1c3c7724fe6ab14cb1f374373e8b",
+    "dini_total_c_sha256": "d7b277f2b82aa5effb429fd4708959fd83cf1e0cad903140ae9cf7d317b8937f"
+  }
+}

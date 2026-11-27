@@ -1,0 +1,388 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gocheckyourself.org/schema/gcy-github-mirror-release-v1.schema.json",
+  "title": "GCY-1 / GCY-2 Zenodo GitHub Mirror Registry & Release Schema",
+  "description": "JSON Schema Draft 2020-12 validating registry/releases.json and per-release releases/<slug>/ZENODO-MIRROR.json manifests across GCY-1 and GCY-2 deposits.",
+  "type": "object",
+  "oneOf": [
+    { "$ref": "#/$defs/registryDocument" },
+    { "$ref": "#/$defs/mirrorManifest" }
+  ],
+  "$defs": {
+    "sha256Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "md5Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "zenodoDoi": {
+      "type": "string",
+      "pattern": "^10\\.5281/zenodo\\.[0-9]+$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s\"'<>]+$"
+    },
+    "evidenceTag": {
+      "type": "string",
+      "enum": ["PROVED", "COMPUTED", "CONDITIONAL", "CITED", "CONJECTURED", "OPEN"]
+    },
+    "subjectCategory": {
+      "type": "string",
+      "enum": [
+        "Lattice Gauge Theory & Mathematical Physics",
+        "Analytic Number Theory",
+        "Extremal & Additive Combinatorics",
+        "Discrete Geometry & Extremal Polynomials",
+        "Fluid Dynamics & PDE",
+        "Celestial Mechanics & Dynamical Systems",
+        "Quantum Circuits, Proof Complexity & Verification"
+      ]
+    },
+    "companionArtifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["filename", "size_bytes", "sha256", "md5", "download_url", "description"],
+      "properties": {
+        "filename": { "type": "string", "minLength": 1 },
+        "size_bytes": { "type": "integer", "minimum": 1 },
+        "sha256": { "$ref": "#/$defs/sha256Hex" },
+        "md5": { "$ref": "#/$defs/md5Hex" },
+        "download_url": { "$ref": "#/$defs/httpsUrl" },
+        "description": { "type": "string", "minLength": 1 },
+        "mirrored_in_git": { "type": "boolean" }
+      }
+    },
+    "relatedLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "url", "relation"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "relation": { "type": "string", "minLength": 1 }
+      }
+    },
+    "leanStats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "toolchain",
+        "trust_level",
+        "zero_mathlib",
+        "modules",
+        "module_files",
+        "target_declarations",
+        "constants_replayed",
+        "classical_choice_count",
+        "allowed_axioms",
+        "planted_lean_controls_rejected",
+        "planted_python_controls_rejected"
+      ],
+      "properties": {
+        "toolchain": { "type": "string", "minLength": 1 },
+        "trust_level": { "type": "integer", "const": 0 },
+        "zero_mathlib": { "type": "boolean" },
+        "modules": { "type": "integer", "minimum": 0 },
+        "module_files": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "target_declarations": { "type": "integer", "minimum": 0 },
+        "constants_replayed": { "type": "integer", "minimum": 0 },
+        "zero_axiom_declarations": { "type": "integer", "minimum": 0 },
+        "classical_choice_count": { "type": "integer", "const": 0 },
+        "allowed_axioms": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "planted_lean_controls_rejected": { "type": "integer", "minimum": 0 },
+        "planted_python_controls_rejected": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "verificationInfo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gcy_tier",
+        "command",
+        "skip_lean_supported",
+        "python_dependencies",
+        "verifier_ast_asserts",
+        "expected_runtime_seconds",
+        "sha256sums_entries",
+        "total_inner_files",
+        "crlf_preserved_files"
+      ],
+      "properties": {
+        "gcy_tier": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "command": { "type": "string", "minLength": 1 },
+        "skip_lean_command": { "type": ["string", "null"] },
+        "skip_lean_supported": { "type": "boolean" },
+        "exact_stdlib_command": { "type": ["string", "null"] },
+        "exact_stdlib_supported": { "type": "boolean" },
+        "python_dependencies": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "verifier_ast_asserts": { "type": "integer", "minimum": 0 },
+        "expected_runtime_seconds": { "type": "string", "minLength": 1 },
+        "sha256sums_entries": { "type": "integer", "minimum": 1 },
+        "total_inner_files": { "type": "integer", "minimum": 1 },
+        "crlf_preserved_files": { "type": "integer", "minimum": 0 },
+        "notes": { "type": "string" }
+      }
+    },
+    "releaseRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "version",
+        "title",
+        "short_title",
+        "category",
+        "domain",
+        "author",
+        "license",
+        "publication_date",
+        "zenodo_record_id",
+        "version_doi",
+        "concept_doi",
+        "record_url",
+        "doi_url",
+        "badge_svg_url",
+        "archive_filename",
+        "archive_download_url",
+        "archive_size_bytes",
+        "archive_sha256",
+        "archive_md5",
+        "bundle_root_dir",
+        "manuscript_relpath",
+        "summary",
+        "headline_result",
+        "evidence_tags",
+        "evidence_breakdown",
+        "lean",
+        "verification",
+        "credits",
+        "open_boundaries",
+        "related_links",
+        "companion_artifacts"
+      ],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^gcy-[a-z0-9-]+$" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "standard": { "type": "string", "enum": ["GCY-1", "GCY-2"] },
+        "title": { "type": "string", "minLength": 5 },
+        "short_title": { "type": "string", "minLength": 3 },
+        "category": { "$ref": "#/$defs/subjectCategory" },
+        "secondary_categories": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/subjectCategory" }
+        },
+        "secondary_category_note": { "type": "string" },
+        "domain": { "type": "string", "minLength": 2 },
+        "author": { "type": "string", "const": "Sonny" },
+        "license": { "type": "string", "const": "CC-BY-4.0" },
+        "publication_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "zenodo_record_id": { "type": "string", "pattern": "^[0-9]+$" },
+        "version_doi": { "$ref": "#/$defs/zenodoDoi" },
+        "concept_doi": {
+          "oneOf": [
+            { "$ref": "#/$defs/zenodoDoi" },
+            { "type": "null" }
+          ]
+        },
+        "record_url": { "$ref": "#/$defs/httpsUrl" },
+        "doi_url": { "$ref": "#/$defs/httpsUrl" },
+        "badge_svg_url": { "$ref": "#/$defs/httpsUrl" },
+        "archive_filename": { "type": "string", "pattern": "\\.zip$" },
+        "archive_download_url": { "$ref": "#/$defs/httpsUrl" },
+        "archive_size_bytes": { "type": "integer", "minimum": 1 },
+        "archive_sha256": { "$ref": "#/$defs/sha256Hex" },
+        "archive_md5": { "$ref": "#/$defs/md5Hex" },
+        "bundle_root_dir": { "type": "string", "minLength": 1 },
+        "manuscript_relpath": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string", "minLength": 20 },
+        "headline_result": { "type": "string", "minLength": 5 },
+        "scope_note": { "type": "string" },
+        "overview_summary_paragraphs": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "evidence_tags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/evidenceTag" }
+        },
+        "evidence_breakdown": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "lean": { "$ref": "#/$defs/leanStats" },
+        "verification": { "$ref": "#/$defs/verificationInfo" },
+        "credits": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 3 }
+        },
+        "open_boundaries": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 5 }
+        },
+        "related_links": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/relatedLink" }
+        },
+        "companion_artifacts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/companionArtifact" }
+        },
+        "keywords": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "registryDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "repository",
+        "community_name",
+        "community_url",
+        "portal_url",
+        "author",
+        "github_handle",
+        "standard",
+        "generated_utc",
+        "releases"
+      ],
+      "properties": {
+        "schema_version": { "type": "string", "const": "gcy-github-mirror-registry-v1" },
+        "repository": { "type": "string", "minLength": 3 },
+        "community_name": { "type": "string", "const": "Go Check Yourself" },
+        "community_url": { "$ref": "#/$defs/httpsUrl" },
+        "portal_url": { "$ref": "#/$defs/httpsUrl" },
+        "author": { "type": "string", "const": "Sonny" },
+        "github_handle": { "type": "string", "const": "SonnyChecksIn" },
+        "standard": { "type": "string", "enum": ["GCY-1", "GCY-2"] },
+        "generated_utc": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" },
+        "releases": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/releaseRecord" }
+        }
+      }
+    },
+    "mirrorManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "slug",
+        "version",
+        "title",
+        "author",
+        "license",
+        "publication_date",
+        "mirrored_utc",
+        "zenodo",
+        "archive",
+        "companion_artifacts",
+        "unpacked_layout",
+        "lean",
+        "verification",
+        "inner_files"
+      ],
+      "properties": {
+        "schema_version": { "type": "string", "const": "gcy-zenodo-mirror-v1" },
+        "slug": { "type": "string", "pattern": "^gcy-[a-z0-9-]+$" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "standard": { "type": "string", "enum": ["GCY-1", "GCY-2"] },
+        "title": { "type": "string", "minLength": 5 },
+        "author": { "type": "string", "const": "Sonny" },
+        "license": { "type": "string", "const": "CC-BY-4.0" },
+        "publication_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "mirrored_utc": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" },
+        "zenodo": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["community_url", "record_id", "version_doi", "concept_doi", "record_url", "doi_url", "badge_svg_url"],
+          "properties": {
+            "community_url": { "$ref": "#/$defs/httpsUrl" },
+            "record_id": { "type": "string", "pattern": "^[0-9]+$" },
+            "version_doi": { "$ref": "#/$defs/zenodoDoi" },
+            "concept_doi": {
+              "oneOf": [
+                { "$ref": "#/$defs/zenodoDoi" },
+                { "type": "null" }
+              ]
+            },
+            "record_url": { "$ref": "#/$defs/httpsUrl" },
+            "doi_url": { "$ref": "#/$defs/httpsUrl" },
+            "badge_svg_url": { "$ref": "#/$defs/httpsUrl" }
+          }
+        },
+        "archive": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["filename", "size_bytes", "sha256", "md5", "download_url", "mirrored_in_git"],
+          "properties": {
+            "filename": { "type": "string", "pattern": "\\.zip$" },
+            "size_bytes": { "type": "integer", "minimum": 1 },
+            "sha256": { "$ref": "#/$defs/sha256Hex" },
+            "md5": { "$ref": "#/$defs/md5Hex" },
+            "download_url": { "$ref": "#/$defs/httpsUrl" },
+            "mirrored_in_git": { "type": "boolean", "const": false }
+          }
+        },
+        "companion_artifacts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/companionArtifact" }
+        },
+        "unpacked_layout": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["bundle_root_dir", "manuscript_relpath", "sha256sums_relpath", "verifier_relpath", "total_files", "sha256sums_entries", "crlf_preserved_files"],
+          "properties": {
+            "bundle_root_dir": { "type": "string", "minLength": 1 },
+            "manuscript_relpath": { "type": "string", "minLength": 1 },
+            "sha256sums_relpath": { "type": "string", "minLength": 1 },
+            "verifier_relpath": { "type": "string", "minLength": 1 },
+            "total_files": { "type": "integer", "minimum": 1 },
+            "sha256sums_entries": { "type": "integer", "minimum": 1 },
+            "crlf_preserved_files": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        },
+        "lean": { "$ref": "#/$defs/leanStats" },
+        "verification": { "$ref": "#/$defs/verificationInfo" },
+        "inner_files": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["path", "size_bytes", "sha256", "line_ending"],
+            "properties": {
+              "path": { "type": "string", "minLength": 1 },
+              "size_bytes": { "type": "integer", "minimum": 0 },
+              "sha256": { "$ref": "#/$defs/sha256Hex" },
+              "line_ending": { "type": "string", "enum": ["LF", "CRLF", "NONE", "BINARY"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

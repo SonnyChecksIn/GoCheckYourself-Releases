@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GCY-2 &amp; GCY-1 Verification Standards | Go Check Yourself</title>
+  <meta name="description" content="The GCY-2 Six Pillars (G1-G11), GCY-1 8-Gate pipeline, 5-tier ladder, and bit-identical Zenodo-to-GitHub mirroring architecture.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Go Check Yourself Zenodo Mirror Home">
+        <span class="brand-mark">GCY</span>
+        <span class="brand-text">
+          <span class="brand-name">GO CHECK YOURSELF</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../index.html">Releases</a>
+          <a href="../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+          <a href="../standard/index.html" class="is-active">GCY-2 / GCY-1 Standard</a>
+          <a href="../index.html#verify">Verify Locally</a>
+          <a href="../index.html#shoulders">Prior Work</a>
+          <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+          <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">Night</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Archive</a> <span>/</span> <span>GCY-2 &amp; GCY-1 Standards</span>
+    </nav>
+
+    <section class="release-hero">
+      <p class="eyebrow">Specification &middot; GCY-2 &amp; GCY-1</p>
+      <h1>The GCY-2 Verification Standard &amp; Bit-Identical GitHub Mirroring Architecture</h1>
+      <p class="hero-lead">
+        A reproducible mathematics archive requires two things at once: immutable archival DOIs on Zenodo and
+        transparent, diffable, CI-verified source trees on GitHub. This mirror hosts both legacy <strong>GCY-1</strong>
+        deposits (8-Gate pipeline) and current <strong>GCY-2</strong> deposits (Six Pillars mapped to Gates
+        <code>G1</code>&ndash;<code>G11</code>, adding cryptographic B3+ kernel statement and helper pinning,
+        fail-closed B4+ Lean version checks, zero-write replay, and optional <code>--exact-stdlib</code> modes).
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>GCY-2 Six Pillars Mapped to Gates <code>G1</code>&ndash;<code>G11</code></h2>
+      <div class="gates-grid">
+        <article class="gate-card"><div class="gate-num">Pillar 1 · G1, G7</div><h3>Deterministic Archive &amp; Root Anchor</h3><p>Single root folder, <code>0</code> directory entries, UTF-8 LF text with no BOM, <code>SHA256SUMS.txt</code> covering every non-checksum member 1-to-1, dual-build byte-identical, and zero stray files. The published archive SHA-256 digest is the root cryptographic integrity anchor.</p></article><article class="gate-card"><div class="gate-num">Pillar 2 · G2</div><h3>Offline Zero-Write Replay</h3><p>Unpacking to a fresh directory and running <code>python -O -I scripts/verify_bundle.py</code> (plus <code>--skip-lean</code>, and <code>--exact-stdlib</code> where applicable) exits <code>0</code>, writes <code>0</code> bytes inside the unpacked directory by default, contains <code>0</code> Python AST <code>assert</code> statements, and prints measured per-stage runtimes.</p></article><article class="gate-card"><div class="gate-num">Pillar 3 · G3, G4</div><h3>Anti-Spoofing Lean 4 Kernel Replay</h3><p>Lean 4.34.1 deposits compile with <code>-DwarningAsError=true</code>, replay all constants at <code>trustLevel = 0</code>, allow <code>0 sorry</code>, <code>0 admit</code>, <code>0 native_decide</code>, and <code>0 Classical.choice</code>, cryptographically pin canonical kernel <code>Expr</code> target types (<code>B3</code>) plus transitive local helper <code>(levelParams, type, value)</code> digests (<code>B3+</code>), enforce fail-closed <code>--lean</code> / <code>LEAN_BIN</code> resolution (<code>B4</code>), and check exact <code>lean --version</code> and exact <code>==</code> axiom sets (<code>B4+</code>).</p></article><article class="gate-card"><div class="gate-num">Pillar 4 · G5, G6</div><h3>Outward Rounding &amp; Full-Scope Replay</h3><p>Every displayed lower bound truncates strictly downward and every displayed upper bound or bracket width rounds strictly upward; stored JSON bounds are actively verified against recomputed intervals, and default verification replays the complete certificate claimed in the manuscript.</p></article><article class="gate-card"><div class="gate-num">Pillar 5 · G7, G8, G9</div><h3>Provenance Parity, Honest Scope &amp; Hygiene</h3><p><code>MANUSCRIPT.md</code>, <code>README.md</code>, and deposit metadata match verbatim on title, checksums, verdicts, attribution, and measured runtimes, with an explicit Formal-to-Informal Bridge table, explicit <code>PROVED</code>/<code>COMPUTED</code>/<code>CONDITIONAL</code>/<code>CITED</code>/<code>CONJECTURED</code>/<code>OPEN</code> tags, explicit <code>OPEN</code> walls, and zero PII, local paths, or generator source code.</p></article><article class="gate-card"><div class="gate-num">Pillar 6 · G10, G11</div><h3>Adversarial Controls &amp; Zero-Install Access</h3><p>Every deposit bundles built-in planted Python and Lean negative controls asserting expected failure diagnostics, backed by external tamper probes, and provides a zero-dependency pure-Python <code>--exact-stdlib</code> mode wherever algebraically feasible.</p></article>
+      </div>
+      <p class="small-note">
+        Full GCY-2 specification: <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/GCY-2-STANDARD.md" target="_blank" rel="noopener"><code>GCY-2-STANDARD.md</code></a>.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Legacy GCY-1 8-Gate Pipeline &amp; Mirroring Contract</h2>
+      <div class="gates-grid">
+        <article class="gate-card"><div class="gate-num">Gate 1</div><h3>Standardized Naming &amp; Deterministic Layout</h3><p>Canonical slug <code>gcy-&lt;id&gt;-&lt;topic&gt;-v&lt;N&gt;.zip</code> unpacking to a single clean UTF-8 root folder with zero bytecode, Lean build caches, or OS clutter.</p></article><article class="gate-card"><div class="gate-num">Gate 2</div><h3>Self-Contained Mathematics</h3><p>Complete definitions, explicit derivations, concrete witnesses or integer coordinates, and transparent paper-to-formalism bridges bundled inside the archive.</p></article><article class="gate-card"><div class="gate-num">Gate 3</div><h3>Evidence Boundaries &amp; Outward Rounding</h3><p>Strict <code>PROVED</code> / <code>COMPUTED</code> / <code>CITED</code> / <code>CONJECTURED</code> / <code>OPEN</code> labels, outward-sound rational rounding (up for upper bounds, down for lower bounds), and explicit open boundaries.</p></article><article class="gate-card"><div class="gate-num">Gate 4</div><h3>Primary-Source Attribution</h3><p>Accurate credit for every prior researcher with verified primary-source DOIs, arXiv identifiers, or permanent URLs, and zero unpublished internal IDs.</p></article><article class="gate-card"><div class="gate-num">Gate 5</div><h3>Offline Verification &amp; Planted Controls</h3><p>Exact <code>SHA256SUMS.txt</code> manifest, zero-Mathlib Lean 4.34.1 <code>trustLevel = 0</code> kernel replay (<code>CheckReplay.lean</code>, <code>0 Classical.choice</code>), and paired Lean + Python planted negative controls genuinely rejected.</p></article><article class="gate-card"><div class="gate-num">Gate 6</div><h3>Zero-Defect Hygiene &amp; Compliance Scan</h3><p>Automated check verifying zero local filesystem paths, zero personal contact data or emails, zero external vendor attribution, zero hype terms, and zero stray build files.</p></article><article class="gate-card"><div class="gate-num">Gate 7</div><h3>Independent Hostile Referee Audit</h3><p>Pre-release adversarial review of derivations, citations, numerical parity, and tamper probes prior to Zenodo archival.</p></article><article class="gate-card"><div class="gate-num">Gate 8</div><h3>Zenodo Deposit &amp; Bit-Identical GitHub Mirror</h3><p>Zenodo Version DOI minted under CC-BY-4.0 in the Go Check Yourself community, official zip SHA-256 and MD5 pinned in <code>ZENODO-MIRROR.json</code> + <code>registry/releases.json</code>, and <code>README.md</code> + <code>docs/</code> regenerated in one command.</p></article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Objective 5-Tier Verification Ladder</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tier</th><th>Classification</th><th>Mechanical Verification Requirement</th></tr></thead>
+          <tbody><tr><td><strong>Tier 1</strong></td><td>Sealed Artifact</td><td>Exact <code>SHA256SUMS.txt</code> cryptographic manifest over all payload files.</td></tr><tr><td><strong>Tier 2</strong></td><td>Planted-Control Reproducibility</td><td>Offline verifier script plus at least one genuine planted negative control rejected.</td></tr><tr><td><strong>Tier 3</strong></td><td>Kernel Replay (trustLevel = 0)</td><td>Standalone zero-Mathlib Lean 4.34.1 compilation and <code>Lean.Kernel.Environment.replay</code> via <code>CheckReplay.lean</code>.</td></tr><tr><td><strong>Tier 4</strong></td><td>Constructive Core + Lean Refutation</td><td>Zero-<code>Classical.choice</code> (or <code>axioms = []</code>) target declarations paired with <code>*_planted_fail.lean</code> files genuinely refuted by the Lean kernel.</td></tr><tr><td><strong>Tier 5</strong></td><td>Dual Independent Verification</td><td>Kernel replay plus independent zero-float, outward-interval, or exact-arithmetic cross-check and full Python + Lean planted controls.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Boundary Taxonomy (6 Labels)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Label</th><th>Definition</th></tr></thead>
+          <tbody><tr><td><span class="ev-tag ev-proved">PROVED</span></td><td>Complete mathematical proof or machine-checked Lean 4.34.1 kernel theorem (trustLevel = 0, zero Classical.choice). Where a Lean-checked discrete core pairs with a paper real-analysis bridge, both parts are stated explicitly.</td></tr><tr><td><span class="ev-tag ev-computed">COMPUTED</span></td><td>Deterministic exact-arithmetic, outward-rounded interval, or high-precision numerical verification reproduced offline by the bundled script.</td></tr><tr><td><span class="ev-tag ev-conditional">CONDITIONAL</span></td><td>Result valid under explicitly stated external hypotheses or published peer-reviewed theorems, separated cleanly from unrefereed preprints.</td></tr><tr><td><span class="ev-tag ev-cited">CITED</span></td><td>Published or publicly archived prior work attributed to its original researchers.</td></tr><tr><td><span class="ev-tag ev-conjectured">CONJECTURED</span></td><td>Mathematical hypothesis supported by heuristic or partial evidence without a proof.</td></tr><tr><td><span class="ev-tag ev-open">OPEN</span></td><td>Unresolved mathematical problem, gap, or conditional dependency explicitly outside the scope of the deposit.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Bit-Identical Mirror Layout &amp; Line-Ending Guarantee</h2>
+      <p>
+        Each mirrored release lives under <code>releases/&lt;slug&gt;/</code> with two strictly separated layers:
+      </p>
+      <ul>
+        <li><code>releases/&lt;slug&gt;/ZENODO-MIRROR.json</code> &mdash; pins the official Zenodo record ID, Version DOI, Concept DOI (when recorded), archive <code>.zip</code> byte size, SHA-256, MD5, direct Zenodo download URL, companion archive digests, and full inner file inventory.</li>
+        <li><code>releases/&lt;slug&gt;/&lt;bundle_root_dir&gt;/</code> &mdash; the exact, unmodified unpacked directory of the published Zenodo zip. Keeping zero extra files inside <code>&lt;bundle_root_dir&gt;/</code> ensures strict <code>rglob</code> manifest verifiers pass identically on GitHub clones and fresh Zenodo unzips.</li>
+      </ul>
+      <p>
+        The root <code>.gitattributes</code> marks <code>releases/** -text</code> so Git never rewrites line endings inside mirrored payloads, preserving hash-pinned <code>CRLF</code> certificates across Windows, Linux, and macOS.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>One-Command Ingestion for Future Zenodo Releases</h2>
+      <pre class="code-block"><code># 1. Ingest any newly published Zenodo zip, verify SHA256SUMS.txt,
+#    update registry/releases.json, and rebuild README.md + docs/
+python -I scripts/mirror_release.py \
+  --zip path/to/gcy-&lt;slug&gt;.zip \
+  --slug gcy-&lt;slug&gt; \
+  --record-id &lt;ZENODO_RECORD_ID&gt; \
+  --doi 10.5281/zenodo.&lt;ZENODO_RECORD_ID&gt; \
+  --version 1.0.0 \
+  --publication-date YYYY-MM-DD \
+  --domain "&lt;Domain&gt;" \
+  --title "&lt;Exact Zenodo Title&gt;"
+
+# 2. Run the zero-defect pre-push audit gate
+python -O -I scripts/audit_repo.py
+
+# 3. Replay the new release offline (Python + Lean 4.34.1)
+python -O -I scripts/verify_all.py --release gcy-&lt;slug&gt;</code></pre>
+      <p class="small-note">
+        Specifications: <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/GCY-2-STANDARD.md" target="_blank" rel="noopener"><code>GCY-2-STANDARD.md</code></a>
+        &middot; <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/STANDARD.md" target="_blank" rel="noopener"><code>STANDARD.md</code></a>
+        &middot; JSON Schema Draft 2020-12: <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/schema/release.schema.json" target="_blank" rel="noopener"><code>schema/release.schema.json</code></a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Go Check Yourself</strong> &middot; Author: Sonny (<code>@SonnyChecksIn</code>) &middot; License: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+        <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+        <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+        <a href="../standard/index.html">GCY-2 / GCY-1 Standard</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p35",
+  "version": "1.0.0",
+  "title": "Certified Binary Strength-4 Covering Arrays CAN(4, k, 2), a Machine-Checked 66-Toffoli GF(2^12) Reversible DQI Inverter, and a Three-Gate Anti-Spoofing Verification Harness",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-27",
+  "mirrored_utc": "2026-11-27T01:29:54Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24574179",
+    "version_doi": "10.5281/zenodo.24574179",
+    "concept_doi": "10.5281/zenodo.24574178",
+    "record_url": "https://zenodo.org/records/24574179",
+    "doi_url": "https://doi.org/10.5281/zenodo.24574179",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24574179.svg"
+  },
+  "archive": {
+    "filename": "gcy-p35-covering-arrays-can4-v1.zip",
+    "size_bytes": 179140,
+    "sha256": "dc1b897fc3dece13e59245ff5b330d58b7d2c34e75dc61a82c6cbc3948cf3674",
+    "md5": "f50571c4da6f853ab3df4a7cfd15ba19",
+    "download_url": "https://zenodo.org/records/24574179/files/gcy-p35-covering-arrays-can4-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p35-covering-arrays-can4-v1",
+    "manuscript_relpath": "COVERING-ARRAYS-CAN4-AND-DQI-CERTIFIED.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 30,
+    "sha256sums_entries": 29,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 2,
+    "module_files": [
+      "lean/CoveringArrayCAN4Cert.lean",
+      "lean/QuantumDQIGF212Inverter.lean"
+    ],
+    "target_declarations": 18,
+    "constants_replayed": 502,
+    "zero_axiom_declarations": 2,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 5,
+    "planted_python_controls_rejected": 5
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p35/gcy-p35-covering-arrays-can4-v1 && python -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p35/gcy-p35-covering-arrays-can4-v1 && python -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "numpy (optional acceleration; automatic pure-Python fallback)"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~360s (full 15/15 exhaustive 5.599B four-subsets + Lean 4.34.1) / ~70s (--skip-lean)",
+    "sha256sums_entries": 29,
+    "total_inner_files": 30,
+    "crlf_preserved_files": 0,
+    "notes": "Zero assert statements (safe under python -O -I); exhaustively verifies ALL 15/15 covering arrays (5,599,451,567 four-subsets) by default, checks 29/29 SHA256SUMS + 0 extra files, and includes portable C99 checker scripts/check_ca4_exhaustive.c."
+  },
+  "inner_files": [
+    {
+      "path": "COVERING-ARRAYS-CAN4-AND-DQI-CERTIFIED.md",
+      "size_bytes": 43157,
+      "sha256": "9bda1f956ac9c2ab014d4c35c6f8be94e9ecce1b559f55e9bcf567efcafb8e7d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6426,
+      "sha256": "59dfbbb7bd928c9829ec9245ca886ea6debe1ebd06bcaa58ab965f460d8f0452",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 2867,
+      "sha256": "afd49429470b65ff8689c32e5765dedeeb59f3ef3428cc999c60f40994b50981",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/controls/k348-N170_one_flip.txt",
+      "size_bytes": 59330,
+      "sha256": "336c278272fe3182f1ec8eb5f78be8fb5267af000200fe99aa14566cc615f34e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k200-N143.txt",
+      "size_bytes": 28743,
+      "sha256": "bca06ed8480ff439a1eee7300f7069b420513d2fe840cecd32797a8500f4a1b4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k206-N145.txt",
+      "size_bytes": 30015,
+      "sha256": "861986282f2faf50c907e95b18bf68aa5ffcd823fbf6b2959fb3c387b2228124",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k207-N147.txt",
+      "size_bytes": 30576,
+      "sha256": "d62bc97803a221c6c4b92f760a8d45cc8867b2718125db5d5722ca016753b39e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k208-N148.txt",
+      "size_bytes": 30932,
+      "sha256": "f6261b6a674f84d38bc5543dcd9f0c065f083f57780362661320a2692c3986e5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k226-N153.txt",
+      "size_bytes": 34731,
+      "sha256": "d02d520cd94594bf507f796c12b7342784a818cb3a9eb6783fbbdb8462ed738c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k230-N154.txt",
+      "size_bytes": 35574,
+      "sha256": "9d428db5b2d903dd0dabe1d112de3245389ed6dcd934a12c29c1d34e1562e833",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k232-N155.txt",
+      "size_bytes": 36115,
+      "sha256": "b9047eaff04ba78126360531b8800930d25c67ee804891ce5bd0c924505bec95",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k325-N166.txt",
+      "size_bytes": 54116,
+      "sha256": "c23e65877654e0bf0aa32afa72aa63112e615404580dd1247c3c696022bf3fe5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k326-N167.txt",
+      "size_bytes": 54609,
+      "sha256": "72920f3fb2b57fefb2dda632321a9f9ff3f7781686537a78dc6ecee45512dd74",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k328-N169.txt",
+      "size_bytes": 55601,
+      "sha256": "b0ffccc3d59680656e4aa9c0f5ef8c7747ec8b4c6549fcf11266b75a422d7949",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k348-N170.txt",
+      "size_bytes": 59330,
+      "sha256": "d1555fb3a7ea929e66d53f5da689f68c20fadff79fca11efeb9e22751827ef34",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k354-N171.txt",
+      "size_bytes": 60705,
+      "sha256": "b98de747558decfc846ca4ebfee4dc1a43a67451410a7570e3a9538af1e351e9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k359-N172.txt",
+      "size_bytes": 61920,
+      "sha256": "c5a1b180ecb7e854ad4813de20bbfaf9e1d265a858426d830b02185ec297c33e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k372-N173.txt",
+      "size_bytes": 64529,
+      "sha256": "fc03889989d62c4ec5bcf6e26d8f11252cb6f1404b2c877299fabde2a7334cf7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/k382-N174.txt",
+      "size_bytes": 66642,
+      "sha256": "e34ce20ff87a6b3c2c632db0837580b2d058d0ad0d7fa08eedb09c3928e67516",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/manifest.json",
+      "size_bytes": 19865,
+      "sha256": "f7ff9859e7aaf67c69f301fc65599186fb989f8319eedd399314c0c6c93b26ce",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/can4/pinned_ca_table_t4v2_index.csv",
+      "size_bytes": 16915,
+      "sha256": "e0a327834b53701161cf88821476d755f47356d7ebad0f5a8d2d58004ba249b8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 4217,
+      "sha256": "316504406d31885dbc3497873542f15454cbb713d086c22cd1f5d28e7a5ecde0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CoveringArrayCAN4Cert.lean",
+      "size_bytes": 30943,
+      "sha256": "9b2a42b714c21ba170259316b9c03a3347022a42078a19a65dab0c0cbc1e1817",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CoveringArrayCAN4Cert_planted_fail.lean",
+      "size_bytes": 1781,
+      "sha256": "e973655b860699087068acc48a986d3324e89d5a151a96db85e5a27520796906",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/QuantumDQIGF212Inverter.lean",
+      "size_bytes": 78515,
+      "sha256": "9332c7cbbd4b6b40f3fa752f771cc2e29ccde9eed99bfe5e8a219f6daccbd8ee",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/QuantumDQIGF212Inverter_planted_fail.lean",
+      "size_bytes": 1943,
+      "sha256": "f04b818f36ccd8f6807d8ae1b67e3c40b40ed9f99460dbde33140881256bdfc4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/anti_spoof_harness.py",
+      "size_bytes": 16035,
+      "sha256": "2c2a374c1a2eed33a278b74fc9d24dc680a5a7b238236ddd9f2d75d39f46fdff",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/check_ca4_exhaustive.c",
+      "size_bytes": 5011,
+      "sha256": "6bbe65ffec60cf87baa16ca21e34fc944ee951845e9a629595d86c3ec1c23b3c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 6669,
+      "sha256": "d0fd80d241dc29757c054670742d07293fd9d8da6ada657b19144ec831b5b5f1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_suite.py",
+      "size_bytes": 41109,
+      "sha256": "62f89e7c2fb622e0119848e6373705d2c1171255a49c9131ec115fd3c655b6c3",
+      "line_ending": "LF"
+    }
+  ]
+}

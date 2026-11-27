@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "changed_proof_step": 4,
+  "block_k": 1000,
+  "y1": "1/8",
+  "pair_branch": "REMOVED",
+  "dini_total_c_sha256": "[descriptive text omitted; see proof packet]",
+  "dini_total_binary_sha256": "[descriptive text omitted; see proof packet]",
+  "legs": {
+    "6": {
+      "total": {
+        "cells": 34,
+        "splits": 33,
+        "R_upper_worst": "-0.08489458397628978",
+        "ylo": "0.11999999999999999",
+        "yhi": "0.8193910000000001"
+      },
+      "block_shard": {
+        "nlo": 691008,
+        "nhi": 695103,
+        "cells": 1,
+        "splits": 0,
+        "R1_upper_worst": "-2.0992772620562134",
+        "theta_lower": "2.3153022123770612",
+        "ylo": "0.11999999999999999",
+        "yhi": "0.125"
+      }
+    },
+    "2": {
+      "total": {
+        "cells": 80,
+        "splits": 79,
+        "R_upper_worst": "-0.081288898658978037",
+        "ylo": "0.11999999999999999",
+        "yhi": "0.8193910000000001"
+      },
+      "block_shard": {
+        "nlo": 1028000,
+        "nhi": 1036191,
+        "cells": 1,
+        "splits": 0,
+        "R1_upper_worst": "-1.7860937735918553",
+        "theta_lower": "1.9548751239130428",
+        "ylo": "0.11999999999999999",
+        "yhi": "0.125"
+      }
+    }
+  },
+  "shards": {
+    "691008-695103": {
+      "theta_lower": "2.3153022123770612",
+      "mtype": 7
+    },
+    "1028000-1036191": {
+      "theta_lower": "1.9548751239130428",
+      "mtype": 3
+    }
+  },
+  "cells": 116,
+  "controls": {
+    "cells_selftest": "[descriptive text omitted; see proof packet]",
+    "SG_BLOCK_FROZEN": "[descriptive text omitted; see proof packet]",
+    "SG_BLOCK_FLIP": "[descriptive text omitted; see proof packet]",
+    "SG_DROP_GPRIME": "[descriptive text omitted; see proof packet]",
+    "leg:SG_HEAD_PLANT_POSITIVE": "[descriptive text omitted; see proof packet]",
+    "leg:SG_SMASS_PLANT_POSITIVE": "[descriptive text omitted; see proof packet]",
+    "leg:SG_BLOCK_FROZEN (diagnostic, not a gate)": "[descriptive text omitted; see proof packet]"
+  },
+  "lower": "3/25",
+  "upper": "819391/1000000",
+  "leaf_logs_retained": true,
+  "claim_label": "COMPUTED",
+  "credit": "Sonny",
+  "serialization": "Finite binary64 endpoints exported through exact dyadics and directed 17-significant-digit decimals."
+}

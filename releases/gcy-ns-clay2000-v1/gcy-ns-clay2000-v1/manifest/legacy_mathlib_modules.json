@@ -1,0 +1,177 @@
+{
+  "schema": "gcy-2-legacy-mathlib-pointer/2",
+  "bundle_id": "gcy-ns-clay2000-v1",
+  "archive_status": "companion_mathlib_archive_pending_public_release",
+  "public_verification_status": "NOT publicly archived or verifiable from this standalone zip. Listed strictly as archival inventory pending public companion release. All public machine-checked Lean 4.34.1 verification claims in this deposit apply solely to the 14 standalone zero-Mathlib targets shipped inside lean/NSClay2000Certified.lean.",
+  "pinned_toolchain": "leanprover/lean4:v4.34.1",
+  "pinned_mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "upstream_cited_repository": {
+    "repository": "https://github.com/openai/NavierStokesAndEuler",
+    "commit": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "license": "Apache-2.0",
+    "upstream_lean_declarations": [
+      "NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3",
+      "NavierStokes.Comparator.navier_stokes_breakdown_periodic"
+    ],
+    "role": "Upstream forced-breakdown construction on R^3 and T^3 (periodic velocity and periodic pressure) and Formal Conjectures comparator definitions (Copyright 2026 The Formal Conjectures Authors, Apache-2.0). Bastounis-Circelli-Hansen (arXiv:2610.08144) report concrete mismatches where OpenAI's formalised Lean proof does not correspond to its natural-language proof while explicitly disclaiming claims on correctness or incorrectness of OpenAI's NL proof; our YES (Lean-certified statement) cells rest strictly on OpenAI's formal Lean statements. Not redistributed inside this standalone zip."
+  },
+  "official_clay_statement_pdf": {
+    "title": "Existence and Smoothness of the Navier-Stokes Equation",
+    "author": "Charles L. Fefferman",
+    "publisher": "Clay Mathematics Institute",
+    "url": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+    "sha256": "c1b5f27b1a64705cfaf1afceea513db5deedca8a18ca56ab32e7f86445a06d0c",
+    "errata_note": "Undated Errata page (unnumbered final page) appended to the hosted PDF; PDF metadata shows creation 2006 and modification February 2013."
+  },
+  "standalone_core_module": {
+    "file": "lean/NSClay2000Certified.lean",
+    "dependencies": "Zero Mathlib (Lean 4.34.1 Init core only)",
+    "replay_verifier": "lean/CheckReplay.lean",
+    "planted_controls": "lean/NSClay2000Certified_planted_fail.lean",
+    "total_constants": 113,
+    "pinned_target_theorems": 14,
+    "pinned_local_helper_definitions": 27,
+    "planted_lean_controls": 6,
+    "allowed_axioms": ["propext"],
+    "empty_axiom_targets": [
+      "NSClay2000Certified.clay_clause_inclusions_and_monotonicity",
+      "NSClay2000Certified.readings_sum_consistency_cert",
+      "NSClay2000Certified.erratum_sign_pattern_exact_polynomial_test_cert",
+      "NSClay2000Certified.heat_shear_sign_bracket_and_factorial_bounds_cert",
+      "NSClay2000Certified.triage_71_count_consistency_cert"
+    ],
+    "classical_choice_count": 0,
+    "quot_sound_count": 0
+  },
+  "mathlib_dependent_companion_modules": [
+    {
+      "group": "Zero-force drift and bounded drift (2000 wording)",
+      "author_credit": "Sonny (2026), building on Terence Tao (2011/2013)",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": ["JustExploring/Data.lean", "JustExploring/BoundedSpeed.lean"],
+      "key_declarations": [
+        "ClayWording.zero_data_nonuniqueness_in_printed_problem",
+        "ClayWording.bounded_energy_nonuniqueness_in_printed_problem"
+      ]
+    },
+    {
+      "group": "All-time slide-through escape from rest for printed (D) and pressure criterion",
+      "author_credit": "Sonny (2026), completing Terence Tao (2011/2013) Proposition 1.7 (finite horizon T) and Remark 6.2 (all-time sketch) from rest",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": [
+        "Statement.lean",
+        "Geometry.lean",
+        "SlabStatements.lean",
+        "PressureEscapeRefutation.lean",
+        "BoundaryMap.lean",
+        "ForcePrinted.lean"
+      ],
+      "key_declarations": [
+        "A3.escape_from_rest",
+        "A3.PressureBoundary.escape_pressure_periodic_iff",
+        "BoundaryMap.periodic_escape_refuted",
+        "ForcedBreakdown.printed_force_iff_admissible"
+      ],
+      "caveat": "The H^3 series convergence clause in the final response bound is checked in writing."
+    },
+    {
+      "group": "Unforced (B) equivalence under printed vs. periodic pressure",
+      "author_credit": "Sonny (2026), making explicit Terence Tao (2011/2013, section 3 and Lemma 4.1(ii)) against Clay clauses",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": ["InheritedBridge.lean"],
+      "key_declarations": ["JustExploringInherited.inherited_existence_iff"]
+    },
+    {
+      "group": "Archival port notes for OpenAI (2026) forced breakdowns for (C) and intended-erratum (D)",
+      "author_credit": "Construction CITED: OpenAI (2026, Apache-2.0, commit f9e8bc5b; upstream declarations NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3 and NavierStokes.Comparator.navier_stokes_breakdown_periodic) & Formal Conjectures Authors (2026, Apache-2.0); archival local port notes and clause audit by Sonny (2026)",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": [
+        "FinalTheorem.lean",
+        "FinalSpec.lean",
+        "BoundaryMap.lean",
+        "NavierStokes/ComparatorR3Theorem.lean",
+        "overlays/NavierStokes/ComparatorDefinitions.lean"
+      ],
+      "key_declarations": [
+        "ForcedBreakdown.forced_periodic_from_rest (local port wrapper for upstream NavierStokes.Comparator.navier_stokes_breakdown_periodic)",
+        "BoundaryMap.periodic_smooth_existence_refuted",
+        "BoundaryMap.periodic_decay_existence_refuted",
+        "NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3"
+      ]
+    },
+    {
+      "group": "Refutation of Tao Conjecture 1.8 for every spatial period",
+      "author_credit": "Sonny (2026), applying CITED OpenAI (2026) Corollary 10.6 to CITED Terence Tao (2011/2013) Conjecture 1.8",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": ["TaoConjecture18.lean", "TaoConjecture18Period.lean"],
+      "key_declarations": [
+        "TaoConjecture18.conjecture18_counterexample",
+        "TaoConjecture18.not_conjecture18P",
+        "TaoConjecture18.not_conjecture18A",
+        "TaoConjecture18.not_conjecture18B",
+        "TaoConjecture18Period.not_conjecture18_any_period"
+      ],
+      "caveat": "Connected to Tao's prose by two short written steps (slab smoothness and Fourier pressure representation)."
+    },
+    {
+      "group": "Literal-erratum competitor structure, linear-growth repetition, superlinear-growth, and additive-shear exclusion",
+      "author_credit": "Sonny (2026), with CITED OpenAI (2026) Corollary 10.6 used as periodic exclusion input where stated",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": [
+        "NSClose/Literal.lean",
+        "NSClose/Bridge.lean",
+        "LinearGrowthCalc.lean",
+        "LinearGrowthIdentity.lean",
+        "LinearGrowthInequality.lean",
+        "LinearGrowthBound.lean",
+        "LinearGrowthWeight.lean",
+        "LinearGrowthEnergy.lean",
+        "LinearGrowthStep.lean",
+        "LinearGrowthMain.lean",
+        "OWLinear.lean",
+        "OWSuper.lean",
+        "AdditiveShear.lean",
+        "InitialGap.lean"
+      ],
+      "key_declarations": [
+        "NSClose.shift_literal",
+        "NSClose.defect_system",
+        "NSClose.competitor_carries_nonzero_defect",
+        "NSClose.subclass_exclusion",
+        "OriginalWording.linear_growth_repetition",
+        "OriginalWording.superlinear_growth",
+        "AdditiveShear.shear_forces_zero",
+        "AdditiveShear.no_additive_shear_competitor",
+        "AdditiveShear.literal_no_additive_shear_competitor"
+      ]
+    },
+    {
+      "group": "Reading-matrix formalizations across the 440,401,920 clause combinations",
+      "author_credit": "Sonny (2026)",
+      "companion_status": "archival inventory only; companion Mathlib repository pending public release (not publicly verifiable from this zip)",
+      "files": [
+        "NSLemmas/*",
+        "NSContinuation/*",
+        "OWDefs.lean",
+        "OWA.lean",
+        "OWShear.lean",
+        "OWA2.lean",
+        "OWIdent.lean",
+        "WCCore.lean",
+        "WCMain.lean",
+        "CFScaling.lean",
+        "CFFinal.lean",
+        "ScalingInvariantForce.lean",
+        "FullMean.lean",
+        "WRAll.lean",
+        "Combine.lean"
+      ],
+      "key_declarations": [
+        "NSLemmas.Q_printed_sublinear_pressure_periodic",
+        "WrittenRows.openai_force_curl_nonzero",
+        "FullMean.periodic_zero_mean_force",
+        "NSRemaining.combine"
+      ]
+    }
+  ]
+}

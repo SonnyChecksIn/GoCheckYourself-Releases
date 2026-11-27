@@ -1,0 +1,76 @@
+{
+  "label": "COMPUTED",
+  "gate_status": "PASS",
+  "credit": "Sonny",
+  "tuple": {
+    "T": "1643/10000",
+    "y0": "12/100",
+    "Y": "819391/1000000",
+    "J": 12000000
+  },
+  "legs": {
+    "6": {
+      "total": {
+        "type": "TOTAL",
+        "k": 6,
+        "nlo": 691008,
+        "nhi": 1027999,
+        "cells": 34,
+        "splits": 33,
+        "block_k": 0,
+        "ylo": "0.11999999999999999",
+        "yhi": "0.8193910000000001",
+        "R_upper_worst": "-0.08489458397628978",
+        "theta_lower_below_y1": "1.5107664796098823"
+      },
+      "block": {
+        "type": "BLOCK",
+        "k": 6,
+        "nlo": 691008,
+        "nhi": 695103,
+        "cells": 1,
+        "splits": 0,
+        "block_k": 1000,
+        "ylo": "0.11999999999999999",
+        "yhi": "0.125",
+        "R_upper_worst": "-2.0992772620562134",
+        "theta_lower_below_y1": "2.3153022123770612"
+      },
+      "exact_cover_checked": true,
+      "logged_total_cells": 34,
+      "logged_block_cells": 1
+    },
+    "2": {
+      "total": {
+        "type": "TOTAL",
+        "k": 2,
+        "nlo": 1028000,
+        "nhi": 12000000,
+        "cells": 80,
+        "splits": 79,
+        "block_k": 0,
+        "ylo": "0.11999999999999999",
+        "yhi": "0.8193910000000001",
+        "R_upper_worst": "-0.081288898658978037",
+        "theta_lower_below_y1": "0.35735031619120505"
+      },
+      "block": {
+        "type": "BLOCK",
+        "k": 2,
+        "nlo": 1028000,
+        "nhi": 1036191,
+        "cells": 1,
+        "splits": 0,
+        "block_k": 1000,
+        "ylo": "0.11999999999999999",
+        "yhi": "0.125",
+        "R_upper_worst": "-1.7860937735918553",
+        "theta_lower_below_y1": "1.9548751239130428"
+      },
+      "exact_cover_checked": true,
+      "logged_total_cells": 80,
+      "logged_block_cells": 1
+    }
+  },
+  "method": "Directed decimal endpoints from logged dyadics; exact leaf cover. No height evaluation."
+}

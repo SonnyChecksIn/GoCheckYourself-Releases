@@ -1,0 +1,144 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p41-v2",
+  "version": "2.0.0",
+  "title": "Certified Continuum Bounds and Minimizer Localization for Erdős Problem #36 (Minimum Overlap): 0.380623402716 <= c* <= 0.380871622293 via a 17-Leaf 1D Bessel Random-Offset SDP",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-27",
+  "mirrored_utc": "2026-11-27T15:40:19Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24592093",
+    "version_doi": "10.5281/zenodo.24592093",
+    "concept_doi": "10.5281/zenodo.24565494",
+    "record_url": "https://zenodo.org/records/24592093",
+    "doi_url": "https://doi.org/10.5281/zenodo.24592093",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24592093.svg"
+  },
+  "archive": {
+    "filename": "gcy-p41-erdos36-v2.zip",
+    "size_bytes": 111292,
+    "sha256": "c7bbe8488fe8b91b14fe0d99765e3c7614bccb785f0db97e3030fcd32495ba8c",
+    "md5": "51d6118240aab99e23749a433a25f6c7",
+    "download_url": "https://zenodo.org/records/24592093/files/gcy-p41-erdos36-v2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p41-erdos36-v2-rc2",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 11,
+    "sha256sums_entries": 10,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/Erdos36V2Certified.lean"
+    ],
+    "target_declarations": 11,
+    "constants_replayed": 180,
+    "zero_axiom_declarations": 2,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 4,
+    "planted_python_controls_rejected": 18
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p41-v2/gcy-p41-erdos36-v2-rc2 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p41-v2/gcy-p41-erdos36-v2-rc2 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "numpy",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~20–35s (full Arb + Lean 4.34.1) / ~10s (--skip-lean) / ~3–4s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 10,
+    "total_inner_files": 11,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p41-v2/gcy-p41-erdos36-v2-rc2 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert verifier supporting both 256-bit Arb and pure-Python --exact-stdlib backends (zero third-party pip packages), B3+ canonical Expr target/helper pinning (11 targets, 41 helpers), fail-closed --lean/LEAN_BIN, and 18/18 Python + 4/4 Lean planted controls."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 37928,
+      "sha256": "406e978f31b857184ffe89e1a189ced533655abedf3a463c6ac9005ec5d437d7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5993,
+      "sha256": "d7d91c739b4a8422f847bba3002a5f6a04d9351a10bdcf36edb19dc461c371d4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 915,
+      "sha256": "cee99ec995263aee98af3c3913b31c681a26b6c7d561335b30747bb973af2836",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_global_1d_bessel_v2.json",
+      "size_bytes": 115675,
+      "sha256": "7b82cf487bb6d1a4a000ba92ddd15a6c6b0d42693bd2fba73047bb4bad7b08fb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/upper_pwl_dg1_n600.json",
+      "size_bytes": 8934,
+      "sha256": "d6f692ff22f1a4fe8b110e8244ee49711ec779c48187cce99b7b925dfc12b2ca",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/upper_step_n1200.json",
+      "size_bytes": 8795,
+      "sha256": "0a7f37bc580e700c1be9a572ed4877e8e2aea8fed2e1363b3840a5a37aa2d5cd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 8184,
+      "sha256": "fc4af33a3ff54375daf5a207f2c787d0b37ff5655fbdf77cda8056c84f2de0ab",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36V2Certified.lean",
+      "size_bytes": 36008,
+      "sha256": "9bb4a6e64ece87de46efeb1072d2c7f4241b71b319ee9d1cb8d305d0fe6b85ed",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36V2Certified_planted_fail.lean",
+      "size_bytes": 1214,
+      "sha256": "a16d87e4faed12be171647a2c353ea81be8c6c6833932ed1e0c2165b0ae744a9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 109034,
+      "sha256": "8b46385fbe58d669011dde9f2c2736aa4eb1a28b680b02a665908724bc95319b",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "block_k": {
+    "7": 3000,
+    "3": 300
+  },
+  "y1": "1/8",
+  "pair_branch": "REMOVED",
+  "legs": {
+    "6": {
+      "total": {
+        "cells": 25,
+        "splits": 24,
+        "R_upper_worst": "-0.048733577317341229",
+        "band_mass_upper": "0",
+        "band_pos_leaves": 0,
+        "ylo": "0.10999999999999998",
+        "yhi": "0.81981800000000005"
+      },
+      "block_shard": {
+        "nlo": 691008,
+        "nhi": 715583,
+        "block_k": 3000,
+        "cells": 1,
+        "splits": 0,
+        "R1_upper_worst": "-0.5139641799565916",
+        "theta_lower": "1.6172943298374977"
+      }
+    },
+    "2": {
+      "total": {
+        "cells": 79,
+        "splits": 78,
+        "R_upper_worst": "-0.041971037221339484",
+        "band_mass_upper": "0",
+        "band_pos_leaves": 0,
+        "ylo": "0.10999999999999998",
+        "yhi": "0.81981800000000005"
+      },
+      "block_shard": {
+        "nlo": 1080000,
+        "nhi": 1104575,
+        "block_k": 300,
+        "cells": 1,
+        "splits": 0,
+        "R1_upper_worst": "-0.91055876383246581",
+        "theta_lower": "1.4751130951629491"
+      }
+    }
+  },
+  "shards": {
+    "691008-715583": {
+      "theta_lower": "1.6172943298374977",
+      "mtype": 7,
+      "band_mass_upper": "0"
+    },
+    "1080000-1104575": {
+      "theta_lower": "1.4751130951629491",
+      "mtype": 3,
+      "band_mass_upper": "0"
+    }
+  },
+  "cells": 106,
+  "lower": "11/100",
+  "upper": "409909/500000",
+  "leaf_logs_retained": true,
+  "claim_label": "COMPUTED",
+  "credit": "Sonny",
+  "serialization": "Finite binary64 endpoints exported through exact dyadics and directed 17-significant-digit decimals."
+}

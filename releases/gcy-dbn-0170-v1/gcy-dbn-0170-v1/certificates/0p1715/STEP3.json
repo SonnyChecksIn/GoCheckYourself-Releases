@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "boxes": 6496,
+  "leaves": 6496,
+  "split_boxes": 0,
+  "minimum_wall_floor": "50264986318102918401860177795718286507910990333567314191959/250000000000000000000000000000000000000000000000000000000000",
+  "minimum_wall_floor_float": 0.20105994527241167,
+  "seconds": 154.03102699501324,
+  "scope": "New lower staircase and the time slab 129/800..1643/10000 only, conditional on the locally admitted upper-wall evidence and the published approximation formulas; not a complete Lambda criterion.",
+  "tuple": {
+    "T": "1643/10000",
+    "y0": "3/25"
+  }
+}

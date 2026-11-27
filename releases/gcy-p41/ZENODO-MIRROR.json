@@ -1,0 +1,181 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p41",
+  "version": "1.0.0",
+  "title": "Certified Bounds for Erdős' Minimum Overlap Problem (#36): 0.380600332185 <= c <= 0.380873604599",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-26",
+  "mirrored_utc": "2026-11-27T00:13:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24565495",
+    "version_doi": "10.5281/zenodo.24565495",
+    "concept_doi": "10.5281/zenodo.24565494",
+    "record_url": "https://zenodo.org/records/24565495",
+    "doi_url": "https://doi.org/10.5281/zenodo.24565495",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24565495.svg"
+  },
+  "archive": {
+    "filename": "gcy-p41-erdos36-minimum-overlap-v1.zip",
+    "size_bytes": 3890738,
+    "sha256": "51bc544d6054805e9e3ea8c1148b5d8df6ef8c790c589f656e2cbe81413251b6",
+    "md5": "09c9c0be62bacb8353523c6c46756851",
+    "download_url": "https://zenodo.org/records/24565495/files/gcy-p41-erdos36-minimum-overlap-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [
+    {
+      "filename": "gcy-p41-erdos36-all-413-leaf-certs-v1.tar",
+      "size_bytes": 534036480,
+      "sha256": "8df01565668f1692bf62642ae9101d167f1f8458f8945180d8f5e041a06b0a17",
+      "md5": "67f9f18b1d7f3fa4b9d563c68820f8d2",
+      "download_url": "https://zenodo.org/records/24565495/files/gcy-p41-erdos36-all-413-leaf-certs-v1.tar?download=1",
+      "description": "Complete 413/413 compressed exact integer dual leaf certificates + ALL_413_LEAVES_SHA256SUMS.txt (509.30 MiB, hosted on Zenodo).",
+      "mirrored_in_git": false
+    }
+  ],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p41-erdos36-minimum-overlap-v1",
+    "manuscript_relpath": "ERDOS36-DEBUT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 15,
+    "sha256sums_entries": 14,
+    "crlf_preserved_files": [
+      "certificates/dual_audit_receipts.json",
+      "certificates/lower_chain_paper41_manifest.json",
+      "certificates/upper_step_n600_03808736.json",
+      "lean/Erdos36Paper41CertifiedBounds.lean",
+      "lean/Erdos36Paper41CertifiedBounds_planted_fail.lean"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 2,
+    "module_files": [
+      "lean/Erdos36Paper41CertifiedBounds.lean",
+      "lean/Erdos36Paper41Foundations.lean"
+    ],
+    "target_declarations": 14,
+    "constants_replayed": 330,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 2,
+    "planted_python_controls_rejected": 5
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p41/gcy-p41-erdos36-minimum-overlap-v1 && python -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p41/gcy-p41-erdos36-minimum-overlap-v1 && python -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "numpy"
+    ],
+    "verifier_ast_asserts": 9,
+    "expected_runtime_seconds": "~78s (full Lean + limiter leaf)",
+    "sha256sums_entries": 14,
+    "total_inner_files": 15,
+    "crlf_preserved_files": 5,
+    "notes": "Starter bundle verifies global limiter leaf + manifest + 14 Lean targets; companion .tar on Zenodo enables full 413/413 zero-trust leaf replay."
+  },
+  "inner_files": [
+    {
+      "path": "ERDOS36-DEBUT.md",
+      "size_bytes": 14421,
+      "sha256": "33cf6e8c6ef5c49c2f6fca720cf8333818ed5924e99a1eb770f5d2f3a0d29114",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6130,
+      "sha256": "78166523d9ec0916d63111ebc483f037b757d4c27cda1cd7a8224f760a2e46eb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "RELAXATION.md",
+      "size_bytes": 29788,
+      "sha256": "0a17d8ed5328513bc897fbc037ff3625c2aa7aaebcd9c479dd4b7bfd915c0ae4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1399,
+      "sha256": "9121dd1a58faf7e3460bcc66f8be35e479e9584e74fbb537e256ca7e0f7c2ea5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/dual_audit_receipts.json",
+      "size_bytes": 3235,
+      "sha256": "1290de48cc4b8e1bfc9ec83ba916bf1ea7ac12fdcd4a3b44d774eb5c736feb88",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "certificates/limiter_paper41_cert.json.gz",
+      "size_bytes": 3694424,
+      "sha256": "63f74cd10994eaaaea019ae9e4200aa8c8563a7ccd83f9424e6d75b1b45c0371",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "certificates/lower_chain_paper41_manifest.json",
+      "size_bytes": 748397,
+      "sha256": "56ba62b7602be862dc8ba48239540e4a616206164f3d73918fd5528c387e4a1e",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "certificates/upper_step_n600_03808736.json",
+      "size_bytes": 7300,
+      "sha256": "f412348094366875df897b8033e75e06ba15ce0fba0e800adc166a33c23f8203",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 4233,
+      "sha256": "055a9f83a020fa1eb04fd70fc8f99aec4308ce4bbd93c9f0064333f66bf7c977",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36Paper41CertifiedBounds.lean",
+      "size_bytes": 18566,
+      "sha256": "91d6b0feb8968ce09861758a161bdc23682eee4aa4246cedac074b611a708a9a",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "lean/Erdos36Paper41CertifiedBounds_planted_fail.lean",
+      "size_bytes": 923,
+      "sha256": "b5752197bda5c72f8e23db091be61da859bac150e24fa82d529ae6f63e6d5cd5",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "lean/Erdos36Paper41Foundations.lean",
+      "size_bytes": 27719,
+      "sha256": "6e7547bcf999cc537519ac081dbefbd5782b95fe0178ca80229ed1328215e6e7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36Paper41Foundations_planted_fail.lean",
+      "size_bytes": 531,
+      "sha256": "149c6fd0bbae58df55a0c349d21341f41cf3dfdef4a0b78aa216690e69e1799c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 8399,
+      "sha256": "20abe90450f8cf14e1090eece5d9e24d213097bf1b48b18a3a2179b8b3ea9e57",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_erdos36_certificates.py",
+      "size_bytes": 68466,
+      "sha256": "a679b142d955fadfedf03e6a21fab7ea1611d0a742ebb17811d30c483051166b",
+      "line_ending": "LF"
+    }
+  ]
+}

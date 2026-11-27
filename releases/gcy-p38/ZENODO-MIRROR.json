@@ -1,0 +1,126 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p38",
+  "version": "1.0.0",
+  "title": "Zero-Float Exact Fejér–Riesz Sum-of-Squares Certified Bounds for High-Degree Flat Littlewood Polynomials (N = 81, 73, 105)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-26",
+  "mirrored_utc": "2026-11-27T00:13:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24569649",
+    "version_doi": "10.5281/zenodo.24569649",
+    "concept_doi": null,
+    "record_url": "https://zenodo.org/records/24569649",
+    "doi_url": "https://doi.org/10.5281/zenodo.24569649",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24569649.svg"
+  },
+  "archive": {
+    "filename": "gcy-p38-flat-littlewood-n81-v1.zip",
+    "size_bytes": 45457,
+    "sha256": "b29d899950a56c813318b64115f078de1ddfe8911181709b5b2a71f45d935dda",
+    "md5": "068ef6a051b3ce0c248389a678bccc9d",
+    "download_url": "https://zenodo.org/records/24569649/files/gcy-p38-flat-littlewood-n81-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p38-flat-littlewood-n81-v1",
+    "manuscript_relpath": "FLAT-LITTLEWOOD-N81.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 9,
+    "sha256sums_entries": 8,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/FlatLittlewoodSOS.lean"
+    ],
+    "target_declarations": 30,
+    "constants_replayed": 290,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext"
+    ],
+    "planted_lean_controls_rejected": 1,
+    "planted_python_controls_rejected": 5
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p38/gcy-p38-flat-littlewood-n81-v1 && python -I scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 45,
+    "expected_runtime_seconds": "~18s (Python + Lean 4.34.1)",
+    "sha256sums_entries": 8,
+    "total_inner_files": 9,
+    "crlf_preserved_files": 0,
+    "notes": "Frozen verify_bundle.py always executes full Lean 4.34.1 verification (no --skip-lean flag)."
+  },
+  "inner_files": [
+    {
+      "path": "FLAT-LITTLEWOOD-N81.md",
+      "size_bytes": 23488,
+      "sha256": "42046a9a76585047a20d1abb901df1f16c303fd3523e76690700cf3aff569ac8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4676,
+      "sha256": "ec68e52a1b45d26edf65bf88c011f7cc6dcdb72a4ab988f778ae925ee37898f6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 752,
+      "sha256": "633fccecf4e832ced3b197984e49f1f7901cea2f725e28342cca40c14af35dce",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/exact_sos_certificates.json",
+      "size_bytes": 15637,
+      "sha256": "d3d6119d882aa78aee3a634351aafbff23abe05995da9a936d1be0f4cc69b771",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/sweep_witnesses.json",
+      "size_bytes": 21841,
+      "sha256": "e6a6706c8fe19db258f3c75c8de7e51c787c2e329fd2a083e0f9167ca003f5d6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 4233,
+      "sha256": "055a9f83a020fa1eb04fd70fc8f99aec4308ce4bbd93c9f0064333f66bf7c977",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FlatLittlewoodSOS.lean",
+      "size_bytes": 44788,
+      "sha256": "202ead06a72df85644bfefbeec58302ee1e1663add8d87267df9ecd7af342093",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FlatLittlewoodSOS_planted_fail.lean",
+      "size_bytes": 37093,
+      "sha256": "410e883ee2a40ecb817bbd1fb8babb8aa93c696e618b4ff26c1fcfc9b14a821a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 17563,
+      "sha256": "d5a934000f4ed31570e973a08bd5f724b93e2ea039d97f060ad0d3cfcd408467",
+      "line_ending": "LF"
+    }
+  ]
+}

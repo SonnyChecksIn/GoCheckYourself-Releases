@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+title: "Go Check Yourself — Zenodo Releases Mirror"
+message: "If you cite or reproduce a specific mathematical deposit in this mirror, please cite its canonical Zenodo Version DOI listed in registry/releases.json."
+type: software
+authors:
+  - name: "Sonny"
+    alias: "SonnyChecksIn"
+repository-code: "https://github.com/SonnyChecksIn/GoCheckYourself-Releases"
+url: "https://gocheckyourself.org"
+license: CC-BY-4.0
+version: "2026.11.27"
+date-released: "2026-11-27"
+keywords:
+  - "Go Check Yourself"
+  - "GCY-1"
+  - "GCY-2"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Zenodo mirror"
+identifiers:
+  - type: url
+    value: "https://zenodo.org/communities/gocheckyourself"
+    description: "Go Check Yourself Zenodo Community"
+  - type: doi
+    value: "10.5281/zenodo.24565495"
+    description: "gcy-p41: Certified Bounds for Erdos' Minimum Overlap Problem (#36) (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24569649"
+    description: "gcy-p38: Zero-Float Exact Fejer-Riesz SOS Bounds for Flat Littlewood Polynomials (N = 81, 73, 105)"
+  - type: doi
+    value: "10.5281/zenodo.24569815"
+    description: "gcy-p34: Certified Exact Bounds for Flat Littlewood (N = 71), Autocorrelation C1, and Heilbronn Unit Square (n = 13)"
+  - type: doi
+    value: "10.5281/zenodo.24570349"
+    description: "gcy-p54-v2: All-SU(N) Shared-Link Adjoint Hopping Suppression and Dual-Normalization Kogut-Susskind Bounds"
+  - type: doi
+    value: "10.5281/zenodo.24571208"
+    description: "gcy-p17: Certified Exact Integer-Lattice Lower Bounds for Heilbronn's Problem in Convex Regions (n = 13, 14)"
+  - type: doi
+    value: "10.5281/zenodo.24571838"
+    description: "gcy-p18: Certified Exact Integer-Lattice Upper Bounds for the Distance Ratio Problem in 3D (n = 14) and 2D (n = 16)"
+  - type: doi
+    value: "10.5281/zenodo.24573020"
+    description: "gcy-dbn-0170-v1: Certified Conditional Upper-Bound Certificates for the de Bruijn-Newman Constant (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24574179"
+    description: "gcy-p35: Certified Binary Strength-4 Covering Arrays CAN(4, k, 2) and 66-Toffoli GF(2^12) Reversible DQI Inverter"
+  - type: doi
+    value: "10.5281/zenodo.24574537"
+    description: "gcy-p66: Certified Strong-Coupling Block-Contraction Bounds for 4D Lattice Yang-Mills Theory (SU(3) 0.6800, SU(2) 0.5073)"
+  - type: doi
+    value: "10.5281/zenodo.24592093"
+    description: "gcy-p41-v2: Certified Continuum Bounds and Minimizer Localization for Erdos Problem #36 via a 17-Leaf 1D Bessel Random-Offset SDP (v2.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24592225"
+    description: "gcy-dbn-v2: Certified Conditional Upper Bound Lambda < 19/125 = 0.152 for the de Bruijn-Newman Constant via 256-Bit Arb Multi-Anchor Rough-Mollified Collision Exclusion (v2.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24592416"
+    description: "gcy-ns-clay2000-v1: Clay 2000 Navier-Stokes Wording, Fefferman's Errata, and Competitor Obstructions (440,401,920-Reading Map)"
+  - type: doi
+    value: "10.5281/zenodo.24592592"
+    description: "gcy-p67: Unconditional Strong-Coupling Correlation-Decay and Unrestricted L^2 Langevin Spectral-Gap Bounds for 4D Lattice Yang-Mills (SU(3) 0.7230, SU(2) 0.5325) and c(15)-c(20)"
+  - type: doi
+    value: "10.5281/zenodo.24592841"
+    description: "gcy-ens-count3-v1: Higher-Arity Base-Dual Density Bounds, Matching-Complex Euler Laws, Symplectic Annihilators, and Reed-Muller Seam-1B Boundaries over F_2"
+  - type: doi
+    value: "10.5281/zenodo.24593127"
+    description: "gcy-3body-orbits-v1: Computer-Assisted Arb Certification of 34 Planar Three-Body Periodic Orbits, Exact Broken-Geodesic Morse Indices, and Conditional KAM Twist Diagnostics"
+  - type: doi
+    value: "10.5281/zenodo.24593291"
+    description: "gcy-ns-type1-418-v1: Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier-Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and 256-Bit Arb Curl-Multiplier Ceilings"

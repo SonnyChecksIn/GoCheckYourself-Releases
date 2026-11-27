@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "changed_proof_step": 4,
+  "replaces": "[descriptive text omitted; see proof packet]",
+  "pair_branch": "REMOVED",
+  "dini_total_c_sha256": "[descriptive text omitted; see proof packet]",
+  "dini_total_binary_sha256": "[descriptive text omitted; see proof packet]",
+  "legs": {
+    "6": {
+      "cells": 19,
+      "splits": 18,
+      "R_upper_worst": "-0.086408839498814019",
+      "ylo": "0.12999999999999997",
+      "yhi": "0.82030500000000007"
+    },
+    "2": {
+      "cells": 76,
+      "splits": 75,
+      "R_upper_worst": "-0.092512717429991675",
+      "ylo": "0.12999999999999997",
+      "yhi": "0.82030500000000007"
+    }
+  },
+  "cells": 95,
+  "controls": {
+    "cells_selftest": "[descriptive text omitted; see proof packet]",
+    "SG_BLOCK_FROZEN": "[descriptive text omitted; see proof packet]",
+    "SG_BLOCK_FLIP": "[descriptive text omitted; see proof packet]",
+    "SG_DROP_GPRIME": "[descriptive text omitted; see proof packet]",
+    "SG_HEAD_PLANT_POSITIVE": "[descriptive text omitted; see proof packet]",
+    "SG_SMASS_PLANT_POSITIVE": "[descriptive text omitted; see proof packet]"
+  },
+  "lower": "13/100",
+  "upper": "820305/1000000",
+  "leaf_logs_retained": true,
+  "claim_label": "COMPUTED",
+  "credit": "Sonny",
+  "serialization": "Finite binary64 endpoints exported through exact dyadics and directed 17-significant-digit decimals."
+}

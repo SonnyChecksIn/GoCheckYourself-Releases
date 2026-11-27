@@ -1,0 +1,56 @@
+{
+  "bound": "17/100",
+  "T": "3279/20000",
+  "y0": "11/100",
+  "Y": "409909/500000",
+  "X": 6000350665532,
+  "J": 14500000,
+  "y1": "1/8",
+  "height_file": "STEP5B.json",
+  "block": true,
+  "tables": true,
+  "band": true,
+  "rows": 13808993,
+  "original_sha256": {
+    "STEP3.json": "2d2a70cac62f9f6df7dea64f4bdbf42f206c7b38f425838fdfc881126a41112e",
+    "STEP4.json": "0cfae96287f6b8e6ff0f744d02f94f687a30a03fce9f221d02d2166492631889",
+    "STEP5B.json": "ac66a49b3ab4677ae668e304e081aab275146ce32e6b4960e3f4f2e6538981a1",
+    "STEP6.json": "7348fb4cce5b063ddb0d67c61e85108b6877e5afcea8ac84ec03cf9f94653dc3",
+    "STEP7.json": "2fdaa02cab8bd291a1d50d6b825670bedf215688bd2f23f05e3814e01be4eb7b",
+    "CORRECTION-CAP.json": "b682074ff7a5c1739eeadc0f5005f5ba0ff35220018c43d97dd25db89f29d154"
+  },
+  "N_start": 691008,
+  "handover": 1080000,
+  "trimmed": [
+    "CORRECTION-CAP.json",
+    "STEP4.json",
+    "STEP5B.json",
+    "STEP6.json",
+    "STEP7.json"
+  ],
+  "pinned_sources_sha256": {
+    "finite_sharp_sha256": "ee5727c12ea891b7eeecaaf8e09fe52124ad1c3c7724fe6ab14cb1f374373e8b",
+    "binaries": {
+      "finite_two": "0c9a7864fed1ef255453bae5592b4deee7ed0fc87cff06896583e90c86535eac",
+      "dini_total": "74cb80dbedf5fac26b72ad6d1f256f5c34da7ea84e60e959999ce18be10e4ff1",
+      "tail_join": "3d09f4b2a39b39160f27f4e5ce5205f1d140b686eb7d899d06a3cd6c66ea9656"
+    },
+    "sources": {
+      "finite_instrumented.c": "364f3859804f3d458b566206c53df2ebe55eb9f65a5460d2190b493a70efd171",
+      "finite_two.c": "edb4406c76ec248c4ac5e4d9d3ce6a9638ce05c15e021634adef0032fd759460",
+      "dini_total.c": "8b803472effae4b60908ee5819b46f77ece55bf927fb1aa6aac09d6b755d7fc8",
+      "tail_join.c": "ac8d172ed9805ea58bd92f6c24f8c63c978e180410740017a9010f88d9966ce9",
+      "error_screen.py": "37ab6599528d3726071fe90dfde5a14b068b0f72f8a808683caf27818243b955",
+      "error_param.py": "04be8f80d1514557a4c570f4097b4c615a79037a3626a140cf66ac854eb72c64",
+      "canonical_profile.py": "74ecd47a3dff1b16916603f35c701fa8dea0d64a1418499b4c078809a0be9c84",
+      "table_profile.py": "7a59656726dac9e2f1529491e478b8f9b535e73aa0ed0458eb5cf4ee1cc2ad11",
+      "wall_certifier.py": "b9cfb33f77c25a762ae6bee08bc55cb18a9158bf2307aeb22661c44ba7efebaf",
+      "wall_0p170.py": "c25501a54fdc2bd82b3b758a1d93efd0fb00036e101f81e8427304da4de064de",
+      "CORRECTION-CAP.json": "b682074ff7a5c1739eeadc0f5005f5ba0ff35220018c43d97dd25db89f29d154",
+      "moll-691008.tab": "9aac488f52f2cf44776444b28be3bd4fc79a615a15b84e86f130f1e42180e8d8",
+      "moll-1080000.tab": "06e9a9cb7703ae9bd53af461e19225bb63f5695a24dbd3822ee15a82e1e2939d",
+      "cells-0p170.txt": "ac367c738d93e7c56d5a8c5cf367cf230ad6b6aa3822648f9cbe92940e03e048",
+      "cells-0p1715.txt": "3fa5da382033a57319aa6a435ac8a75b0634f03df8f634ae78bac484f0a2a9be"
+    }
+  }
+}

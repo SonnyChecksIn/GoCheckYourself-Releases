@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gcy-3body-orbits-v1 — 34 Planar Three-Body Periodic Orbits, Morse Indices &amp; KAM Diagnostics | Go Check Yourself Mirror</title>
+  <meta name="description" content="Self-contained GCY-2 256/384-bit Arb (python-flint) and standalone zero-Mathlib Lean 4.34.1 computer-assisted verification deposit auditing 35 planar Newtonian three-body periodic orbit candidates with masses (1, 1, m3), m3 in {1, 3/2, 31/16, 97/80}: certifying 34/35 periodic orbit boxes (&gt;= 32 pairwise distinct via Q = T^2 |H|^3), 34/34 exact broken-geodesic Morse indices, 32/34 symplectic linear stabilities, monodromy order-4 non-resonance, and Cartesian Darboux KAM twist diagnostics, while transparently reporting two honest limits (butterfly-IV FAIL; yin-yang-II stability UNDETERMINED).">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Go Check Yourself Zenodo Mirror Home">
+        <span class="brand-mark">GCY</span>
+        <span class="brand-text">
+          <span class="brand-name">GO CHECK YOURSELF</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../../index.html" class="is-active">Releases</a>
+          <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+          <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+          <a href="../../index.html#verify">Verify Locally</a>
+          <a href="../../index.html#shoulders">Prior Work</a>
+          <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+          <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">Night</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../index.html">Archive</a> <span>/</span> <span>Celestial Mechanics &amp; Dynamical Systems</span> <span>/</span> <span>gcy-3body-orbits-v1</span>
+    </nav>
+
+    <section class="release-hero">
+      <div class="card-meta">
+        <span class="slug-code">gcy-3body-orbits-v1</span>
+        <span class="meta-sep">&middot;</span>
+        <span class="domain-label">Celestial Mechanics &amp; Dynamical Systems</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Version 1.0.0</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Published UTC 2026-11-27</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Author: Sonny</span>
+        <span class="meta-sep">&middot;</span>
+        <span>CC-BY-4.0</span>
+      </div>
+      <h1>Computer-Assisted Arb Certification of 34 Planar Three-Body Periodic Orbits, Exact Broken-Geodesic Morse Indices, and Conditional KAM Twist Diagnostics</h1>
+      
+      <p class="hero-lead"><code>34/35</code> Krawczyk-certified planar 3-body periodic orbits (<code>&gt;= 32</code> pairwise distinct), <code>34/34</code> exact broken-geodesic Morse indices (<code>19</code> newly certified; <code>97/80</code> moth I <code>= 10 = 5+5</code>), <code>32/34</code> linear stabilities (<code>#29/#67/#87</code> stable; <code>#27–#32</code> unstable), <code>40/40</code> Lean 4.34.1 targets, and <code>2</code> honest limits (<code>#10</code> FAIL, <code>#15/#16</code> UNDETERMINED).</p>
+      <div class="card-tags"><span class="ev-tag ev-proved">PROVED</span><span class="ev-tag ev-computed">COMPUTED</span><span class="ev-tag ev-conditional">CONDITIONAL</span><span class="ev-tag ev-cited">CITED</span><span class="ev-tag ev-open">OPEN</span></div>
+      <div class="badge-row">
+        <a href="https://doi.org/10.5281/zenodo.24593127" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="225" height="22" role="img" aria-label="DOI: 10.5281/zenodo.24593127"><rect width="46" height="22" rx="2" fill="#232A34"/><rect x="46" width="179" height="22" rx="2" fill="#1B4965"/><rect x="46" width="3" height="22" fill="#1B4965"/><text x="23" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">DOI</text><text x="135" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24593127</text></svg></a>
+        <a href="https://doi.org/10.5281/zenodo.24593126" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="267" height="22" role="img" aria-label="CONCEPT DOI: 10.5281/zenodo.24593126"><rect width="88" height="22" rx="2" fill="#232A34"/><rect x="88" width="179" height="22" rx="2" fill="#1B4965"/><rect x="88" width="3" height="22" fill="#1B4965"/><text x="44" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">CONCEPT DOI</text><text x="177" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24593126</text></svg></a>
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="https://zenodo.org/records/24593127" target="_blank" rel="noopener">Open Zenodo Record</a>
+        <a class="btn btn-secondary" href="https://zenodo.org/records/24593127/files/gcy-3body-orbits-v1.zip?download=1" target="_blank" rel="noopener">Download Official Zip (153.36 KiB · 157,036 B)</a>
+        <a class="btn btn-secondary" href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/tree/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1" target="_blank" rel="noopener">Browse Unpacked Tree on GitHub</a>
+      </div>
+      <p class="scope-callout"><strong>Scope Note:</strong> Darboux 3rd-order jet twist values (figure-eight -15.372380 Kepler-scaled, equal-mass moth I -1230.088593, 97/80 moth I -232948.900230) are explicitly classified as COMPUTED numerical cross-checks (4 diagnostic flags disclosed; no C^3 Picard jet remainder balls), invariant 2-tori accumulation stays CONDITIONAL on classical KAM theory, and item #10 butterfly-IV (FAIL under unregularized Cartesian Krawczyk) plus yin-yang-II #15/#16 (384-bit stability UNDETERMINED) are reported prominently as OPEN limits.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Archive Cryptographic Identity</h2>
+      <div class="hash-grid">
+        <div class="hash-line">
+          <span class="hash-label">Archive Filename</span>
+          <code>gcy-3body-orbits-v1.zip</code>
+          <span class="small-note">153.36 KiB · 157,036 B</span>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive SHA-256</span>
+          <code>2a22912a12f38541daf3d56bdfce6cd6c6549768430132ed5274ba30512e0ea2</code>
+          <button type="button" class="copy-btn" data-copy="2a22912a12f38541daf3d56bdfce6cd6c6549768430132ed5274ba30512e0ea2">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive MD5</span>
+          <code>4bc2d531d5b3add6ca111d2a5e19fff3</code>
+          <button type="button" class="copy-btn" data-copy="4bc2d531d5b3add6ca111d2a5e19fff3">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Version DOI</span>
+          <code>10.5281/zenodo.24593127</code>
+          <button type="button" class="copy-btn" data-copy="10.5281/zenodo.24593127">Copy</button>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="panel">
+      <h2>Lean 4.34.1 &amp; Offline Verification Receipt</h2>
+      <dl class="receipt-grid">
+        <div><dt>Verification Standard &amp; Tier</dt><dd>GCY-2 &middot; Tier 5</dd></div>
+        <div><dt>Lean Toolchain</dt><dd><code>leanprover/lean4:v4.34.1</code> (Zero Mathlib)</dd></div>
+        <div><dt>Kernel Replay</dt><dd><code>trustLevel = 0</code> &middot; 1 module(s) &middot; 40 targets &middot; 322 constants</dd></div>
+        <div><dt>Axiom Footprint</dt><dd><code>propext, Quot.sound</code> &middot; <code>0 Classical.choice</code></dd></div>
+        <div><dt>Planted Negative Controls</dt><dd>6 Lean + 12 Python rejected</dd></div>
+        <div><dt>Payload Integrity</dt><dd>10 entries in <code>SHA256SUMS.txt</code> &middot; 11 total inner files &middot; 0 CRLF-preserved</dd></div>
+        <div><dt>Python Dependencies</dt><dd><code>stdlib, python-flint</code></dd></div>
+        <div><dt>Expected Runtime</dt><dd>~157–214s (full Arb + Lean 4.34.1) / ~79s (--skip-lean)</dd></div>
+      </dl>
+
+      <h3>Offline Verification Commands</h3>
+      <div class="cmd-stack">
+        <div class="cmd-line">
+          <span class="hash-label">Via Mirror Runner</span>
+          <code>python -O -I scripts/verify_all.py --release gcy-3body-orbits-v1</code>
+          <button type="button" class="copy-btn" data-copy="python -O -I scripts/verify_all.py --release gcy-3body-orbits-v1">Copy</button>
+        </div>
+        <div class="cmd-line">
+          <span class="hash-label">Direct Bundle Run</span>
+          <code>cd releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1 &amp;&amp; python -O -I scripts/verify_bundle.py</code>
+          <button type="button" class="copy-btn" data-copy="cd releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1 &amp;&amp; python -O -I scripts/verify_bundle.py">Copy</button>
+        </div>
+        <div class="cmd-line"><span class="hash-label">Python-only (--skip-lean)</span><code>cd releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --skip-lean">Copy</button></div>
+        
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Boundaries &amp; Explicit Open Limits</h2>
+      <div class="ev-breakdown">
+        <div class="ev-row"><span class="ev-tag ev-proved">PROVED</span><p>Paper + 256/384-bit Arb Krawczyk certification of 34/35 periodic orbit boxes with strict (vx, vy, T) containment, collision clearance, conserved integrals, and &gt;= 32 pairwise distinct orbits (Proposition 33); 34/34 exact broken-geodesic Morse indices via Wirtinger-safe grouping (max ratio 0.819999 &lt; 1) and Rump Sylvester congruence; 32/34 linear stabilities decided (0 conflicts); monodromy-derived order-4 non-resonance on figure-eight, moth I, and 97/80 moth I; paired with standalone zero-Mathlib Lean 4.34.1 core (lean/ThreeBodyCertified.lean, trustLevel = 0, 322 constants, 40/40 pinned canonical Expr target types, 29/29 pinned helpers, exact == axioms: 3 [], 3 [propext], 34 [Quot.sound, propext], 0 Classical.choice, 6/6 planted Lean controls refuted by decide).</p></div><div class="ev-row"><span class="ev-tag ev-computed">COMPUTED</span><p>Independent Cartesian Darboux 3rd-order jet + exact symplectic Lie-transform KAM twist cross-checks (Kepler-scaled figure-eight -15.372380 matching Kapela–Simó 2017 [-15.373, -15.372], equal-mass moth I -1230.088593134349, 97/80 moth I -232948.9002299600; 112/112 non-structural cubic divisors &gt; 1e-10; 4 diagnostic flags explicitly disclosed), live Stage 2 Arb Krawczyk/monodromy/Morse replays, table/prose parity, and unified 12/12 NC01–NC12 planted Python/Arb controls rejected (0 AST asserts, 0 writes).</p></div><div class="ev-row"><span class="ev-tag ev-conditional">CONDITIONAL</span><p>Accumulation of invariant 2-tori around equal-mass moth I and 97/80 moth I is explicitly CONDITIONAL on rigorous C^3 Picard jet remainder enclosures and classical KAM theory (Kolmogorov 1954; Arnold 1963; Moser 1962).</p></div><div class="ev-row"><span class="ev-tag ev-cited">CITED</span><p>21 references: Moore (1993), Chenciner–Montgomery (2000), Kapela–Zgliczyński (2003), Kapela–Simó (2007, 2017), Šuvakov–Dmitrašinović (2013), Li–Liao (2017), Li–Jing–Liao (2018), Dmitrašinović et al. (2018), Hristov et al. (2023), Hristov–Hristova (2024), Hristov–Hristova–Tanikawa (2025, 2026), Kolmogorov (1954), Arnold (1963), Moser (1962), Morse (1934), Bott (1956), Long (2002), Hu–Sun (2009), Rump (1994, 2010), Lohner (1987), and Johansson (2017, Arb/FLINT).</p></div><div class="ev-row"><span class="ev-tag ev-open">OPEN</span><p>Item #10 (butterfly-IV, r_min = 2.869e-5) failed unregularized Cartesian Krawczyk contraction (requires Levi-Civita / Sundman regularization); yin-yang-II (#15/#16) linear stability remained UNDETERMINED at 384-bit; rigorous C^3 Picard jet remainder bounds, quantitative KAM torus size, and Arnold diffusion remain OPEN.</p></div>
+      </div>
+      <h3>Open Boundaries <span class="ev-tag ev-open">OPEN</span></h3>
+      <ul class="open-list"><li>Item #10 (butterfly-IV, closest approach 2.869e-5) failed unregularized Cartesian Krawczyk contraction (status FAIL) and requires Levi-Civita / Sundman collision regularization.</li><li>yin-yang-II (#15/#16) linear stability remained UNDETERMINED at 384-bit (box straddles 1.0).</li><li>Rigorous C^3 Picard jet remainder enclosures for the Cartesian Darboux twist, quantitative KAM torus size, and Arnold diffusion remain OPEN.</li></ul>
+    </section>
+
+    <section class="panel manuscript-overview">
+      <h2>Bundled Manuscript Overview (<code>MANUSCRIPT.md</code>)</h2>
+      <p class="small-note">Excerpt rendered directly from the bit-identical mirrored manuscript. Read the complete file in <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a>.</p>
+      <div class="prose">
+        <ul><li><strong>Author:</strong> Sonny</li><li><strong>Date (UTC):</strong> <code>2026-11-27</code></li><li><strong>Archive ID &amp; Version:</strong> <code>gcy-3body-orbits-v1</code> (Version <code>1.0.0</code>, <code>GCY-2</code> Standard)</li><li><strong>AMS / MSC Classification:</strong> <code>70F07</code> (Three-body problems), <code>37J40</code> (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory), <code>65G20</code> (Algorithms with automatic result verification)</li><li><strong>License:</strong> Creative Commons Attribution 4.0 International (<code>CC-BY-4.0</code>)</li></ul>
+<h3>Abstract</h3>
+<p>We present a self-contained, clean-room computer-assisted certification archive for 35 planar Newtonian three-body periodic orbit candidates with masses $(m_1, m_2, m_3) = (1, 1, m_3)$, $m_3 \in \{1, 3/2, 31/16, 97/80\}$, combining 256/384-bit Arb (<code>python-flint</code>) rigorous ball-arithmetic ODE integration, multiple-shooting Krawczyk contraction, symplectic variational monodromy, Wirtinger-safe broken-geodesic Morse inertia certification, independent Cartesian Darboux 3rd-order Birkhoff normal-form twist diagnostics, and a standalone zero-Mathlib Lean <code>4.34.1</code> algebraic/symplectic/index core (<code>40/40</code> pinned theorems, <code>29/29</code> pinned local helper definitions across <code>322</code> local constants, <code>trustLevel = 0</code>, <code>0 Classical.choice</code>).</p>
+<p>Across the 35 rational orbit boxes (<code>32</code> equal-mass and <code>3</code> unequal-mass):</p>
+<ul><li><strong>Existence, invariants, collision clearance, and distinctness (<code>PROVED</code>, 256/384-bit Arb):</strong> <code>34/35</code> orbit boxes pass rigorous multiple-shooting Krawczyk contraction with certified $(v_x, v_y, T)$ boxes strictly contained inside their published rational boxes (<code>31/32</code> equal-mass boxes plus <code>3/3</code> unequal-mass boxes), with continuous collision clearance $r_{ij}(t) &gt; 0$ and conserved energy, linear momentum, angular momentum, and center of mass. Exact scale-invariant intervals $Q = T^2 |H|^3$ across all <code>465</code> pairs of the <code>31</code> certified equal-mass boxes prove <strong>at least 29 pairwise distinct equal-mass orbits</strong> (a lower bound because the two known scale-duplicate pairs <code>yin-yang-I</code> <code>II.C.2a</code>/<code>2b</code> and <code>yin-yang-II</code> <code>II.C.3a</code>/<code>3b</code> have overlapping $Q$ intervals; minimum disjoint $Q$-gap $&gt; 0.04615$), yielding <strong>at least 32 pairwise distinct certified orbits</strong> including the <code>3</code> unequal-mass families.</li><li><strong>Exact broken-geodesic Morse indices (<code>PROVED</code>, 256/384-bit Arb):</strong> <strong><code>34/34</code></strong> certified orbits have exact integer Morse indices (<code>plus + minus</code> symmetry sectors) certified via Wirtinger-safe segment grouping and Rump global Sylvester congruence ($\|G^T H G - S\|_\infty &lt; 1$ [11]): <strong><code>15/15</code></strong> baseline rows match our internal archival baseline [21] identically in both sectors, plus <strong><code>19</code> newly certified Morse indices</strong> (<code>16/16</code> equal-mass orbits from [15, 18, 19, 20] and <code>3/3</code> unequal-mass orbits from [16]: $m_3 = 3/2$ gives <code>10 = 5 + 5</code>, $m_3 = 31/16$ gives <code>9 = 4 + 5</code>, and $m_3 = 97/80$ <code>moth I</code> gives <strong><code>10 = 5 + 5</code></strong>, displaying a <code>+1</code> difference in the <code>plus</code> sector relative to equal-mass <code>moth I</code>&#x27;s <code>9 = 4 + 5</code>).</li><li><strong>Linear stability and monodromy-derived order-4 non-resonance (<code>PROVED</code>, 256/384-bit Arb):</strong> <strong><code>32/34</code></strong> certified boxes have rigorously decided linear stability (<code>23/23</code> exact baseline agreements, <strong><code>0</code> conflicts</strong>, and <code>9/9</code> orbits newly certified in 256/384-bit Arb relative to our internal archival baseline [21]: <code>#29, #67, #87</code> from Hristov, Hristova &amp; Tanikawa&#x27;s 971-orbit numerical stability catalogue [20] are independently certified <strong><code>stable</code></strong> at 384-bit, and all <code>6/6</code> figure-eight satellite / Euler-catalogue orbits <code>#27–#32</code> from [18, 19] are certified <strong><code>unstable</code></strong>). All <code>34</code> certified boxes satisfy $0 \in M(B)^T \Omega M(B) - \Omega$, $1 \in \det M(B)$, midpoint $\|M_{\mathrm{mid}}^T \Omega M_{\mathrm{mid}} - \Omega\|_\infty \le 7.53 \times 10^{-35} \ll 10^{-20}$, and $|\det M_{\mathrm{mid}} - 1| \le 4.53 \times 10^{-36} \ll 10^{-20}$. Directly from these rigorous Arb monodromy cosine boxes, order-4 linear non-resonance ($|\lambda_1^{k_1} \lambda_2^{k_2} - 1| &gt; 0$, $0 &lt; |k_1|+|k_2| \le 4$) is <strong><code>PROVED</code></strong> for <code>figure-eight</code> ($\ge 0.052915$), <code>moth I</code> ($\ge 0.093224$), and <code>97/80</code> <code>moth I</code> ($\ge 0.0930635$).</li><li><strong>Independent Cartesian Darboux KAM twist cross-check (<code>COMPUTED</code> jet / <code>CONDITIONAL</code> tori / <code>OPEN</code> torus size &amp; Arnold diffusion):</strong> In a Cartesian Darboux section $\{r_y = 0, L = 0, s_y = 0, H = h\}$ independent of Whittaker coordinates with an exact symplectic Lie transform, we obtain turn-normalized twist determinants $\det D / (2\pi)^2 = -1230.088593134349$ for equal-mass <code>moth I</code> and $-232948.9002299600$ for <code>97/80</code> <code>moth I</code>, while exact Newtonian Kepler homogeneity scaling ($\alpha = |h_{\mathrm{KS}}|/|H_{\mathrm{SD}}| = 1.0045285301760982$, $D_{\mathrm{KS}} = \alpha^{1/2} D_{\mathrm{SD}}$, $\det D_{\mathrm{KS}} = \alpha \det D_{\mathrm{SD}}$) maps our <code>figure-eight</code> SD twist $\det D_{\mathrm{SD}}/(2\pi)^2 = -15.303079316589$ to $\det D_{\mathrm{KS}}/(2\pi)^2 = -15.372380$ inside Kapela–Simó (2017, p. 14) [5] <code>[-15.373, -15.372]</code>. Because the point-polished Darboux jet lacks $C^3$ Picard jet remainder balls — and four explicit diagnostic flags (<code>symplectic_contains_zero</code>, <code>quadratic_removed_contains_zero</code>, <code>det_D_imag_contains_zero</code>, <code>twist_symmetry_d01_eq_d10</code>) are <code>False</code> on <code>figure-eight</code> and three are <code>False</code> on <code>97/80</code> (Section 5) — all three Darboux twist boxes are classified strictly as <strong><code>COMPUTED</code></strong> numerical cross-checks rather than rigorous symplectic enclosures. Invariant 2-tori accumulation stays <strong><code>CONDITIONAL</code></strong> on classical KAM theory; torus size and Arnold diffusion stay strictly <strong><code>OPEN</code></strong>.</li><li><strong>Two honest limits prominently stated:</strong> Item <code>#10</code> (<code>butterfly-IV</code>, $r_{\min} = 2.869 \times 10^{-5}$) polished to $4.57 \times 10^{-72}$ at 384-bit (<code>30,569</code> steps) but failed unregularized Cartesian Krawczyk contraction ($\theta = 7.88 \times 10^{16}$, status <strong><code>FAIL</code></strong>), requiring Levi-Civita / Sundman collision regularization; <code>yin-yang-II</code> (<code>#15</code>/<code>#16</code>) certified existence, clearance ($&gt; 1.895 \times 10^{-4}$), $Q$-overlap, and exact Morse index <code>53 = 26 + 27</code>, while linear stability remained <strong><code>UNDETERMINED</code></strong> at 384-bit (<code>3a</code>: <code>c1_mid = 0.9999999972</code>, $1 - c_1 \approx 2.84 \times 10^{-9}$, box <code>[0.999999496, 1.000000498]</code>; <code>3b</code>: <code>c1_mid = 0.9999999944</code>, $1 - c_1 \approx 5.64 \times 10^{-9}$, box <code>[0.99994617, 1.0000538]</code>; <code>c1_mid</code> is not yet converged at $10^{-9}$).</li></ul>
+<h3>1. Claim Taxonomy, Honest Limits, and Cryptographic Integrity Anchor</h3>
+<h4>1.1 Evidence Taxonomy</h4>
+<p>Every claim in this deposit is tagged with one of five explicit evidence labels — <code>PROVED</code>, <code>COMPUTED</code>, <code>CONDITIONAL</code>, <code>CITED</code>, or <code>OPEN</code> — together with two explicit certificate outcome statuses, <code>UNDETERMINED</code> (rigorous enclosure straddles the stability boundary) and <code>FAIL</code> (unregularized contraction bound exceeds <code>1</code>, not certified).</p>
+<h4>1.2 Prominent Statement of Honest Limits</h4>
+<ul><li><strong>Unregularized Cartesian wall on <code>#10 butterfly-IV</code> (<code>I.B.6</code>, status <code>FAIL</code>):</strong> With certified closest approach $r_{\min} = 2.869 \times 10^{-5}$, unregularized Cartesian shooting at 384-bit (<code>30,569</code> steps, Newton polish residual $4.57 \times 10^{-72}$) suffers extreme variational stretching ($\theta = 7.88 \times 10^{16} &gt; 1$). Accordingly, <code>butterfly-IV</code> is marked <strong><code>FAIL</code></strong> / uncertified in <code>data/three_body_arb_certificates.json</code> (<code>krawczyk_certified = false</code>, <code>morse = null</code>). Certifying it from scratch requires Levi-Civita or Sundman collision regularization.</li><li><strong>384-bit stability wrapping on <code>yin-yang-II</code> (<code>#15 II.C.3a</code> and <code>#16 II.C.3b</code>, status <code>UNDETERMINED</code>):</strong> Both scale-equivalent realizations pass multiple-shooting Krawczyk existence strictly inside their published rational boxes, continuous collision avoidance ($r_{\min} &gt; 1.895 \times 10^{-4}$), $Q$-overlap ($Q \approx 14017.5797$), and exact broken-geodesic Morse index <strong><code>53 = 26 + 27</code></strong>. However, the larger reduced cosine lies close to unity: on <code>3a</code>, $c_{1,\mathrm{mid}} = 0.9999999972$ ($1 - c_1 \approx 2.84 \times 10^{-9}$, rigorous 384-bit box <code>[0.999999496, 1.000000498]</code>); on <code>3b</code>, $c_{1,\mathrm{mid}} = 0.9999999944$ ($1 - c_1 \approx 5.64 \times 10^{-9}$, rigorous 384-bit box <code>[0.99994617, 1.0000538]</code>). Both enclosures straddle <code>1.0</code>, and <code>c1_mid</code> itself is not converged at the $10^{-9}$ level between the two realizations. Linear stability for <code>#15/#16</code> is therefore reported honestly as <strong><code>UNDETERMINED</code></strong> at 384-bit (higher precision such as 512-bit is required to separate $1 - c_1$ from variational wrapping).</li><li><strong>Non-enclosing Cartesian Darboux KAM diagnostic flags (<code>COMPUTED</code>, not rigorous symplectic enclosures):</strong> Because the 3rd-order Darboux return-map jet propagates a point-polished jet without $C^3$ Picard jet remainder balls, three of the four diagnostic residual boxes (<code>symplectic_contains_zero</code>, <code>quadratic_removed_contains_zero</code>, <code>det_D_imag_contains_zero</code>) do not contain zero on <code>masses-1-1-97-80</code> and all four (including <code>twist_symmetry_d01_eq_d10</code> at $3.24 \times 10^{-77}$) are <code>False</code> on <code>figure-eight</code> (exact values in Section 5). Order-4 linear non-resonance is therefore <strong><code>PROVED</code></strong> directly from the rigorous 256/384-bit Arb monodromy cosine boxes instead, while the Cartesian Darboux Birkhoff twist boxes are disclosed transparently as <strong><code>COMPUTED</code></strong> numerical cross-checks.</li></ul>
+<h4>1.3 Cryptographic Integrity Anchor</h4>
+<p>The <strong>published archive SHA-256</strong> (published with the Zenodo deposit and binding <code>SHA256SUMS.txt</code> of the sealed release) is the root cryptographic integrity anchor: anyone modifying a local unpacked copy can also edit <code>scripts/verify_bundle.py</code>. Within the sealed archive, Stage 0 verifies exact disk files, directories, and SHA-256 digests, Stage 3 enforces strict parity across certificates, live Arb computations, Lean declarations, unified <code>NC01</code>–<code>NC12</code> negative controls, <code>MANUSCRIPT.md</code>, and <code>README.md</code>, and <code>lean/CheckReplay.lean</code> enforces <code>trustLevel = 0</code> kernel replay with cryptographically pinned canonical <code>(levelParams, Expr)</code> SHA-256 digests on all <code>40/40</code> target theorem types and all <code>29/29</code> transitive local helper definitions.</p>
+<h3>2. Planar Three-Body Formulation, Symmetry, and Conservation Laws</h3>
+<p>All 35 orbit candidates belong to the planar Newtonian three-body problem ($G = 1$) with masses $(m_1, m_2, m_3) = (1, 1, m_3)$, $m_3 \in \{1, 3/2, 31/16, 97/80\}$, written in 8D center-of-mass coordinates $x = (q_1, q_2, v_1, v_2) \in \mathbb{R}^8$ with $q_3 = -(q_1 + q_2)/m_3$ and $v_3 = -(v_1 + v_2)/m_3$:</p>
+<ul><li><strong>Euler collinear isosceles start at $t = 0$:</strong></li></ul>
+<p>$$q_1(0) = (-1, 0), \quad q_2(0) = (1, 0), \quad q_3(0) = (0, 0), \quad v_1(0) = v_2(0) = (v_x, v_y), \quad v_3(0) = -\frac{2}{m_3}(v_x, v_y).$$</p>
+<ul><li><strong>Exact algebraic conservation laws and cleared-denominator energy for arbitrary rational $m_3 = p/q$</strong> (proved algebraically over arbitrary integer $p, q$ in Lean <code>eulerStart_conservation</code> and <code>eulerStart_energy_rational_m3</code>, then specialized in <code>energy_identity_equal_mass</code> and <code>energy_identity_m3_97_80</code>):</li></ul>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Bit-Identical Unpacked File Manifest (11 files)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Path inside <code>gcy-3body-orbits-v1/</code></th><th class="num">Size</th><th>Line Ending</th><th>SHA-256</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/LICENSE-CC-BY-4.0.txt" target="_blank" rel="noopener"><code>LICENSE-CC-BY-4.0.txt</code></a></td><td class="num">658 B</td><td><span class="le-tag">LF</span></td><td><code title="f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27">f8adeab40a7c958d&hellip;</code> <button type="button" class="copy-btn" data-copy="f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a></td><td class="num">55,770 B</td><td><span class="le-tag">LF</span></td><td><code title="2780cae10f032d0e470b6834380f1fb51de4b5d3ea8c5e54d27498b7d277b13c">2780cae10f032d0e&hellip;</code> <button type="button" class="copy-btn" data-copy="2780cae10f032d0e470b6834380f1fb51de4b5d3ea8c5e54d27498b7d277b13c">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/README.md" target="_blank" rel="noopener"><code>README.md</code></a></td><td class="num">9,062 B</td><td><span class="le-tag">LF</span></td><td><code title="f357aa3c7e2601f045d48d1bb3da6fbb42b0bad8c8f2ae34fbe2b36d3085a87b">f357aa3c7e2601f0&hellip;</code> <button type="button" class="copy-btn" data-copy="f357aa3c7e2601f045d48d1bb3da6fbb42b0bad8c8f2ae34fbe2b36d3085a87b">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/SHA256SUMS.txt" target="_blank" rel="noopener"><code>SHA256SUMS.txt</code></a></td><td class="num">922 B</td><td><span class="le-tag">LF</span></td><td><code title="1f9d742a493ddd8204da601e736517ab2a28d70f82eb5b02a6ddc38e36c5b480">1f9d742a493ddd82&hellip;</code> <button type="button" class="copy-btn" data-copy="1f9d742a493ddd8204da601e736517ab2a28d70f82eb5b02a6ddc38e36c5b480">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/data/orbit_catalog_35.json" target="_blank" rel="noopener"><code>data/orbit_catalog_35.json</code></a></td><td class="num">86,875 B</td><td><span class="le-tag">LF</span></td><td><code title="a1d509f41b1b249093b4d5f8fedbc314640ce87b37d7e1738ea21eb93d98d1aa">a1d509f41b1b2490&hellip;</code> <button type="button" class="copy-btn" data-copy="a1d509f41b1b249093b4d5f8fedbc314640ce87b37d7e1738ea21eb93d98d1aa">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/data/three_body_arb_certificates.json" target="_blank" rel="noopener"><code>data/three_body_arb_certificates.json</code></a></td><td class="num">138,328 B</td><td><span class="le-tag">LF</span></td><td><code title="c74f0c44f97e5be8ec1757880e0fa72d6993daffd7fae872a6355c4499602821">c74f0c44f97e5be8&hellip;</code> <button type="button" class="copy-btn" data-copy="c74f0c44f97e5be8ec1757880e0fa72d6993daffd7fae872a6355c4499602821">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/lean/CheckReplay.lean" target="_blank" rel="noopener"><code>lean/CheckReplay.lean</code></a></td><td class="num">23,758 B</td><td><span class="le-tag">LF</span></td><td><code title="1c347266c5c5156754d9eaf6f21dcd9761a95fca5d5273916931ea1989a4d11e">1c347266c5c51567&hellip;</code> <button type="button" class="copy-btn" data-copy="1c347266c5c5156754d9eaf6f21dcd9761a95fca5d5273916931ea1989a4d11e">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/lean/ThreeBodyCertified.lean" target="_blank" rel="noopener"><code>lean/ThreeBodyCertified.lean</code></a></td><td class="num">47,072 B</td><td><span class="le-tag">LF</span></td><td><code title="7cd83749ee1b322d9332fa2cd07848d57ccf8c9d7be49811efecc2f0fc3d38ba">7cd83749ee1b322d&hellip;</code> <button type="button" class="copy-btn" data-copy="7cd83749ee1b322d9332fa2cd07848d57ccf8c9d7be49811efecc2f0fc3d38ba">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/lean/ThreeBodyCertified_planted_fail.lean" target="_blank" rel="noopener"><code>lean/ThreeBodyCertified_planted_fail.lean</code></a></td><td class="num">2,004 B</td><td><span class="le-tag">LF</span></td><td><code title="9feb4765cfaf070c2f62e4c0f3312b8552ae9a6801d28bbbf0c3692f930f99bb">9feb4765cfaf070c&hellip;</code> <button type="button" class="copy-btn" data-copy="9feb4765cfaf070c2f62e4c0f3312b8552ae9a6801d28bbbf0c3692f930f99bb">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/scripts/three_body_arb_engine.py" target="_blank" rel="noopener"><code>scripts/three_body_arb_engine.py</code></a></td><td class="num">135,415 B</td><td><span class="le-tag">LF</span></td><td><code title="00b3efa1509687854d9d4876a1223c72401820f93e7085a9c5c059a08e238afb">00b3efa150968785&hellip;</code> <button type="button" class="copy-btn" data-copy="00b3efa1509687854d9d4876a1223c72401820f93e7085a9c5c059a08e238afb">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1/scripts/verify_bundle.py" target="_blank" rel="noopener"><code>scripts/verify_bundle.py</code></a></td><td class="num">86,088 B</td><td><span class="le-tag">LF</span></td><td><code title="148651aa6bfe61e01c45279e930829d123265bf4a7df3262b4a13cc03e541737">148651aa6bfe61e0&hellip;</code> <button type="button" class="copy-btn" data-copy="148651aa6bfe61e01c45279e930829d123265bf4a7df3262b4a13cc03e541737">Copy</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Prior Work Credited <span class="ev-tag ev-cited">CITED</span></h2>
+      <ul><li>C. Moore (1993) &amp; A. Chenciner &amp; R. Montgomery (2000) — Figure-eight three-body choreography</li><li>T. Kapela &amp; P. Zgliczyński (2003); T. Kapela &amp; C. Simó (2007, 2017) — Computer-assisted 3-body periodic orbit &amp; KAM certification</li><li>M. Šuvakov &amp; V. Dmitrašinović (2013), X. Li &amp; S. Liao (2017), X. Li, Y. Jing &amp; S. Liao (2018), V. Dmitrašinović et al. (2018)</li><li>I. Hristov et al. (2023), I. Hristov &amp; R. Hristova (2024), I. Hristov, R. Hristova &amp; K. Tanikawa (2025, 2026) — 971-orbit stability catalogues</li><li>A. N. Kolmogorov (1954), V. I. Arnold (1963), J. Moser (1962) — KAM theory</li><li>M. Morse (1934), R. Bott (1956), Y. Long (2002), X. Hu &amp; S. Sun (2009) — Morse index &amp; symplectic stability</li><li>R. J. Lohner (1987), S. M. Rump (1994, 2010) &amp; F. Johansson (2017, Arb/FLINT) — Validated ODE &amp; interval matrix enclosures</li></ul>
+      <div class="subpanel"><h3>Related Links</h3><ul><li><strong>Concept Record:</strong> <a href="https://doi.org/10.5281/zenodo.24593126" target="_blank" rel="noopener">Zenodo Concept DOI (All Versions)</a></li><li><strong>Supplemented By:</strong> <a href="https://gocheckyourself.org" target="_blank" rel="noopener">Go Check Yourself Portal</a></li></ul></div>
+      <div class="subpanel">
+        <h3>BibTeX Citation</h3>
+        <div class="bibtex-wrap">
+          <pre class="code-block"><code>@misc{sonny2026_gcy_3body_orbits_v1,
+  author       = {Sonny},
+  title        = {{Computer-Assisted Arb Certification of 34 Planar Three-Body Periodic Orbits, Exact Broken-Geodesic Morse Indices, and Conditional KAM Twist Diagnostics}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24593127},
+  url          = {https://doi.org/10.5281/zenodo.24593127}
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy="@misc{sonny2026_gcy_3body_orbits_v1,
+  author       = {Sonny},
+  title        = {{Computer-Assisted Arb Certification of 34 Planar Three-Body Periodic Orbits, Exact Broken-Geodesic Morse Indices, and Conditional KAM Twist Diagnostics}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24593127},
+  url          = {https://doi.org/10.5281/zenodo.24593127}
+}">Copy BibTeX</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Go Check Yourself</strong> &middot; Author: Sonny (<code>@SonnyChecksIn</code>) &middot; License: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+        <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+        <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+        <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

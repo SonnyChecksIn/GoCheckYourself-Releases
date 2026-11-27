@@ -1,0 +1,21 @@
+# Verification Receipt — gcy-p54-ym-all-sun-adjoint-gap-v2 (Version 2.0.0)
+
+- Timestamp (UTC): 2026-11-26T20:00:27Z
+- Commands Verified: `python -I scripts/verify_bundle.py` (EXIT `0`) and `python -O -I scripts/verify_bundle.py` (EXIT `0`)
+
+```text
+Verifying gcy-p54-ym-all-sun-adjoint-gap-v2 bundle at <bundle-root> (python -I)
+  MANIFEST_OK (9 bundle files on disk, 0 unexpected)
+  SHA256_OK (7 sealed payload files verified)
+  YM_SUITE_OK (YM_ALL_SUN_ADJOINT_UNIFORM_GAP_SUITE_ALL_PASS, 8/8 real planted controls rejected)
+  LEAN_VERSION_OK (Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release))
+  DECL_OK YMAllSUNAdjointUniformGap.theoremA_all_sun_shared_link_split_and_casimir_ratio axioms=[]
+  DECL_OK YMAllSUNAdjointUniformGap.theoremA_all_sun_sw_cancellation_and_suppression_law axioms=[]
+  DECL_OK YMAllSUNAdjointUniformGap.theoremB_sw2_infinite_volume_band_and_gershgorin_bounds axioms=[]
+  DECL_OK YMAllSUNAdjointUniformGap.theoremB_all_sun_bare_benchmark_proxy_thresholds_and_gaps axioms=[]
+  DECL_OK YMAllSUNAdjointUniformGap.theoremD_honest_scope_witness axioms=[]
+  KERNEL_REPLAY_OK module=YMAllSUNAdjointUniformGap constants=93 targets=5 trustLevel=0
+  PLANTED_NEGATIVE_CONTROL_REJECTED_OK YMAllSUNAdjointUniformGap_planted_fail.lean (exit=1, genuine proof rejection)
+  LEAN_ALL_MODULES_OK (1/1 modules, 5/5 targets strictly axioms=[], 0 Classical.choice, 1/1 planted controls rejected)
+ALL_BUNDLE_CHECKS_PASSED
+```

@@ -1,0 +1,147 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p34",
+  "version": "1.0.0",
+  "title": "Certified Exact Bounds for Flat Littlewood Polynomials (N = 71), Autocorrelation C1, and Heilbronn's Unit Square Problem (n = 13)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-26",
+  "mirrored_utc": "2026-11-27T00:13:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24569815",
+    "version_doi": "10.5281/zenodo.24569815",
+    "concept_doi": null,
+    "record_url": "https://zenodo.org/records/24569815",
+    "doi_url": "https://doi.org/10.5281/zenodo.24569815",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24569815.svg"
+  },
+  "archive": {
+    "filename": "gcy-p34-littlewood-c1-unit-square-13-v1.zip",
+    "size_bytes": 234341,
+    "sha256": "2910a3f24f4f15565b424e2e5c1bf5418979655dee153e9fce67f5727a1a4839",
+    "md5": "6b0275396ceadfb8da0dc76ba8208cb8",
+    "download_url": "https://zenodo.org/records/24569815/files/gcy-p34-littlewood-c1-unit-square-13-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p34-littlewood-c1-unit-square-13-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 12,
+    "sha256sums_entries": 11,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/AutocorrelationC1Certified.lean",
+      "lean/FlatLittlewoodFejerRiesz.lean",
+      "lean/HeilbronnSquare13Certified.lean"
+    ],
+    "target_declarations": 31,
+    "constants_replayed": 418,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 3,
+    "planted_python_controls_rejected": 7
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p34/gcy-p34-littlewood-c1-unit-square-13-v1 && python -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p34/gcy-p34-littlewood-c1-unit-square-13-v1 && python -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~26s (full Lean) / ~1s (--skip-lean)",
+    "sha256sums_entries": 11,
+    "total_inner_files": 12,
+    "crlf_preserved_files": 0,
+    "notes": "Zero assert statements in verify_bundle.py; enforces exact 11-file manifest and 0 extra files."
+  },
+  "inner_files": [
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 30620,
+      "sha256": "19b1e04f9890915d4b0067ce968a7d4c9a64a1a30f254d1a207293b9dc23d2e7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4225,
+      "sha256": "af8caa9029601b374daf76f4c4aa9b0907b922d49a19d57a142b4cff5e360079",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1091,
+      "sha256": "0afa23b157e9c8d0fa12cd0583f7bc092252610106a9ab8c71155289639b016c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certificates/exact_certificates.json",
+      "size_bytes": 461957,
+      "sha256": "be1cc57eef9b4841675a490b4757eee783fbcf8b2dae1e4e52ea7be2eaff0c6a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/AutocorrelationC1Certified.lean",
+      "size_bytes": 112952,
+      "sha256": "51b734dc20ce838b75c593a6338b18413d3e1e90c544bf96a511ab8a59f082b1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/AutocorrelationC1Certified_planted_fail.lean",
+      "size_bytes": 587,
+      "sha256": "246aec53dfb45471ff29a1d5651cadb52070c90e1c89b23ddc9099cb3bc018ca",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 4239,
+      "sha256": "784896a62da71ee58fe43120710745271347925e51c579dddb0baa852f0a1ce8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FlatLittlewoodFejerRiesz.lean",
+      "size_bytes": 36843,
+      "sha256": "eade2ae3cf5141b813efd8bda2b58bd7a1139dae2e18f2d1c151fc0ef0e639d6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FlatLittlewoodFejerRiesz_planted_fail.lean",
+      "size_bytes": 855,
+      "sha256": "3e0264761e644e278f5129c93ec92b237d5621684f9f47d553347ce8e3d80c71",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HeilbronnSquare13Certified.lean",
+      "size_bytes": 7192,
+      "sha256": "71f5673d8901190bd8819ca8d555db0dfe7d95392a2a277c867537128518b7b5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HeilbronnSquare13Certified_planted_fail.lean",
+      "size_bytes": 504,
+      "sha256": "76e61bacdd4fb93eaaadc9b12b7eaaea0c80932709dd135ead9ce624fbbd27fc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 24392,
+      "sha256": "aa88287cd2d2a640c8556025c916933f40009fcde0f66ffdeab5a7e55da8e955",
+      "line_ending": "LF"
+    }
+  ]
+}

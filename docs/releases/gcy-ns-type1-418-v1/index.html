@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gcy-ns-type1-418-v1 — 3D Navier–Stokes Type I Blowup Exclusion (209/50 = 4.1800) &amp; Curl-Multiplier Ceilings | Go Check Yourself Mirror</title>
+  <meta name="description" content="Offline-reproducible GCY-2 PDE and Matrix-SOS deposit proving explicit-constant finite-time Type I blowup exclusion at M = 209/50 = 4.1800 for general smooth finite-energy 3D unforced Navier–Stokes solutions without assuming a uniform-in-time L^3(R^3) bound (Theorem A), calibrated against a separate linear spectral inequality at 22/5 = 4.4000 (Proposition B) and sharp zero-quadrature 256-bit Arb upper ceilings &lt;= 4.162875 / &lt;= 4.209634 / &lt;= 4.487782 (Theorem C), verified via symbolic Fraction matrix rebuild, 256-bit Arb, pure-Python --exact-stdlib, and standalone zero-Mathlib Lean 4.34.1.">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Go Check Yourself Zenodo Mirror Home">
+        <span class="brand-mark">GCY</span>
+        <span class="brand-text">
+          <span class="brand-name">GO CHECK YOURSELF</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../../index.html" class="is-active">Releases</a>
+          <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+          <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+          <a href="../../index.html#verify">Verify Locally</a>
+          <a href="../../index.html#shoulders">Prior Work</a>
+          <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+          <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">Night</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../index.html">Archive</a> <span>/</span> <span>Fluid Dynamics &amp; PDE</span> <span>/</span> <span>gcy-ns-type1-418-v1</span>
+    </nav>
+
+    <section class="release-hero">
+      <div class="card-meta">
+        <span class="slug-code">gcy-ns-type1-418-v1</span>
+        <span class="meta-sep">&middot;</span>
+        <span class="domain-label">Fluid Dynamics &amp; PDE</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Version 1.0.0</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Published UTC 2026-11-27</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Author: Sonny</span>
+        <span class="meta-sep">&middot;</span>
+        <span>CC-BY-4.0</span>
+      </div>
+      <h1>Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier–Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and Sharp 256-Bit Arb Structural Ceilings on Isotropic Quadratic Curl Multipliers</h1>
+      
+      <p class="hero-lead">Explicit-constant non-ESS 3D Navier–Stokes Type I blowup exclusion at <code>209/50 = 4.1800</code> (<code>PROVED</code>, <code>99.29%</code> of structural ceiling <code>&lt;= 4.209634</code>), linear spectral bracket <code>[4.4000, 4.487782]</code>, symbolic <code>Fraction</code> rebuild (<code>--exact-stdlib</code> &amp; 256-bit Arb), and <code>43/43</code> Lean 4.34.1 targets (<code>0 Classical.choice</code>).</p>
+      <div class="card-tags"><span class="ev-tag ev-proved">PROVED</span><span class="ev-tag ev-computed">COMPUTED</span><span class="ev-tag ev-cited">CITED</span><span class="ev-tag ev-open">OPEN</span></div>
+      <div class="badge-row">
+        <a href="https://doi.org/10.5281/zenodo.24593291" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="225" height="22" role="img" aria-label="DOI: 10.5281/zenodo.24593291"><rect width="46" height="22" rx="2" fill="#232A34"/><rect x="46" width="179" height="22" rx="2" fill="#1B4965"/><rect x="46" width="3" height="22" fill="#1B4965"/><text x="23" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">DOI</text><text x="135" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24593291</text></svg></a>
+        <a href="https://doi.org/10.5281/zenodo.24593290" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="267" height="22" role="img" aria-label="CONCEPT DOI: 10.5281/zenodo.24593290"><rect width="88" height="22" rx="2" fill="#232A34"/><rect x="88" width="179" height="22" rx="2" fill="#1B4965"/><rect x="88" width="3" height="22" fill="#1B4965"/><text x="44" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">CONCEPT DOI</text><text x="177" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24593290</text></svg></a>
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="https://zenodo.org/records/24593291" target="_blank" rel="noopener">Open Zenodo Record</a>
+        <a class="btn btn-secondary" href="https://zenodo.org/records/24593291/files/gcy-ns-type1-418-v1.zip?download=1" target="_blank" rel="noopener">Download Official Zip (366.09 KiB · 374,874 B)</a>
+        <a class="btn btn-secondary" href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/tree/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1" target="_blank" rel="noopener">Browse Unpacked Tree on GitHub</a>
+      </div>
+      <p class="scope-callout"><strong>Scope Note:</strong> Explicit OPEN Wall: Unconditional 3D Navier–Stokes global regularity, arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN. Steady/self-similar Leray profiles are already unconditionally zero by NRS (1996), Tsai (1998, 1999), and ESS (2003); Proposition B (22/5 = 4.4000) is strictly a linear spectral calibration, NOT a nonlinear blowup criterion.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Archive Cryptographic Identity</h2>
+      <div class="hash-grid">
+        <div class="hash-line">
+          <span class="hash-label">Archive Filename</span>
+          <code>gcy-ns-type1-418-v1.zip</code>
+          <span class="small-note">366.09 KiB · 374,874 B</span>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive SHA-256</span>
+          <code>f2a27205ca709b1ff3f2347051289de74e9edc4a3a7c054366f531ebe3373026</code>
+          <button type="button" class="copy-btn" data-copy="f2a27205ca709b1ff3f2347051289de74e9edc4a3a7c054366f531ebe3373026">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive MD5</span>
+          <code>7f55650c7fe087f56604ff280eb77218</code>
+          <button type="button" class="copy-btn" data-copy="7f55650c7fe087f56604ff280eb77218">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Version DOI</span>
+          <code>10.5281/zenodo.24593291</code>
+          <button type="button" class="copy-btn" data-copy="10.5281/zenodo.24593291">Copy</button>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="panel">
+      <h2>Lean 4.34.1 &amp; Offline Verification Receipt</h2>
+      <dl class="receipt-grid">
+        <div><dt>Verification Standard &amp; Tier</dt><dd>GCY-2 &middot; Tier 5</dd></div>
+        <div><dt>Lean Toolchain</dt><dd><code>leanprover/lean4:v4.34.1</code> (Zero Mathlib)</dd></div>
+        <div><dt>Kernel Replay</dt><dd><code>trustLevel = 0</code> &middot; 1 module(s) &middot; 43 targets &middot; 300 constants</dd></div>
+        <div><dt>Axiom Footprint</dt><dd><code>propext, Quot.sound</code> &middot; <code>0 Classical.choice</code></dd></div>
+        <div><dt>Planted Negative Controls</dt><dd>5 Lean + 13 Python rejected</dd></div>
+        <div><dt>Payload Integrity</dt><dd>10 entries in <code>SHA256SUMS.txt</code> &middot; 11 total inner files &middot; 0 CRLF-preserved</dd></div>
+        <div><dt>Python Dependencies</dt><dd><code>stdlib, python-flint</code></dd></div>
+        <div><dt>Expected Runtime</dt><dd>~8.5 min (full Arb + Lean 4.34.1) / ~11s (--skip-lean) / ~13s (--exact-stdlib --skip-lean)</dd></div>
+      </dl>
+
+      <h3>Offline Verification Commands</h3>
+      <div class="cmd-stack">
+        <div class="cmd-line">
+          <span class="hash-label">Via Mirror Runner</span>
+          <code>python -O -I scripts/verify_all.py --release gcy-ns-type1-418-v1</code>
+          <button type="button" class="copy-btn" data-copy="python -O -I scripts/verify_all.py --release gcy-ns-type1-418-v1">Copy</button>
+        </div>
+        <div class="cmd-line">
+          <span class="hash-label">Direct Bundle Run</span>
+          <code>cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 &amp;&amp; python -O -I scripts/verify_bundle.py</code>
+          <button type="button" class="copy-btn" data-copy="cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 &amp;&amp; python -O -I scripts/verify_bundle.py">Copy</button>
+        </div>
+        <div class="cmd-line"><span class="hash-label">Python-only (--skip-lean)</span><code>cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --skip-lean">Copy</button></div>
+        <div class="cmd-line"><span class="hash-label">Pure Stdlib (--exact-stdlib)</span><code>cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean">Copy</button></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Boundaries &amp; Explicit Open Limits</h2>
+      <div class="ev-breakdown">
+        <div class="ev-row"><span class="ev-tag ev-proved">PROVED</span><p>Complete PDE-to-matrix derivations in MANUSCRIPT.md §§1–7 (Theorem A physical-space non-ESS finite-time Type I blowup exclusion at 209/50 = 4.1800 closing smoothness via Leray 1934 / Prodi 1959 / Serrin 1962 / Ladyzhenskaya 1967 with explicit non-ESS solenoidal Schwartz family diverging logarithmically in L^3; Proposition B linear spectral calibration at 22/5 = 4.4000 on D(G_lin); Theorem C zero-quadrature partial-fraction ceilings) paired with exact symbolic Fraction matrix rebuild and standalone zero-Mathlib Lean 4.34.1 Matrix-SOS core over r : Int (lean/NSType1Cert418.lean, trustLevel = 0, 300 constants, 43/43 pinned canonical Expr targets, 69/69 pinned transitive helpers, exact == axioms: 1 [], 1 [propext], 41 [Quot.sound, propext], 0 Classical.choice, 5/5 planted Lean controls refuted by decide; r : Int to R lift is a 1-line paper step in §1.3).</p></div><div class="ev-row"><span class="ev-tag ev-computed">COMPUTED</span><p>Exact fractions.Fraction symbolic rebuild of all 17 channel matrices (9 Theorem A + 8 Proposition B) bit-for-bit matched against sealed JSON certificates AND literal Lean matrices, zero-quadrature 256-bit Arb &amp; pure-Python 280-bit dyadic (--exact-stdlib) Theorem C ceilings (&lt;= 4.162875, &lt;= 4.209634, &lt;= 4.484883, &lt;= 4.487782), and 13/13 isolated planted Python negative controls rejected including NC-13 swapping M from 209/50 (4.18) to 419/100 (4.19) with exact rational non-PSD witnesses (0 AST asserts, 0 writes).</p></div><div class="ev-row"><span class="ev-tag ev-cited">CITED</span><p>24 primary references in MANUSCRIPT.md including Leray (1934), Prodi (1959), Serrin (1962), Ladyzhenskaya (1967), Caffarelli–Kohn–Nirenberg (1982), Nečas–Růžička–Šverák (1996), Tsai (1998, 1999), Escauriaza–Seregin–Šverák (2003), Johansson (2017, Arb/FLINT), and B. Pineau &amp; V. Vicol (2026, arXiv:2607.09619).</p></div><div class="ev-row"><span class="ev-tag ev-open">OPEN</span><p>Unconditional 3D Navier–Stokes global regularity (Clay Millennium Problem), arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN.</p></div>
+      </div>
+      <h3>Open Boundaries <span class="ev-tag ev-open">OPEN</span></h3>
+      <ul class="open-list"><li>Unconditional 3D Navier–Stokes global regularity (Clay Millennium Problem) remains strictly OPEN.</li><li>Arbitrary-constant non-axisymmetric Type I blowup exclusion and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN.</li><li>Lean 4.34.1 formally checks all 43 polynomial positivity and Matrix-SOS theorems over r : Int and v : Nat -&gt; Int; lifting Z[r] identities to real r &gt;= 0 and the 3D PDE energy derivations live in MANUSCRIPT.md.</li></ul>
+    </section>
+
+    <section class="panel manuscript-overview">
+      <h2>Bundled Manuscript Overview (<code>MANUSCRIPT.md</code>)</h2>
+      <p class="small-note">Excerpt rendered directly from the bit-identical mirrored manuscript. Read the complete file in <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a>.</p>
+      <div class="prose">
+        <ul><li><strong>Author:</strong> Sonny</li><li><strong>Standard:</strong> GCY-2 Verification Standard (<code>gcy-ns-type1-418-v1</code>)</li><li><strong>Primary Formal Core:</strong> <code>lean/NSType1Cert418.lean</code> (Standalone Zero-Mathlib Lean 4.34.1, <code>43/43</code> target theorems, <code>300</code> local constants, <code>69/69</code> transitively pinned helper and matrix definitions, <code>trustLevel = 0</code>, <code>0 Classical.choice</code>)</li><li><strong>Explicit Scope Statement (<code>OPEN</code>):</strong> Unconditional 3D Navier–Stokes global regularity, arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I exclusion on parabolic cylinders remain strictly <strong><code>OPEN</code></strong>. Nothing in this deposit resolves the Clay Navier–Stokes Millennium Problem.</li><li><strong>Root Cryptographic Integrity Anchor:</strong> The published archive SHA-256 digest is the root cryptographic integrity anchor; internal <code>SHA256SUMS.txt</code> manifests and Stage 4 verifier parity checks guard against accidental drift across local files.</li></ul>
+<h3>Abstract</h3>
+<p>We establish an explicit-constant finite-time Type I blowup exclusion theorem in physical variables for general (non-axisymmetric, non-self-similar, non-periodic) finite-energy smooth solutions of the unforced 3D incompressible Navier–Stokes equations, paired with zero-quadrature 256-bit Arb upper ceilings mapping the exact structural limits of isotropic quadratic curl-multiplier inequalities.</p>
+<ul><li><strong>Exact Subsumption Boundary (<code>CITED</code> + <code>PROVED</code>):</strong> Steady, rotating steady, periodic pulsing, and discretely self-similar Leray profiles in $H^2_\sigma(\mathbb{R}^3) \subset L^3(\mathbb{R}^3)$ — and all steady profiles obeying $|U(y)| \le M_1/(1+|y|) \in \bigcap_{q&gt;3} L^q(\mathbb{R}^3)$ — are already unconditionally zero for every $M_1 &lt; \infty$ by Nečas–Růžička–Šverák (1996), Tsai (1998, 1999), and Escauriaza–Seregin–Šverák (2003). We make zero non-existence claims on any of those profile classes.</li><li><strong>Theorem A (<code>PROVED</code> — Physical-Space Non-ESS Finite-Time Blowup Exclusion at <code>209/50 = 4.1800</code>):</strong> Let $u \in C([0, T); H^1_\sigma(\mathbb{R}^3))$ be a smooth finite-energy solution of unforced 3D Navier–Stokes on $[0, T)$ without assuming symmetry, self-similarity, periodicity, or a uniform-in-time $L^3(\mathbb{R}^3)$ bound. If there exist $x_0 \in \mathbb{R}^3$ and $t_0 \in (0, T)$ such that</li></ul>
+<p>$$|u(x, t)| \le \frac{209/50}{\sqrt{T - t} + |x - x_0|} \qquad \text{for all } x \in \mathbb{R}^3,\; t \in [t_0, T),$$ then $u$ extends smoothly past $t = T$. An explicit smooth solenoidal Schwartz family $u_\varepsilon \in \mathcal{S}(\mathbb{R}^3)$ (and its non-axisymmetric rotation sum $\tilde{u}_\varepsilon$) satisfies uniform $L^2(\mathbb{R}^3)$ energy ($\le 62.952029$ at $M_1 = 209/50$) and exact envelope $|u_\varepsilon(x)| \le M_1/(\varepsilon + |x|)$ while both global $\|u_\varepsilon\|_{L^3(\mathbb{R}^3)}$ and local $\|u_\varepsilon\|_{L^3(B_{0.1}(0))}$ diverge like $M_1(\ln(1/\varepsilon))^{1/3} \to \infty$, proving this hypothesis lies outside Escauriaza–Seregin–Šverák (2003). Differentiating the mode-adaptive enstrophy functional $E_{\mathrm{mod}}(t)$ directly in physical time avoids any $y\cdot\nabla U \in L^2$ assumption and forces $\frac{1}{2}(T-t)\frac{d}{dt} E_{\mathrm{mod}}(t) \le -\frac{1}{10000}(D(s) + E(s)) \le -\frac{1}{14000} E_{\mathrm{mod}}(t)$, whence $(T-t)^{1/2}\|\nabla u(t)\|_{L^2}^2 \le C(T-t)^{1/7000}$, placing $u \in L^4([t_0, T]; \dot{H}^1(\mathbb{R}^3)) \hookrightarrow L^4([t_0, T]; L^6(\mathbb{R}^3))$ and closing smoothness across $t = T$ via Leray (1934) and Ladyzhenskaya–Prodi–Serrin without Caffarelli–Kohn–Nirenberg $\varepsilon$-regularity. Every channel matrix $M_{\mathrm{int}}(r)$ is explicitly derived from the 3D Navier–Stokes energy identity and rebuilt symbolically from scratch in exact rational arithmetic inside <code>scripts/verify_bundle.py</code>, matching both the sealed JSON certificates and the Lean literal matrices bit-for-bit. Theorem A trades localization (global-in-space envelope versus local small-constant weak-$L^3$ criteria) for an explicit, certified $O(1)$ constant (<code>4.1800</code>).</p>
+<ul><li><strong>Proposition B (<code>PROVED</code> — Certified Linear Spectral Calibration at <code>22/5 = 4.4000</code>; Explicitly NOT a Leray Non-Existence Threshold):</strong> On the exact operator domain $\mathcal{D}(G_{\mathrm{lin}}) := \{U \in H^2_\sigma(\mathbb{R}^3) : y\cdot\nabla U \in L^2(\mathbb{R}^3)\}$ (strictly smaller than $H^2_\sigma(\mathbb{R}^3)$, as shown by an explicit toroidal counterexample), the unweighted linear drift-diffusion operator $G_{\mathrm{lin}}(U) = -\Delta U + \frac{1}{2}(y\cdot\nabla U + U)$ satisfies a certified coercive spectral inequality at $M = \frac{22}{5} = 4.4000$. Proposition B makes no Leray non-existence claim and is not a nonlinear blowup criterion; it solely calibrates the exact linear spectral bracket <code>4.4000 &lt;= C_max(G_lin) &lt;= 4.487782</code> (<code>98.04%</code> floor of Theorem C.3&#x27;s wall, gap <code>&lt; 1.96%</code>).</li><li><strong>Theorem C (<code>PROVED</code>, Zero-Quadrature 256-Bit Arb — Structural Upper Ceilings):</strong> Explicit rational divergence-free test fields in $C^\infty(\mathbb{R}^3) \cap \mathcal{D}(G_{\mathrm{lin}})$, integrated via exact algebraic partial-fraction decompositions over $\mathbb{Q}[r]$ and evaluated at 256-bit Arb precision with strict upward ceiling rounding, prove: (C.1) the prior single-weight anisotropic curl multiplier $W_{w,\psi}$ (<code>413/100 = 4.1300</code>) is capped at $\le 4.162875$ (strict separation $\ge +0.017125$ below Theorem A); (C.2) Theorem A&#x27;s mode-adaptive multiplier $W_{\mathrm{mod}}$ is capped at $\le 4.209634$ (<code>99.29%</code> tightness floor); and (C.3) every unweighted ($\eta \equiv 1$) isotropic-operator-norm quadratic multiplier on $G_{\mathrm{lin}}$ across all $\theta \in [0, 1]$ is capped at $\le 4.484883$ (Pareto Branch I+II) and $\le 4.487782$ (all feasible $(a, b)$ dominating $|A_\theta(U)U|^2$).</li></ul>
+<h3>1. Claim Taxonomy, Master Result Table, and Formal Bridge</h3>
+<p>Every claim in this manuscript carries an explicit evidence tag: <strong><code>PROVED</code></strong> (complete analytic deduction and/or kernel-checked formal proof at the stated scope), <strong><code>COMPUTED</code></strong> (reproducible finite arithmetic or rigorous interval calculation replayed from scratch by <code>scripts/verify_bundle.py</code>), <strong><code>CITED</code></strong> (published external literature with exact scope), or <strong><code>OPEN</code></strong> (unsettled problem wall or non-goal).</p>
+<p>All displayed numerical lower bounds and tightness percentages truncate strictly downward; all displayed upper ceilings and bracket widths round strictly upward.</p>
+<h4>1.1 Master Result Table</h4>
+<h4>1.2 Separate Nonlinear Blowup and Linear Spectral Ordering Brackets, and Prior-Draft Scope Correction</h4>
+<p>Because Theorem A (a nonlinear finite-time blowup exclusion theorem) and Proposition B (a linear unweighted spectral calibration on $\mathcal{D}(G_{\mathrm{lin}})$) measure distinct mathematical objects, their certified brackets are stated separately so that Proposition B&#x27;s larger linear constant is never mistaken for a stronger blowup-exclusion theorem:</p>
+<ul><li><strong>Nonlinear Finite-Time Blowup Exclusion Bracket (Theorem A vs. Theorems C.1 and C.2):</strong></li></ul>
+<p>$$ \underbrace{\frac{413}{100} = 4.1300}_{\substack{\text{Single-weight } W_{w,\psi} \\ \text{baseline (prior draft)}}} \;&lt;\; \underbrace{4.162875}_{\substack{W_{w,\psi}\ T_1\text{ ceiling} \\ \text{(Thm C.1, PROVED)}}} \;&lt;\; \underbrace{\frac{209}{50} = \mathbf{4.1800}}_{\substack{\text{Theorem A: Physical-space} \\ \text{non-ESS blowup exclusion (PROVED)}}} \;&lt;\; \underbrace{4.209634}_{\substack{W_{\mathrm{mod}}\ P_2\text{ ceiling} \\ \text{(Thm C.2, PROVED)}}} \;\ll\; \underbrace{\text{Unconditional 3D NS}}_{\text{OPEN}}. $$</p>
+<ul><li><strong>Linear Unweighted Spectral Calibration Bracket on $\mathcal{D}(G_{\mathrm{lin}})$ (Proposition B vs. Theorem C.3; NOT a Nonlinear Blowup Threshold):</strong></li></ul>
+<p>$$ \underbrace{\frac{22}{5} = \mathbf{4.4000}}_{\substack{\text{Proposition B: } G_{\mathrm{lin}}\text{ linear} \\ \text{spectral calibration (PROVED)}}} \;&lt;\; \underbrace{4.484883}_{\substack{\text{All-}\theta\text{ Pareto } G_{\mathrm{lin}} \\ \text{wall (Thm C.3, PROVED)}}} \;&lt;\; \underbrace{4.487782}_{\substack{\text{All-}\theta,\text{ all-}(a,b)\ G_{\mathrm{lin}} \\ \text{unweighted wall (Thm C.3, PROVED)}}}. $$</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Bit-Identical Unpacked File Manifest (11 files)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Path inside <code>gcy-ns-type1-418-v1/</code></th><th class="num">Size</th><th>Line Ending</th><th>SHA-256</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/LICENSE-CC-BY-4.0.txt" target="_blank" rel="noopener"><code>LICENSE-CC-BY-4.0.txt</code></a></td><td class="num">658 B</td><td><span class="le-tag">LF</span></td><td><code title="f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27">f8adeab40a7c958d&hellip;</code> <button type="button" class="copy-btn" data-copy="f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a></td><td class="num">79,787 B</td><td><span class="le-tag">LF</span></td><td><code title="db43271ede324d7a2926edcd19e2eedf3df12e7a54599a6ffc2d67a87fa48606">db43271ede324d7a&hellip;</code> <button type="button" class="copy-btn" data-copy="db43271ede324d7a2926edcd19e2eedf3df12e7a54599a6ffc2d67a87fa48606">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/README.md" target="_blank" rel="noopener"><code>README.md</code></a></td><td class="num">7,822 B</td><td><span class="le-tag">LF</span></td><td><code title="0485ccde9d8df2c73471177021eded6e6d0c764a0c64aa385dbf7a6fc8aea298">0485ccde9d8df2c7&hellip;</code> <button type="button" class="copy-btn" data-copy="0485ccde9d8df2c73471177021eded6e6d0c764a0c64aa385dbf7a6fc8aea298">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/SHA256SUMS.txt" target="_blank" rel="noopener"><code>SHA256SUMS.txt</code></a></td><td class="num">918 B</td><td><span class="le-tag">LF</span></td><td><code title="e11d7a0581b0479184e565eb0bcdc87dbaa9fe404ccf3ef5351c14e1ae1cf62b">e11d7a0581b04791&hellip;</code> <button type="button" class="copy-btn" data-copy="e11d7a0581b0479184e565eb0bcdc87dbaa9fe404ccf3ef5351c14e1ae1cf62b">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/certs/cert_proposition_B_Glin.json" target="_blank" rel="noopener"><code>certs/cert_proposition_B_Glin.json</code></a></td><td class="num">157,203 B</td><td><span class="le-tag">LF</span></td><td><code title="553183581269a871aecaf17830df49d1e61b1718f8cda68d7859b8f7ffd66383">553183581269a871&hellip;</code> <button type="button" class="copy-btn" data-copy="553183581269a871aecaf17830df49d1e61b1718f8cda68d7859b8f7ffd66383">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/certs/cert_theorem_A_Wmod.json" target="_blank" rel="noopener"><code>certs/cert_theorem_A_Wmod.json</code></a></td><td class="num">573,041 B</td><td><span class="le-tag">LF</span></td><td><code title="a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686">a03374dc455ad8a5&hellip;</code> <button type="button" class="copy-btn" data-copy="a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/certs/cert_theorem_C_witnesses.json" target="_blank" rel="noopener"><code>certs/cert_theorem_C_witnesses.json</code></a></td><td class="num">43,259 B</td><td><span class="le-tag">LF</span></td><td><code title="59de3262c40f785dc509b03cf8c5bd7b7f5f24fce72c0e18d7e30f5855ca8cb7">59de3262c40f785d&hellip;</code> <button type="button" class="copy-btn" data-copy="59de3262c40f785dc509b03cf8c5bd7b7f5f24fce72c0e18d7e30f5855ca8cb7">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/lean/CheckReplay.lean" target="_blank" rel="noopener"><code>lean/CheckReplay.lean</code></a></td><td class="num">30,924 B</td><td><span class="le-tag">LF</span></td><td><code title="78121c8a3af46b7ddcd0213d402b265f60fd7764c23545bbae5920dc4d106984">78121c8a3af46b7d&hellip;</code> <button type="button" class="copy-btn" data-copy="78121c8a3af46b7ddcd0213d402b265f60fd7764c23545bbae5920dc4d106984">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/lean/NSType1Cert418.lean" target="_blank" rel="noopener"><code>lean/NSType1Cert418.lean</code></a></td><td class="num">631,824 B</td><td><span class="le-tag">LF</span></td><td><code title="d09b750032ac9031a8d1f13e4267fb74f92cafb8d87a0b1c7803b833dca12bbc">d09b750032ac9031&hellip;</code> <button type="button" class="copy-btn" data-copy="d09b750032ac9031a8d1f13e4267fb74f92cafb8d87a0b1c7803b833dca12bbc">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/lean/NSType1Cert418_planted_fail.lean" target="_blank" rel="noopener"><code>lean/NSType1Cert418_planted_fail.lean</code></a></td><td class="num">1,912 B</td><td><span class="le-tag">LF</span></td><td><code title="81b1a04b612cdfd8187e44d655db3a9ebc1eac51ebfd3e071fe1706445b58764">81b1a04b612cdfd8&hellip;</code> <button type="button" class="copy-btn" data-copy="81b1a04b612cdfd8187e44d655db3a9ebc1eac51ebfd3e071fe1706445b58764">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1/scripts/verify_bundle.py" target="_blank" rel="noopener"><code>scripts/verify_bundle.py</code></a></td><td class="num">141,087 B</td><td><span class="le-tag">LF</span></td><td><code title="dc07d406cae67b353c21113c32372095e0f6c5bfc399cbc2828dfa7e2893d9ee">dc07d406cae67b35&hellip;</code> <button type="button" class="copy-btn" data-copy="dc07d406cae67b353c21113c32372095e0f6c5bfc399cbc2828dfa7e2893d9ee">Copy</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Prior Work Credited <span class="ev-tag ev-cited">CITED</span></h2>
+      <ul><li>J. Leray (1934), G. Prodi (1959), J. Serrin (1962) &amp; O. A. Ladyzhenskaya (1967) — Prodi–Serrin–Ladyzhenskaya regularity</li><li>L. Caffarelli, R. Kohn &amp; L. Nirenberg (1982) — Partial regularity of suitable weak solutions</li><li>J. Nečas, M. Růžička &amp; V. Šverák (1996) &amp; T.-P. Tsai (1998, 1999) — Non-existence of self-similar Leray profiles</li><li>L. Escauriaza, G. Seregin &amp; V. Šverák (2003) — L_{infinity,3} regularity criterion</li><li>F. Johansson (2017) — Arb arbitrary-precision ball arithmetic (FLINT)</li><li>B. Pineau &amp; V. Vicol (2026, arXiv:2607.09619)</li></ul>
+      <div class="subpanel"><h3>Related Links</h3><ul><li><strong>Concept Record:</strong> <a href="https://doi.org/10.5281/zenodo.24593290" target="_blank" rel="noopener">Zenodo Concept DOI (All Versions)</a></li><li><strong>Supplemented By:</strong> <a href="https://gocheckyourself.org" target="_blank" rel="noopener">Go Check Yourself Portal</a></li></ul></div>
+      <div class="subpanel">
+        <h3>BibTeX Citation</h3>
+        <div class="bibtex-wrap">
+          <pre class="code-block"><code>@misc{sonny2026_gcy_ns_type1_418_v1,
+  author       = {Sonny},
+  title        = {{Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier–Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and Sharp 256-Bit Arb Structural Ceilings on Isotropic Quadratic Curl Multipliers}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24593291},
+  url          = {https://doi.org/10.5281/zenodo.24593291}
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy="@misc{sonny2026_gcy_ns_type1_418_v1,
+  author       = {Sonny},
+  title        = {{Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier–Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and Sharp 256-Bit Arb Structural Ceilings on Isotropic Quadratic Curl Multipliers}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24593291},
+  url          = {https://doi.org/10.5281/zenodo.24593291}
+}">Copy BibTeX</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Go Check Yourself</strong> &middot; Author: Sonny (<code>@SonnyChecksIn</code>) &middot; License: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+        <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+        <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+        <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

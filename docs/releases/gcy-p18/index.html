@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gcy-p18 — Distance Ratio 3D (n = 14) &amp; 2D (n = 16) | Go Check Yourself Mirror</title>
+  <meta name="description" content="Zero-float integer-lattice certificates (scale D = 10^12) for minimizing the max-to-min pairwise Euclidean distance ratio in 3D (n = 14, 91 pairs) and 2D (n = 16, 120 pairs), verified in standalone Lean 4.34.1 (25 targets, 108 constants, 0 Classical.choice, 4 Lean + 6 Python planted controls).">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Go Check Yourself Zenodo Mirror Home">
+        <span class="brand-mark">GCY</span>
+        <span class="brand-text">
+          <span class="brand-name">GO CHECK YOURSELF</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../../index.html" class="is-active">Releases</a>
+          <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+          <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+          <a href="../../index.html#verify">Verify Locally</a>
+          <a href="../../index.html#shoulders">Prior Work</a>
+          <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+          <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">Night</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../index.html">Archive</a> <span>/</span> <span>Discrete Geometry &amp; Extremal Polynomials</span> <span>/</span> <span>gcy-p18</span>
+    </nav>
+
+    <section class="release-hero">
+      <div class="card-meta">
+        <span class="slug-code">gcy-p18</span>
+        <span class="meta-sep">&middot;</span>
+        <span class="domain-label">Discrete Geometry &amp; Extremal Polynomials</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Version 1.0.0</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Published UTC 2026-11-26</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Author: Sonny</span>
+        <span class="meta-sep">&middot;</span>
+        <span>CC-BY-4.0</span>
+      </div>
+      <h1>Certified Exact Integer-Lattice Upper Bounds for the Min-to-Max Distance Ratio Problem in 3D (n = 14) and 2D (n = 16)</h1>
+      
+      <p class="hero-lead">Exact kernel-checked upper bounds: <code>R_3(14) &lt; 4.1657834746</code> (<code>rho_3 &lt; 2.0410251039</code>) and <code>R_2(16) &lt; 12.889229908</code> (<code>rho_2 &lt; 3.5901573654</code>), rounded outward strictly up.</p>
+      <div class="card-tags"><span class="ev-tag ev-proved">PROVED</span><span class="ev-tag ev-computed">COMPUTED</span><span class="ev-tag ev-cited">CITED</span><span class="ev-tag ev-open">OPEN</span></div>
+      <div class="badge-row">
+        <a href="https://doi.org/10.5281/zenodo.24571838" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="225" height="22" role="img" aria-label="DOI: 10.5281/zenodo.24571838"><rect width="46" height="22" rx="2" fill="#232A34"/><rect x="46" width="179" height="22" rx="2" fill="#1B4965"/><rect x="46" width="3" height="22" fill="#1B4965"/><text x="23" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">DOI</text><text x="135" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24571838</text></svg></a>
+        
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="https://zenodo.org/records/24571838" target="_blank" rel="noopener">Open Zenodo Record</a>
+        <a class="btn btn-secondary" href="https://zenodo.org/records/24571838/files/gcy-p18-distance-ratio-3d14-2d16-v1.zip?download=1" target="_blank" rel="noopener">Download Official Zip (27.63 KiB · 28,293 B)</a>
+        <a class="btn btn-secondary" href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/tree/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1" target="_blank" rel="noopener">Browse Unpacked Tree on GitHub</a>
+      </div>
+      <p class="scope-callout"><strong>Scope Note:</strong> Equal or lower uncertified 2026 float64 values exist (HeurEvo 4.1657820926 in 3D; Together-AI/CHRONOS 12.889229907717521, AdaEvolve 12.8892299077, and HeurEvo 12.8892291072 in 2D, CITED). This deposit supplies formal zero-float kernel-checked upper bounds rather than claiming to surpass those float64 marks.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Archive Cryptographic Identity</h2>
+      <div class="hash-grid">
+        <div class="hash-line">
+          <span class="hash-label">Archive Filename</span>
+          <code>gcy-p18-distance-ratio-3d14-2d16-v1.zip</code>
+          <span class="small-note">27.63 KiB · 28,293 B</span>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive SHA-256</span>
+          <code>fffe9086bdba19c394ee2ff87ddbca9b2524af34004e788f6bdca42b588ae5a5</code>
+          <button type="button" class="copy-btn" data-copy="fffe9086bdba19c394ee2ff87ddbca9b2524af34004e788f6bdca42b588ae5a5">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive MD5</span>
+          <code>aea36b78a268401a5ef2e1ae3d79f8db</code>
+          <button type="button" class="copy-btn" data-copy="aea36b78a268401a5ef2e1ae3d79f8db">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Version DOI</span>
+          <code>10.5281/zenodo.24571838</code>
+          <button type="button" class="copy-btn" data-copy="10.5281/zenodo.24571838">Copy</button>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="panel">
+      <h2>Lean 4.34.1 &amp; Offline Verification Receipt</h2>
+      <dl class="receipt-grid">
+        <div><dt>Verification Standard &amp; Tier</dt><dd>GCY-1 &middot; Tier 5</dd></div>
+        <div><dt>Lean Toolchain</dt><dd><code>leanprover/lean4:v4.34.1</code> (Zero Mathlib)</dd></div>
+        <div><dt>Kernel Replay</dt><dd><code>trustLevel = 0</code> &middot; 1 module(s) &middot; 25 targets &middot; 108 constants</dd></div>
+        <div><dt>Axiom Footprint</dt><dd><code>propext</code> &middot; <code>0 Classical.choice</code></dd></div>
+        <div><dt>Planted Negative Controls</dt><dd>4 Lean + 6 Python rejected</dd></div>
+        <div><dt>Payload Integrity</dt><dd>7 entries in <code>SHA256SUMS.txt</code> &middot; 8 total inner files &middot; 0 CRLF-preserved</dd></div>
+        <div><dt>Python Dependencies</dt><dd><code>stdlib</code></dd></div>
+        <div><dt>Expected Runtime</dt><dd>~5s (full Lean) / &lt;1s (--skip-lean)</dd></div>
+      </dl>
+
+      <h3>Offline Verification Commands</h3>
+      <div class="cmd-stack">
+        <div class="cmd-line">
+          <span class="hash-label">Via Mirror Runner</span>
+          <code>python -O -I scripts/verify_all.py --release gcy-p18</code>
+          <button type="button" class="copy-btn" data-copy="python -O -I scripts/verify_all.py --release gcy-p18">Copy</button>
+        </div>
+        <div class="cmd-line">
+          <span class="hash-label">Direct Bundle Run</span>
+          <code>cd releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1 &amp;&amp; python -I scripts/verify_bundle.py</code>
+          <button type="button" class="copy-btn" data-copy="cd releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1 &amp;&amp; python -I scripts/verify_bundle.py">Copy</button>
+        </div>
+        <div class="cmd-line"><span class="hash-label">Python-only (--skip-lean)</span><code>cd releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1 &amp;&amp; python -I scripts/verify_bundle.py --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1 &amp;&amp; python -I scripts/verify_bundle.py --skip-lean">Copy</button></div>
+        
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Boundaries &amp; Explicit Open Limits</h2>
+      <div class="ev-breakdown">
+        <div class="ev-row"><span class="ev-tag ev-proved">PROVED</span><p>Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 108 constants, 25/25 target declarations, axioms=[propext], 0 Classical.choice, 0 Quot.sound, 4/4 planted 1-ULP Lean controls refuted by decide) for integer-lattice pairwise bounds and cross-multiplied inequalities, plus elementary real embedding and square-root monotonicity (Propositions 2.1–2.2 in DISTANCE-RATIO-3D14-2D16.md).</p></div><div class="ev-row"><span class="ev-tag ev-computed">COMPUTED</span><p>Exact integer active-set counts ((30 min, 9 max) in 3D n = 14; (22 min, 8 max) in 2D n = 16 at &lt;= 10^-10), JSON/Lean/Manuscript parity check, and 6/6 genuine Python planted negative controls rejected (zero asserts, safe under python -O -I).</p></div><div class="ev-row"><span class="ev-tag ev-cited">CITED</span><p>Bateman–Erdős (1951), Bezdek–Fodor (1999), Schürmann (2002), Brass–Moser–Pach (2005), Rechenberg (2006), Friedman/Cantrell (2009), Audet–Fournier–Hansen–Messine (2010, pp. 585–595), Novikov et al. (2025), Georgiev et al. (2025, Problem 6.50), Berthold/FICO (2025, 2026), EvoX (2026), EinsteinArena/Together AI/CHRONOS (2026), Wu et al./AdaEvolve &amp; HeurEvo (2026), M. Sun &amp; E. Samanta (2026), Ryan Chi &amp; d/dx (2026).</p></div><div class="ev-row"><span class="ev-tag ev-open">OPEN</span><p>Exact optima R_3(14) and R_2(16), as well as tighter formal kernel-checked bounds below 4.1657834746 and 12.889229908, remain OPEN.</p></div>
+      </div>
+      <h3>Open Boundaries <span class="ev-tag ev-open">OPEN</span></h3>
+      <ul class="open-list"><li>Exact optimal distance ratios R_3(14) and R_2(16) remain OPEN.</li><li>Tighter formal kernel-checked certificates matching or surpassing 2026 uncertified float64 benchmarks (HeurEvo 4.1657820926 in 3D; Together-AI/CHRONOS &amp; HeurEvo in 2D) remain OPEN.</li></ul>
+    </section>
+
+    <section class="panel manuscript-overview">
+      <h2>Bundled Manuscript Overview (<code>DISTANCE-RATIO-3D14-2D16.md</code>)</h2>
+      <p class="small-note">Excerpt rendered directly from the bit-identical mirrored manuscript. Read the complete file in <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/DISTANCE-RATIO-3D14-2D16.md" target="_blank" rel="noopener"><code>DISTANCE-RATIO-3D14-2D16.md</code></a>.</p>
+      <div class="prose">
+        <p><strong>Author:</strong> Sonny <strong>Date:</strong> 2026-11-26 (UTC) <strong>Subject Classification:</strong> Metric Geometry (<code>math.MG</code>), Combinatorics (<code>math.CO</code>), Logic in Computer Science (<code>cs.LO</code>)</p>
+<h3>Abstract</h3>
+<p>Given $n \ge 2$ distinct points $P_0, \dots, P_{n-1} \in \mathbb{R}^d$, the <strong>maximum-to-minimum pairwise distance ratio</strong> is $$\rho_d(P_0, \dots, P_{n-1}) \;=\; \frac{\max_{0 \le i &lt; j &lt; n} \|P_i - P_j\|_2}{\min_{0 \le i &lt; j &lt; n} \|P_i - P_j\|_2},$$ and its square, the <strong>squared max-to-min pairwise distance ratio</strong>, is $$R_d(P_0, \dots, P_{n-1}) \;=\; \rho_d(P_0, \dots, P_{n-1})^2 \;=\; \frac{\max_{0 \le i &lt; j &lt; n} \|P_i - P_j\|_2^2}{\min_{0 \le i &lt; j &lt; n} \|P_i - P_j\|_2^2}.$$ Let $R_d(n) = \inf R_d(P_0, \dots, P_{n-1})$ and $\rho_d(n) = \sqrt{R_d(n)}$ over all $n$-element subsets of $\mathbb{R}^d$. This deposit supplies <strong>exact, machine-checked Lean 4.34.1 integer-lattice certificates</strong> (<code>lean/MinMaxDistanceRatioCertified.lean</code>, standalone zero-Mathlib, replayed at kernel <code>trustLevel = 0</code> with <code>108</code> constants, <code>25/25</code> target declarations, axioms $\subseteq [\text{propext}]$, <code>0</code> <code>Classical.choice</code>, <code>0</code> <code>Quot.sound</code>, <code>0</code> <code>sorry</code>, <code>0</code> warnings, and <code>0</code> <code>native_decide</code>) for explicit integer-lattice configurations in $\mathbb{Z}^3$ ($n = 14$, scale $D = 10^{12}$) and $\mathbb{Z}^2$ ($n = 16$, scale $D = 10^{12}$), with zero floating-point arithmetic:</p>
+<ul><li><strong>[PROVED (Lean 4.34.1 kernel) + PROVED (paper, elementary) real bridge] 3D, $n = 14$ ($91$ pairs):</strong></li></ul>
+<p>$$R_3(14) \;\le\; \frac{1{,}000{,}000{,}000{,}001{,}944{,}382{,}221{,}889}{240{,}050{,}882{,}648{,}986{,}211{,}987{,}529} \;=\; 4.165783474598557588\ldots \;&lt;\; \frac{41{,}657{,}834{,}746}{10^{10}} \;=\; 4.1657834746,$$ $$\rho_3(14) \;=\; \sqrt{R_3(14)} \;\le\; 2.041025103862898984\ldots \;&lt;\; \frac{20{,}410{,}251{,}039}{10^{10}} \;=\; 2.0410251039.$$ This provides an exact, kernel-checked Lean 4.34.1 integer-lattice certificate whose certified 10-decimal ceiling <code>4.1657834746</code> matches the uncertified float64 <strong>AdaEvolve</strong> value (<code>4.1657834746</code>) reported in Wu et al. (2026, <code>arXiv:2609.36303</code>, Table A11 in Appendix A.3); note that a lower uncertified float64 value (<code>4.1657820926</code>, HeurEvo in Wu et al. Table A11) already exists in 2026 <strong>[CITED]</strong>. As secondary numerical comparisons against earlier published marks, this exact witness lies strictly below Cantrell (2009, $4.168$), Novikov et al. (2025, <code>arXiv:2506.13131</code>, Appendix B.8) / Georgiev et al. (2025, <code>arXiv:2511.02864</code>, Section 6.30, Problem 6.50, $4.165849767$, margin $-6.629240 \times 10^{-5}$), and Berthold / FICO Xpress (June 13, 2025, $4.165783989$, margin $-5.144014 \times 10^{-7}$). Other 2026 floating-point reports include Berthold et al. (<code>arXiv:2601.05943</code>, Table 1 rounded $4.16578$), Liu et al. / EvoX (<code>arXiv:2602.23413</code>, Table 1 $4.16578$; Tables 2 and A5 $4.16\text{--}4.18$), and M. Sun and E. Samanta (June 2026, $4.165+$ on Friedman&#x27;s table) <strong>[CITED]</strong>.</p>
+<ul><li><strong>[PROVED (Lean 4.34.1 kernel) + PROVED (paper, elementary) real bridge] 2D, $n = 16$ ($120$ pairs):</strong></li></ul>
+<p>$$R_2(16) \;\le\; \frac{1{,}000{,}000{,}000{,}001{,}114{,}328{,}323{,}061}{77{,}584{,}154{,}146{,}925{,}121{,}269{,}417} \;=\; 12.889229907789710010\ldots \;&lt;\; \frac{12{,}889{,}229{,}908}{10^9} \;=\; 12.889229908,$$ $$\rho_2(16) \;=\; \sqrt{R_2(16)} \;\le\; 3.590157365323936606\ldots \;&lt;\; \frac{35{,}901{,}573{,}654}{10^{10}} \;=\; 3.5901573654.$$ This provides an exact, kernel-checked Lean 4.34.1 integer-lattice certificate at the 2026 EinsteinArena / AdaEvolve configuration level; lower uncertified float64 values already exist in 2026, including Together-AI and CHRONOS on the live EinsteinArena leaderboard (displayed as <code>12.8892299</code> on the live leaderboard; full-precision float64 <code>12.889229907717521</code>, which is $7.22 \times 10^{-11}$ tighter than this $D = 10^{12}$ integer-quantized witness, while the Together AI GitHub README summary table prints the 6-decimal rounded value <code>12.889230</code>), <strong>AdaEvolve</strong> (<code>12.8892299077</code> in Wu et al. Table A11 and Table 5), and <strong>HeurEvo</strong> (<code>12.8892291072</code> in Wu et al. Table A11 and Table 5) <strong>[CITED]</strong>. As secondary numerical comparisons against earlier published marks, this exact witness lies strictly below Cantrell (2009, $12.890$), Novikov et al. (2025) / Georgiev et al. (2025, $12.889266112$, margin $-3.620421 \times 10^{-5}$), Berthold / FICO Xpress (June 13, 2025, $12.889246743$, margin $-1.683521 \times 10^{-5}$), and Berthold et al. (<code>arXiv:2601.05943</code>, Table 1 rounded-up $12.88924$, margin $-1.009221 \times 10^{-5}$). Other 2026 floating-point reports include Liu et al. / EvoX (<code>arXiv:2602.23413</code>, $12.89$ in 2-decimal summary tables) and Ryan Chi and d/dx (September 2026, $12.889+$ on Friedman&#x27;s table) <strong>[CITED]</strong>.</p>
+<p>Every Lean theorem is paired with an elementary paper-only real-number instantiation bridge in Section 2 (Propositions 2.1–2.2), <code>6/6</code> genuine Python planted negative controls, and <code>4/4</code> kernel-refuted Lean planted negative controls. Determining the exact optima $R_3(14)$ and $R_2(16)$, as well as exact formal certification below <code>4.1657834746</code> and <code>12.889229908</code> (including tighter lattice quantization below <code>12.889229907717521</code> or formal verification of the HeurEvo floating-point reports), remains <strong>[OPEN]</strong>.</p>
+<h3>1. Problem Formulation and Literature Context</h3>
+<h4>1.1 Geometric Equivalence</h4>
+<p>For any finite set $P = \{P_0, \dots, P_{n-1}\} \subset \mathbb{R}^d$ of $n \ge 2$ distinct points with minimum pairwise Euclidean distance $d_{\min}(P) = \min_{0 \le i &lt; j &lt; n} \|P_i - P_j\|_2 &gt; 0$ and diameter $d_{\max}(P) = \max_{0 \le i &lt; j &lt; n} \|P_i - P_j\|_2$:</p>
+<ul><li>Rescaling $P$ so that $d_{\min}(P) = 1$ places $n$ congruent closed Euclidean balls of diameter $1$ (radius $1/2$) centered at $P_0, \dots, P_{n-1}$ with pairwise disjoint interiors.</li><li>The diameter of the union of these $n$ closed unit-diameter balls equals $d_{\max}(P) + 1 = \rho_d(P) + 1$.</li><li>Hence minimizing $\rho_d(P)$ is equivalent to packing $n$ non-overlapping congruent unit-diameter balls into a convex body (or body of constant width) of minimal diameter $d_{\max}(P) + 1 = \rho_d(P) + 1$. Note that this differs in general from packing $n$ unit-diameter balls into a minimal enclosing Euclidean ball (which minimizes circumdiameter rather than diameter; for example, three vertices of a unit equilateral triangle have diameter $1$ but circumdiameter $2/\sqrt{3} &gt; 1$).</li></ul>
+<h4>1.2 Verified Prior Literature (<code>CITED</code>)</h4>
+<ul><li><strong>Exact small-$n$ planar values:</strong> Trivially $R_2(2) = R_2(3) = 1$ and $R_3(n) = 1$ for $n \in \{2, 3, 4\}$. P. Bateman and P. Erdős (1951) established the exact planar optima $R_2(4) = 2$, $R_2(5) = (3 + \sqrt{5})/2$, $R_2(6) = (5 + \sqrt{5})/2$, and $R_2(7) = 4$ <strong>[CITED]</strong> [1]. A. Bezdek and F. Fodor (1999) proved $R_2(8) = (2 - 2\cos(\pi/7))^{-1} = \frac{1}{4}\csc^2(\pi/14)$ <strong>[CITED]</strong> [2].</li><li><strong>Extremal finite packings and classical numerical tables:</strong> A. Schürmann (2002) studied extremal finite sphere packings minimizing diameter and parametric functionals <strong>[CITED]</strong> [3], and P. Brass, W. O. J. Moser, and J. Pach (2005) surveyed related finite distance and packing problems <strong>[CITED]</strong> [4]. Numerical constructions for larger $n$ were developed by C. Audet, X. Fournier, P. Hansen, and F. Messine (2010) [5], I. Rechenberg (2006) [6], and D. Cantrell (2009) [7], compiled in E. Friedman&#x27;s online tables (<code>maxmin/</code> and <code>maxmin3/</code>), where Cantrell&#x27;s historical bounds stood at $R_2(16) \le 12.890$ and $R_3(14) \le 4.168$ <strong>[CITED]</strong> [7].</li><li><strong>2025 AlphaEvolve and global optimization benchmarks:</strong> A. Novikov et al. (June 2025, <code>arXiv:2506.13131</code>, Appendix B.8) and B. Georgiev, J. Gómez-Serrano, T. Tao, and A. Z. Wagner (November 2025, <code>arXiv:2511.02864</code>, Section 6.30, Problem 6.50) reported improved numerical upper bounds $R_2(16) \lesssim 12.889266112$ (down from $12.890$) and $R_3(14) \lesssim 4.165849767$ (down from $4.168$) <strong>[CITED]</strong> [8, 9]. On June 13, 2025, T. Berthold (FICO Xpress) reported improved numerical upper bounds $\sqrt{4.165783989}$ (squared ratio $4.165783989$) for 3D $n = 14$ and $\sqrt{12.889246743}$ (squared ratio $12.889246743$) for 2D $n = 16$ <strong>[CITED]</strong> [10].</li><li><strong>2026 global optimization and evolutionary benchmarks:</strong></li><li>T. Berthold, D. Kamp, G. Mexi, S. Pokutta, and I. Pólik (January 2026, <code>arXiv:2601.05943</code>, Table 1) reported squared-ratio numerical bounds rounded upward to 5 decimals: $4.16578$ for 3D $n = 14$ and $12.88924$ for 2D $n = 16$ <strong>[CITED]</strong> [11].</li><li>S. Liu et al. (EvoX, February 2026, <code>arXiv:2602.23413</code>) reported $4.16578$ for 3D $n = 14$ in Table 1 (5 decimals), and 2-decimal summary values $4.16\text{--}4.18$ (3D $n = 14$) and $12.89$ (2D $n = 16$) in Tables 2 and A5 <strong>[CITED]</strong> [12].</li><li>E. Friedman&#x27;s online tables list M. Sun and E. Samanta (June 2026, $4.165+$ in 3D $n = 14$) and Ryan Chi and d/dx (September 2026, $12.889+$ in 2D $n = 16$) <strong>[CITED]</strong> [7].</li><li>On the live EinsteinArena 2D $n = 16$ leaderboard (<code>https://einsteinarena.com/problems/min-distance-ratio-2d</code>), Rank 1/2 entries by Together-AI and CHRONOS display <code>12.8892299</code> (7 decimals), corresponding to the full-precision IEEE-754 float64 value <code>12.889229907717521</code>; the companion Together AI GitHub README (<code>EinsteinArena-new-SOTA</code>) prints that same result rounded to 6 decimals as <code>12.889230</code> <strong>[CITED]</strong> [13].</li><li>In September 2026, F. Wu et al. (HeurEvo, <code>arXiv:2609.36303</code>, <strong>Table A11 in Appendix A.3</strong>; 2D $n = 16$ also in <strong>Table 5, Section 4.2</strong>) evaluated <strong>AdaEvolve</strong> (M. Cemri et al., February 2026, <code>arXiv:2602.20133</code>) alongside HeurEvo, reporting uncertified float64 values <code>4.1657834746</code> (3D $n = 14$) and <code>12.8892299077</code> (2D $n = 16$) for <strong>AdaEvolve</strong>, and <code>4.1657820926</code> (3D $n = 14$) and <code>12.8892291072</code> (2D $n = 16$) for <strong>HeurEvo</strong>, without published exact rational coordinates or formal proofs <strong>[CITED]</strong> [14]. Note that the 10-decimal ceiling certified in Lean below for 3D $n = 14$ (<code>4.1657834746</code>) matches the AdaEvolve value reported in Table A11.</li></ul>
+<p>The present work supplies complete, self-contained, zero-floating-point integer-lattice coordinates and standalone Lean 4.34.1 kernel proofs (<code>trustLevel = 0</code>) certifying exact rational upper bounds on both $R_d$ and $\rho_d = \sqrt{R_d}$ for 3D $n = 14$ and 2D $n = 16$.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Bit-Identical Unpacked File Manifest (8 files)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Path inside <code>gcy-p18-distance-ratio-3d14-2d16-v1/</code></th><th class="num">Size</th><th>Line Ending</th><th>SHA-256</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/DISTANCE-RATIO-3D14-2D16.md" target="_blank" rel="noopener"><code>DISTANCE-RATIO-3D14-2D16.md</code></a></td><td class="num">30,391 B</td><td><span class="le-tag">LF</span></td><td><code title="e4fc5fa6705821068db465859f3b93e8423decb510664e7972bd422fd0399485">e4fc5fa670582106&hellip;</code> <button type="button" class="copy-btn" data-copy="e4fc5fa6705821068db465859f3b93e8423decb510664e7972bd422fd0399485">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/README.md" target="_blank" rel="noopener"><code>README.md</code></a></td><td class="num">3,988 B</td><td><span class="le-tag">LF</span></td><td><code title="6e633b3b2d4befbf874e2fdd098916ab5b3513e500a5082d51da5d4aed9a1eb6">6e633b3b2d4befbf&hellip;</code> <button type="button" class="copy-btn" data-copy="6e633b3b2d4befbf874e2fdd098916ab5b3513e500a5082d51da5d4aed9a1eb6">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/SHA256SUMS.txt" target="_blank" rel="noopener"><code>SHA256SUMS.txt</code></a></td><td class="num">687 B</td><td><span class="le-tag">LF</span></td><td><code title="d6fcf0886662a80697046f5cbcd6957616626cd336602e07ca96bacaff822a08">d6fcf0886662a806&hellip;</code> <button type="button" class="copy-btn" data-copy="d6fcf0886662a80697046f5cbcd6957616626cd336602e07ca96bacaff822a08">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/certificates/minmax_dist_exact_certificates.json" target="_blank" rel="noopener"><code>certificates/minmax_dist_exact_certificates.json</code></a></td><td class="num">4,313 B</td><td><span class="le-tag">LF</span></td><td><code title="61882552fde5e6d565bcefa25f8007a0351343b9edc6562d97c312e7e17d9bb6">61882552fde5e6d5&hellip;</code> <button type="button" class="copy-btn" data-copy="61882552fde5e6d565bcefa25f8007a0351343b9edc6562d97c312e7e17d9bb6">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/lean/CheckReplay.lean" target="_blank" rel="noopener"><code>lean/CheckReplay.lean</code></a></td><td class="num">3,922 B</td><td><span class="le-tag">LF</span></td><td><code title="d11c709c9b97a04b5ff2ec1ef4d95291323c790d18304f8b968821efeacccfee">d11c709c9b97a04b&hellip;</code> <button type="button" class="copy-btn" data-copy="d11c709c9b97a04b5ff2ec1ef4d95291323c790d18304f8b968821efeacccfee">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/lean/MinMaxDistanceRatioCertified.lean" target="_blank" rel="noopener"><code>lean/MinMaxDistanceRatioCertified.lean</code></a></td><td class="num">15,967 B</td><td><span class="le-tag">LF</span></td><td><code title="e961cba9689a2edc94f0bb21a818afe1e66228cbcd82abd306decacf73f9065b">e961cba9689a2edc&hellip;</code> <button type="button" class="copy-btn" data-copy="e961cba9689a2edc94f0bb21a818afe1e66228cbcd82abd306decacf73f9065b">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/lean/MinMaxDistanceRatioCertified_planted_fail.lean" target="_blank" rel="noopener"><code>lean/MinMaxDistanceRatioCertified_planted_fail.lean</code></a></td><td class="num">1,306 B</td><td><span class="le-tag">LF</span></td><td><code title="d42c3a7fb640f77f1de382fb6638ea65b6d83dfa9c0f86e57d3cd14c3f1ae5e6">d42c3a7fb640f77f&hellip;</code> <button type="button" class="copy-btn" data-copy="d42c3a7fb640f77f1de382fb6638ea65b6d83dfa9c0f86e57d3cd14c3f1ae5e6">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1/scripts/verify_bundle.py" target="_blank" rel="noopener"><code>scripts/verify_bundle.py</code></a></td><td class="num">21,968 B</td><td><span class="le-tag">LF</span></td><td><code title="1d30ef08a2263926bff8770334887accb4babfe97b356c380da53b3bfcfbe957">1d30ef08a2263926&hellip;</code> <button type="button" class="copy-btn" data-copy="1d30ef08a2263926bff8770334887accb4babfe97b356c380da53b3bfcfbe957">Copy</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Prior Work Credited <span class="ev-tag ev-cited">CITED</span></h2>
+      <ul><li>P. T. Bateman &amp; P. Erdős (1951), K. Bezdek &amp; F. Fodor (1999), A. Schürmann (2002)</li><li>P. Brass, W. Moser &amp; J. Pach (2005) &amp; I. Rechenberg (2006)</li><li>E. Friedman &amp; D. Cantrell (2009) &amp; C. Audet, P. Fournier, P. Hansen &amp; F. Messine (2010, pp. 585–595)</li><li>A. Novikov et al. (2025) &amp; B. Georgiev, J. Gómez-Serrano, T. Tao &amp; A. Z. Wagner (2025, Problem 6.50)</li><li>T. Berthold / FICO Xpress (June 2025 &amp; arXiv:2601.05943) &amp; Liu et al. / EvoX (arXiv:2602.23413)</li><li>EinsteinArena / Together AI / CHRONOS (2026, 2D 12.889229907717521)</li><li>Wu et al. / AdaEvolve &amp; HeurEvo (2026, arXiv:2609.36303, 3D 4.1657820926 / 2D 12.8892291072)</li><li>M. Sun &amp; E. Samanta (June 2026) &amp; Ryan Chi &amp; d/dx (September 2026)</li></ul>
+      <div class="subpanel"><h3>Related Links</h3><ul><li><strong>Supplemented By:</strong> <a href="https://gocheckyourself.org" target="_blank" rel="noopener">Go Check Yourself Portal</a></li></ul></div>
+      <div class="subpanel">
+        <h3>BibTeX Citation</h3>
+        <div class="bibtex-wrap">
+          <pre class="code-block"><code>@misc{sonny2026_gcy_p18,
+  author       = {Sonny},
+  title        = {{Certified Exact Integer-Lattice Upper Bounds for the Min-to-Max Distance Ratio Problem in 3D (n = 14) and 2D (n = 16)}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24571838},
+  url          = {https://doi.org/10.5281/zenodo.24571838}
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy="@misc{sonny2026_gcy_p18,
+  author       = {Sonny},
+  title        = {{Certified Exact Integer-Lattice Upper Bounds for the Min-to-Max Distance Ratio Problem in 3D (n = 14) and 2D (n = 16)}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24571838},
+  url          = {https://doi.org/10.5281/zenodo.24571838}
+}">Copy BibTeX</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Go Check Yourself</strong> &middot; Author: Sonny (<code>@SonnyChecksIn</code>) &middot; License: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+        <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+        <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+        <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

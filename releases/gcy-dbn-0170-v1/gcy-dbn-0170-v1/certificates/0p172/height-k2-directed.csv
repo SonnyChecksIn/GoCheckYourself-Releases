@@ -1,0 +1,2 @@
+type,k,nlo,nhi,ylo,yhi,cells,splits,R_upper_worst,theta_lower_below_y1,block_k
+TOTAL,2,1028000,12000000,0.12999999999999997,0.82030500000000007,76,75,-0.092512717429991675,0,0

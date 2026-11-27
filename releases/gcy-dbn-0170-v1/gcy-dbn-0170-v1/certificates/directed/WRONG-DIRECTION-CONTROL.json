@@ -1,0 +1,12 @@
+{
+  "label": "COMPUTED",
+  "bound": "0p170",
+  "leg": 6,
+  "role": "lower",
+  "binary64_exact": "7283646141204571/4503599627370496",
+  "deliberately_wrong_decimal": "1.6172943298374978",
+  "correct_decimal": "1.6172943298374977",
+  "excess_over_binary64_exact": "21777464933/687194767360000000000000000",
+  "rejected": true,
+  "reason": "The purported lower bound exceeds the exact logged dyadic."
+}

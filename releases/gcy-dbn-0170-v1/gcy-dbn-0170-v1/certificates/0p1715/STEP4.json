@@ -1,0 +1,3508 @@
+{
+  "status": "PASS",
+  "rows": 11308993,
+  "plain_rows": 11296705,
+  "block_rows": 12288,
+  "common_phase_credit": "OFF ( on every finite call)",
+  "block": "k = 1000 smallest primes above 13, the finite-row block program, frozen form, 2048-row sub-shards",
+  "block_shards": {
+    "7": [
+      691008,
+      695103
+    ],
+    "3": [
+      1028000,
+      1036191
+    ]
+  },
+  "finite": [
+    {
+      "lo": 695104,
+      "hi": 695111,
+      "rows": 8,
+      "floor": "368860989/500000000000",
+      "floor_float": 0.000737721978,
+      "minimum_N": 695104,
+      "uncert_rows": 0,
+      "name": "finite-695104-695111-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "695104",
+          "695111",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795566.1406224,
+        "ended_epoch": 1792795733.1811254,
+        "seconds": 167.04050374031067,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 695112,
+      "hi": 695167,
+      "rows": 56,
+      "floor": "92368521/125000000000",
+      "floor_float": 0.000738948168,
+      "minimum_N": 695112,
+      "uncert_rows": 0,
+      "name": "finite-695112-695167-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "695112",
+          "695167",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795740.1938946,
+        "ended_epoch": 1792795906.8840683,
+        "seconds": 166.69017434120178,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 695168,
+      "hi": 695615,
+      "rows": 448,
+      "floor": "149080849/200000000000",
+      "floor_float": 0.000745404245,
+      "minimum_N": 695168,
+      "uncert_rows": 0,
+      "name": "finite-695168-695615-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "695168",
+          "695615",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795768.6937845,
+        "ended_epoch": 1792795936.009756,
+        "seconds": 167.31597208976746,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 695616,
+      "hi": 699199,
+      "rows": 3584,
+      "floor": "199496387/250000000000",
+      "floor_float": 0.000797985548,
+      "minimum_N": 695616,
+      "uncert_rows": 0,
+      "name": "finite-695616-699199-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "695616",
+          "699199",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795819.214082,
+        "ended_epoch": 1792795989.0973039,
+        "seconds": 169.8832221031189,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 699200,
+      "hi": 727871,
+      "rows": 28672,
+      "floor": "618246593/500000000000",
+      "floor_float": 0.001236493186,
+      "minimum_N": 699200,
+      "uncert_rows": 0,
+      "name": "finite-699200-727871-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "699200",
+          "727871",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795913.9812589,
+        "ended_epoch": 1792796103.490372,
+        "seconds": 189.50911355018616,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1036192,
+      "hi": 1036199,
+      "rows": 8,
+      "floor": "749778151/1000000000000",
+      "floor_float": 0.000749778151,
+      "minimum_N": 1036192,
+      "uncert_rows": 0,
+      "name": "finite-1036192-1036199-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1036192",
+          "1036199",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796110.7208443,
+        "ended_epoch": 1792796132.689201,
+        "seconds": 21.96835732460022,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1036200,
+      "hi": 1036255,
+      "rows": 56,
+      "floor": "46908477/62500000000",
+      "floor_float": 0.000750535632,
+      "minimum_N": 1036200,
+      "uncert_rows": 0,
+      "name": "finite-1036200-1036255-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1036200",
+          "1036255",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796133.099203,
+        "ended_epoch": 1792796154.9895997,
+        "seconds": 21.89039707183838,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1036256,
+      "hi": 1036703,
+      "rows": 448,
+      "floor": "754452761/1000000000000",
+      "floor_float": 0.000754452761,
+      "minimum_N": 1036256,
+      "uncert_rows": 0,
+      "name": "finite-1036256-1036703-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1036256",
+          "1036703",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796155.385998,
+        "ended_epoch": 1792796177.5103278,
+        "seconds": 22.124330282211304,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1036704,
+      "hi": 1040287,
+      "rows": 3584,
+      "floor": "196584601/250000000000",
+      "floor_float": 0.000786338404,
+      "minimum_N": 1036704,
+      "uncert_rows": 0,
+      "name": "finite-1036704-1040287-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1036704",
+          "1040287",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796177.9047768,
+        "ended_epoch": 1792796200.2217255,
+        "seconds": 22.316949129104614,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1040288,
+      "hi": 1068959,
+      "rows": 28672,
+      "floor": "210194569/200000000000",
+      "floor_float": 0.001050972845,
+      "minimum_N": 1040288,
+      "uncert_rows": 0,
+      "name": "finite-1040288-1068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1040288",
+          "1068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796200.6403308,
+        "ended_epoch": 1792796223.9995022,
+        "seconds": 23.359171867370605,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1068960,
+      "hi": 1268959,
+      "rows": 200000,
+      "floor": "530180523/125000000000",
+      "floor_float": 0.004241444184,
+      "minimum_N": 1068960,
+      "uncert_rows": 0,
+      "name": "finite-1068960-1268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1068960",
+          "1268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796224.4958792,
+        "ended_epoch": 1792796282.5929449,
+        "seconds": 58.097066164016724,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 927872,
+      "hi": 1027999,
+      "rows": 100128,
+      "floor": "3150753889/50000000000",
+      "floor_float": 0.06301507778,
+      "minimum_N": 927872,
+      "uncert_rows": 0,
+      "name": "finite-927872-1027999-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "927872",
+          "1027999",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795996.1376529,
+        "ended_epoch": 1792796297.7654648,
+        "seconds": 301.6278121471405,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1268960,
+      "hi": 1468959,
+      "rows": 200000,
+      "floor": "358350051/7812500000",
+      "floor_float": 0.045868806528,
+      "minimum_N": 1268960,
+      "uncert_rows": 0,
+      "name": "finite-1268960-1468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1268960",
+          "1468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796283.6399639,
+        "ended_epoch": 1792796350.1849241,
+        "seconds": 66.5449607372284,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1468960,
+      "hi": 1668959,
+      "rows": 200000,
+      "floor": "79424608409/1000000000000",
+      "floor_float": 0.079424608409,
+      "minimum_N": 1468960,
+      "uncert_rows": 0,
+      "name": "finite-1468960-1668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1468960",
+          "1668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796305.1960585,
+        "ended_epoch": 1792796380.540257,
+        "seconds": 75.34419894218445,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1668960,
+      "hi": 1868959,
+      "rows": 200000,
+      "floor": "2681618997/25000000000",
+      "floor_float": 0.10726475988,
+      "minimum_N": 1668960,
+      "uncert_rows": 0,
+      "name": "finite-1668960-1868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1668960",
+          "1868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796351.2338583,
+        "ended_epoch": 1792796396.1580698,
+        "seconds": 44.92421197891235,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 1868960,
+      "hi": 2068959,
+      "rows": 200000,
+      "floor": "130875438889/1000000000000",
+      "floor_float": 0.130875438889,
+      "minimum_N": 1868960,
+      "uncert_rows": 0,
+      "name": "finite-1868960-2068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "1868960",
+          "2068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796381.5937285,
+        "ended_epoch": 1792796430.642018,
+        "seconds": 49.04829001426697,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 2068960,
+      "hi": 2268959,
+      "rows": 200000,
+      "floor": "75624250251/500000000000",
+      "floor_float": 0.151248500502,
+      "minimum_N": 2068960,
+      "uncert_rows": 0,
+      "name": "finite-2068960-2268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "2068960",
+          "2268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796397.2422023,
+        "ended_epoch": 1792796450.8557286,
+        "seconds": 53.613526821136475,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 727872,
+      "hi": 927871,
+      "rows": 200000,
+      "floor": "393380617/62500000000",
+      "floor_float": 0.006294089872,
+      "minimum_N": 727872,
+      "uncert_rows": 0,
+      "name": "finite-727872-927871-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "727872",
+          "927871",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795943.0986207,
+        "ended_epoch": 1792796474.1287568,
+        "seconds": 531.0301365852356,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 2268960,
+      "hi": 2468959,
+      "rows": 200000,
+      "floor": "169075439869/1000000000000",
+      "floor_float": 0.169075439869,
+      "minimum_N": 2268960,
+      "uncert_rows": 0,
+      "name": "finite-2268960-2468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "2268960",
+          "2468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796431.6946428,
+        "ended_epoch": 1792796488.9145322,
+        "seconds": 57.219889640808105,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 2468960,
+      "hi": 2668959,
+      "rows": 200000,
+      "floor": "184855665059/1000000000000",
+      "floor_float": 0.184855665059,
+      "minimum_N": 2468960,
+      "uncert_rows": 0,
+      "name": "finite-2468960-2668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "2468960",
+          "2668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796451.9242685,
+        "ended_epoch": 1792796513.4731648,
+        "seconds": 61.5488965511322,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 2668960,
+      "hi": 2868959,
+      "rows": 200000,
+      "floor": "39792076769/200000000000",
+      "floor_float": 0.198960383845,
+      "minimum_N": 2668960,
+      "uncert_rows": 0,
+      "name": "finite-2668960-2868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "2668960",
+          "2868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796481.865642,
+        "ended_epoch": 1792796548.1077678,
+        "seconds": 66.24212646484375,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 2868960,
+      "hi": 3068959,
+      "rows": 200000,
+      "floor": "211672156257/1000000000000",
+      "floor_float": 0.211672156257,
+      "minimum_N": 2868960,
+      "uncert_rows": 0,
+      "name": "finite-2868960-3068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "2868960",
+          "3068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796489.9635127,
+        "ended_epoch": 1792796560.3123786,
+        "seconds": 70.34886622428894,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 3068960,
+      "hi": 3268959,
+      "rows": 200000,
+      "floor": "223210556059/1000000000000",
+      "floor_float": 0.223210556059,
+      "minimum_N": 3068960,
+      "uncert_rows": 0,
+      "name": "finite-3068960-3268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "3068960",
+          "3268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796514.5285313,
+        "ended_epoch": 1792796589.4509,
+        "seconds": 74.92236924171448,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 3268960,
+      "hi": 3468959,
+      "rows": 200000,
+      "floor": "233749226483/1000000000000",
+      "floor_float": 0.233749226483,
+      "minimum_N": 3268960,
+      "uncert_rows": 0,
+      "name": "finite-3268960-3468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "3268960",
+          "3468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796549.1885107,
+        "ended_epoch": 1792796627.8950357,
+        "seconds": 78.7065258026123,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 3468960,
+      "hi": 3668959,
+      "rows": 200000,
+      "floor": "243427544857/1000000000000",
+      "floor_float": 0.243427544857,
+      "minimum_N": 3468960,
+      "uncert_rows": 0,
+      "name": "finite-3468960-3668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "3468960",
+          "3668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796561.3618011,
+        "ended_epoch": 1792796644.6299818,
+        "seconds": 83.26818084716797,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 3668960,
+      "hi": 3868959,
+      "rows": 200000,
+      "floor": "252358931371/1000000000000",
+      "floor_float": 0.252358931371,
+      "minimum_N": 3668960,
+      "uncert_rows": 0,
+      "name": "finite-3668960-3868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "3668960",
+          "3868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796590.5061872,
+        "ended_epoch": 1792796677.5015142,
+        "seconds": 86.99532747268677,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 3868960,
+      "hi": 4068959,
+      "rows": 200000,
+      "floor": "32579597463/125000000000",
+      "floor_float": 0.260636779704,
+      "minimum_N": 3868960,
+      "uncert_rows": 0,
+      "name": "finite-3868960-4068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "3868960",
+          "4068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796628.9779103,
+        "ended_epoch": 1792796721.0195134,
+        "seconds": 92.04160356521606,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 4068960,
+      "hi": 4268959,
+      "rows": 200000,
+      "floor": "16771173091/62500000000",
+      "floor_float": 0.268338769456,
+      "minimum_N": 4068960,
+      "uncert_rows": 0,
+      "name": "finite-4068960-4268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "4068960",
+          "4268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796645.772906,
+        "ended_epoch": 1792796741.485858,
+        "seconds": 95.71295261383057,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 4268960,
+      "hi": 4468959,
+      "rows": 200000,
+      "floor": "137765077349/500000000000",
+      "floor_float": 0.275530154698,
+      "minimum_N": 4268960,
+      "uncert_rows": 0,
+      "name": "finite-4268960-4468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "4268960",
+          "4468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796678.6097932,
+        "ended_epoch": 1792796779.5616155,
+        "seconds": 100.95182275772095,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 4468960,
+      "hi": 4668959,
+      "rows": 200000,
+      "floor": "70566555079/250000000000",
+      "floor_float": 0.282266220316,
+      "minimum_N": 4468960,
+      "uncert_rows": 0,
+      "name": "finite-4468960-4668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "4468960",
+          "4668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796722.083799,
+        "ended_epoch": 1792796826.4430988,
+        "seconds": 104.35930061340332,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 4668960,
+      "hi": 4868959,
+      "rows": 200000,
+      "floor": "72148534767/250000000000",
+      "floor_float": 0.288594139068,
+      "minimum_N": 4668960,
+      "uncert_rows": 0,
+      "name": "finite-4668960-4868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "4668960",
+          "4868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796742.5313284,
+        "ended_epoch": 1792796852.3939307,
+        "seconds": 109.86260271072388,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 4868960,
+      "hi": 5068959,
+      "rows": 200000,
+      "floor": "3681930883/12500000000",
+      "floor_float": 0.29455447064,
+      "minimum_N": 4868960,
+      "uncert_rows": 0,
+      "name": "finite-4868960-5068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "4868960",
+          "5068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796780.615317,
+        "ended_epoch": 1792796895.2872763,
+        "seconds": 114.67195987701416,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 5068960,
+      "hi": 5268959,
+      "rows": 200000,
+      "floor": "300182314119/1000000000000",
+      "floor_float": 0.300182314119,
+      "minimum_N": 5068960,
+      "uncert_rows": 0,
+      "name": "finite-5068960-5268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "5068960",
+          "5268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796827.5076795,
+        "ended_epoch": 1792796945.8075104,
+        "seconds": 118.29983162879944,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 5268960,
+      "hi": 5468959,
+      "rows": 200000,
+      "floor": "305508200077/1000000000000",
+      "floor_float": 0.305508200077,
+      "minimum_N": 5268960,
+      "uncert_rows": 0,
+      "name": "finite-5268960-5468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "5268960",
+          "5468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796853.4657593,
+        "ended_epoch": 1792796975.1686873,
+        "seconds": 121.70292854309082,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 5468960,
+      "hi": 5668959,
+      "rows": 200000,
+      "floor": "310558849979/1000000000000",
+      "floor_float": 0.310558849979,
+      "minimum_N": 5468960,
+      "uncert_rows": 0,
+      "name": "finite-5468960-5668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "5468960",
+          "5668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796896.3432674,
+        "ended_epoch": 1792797022.5121896,
+        "seconds": 126.16892266273499,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 5668960,
+      "hi": 5868959,
+      "rows": 200000,
+      "floor": "315357769953/1000000000000",
+      "floor_float": 0.315357769953,
+      "minimum_N": 5668960,
+      "uncert_rows": 0,
+      "name": "finite-5668960-5868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "5668960",
+          "5868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796946.9079175,
+        "ended_epoch": 1792797077.4091582,
+        "seconds": 130.50124144554138,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 5868960,
+      "hi": 6068959,
+      "rows": 200000,
+      "floor": "39990714459/125000000000",
+      "floor_float": 0.319925715672,
+      "minimum_N": 5868960,
+      "uncert_rows": 0,
+      "name": "finite-5868960-6068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "5868960",
+          "6068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792796976.227644,
+        "ended_epoch": 1792797110.7553933,
+        "seconds": 134.5277500152588,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 6068960,
+      "hi": 6268959,
+      "rows": 200000,
+      "floor": "162140555079/500000000000",
+      "floor_float": 0.324281110158,
+      "minimum_N": 6068960,
+      "uncert_rows": 0,
+      "name": "finite-6068960-6268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "6068960",
+          "6268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797023.6138468,
+        "ended_epoch": 1792797161.0852087,
+        "seconds": 137.47136235237122,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 6268960,
+      "hi": 6468959,
+      "rows": 200000,
+      "floor": "164220186421/500000000000",
+      "floor_float": 0.328440372842,
+      "minimum_N": 6268960,
+      "uncert_rows": 0,
+      "name": "finite-6268960-6468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "6268960",
+          "6468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797078.487431,
+        "ended_epoch": 1792797221.0719717,
+        "seconds": 142.5845410823822,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 6468960,
+      "hi": 6668959,
+      "rows": 200000,
+      "floor": "41552272169/125000000000",
+      "floor_float": 0.332418177352,
+      "minimum_N": 6468960,
+      "uncert_rows": 0,
+      "name": "finite-6468960-6668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "6468960",
+          "6668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797111.8002942,
+        "ended_epoch": 1792797258.4023027,
+        "seconds": 146.60200905799866,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 6668960,
+      "hi": 6868959,
+      "rows": 200000,
+      "floor": "10507115539/31250000000",
+      "floor_float": 0.336227697248,
+      "minimum_N": 6668960,
+      "uncert_rows": 0,
+      "name": "finite-6668960-6868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "6668960",
+          "6868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797162.1323335,
+        "ended_epoch": 1792797313.6532135,
+        "seconds": 151.52088046073914,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 6868960,
+      "hi": 7068959,
+      "rows": 200000,
+      "floor": "169940399687/500000000000",
+      "floor_float": 0.339880799374,
+      "minimum_N": 6868960,
+      "uncert_rows": 0,
+      "name": "finite-6868960-7068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "6868960",
+          "7068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797222.119121,
+        "ended_epoch": 1792797377.838993,
+        "seconds": 155.7198724746704,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 7068960,
+      "hi": 7268959,
+      "rows": 200000,
+      "floor": "171694096917/500000000000",
+      "floor_float": 0.343388193834,
+      "minimum_N": 7068960,
+      "uncert_rows": 0,
+      "name": "finite-7068960-7268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "7068960",
+          "7268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797259.4651184,
+        "ended_epoch": 1792797419.2413595,
+        "seconds": 159.7762415409088,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 7268960,
+      "hi": 7468959,
+      "rows": 200000,
+      "floor": "21672474173/62500000000",
+      "floor_float": 0.346759586768,
+      "minimum_N": 7268960,
+      "uncert_rows": 0,
+      "name": "finite-7268960-7468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "7268960",
+          "7468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797314.7026258,
+        "ended_epoch": 1792797478.512486,
+        "seconds": 163.80986094474792,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 7468960,
+      "hi": 7668959,
+      "rows": 200000,
+      "floor": "350003799573/1000000000000",
+      "floor_float": 0.350003799573,
+      "minimum_N": 7468960,
+      "uncert_rows": 0,
+      "name": "finite-7468960-7668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "7468960",
+          "7668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797378.8844187,
+        "ended_epoch": 1792797548.0899956,
+        "seconds": 169.20557737350464,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 7668960,
+      "hi": 7868959,
+      "rows": 200000,
+      "floor": "14125154377/40000000000",
+      "floor_float": 0.353128859425,
+      "minimum_N": 7668960,
+      "uncert_rows": 0,
+      "name": "finite-7668960-7868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "7668960",
+          "7868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797420.2924395,
+        "ended_epoch": 1792797592.9637983,
+        "seconds": 172.67135953903198,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 7868960,
+      "hi": 8068959,
+      "rows": 200000,
+      "floor": "71228419773/200000000000",
+      "floor_float": 0.356142098865,
+      "minimum_N": 7868960,
+      "uncert_rows": 0,
+      "name": "finite-7868960-8068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "7868960",
+          "8068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797479.590126,
+        "ended_epoch": 1792797656.7736785,
+        "seconds": 177.18355298042297,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 8068960,
+      "hi": 8268959,
+      "rows": 200000,
+      "floor": "44881279041/125000000000",
+      "floor_float": 0.359050232328,
+      "minimum_N": 8068960,
+      "uncert_rows": 0,
+      "name": "finite-8068960-8268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "8068960",
+          "8268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797549.1647604,
+        "ended_epoch": 1792797731.5913444,
+        "seconds": 182.4265842437744,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 8268960,
+      "hi": 8468959,
+      "rows": 200000,
+      "floor": "90464853081/250000000000",
+      "floor_float": 0.361859412324,
+      "minimum_N": 8268960,
+      "uncert_rows": 0,
+      "name": "finite-8268960-8468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "8268960",
+          "8468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797594.0192404,
+        "ended_epoch": 1792797779.6524394,
+        "seconds": 185.63319945335388,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 8468960,
+      "hi": 8668959,
+      "rows": 200000,
+      "floor": "11392978033/31250000000",
+      "floor_float": 0.364575297056,
+      "minimum_N": 8468960,
+      "uncert_rows": 0,
+      "name": "finite-8468960-8668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "8468960",
+          "8668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797657.842567,
+        "ended_epoch": 1792797847.026624,
+        "seconds": 189.18405747413635,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 8668960,
+      "hi": 8868959,
+      "rows": 200000,
+      "floor": "367203101261/1000000000000",
+      "floor_float": 0.367203101261,
+      "minimum_N": 8668960,
+      "uncert_rows": 0,
+      "name": "finite-8668960-8868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "8668960",
+          "8868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797732.6375735,
+        "ended_epoch": 1792797926.8062232,
+        "seconds": 194.16865038871765,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 8868960,
+      "hi": 9068959,
+      "rows": 200000,
+      "floor": "184873815887/500000000000",
+      "floor_float": 0.369747631774,
+      "minimum_N": 8868960,
+      "uncert_rows": 0,
+      "name": "finite-8868960-9068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "8868960",
+          "9068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797780.724563,
+        "ended_epoch": 1792797979.9600954,
+        "seconds": 199.2355329990387,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 9068960,
+      "hi": 9268959,
+      "rows": 200000,
+      "floor": "372213335113/1000000000000",
+      "floor_float": 0.372213335113,
+      "minimum_N": 9068960,
+      "uncert_rows": 0,
+      "name": "finite-9068960-9268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "9068960",
+          "9268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797848.093066,
+        "ended_epoch": 1792798051.405016,
+        "seconds": 203.31195068359375,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 9268960,
+      "hi": 9468959,
+      "rows": 200000,
+      "floor": "23412770767/62500000000",
+      "floor_float": 0.374604332272,
+      "minimum_N": 9268960,
+      "uncert_rows": 0,
+      "name": "finite-9268960-9468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "9268960",
+          "9468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797927.8539827,
+        "ended_epoch": 1792798133.5131223,
+        "seconds": 205.65914011001587,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 9468960,
+      "hi": 9668959,
+      "rows": 200000,
+      "floor": "753848883/2000000000",
+      "floor_float": 0.3769244415,
+      "minimum_N": 9468960,
+      "uncert_rows": 0,
+      "name": "finite-9468960-9668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "9468960",
+          "9668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792797981.0113535,
+        "ended_epoch": 1792798194.6303718,
+        "seconds": 213.61901879310608,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 9668960,
+      "hi": 9868959,
+      "rows": 200000,
+      "floor": "94794303219/250000000000",
+      "floor_float": 0.379177212876,
+      "minimum_N": 9668960,
+      "uncert_rows": 0,
+      "name": "finite-9668960-9868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "9668960",
+          "9868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798052.459595,
+        "ended_epoch": 1792798268.6546125,
+        "seconds": 216.1950180530548,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 9868960,
+      "hi": 10068959,
+      "rows": 200000,
+      "floor": "190682976367/500000000000",
+      "floor_float": 0.381365952734,
+      "minimum_N": 9868960,
+      "uncert_rows": 0,
+      "name": "finite-9868960-10068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "9868960",
+          "10068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798134.5712667,
+        "ended_epoch": 1792798355.032382,
+        "seconds": 220.46111583709717,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 10068960,
+      "hi": 10268959,
+      "rows": 200000,
+      "floor": "95873434579/250000000000",
+      "floor_float": 0.383493738316,
+      "minimum_N": 10068960,
+      "uncert_rows": 0,
+      "name": "finite-10068960-10268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "10068960",
+          "10268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798195.682728,
+        "ended_epoch": 1792798419.9727054,
+        "seconds": 224.28997778892517,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 10268960,
+      "hi": 10468959,
+      "rows": 200000,
+      "floor": "192781721799/500000000000",
+      "floor_float": 0.385563443598,
+      "minimum_N": 10268960,
+      "uncert_rows": 0,
+      "name": "finite-10268960-10468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "10268960",
+          "10468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798269.701306,
+        "ended_epoch": 1792798497.6695106,
+        "seconds": 227.96820521354675,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 10468960,
+      "hi": 10668959,
+      "rows": 200000,
+      "floor": "387577756851/1000000000000",
+      "floor_float": 0.387577756851,
+      "minimum_N": 10468960,
+      "uncert_rows": 0,
+      "name": "finite-10468960-10668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "10468960",
+          "10668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798356.1138434,
+        "ended_epoch": 1792798592.024522,
+        "seconds": 235.91067910194397,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 10668960,
+      "hi": 10868959,
+      "rows": 200000,
+      "floor": "389539189989/1000000000000",
+      "floor_float": 0.389539189989,
+      "minimum_N": 10668960,
+      "uncert_rows": 0,
+      "name": "finite-10668960-10868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "10668960",
+          "10868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798421.0353808,
+        "ended_epoch": 1792798656.9317453,
+        "seconds": 235.89636492729187,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 10868960,
+      "hi": 11068959,
+      "rows": 200000,
+      "floor": "391450098373/1000000000000",
+      "floor_float": 0.391450098373,
+      "minimum_N": 10868960,
+      "uncert_rows": 0,
+      "name": "finite-10868960-11068959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "10868960",
+          "11068959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798498.7592402,
+        "ended_epoch": 1792798738.3885787,
+        "seconds": 239.62933897972107,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 11068960,
+      "hi": 11268959,
+      "rows": 200000,
+      "floor": "393312693677/1000000000000",
+      "floor_float": 0.393312693677,
+      "minimum_N": 11068960,
+      "uncert_rows": 0,
+      "name": "finite-11068960-11268959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "11068960",
+          "11268959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798593.0940468,
+        "ended_epoch": 1792798837.0509431,
+        "seconds": 243.95689725875854,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 11268960,
+      "hi": 11468959,
+      "rows": 200000,
+      "floor": "197564524871/500000000000",
+      "floor_float": 0.395129049742,
+      "minimum_N": 11268960,
+      "uncert_rows": 0,
+      "name": "finite-11268960-11468959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "11268960",
+          "11468959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798657.993812,
+        "ended_epoch": 1792798907.2458234,
+        "seconds": 249.25201201438904,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 11468960,
+      "hi": 11668959,
+      "rows": 200000,
+      "floor": "396901118093/1000000000000",
+      "floor_float": 0.396901118093,
+      "minimum_N": 11468960,
+      "uncert_rows": 0,
+      "name": "finite-11468960-11668959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "11468960",
+          "11668959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798739.455727,
+        "ended_epoch": 1792798995.0518832,
+        "seconds": 255.59615659713745,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 11668960,
+      "hi": 11868959,
+      "rows": 200000,
+      "floor": "199315368779/500000000000",
+      "floor_float": 0.398630737558,
+      "minimum_N": 11668960,
+      "uncert_rows": 0,
+      "name": "finite-11668960-11868959-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "11668960",
+          "11868959",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798838.1258926,
+        "ended_epoch": 1792799096.9642022,
+        "seconds": 258.83831000328064,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lo": 11868960,
+      "hi": 12000000,
+      "rows": 131041,
+      "floor": "400357703601/1000000000000",
+      "floor_float": 0.400357703601,
+      "minimum_N": 11868960,
+      "uncert_rows": 0,
+      "name": "finite-11868960-12000000-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_sharp",
+          "11868960",
+          "12000000",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792798908.2926223,
+        "ended_epoch": 1792799167.3616462,
+        "seconds": 259.06902408599854,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS"
+    }
+  ],
+  "block_subshards": [
+    {
+      "lo": 691008,
+      "hi": 693055,
+      "rows": 2048,
+      "floor": "1750928811/250000000000",
+      "floor_float": 0.007003715244,
+      "minimum_N": 691008,
+      "uncert_rows": 0,
+      "dbg_lower_min": "350185762202836010542992703/50000000000000000000000000000",
+      "dbg_lower_min_float": 0.00700371524405672,
+      "name": "block-691008-693055-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_block",
+          "691008",
+          "693055",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1",
+          "SG_BLOCK_K": "1000"
+        },
+        "exit": 0,
+        "started_epoch": 1792794753.5945096,
+        "ended_epoch": 1792795070.6666055,
+        "seconds": 317.0720965862274,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS",
+      "companion": {
+        "lo": 691008,
+        "hi": 693055,
+        "rows": 2048,
+        "floor": null,
+        "floor_float": null,
+        "minimum_N": null,
+        "uncert_rows": 2048,
+        "dbg_lower_min": "-34678213531039711871752977/50000000000000000000000000000",
+        "dbg_lower_min_float": -0.0006935642706207942
+      },
+      "companion_command": {
+        "argv": [
+          "./finite_sharp",
+          "691008",
+          "693055",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795077.88166,
+        "ended_epoch": 1792795246.4530478,
+        "seconds": 168.57138800621033,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "floor_noblock_min_lower": "-34678213531039711871752977/50000000000000000000000000000",
+      "present_first": 58318,
+      "present_last": 58454
+    },
+    {
+      "lo": 693056,
+      "hi": 695103,
+      "rows": 2048,
+      "floor": "7675166411/1000000000000",
+      "floor_float": 0.007675166411,
+      "minimum_N": 693056,
+      "uncert_rows": 0,
+      "dbg_lower_min": "383758320572954361725857637/50000000000000000000000000000",
+      "dbg_lower_min_float": 0.007675166411459087,
+      "name": "block-693056-695103-k7",
+      "mtype": 7,
+      "command": {
+        "argv": [
+          "./finite_block",
+          "693056",
+          "695103",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1",
+          "SG_BLOCK_K": "1000"
+        },
+        "exit": 0,
+        "started_epoch": 1792794812.0153053,
+        "ended_epoch": 1792795130.361676,
+        "seconds": 318.34637093544006,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS",
+      "companion": {
+        "lo": 693056,
+        "hi": 695103,
+        "rows": 2048,
+        "floor": "78057/500000000000",
+        "floor_float": 1.56114e-07,
+        "minimum_N": 693081,
+        "uncert_rows": 25,
+        "dbg_lower_min": "-100581210845478864224109/12500000000000000000000000000",
+        "dbg_lower_min_float": -8.046496867638308e-06
+      },
+      "companion_command": {
+        "argv": [
+          "./finite_sharp",
+          "693056",
+          "695103",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "7",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795137.4384773,
+        "ended_epoch": 1792795305.5184057,
+        "seconds": 168.07992911338806,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "floor_noblock_min_lower": "-100581210845478864224109/12500000000000000000000000000",
+      "present_first": 58454,
+      "present_last": 58597
+    },
+    {
+      "lo": 1028000,
+      "hi": 1030047,
+      "rows": 2048,
+      "floor": "1430060263/250000000000",
+      "floor_float": 0.005720241052,
+      "minimum_N": 1028000,
+      "uncert_rows": 0,
+      "dbg_lower_min": "1144048210566232986306623501/200000000000000000000000000000",
+      "dbg_lower_min_float": 0.005720241052831165,
+      "name": "block-1028000-1030047-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_block",
+          "1028000",
+          "1030047",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1",
+          "SG_BLOCK_K": "1000"
+        },
+        "exit": 0,
+        "started_epoch": 1792795246.5055587,
+        "ended_epoch": 1792795480.8318942,
+        "seconds": 234.326336145401,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS",
+      "companion": {
+        "lo": 1028000,
+        "hi": 1030047,
+        "rows": 2048,
+        "floor": null,
+        "floor_float": null,
+        "minimum_N": null,
+        "uncert_rows": 2048,
+        "dbg_lower_min": "-6295979031966110707550555309/5000000000000000000000000000000",
+        "dbg_lower_min_float": -0.0012591958063932222
+      },
+      "companion_command": {
+        "argv": [
+          "./finite_sharp",
+          "1028000",
+          "1030047",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795481.2943518,
+        "ended_epoch": 1792795503.3998141,
+        "seconds": 22.105462789535522,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "floor_noblock_min_lower": "-6295979031966110707550555309/5000000000000000000000000000000",
+      "present_first": 81070,
+      "present_last": 81201
+    },
+    {
+      "lo": 1030048,
+      "hi": 1032095,
+      "rows": 2048,
+      "floor": "77538891/12500000000",
+      "floor_float": 0.00620311128,
+      "minimum_N": 1030048,
+      "uncert_rows": 0,
+      "dbg_lower_min": "96923613758504091595071933/15625000000000000000000000000",
+      "dbg_lower_min_float": 0.006203111280544262,
+      "name": "block-1030048-1032095-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_block",
+          "1030048",
+          "1032095",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1",
+          "SG_BLOCK_K": "1000"
+        },
+        "exit": 0,
+        "started_epoch": 1792795305.5682087,
+        "ended_epoch": 1792795540.9700787,
+        "seconds": 235.4018702507019,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS",
+      "companion": {
+        "lo": 1030048,
+        "hi": 1032095,
+        "rows": 2048,
+        "floor": null,
+        "floor_float": null,
+        "minimum_N": null,
+        "uncert_rows": 2048,
+        "dbg_lower_min": "-7671626977788536152865545417/10000000000000000000000000000000",
+        "dbg_lower_min_float": -0.0007671626977788536
+      },
+      "companion_command": {
+        "argv": [
+          "./finite_sharp",
+          "1030048",
+          "1032095",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795541.4346337,
+        "ended_epoch": 1792795563.442136,
+        "seconds": 22.007502794265747,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "floor_noblock_min_lower": "-7671626977788536152865545417/10000000000000000000000000000000",
+      "present_first": 81201,
+      "present_last": 81343
+    },
+    {
+      "lo": 1032096,
+      "hi": 1034143,
+      "rows": 2048,
+      "floor": "6684794461/1000000000000",
+      "floor_float": 0.006684794461,
+      "minimum_N": 1032096,
+      "uncert_rows": 0,
+      "dbg_lower_min": "668479446102365256826996859/100000000000000000000000000000",
+      "dbg_lower_min_float": 0.006684794461023652,
+      "name": "block-1032096-1034143-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_block",
+          "1032096",
+          "1034143",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1",
+          "SG_BLOCK_K": "1000"
+        },
+        "exit": 0,
+        "started_epoch": 1792795503.4557035,
+        "ended_epoch": 1792795745.658856,
+        "seconds": 242.20315289497375,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS",
+      "companion": {
+        "lo": 1032096,
+        "hi": 1034143,
+        "rows": 2048,
+        "floor": "10129/1000000000000",
+        "floor_float": 1.0129e-08,
+        "minimum_N": 1033247,
+        "uncert_rows": 1151,
+        "dbg_lower_min": "-21598746763542794117934613/78125000000000000000000000000",
+        "dbg_lower_min_float": -0.00027646395857334777
+      },
+      "companion_command": {
+        "argv": [
+          "./finite_sharp",
+          "1032096",
+          "1034143",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795746.1380725,
+        "ended_epoch": 1792795768.6398838,
+        "seconds": 22.501811742782593,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "floor_noblock_min_lower": "-21598746763542794117934613/78125000000000000000000000000",
+      "present_first": 81343,
+      "present_last": 81470
+    },
+    {
+      "lo": 1034144,
+      "hi": 1036191,
+      "rows": 2048,
+      "floor": "44781739/6250000000",
+      "floor_float": 0.00716507824,
+      "minimum_N": 1034144,
+      "uncert_rows": 0,
+      "dbg_lower_min": "7165078240753944862130065629/1000000000000000000000000000000",
+      "dbg_lower_min_float": 0.007165078240753945,
+      "name": "block-1034144-1036191-k3",
+      "mtype": 3,
+      "command": {
+        "argv": [
+          "./finite_block",
+          "1034144",
+          "1036191",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1",
+          "SG_BLOCK_K": "1000"
+        },
+        "exit": 0,
+        "started_epoch": 1792795563.4926586,
+        "ended_epoch": 1792795796.6496391,
+        "seconds": 233.15698099136353,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "status": "PASS",
+      "companion": {
+        "lo": 1034144,
+        "hi": 1036191,
+        "rows": 2048,
+        "floor": "212904003/1000000000000",
+        "floor_float": 0.000212904003,
+        "minimum_N": 1034144,
+        "uncert_rows": 0,
+        "dbg_lower_min": "2129040034493859416760910361/10000000000000000000000000000000",
+        "dbg_lower_min_float": 0.00021290400344938594
+      },
+      "companion_command": {
+        "argv": [
+          "./finite_sharp",
+          "1034144",
+          "1036191",
+          "1643",
+          "1643",
+          "10000",
+          "144",
+          "10000",
+          "3",
+          "220",
+          "14",
+          ".005",
+          "t"
+        ],
+        "environment": {
+          "SG_GROUP_OFF": "1",
+          "LEMMA_DEBUG": "1",
+          "SG_MOLL_TRACE": "1"
+        },
+        "exit": 0,
+        "started_epoch": 1792795797.1152792,
+        "ended_epoch": 1792795819.1675127,
+        "seconds": 22.052234172821045,
+        "nice": 10,
+        "affinity": [
+          13,
+          14,
+          15
+        ]
+      },
+      "floor_noblock_min_lower": "2129040034493859416760910361/10000000000000000000000000000000",
+      "present_first": 81470,
+      "present_last": 81611
+    }
+  ],
+  "minimum_floor": "368860989/500000000000",
+  "minimum_floor_float": 0.000737721978,
+  "minimum_N": 695104,
+  "minimum_block_floor": "1430060263/250000000000",
+  "minimum_block_floor_float": 0.005720241052,
+  "minimum_block_N": 1028000,
+  "minimum_noblock_floor_on_shards": "-6295979031966110707550555309/5000000000000000000000000000000",
+  "direct_amortized": [
+    {
+      "N": 691008,
+      "mtype": 7,
+      "rows": 8,
+      "amortized_floor_lower": "-492213309096540356509271/781250000000000000000000000",
+      "direct_floor_lower": "-62981468772180958417008810803/100000000000000000000000000000000",
+      "direct_minus_amortized_lower": [
+        "21834792176207216177877197/100000000000000000000000000000000",
+        "2203370543706401795972421/10000000000000000000000000000000",
+        "2223260293120038230225467/10000000000000000000000000000000",
+        "22431504780176737915359621/100000000000000000000000000000000",
+        "2263039782961245195152677/10000000000000000000000000000000",
+        "2282930061628022927314827/10000000000000000000000000000000",
+        "2302818526736353254461127/10000000000000000000000000000000",
+        "580676832152990908420079/2500000000000000000000000000000"
+      ],
+      "no_credit_leak_guard": "within 1e-5 of -0.00063003303564",
+      "note": "no-block floors at this tuple are negative on these 8 rows by design; this fixture tests the iterator, not a gate"
+    },
+    {
+      "N": 1028000,
+      "mtype": 3,
+      "rows": 8,
+      "amortized_floor_lower": "-302473746690821692552269577/250000000000000000000000000000",
+      "direct_floor_lower": "-241945127032733086953280679/200000000000000000000000000000",
+      "direct_minus_amortized_lower": [
+        "169351599621335442674913/1000000000000000000000000000000",
+        "1681081441353282067950981/10000000000000000000000000000000",
+        "1668646633506289059766737/10000000000000000000000000000000",
+        "165621217600451563803193/1000000000000000000000000000000",
+        "164377710578779467408049/1000000000000000000000000000000",
+        "16313424750806921402917/100000000000000000000000000000",
+        "161890743740513516204697/1000000000000000000000000000000",
+        "321294481500751503419471/2000000000000000000000000000000"
+      ],
+      "no_credit_leak_guard": "within 1e-5 of -0.00120989498676",
+      "note": "no-block floors at this tuple are negative on these 8 rows by design; this fixture tests the iterator, not a gate"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "route1_arb400_ldlt": {
+    "route": "Route 1: Independent 400-bit Arb sin_cos_pi + Exact Rational Hermitian LDL* (flint.fmpq)",
+    "utc": "2026-11-25T07:34:08Z",
+    "all_passed": true,
+    "total_leaves": 413,
+    "unique_3d_boxes": 331,
+    "harmonic_r2_covers_verified": 9,
+    "elementary_3d_cells": 29520,
+    "regions_verified": 19,
+    "certified_lower_bound_pq": "184275150337541510332734452779709410599688038483565671901232086953587667807312159611842737044486711301789148989899700238819/484169704422682501358716755725766959337998915337742803056337939774453243955145688244630902469044074205264275635867484160000",
+    "certified_lower_bound_12d": "0.380600332185",
+    "planted_faults": [
+      {
+        "name": "a_spatial_dec1",
+        "rejected": true,
+        "reason": "Spatial stationarity violated: min_sp=-130470981804583895734934827592223181028043137255549227511480775212536863624400812083"
+      },
+      {
+        "name": "b_wrong_box",
+        "rejected": true,
+        "reason": "Box coordinates mismatch"
+      },
+      {
+        "name": "c_omitted_3d_box",
+        "rejected": true,
+        "reason": "3D occupancy cover has a gap!"
+      },
+      {
+        "name": "d_omitted_r2_rect",
+        "rejected": true,
+        "reason": "R^2 harmonic cover has a gap!"
+      },
+      {
+        "name": "e_psd_indefinite",
+        "rejected": true,
+        "reason": "LDL* non-positive pivot at 0"
+      },
+      {
+        "name": "f_lorentz_ypar",
+        "rejected": true,
+        "reason": "Parseval Lorentz violated"
+      }
+    ],
+    "elapsed_sec": 3197.82
+  },
+  "route2_dyadic512_sylvester_bareiss": {
+    "route": "Route 2: Pure Python 512-bit Dyadic Machin pi + Taylor/Angle-Addition + Exact Z[i] Sylvester/Bareiss (ZERO flint)",
+    "utc": "2026-11-25T07:34:19Z",
+    "all_passed": true,
+    "total_leaves": 413,
+    "unique_3d_boxes": 331,
+    "harmonic_r2_covers_verified": 9,
+    "h_slabs_swept": 41,
+    "elementary_3d_cells": 29520,
+    "certified_lower_bound_pq": "564801692369347317398732100199972407400019213648623219153313440668016428346839653159243438224272699678017852032357703171151305842878179731791370763075229938543857534940196859913/1483975826100232721565064485774404413914426490349328755747726016222672233869337502802479310371065531238347289770996837323699890346675202055695939418499343598632722518843064320000",
+    "certified_lower_bound_12d": "0.380600332185",
+    "planted_faults": [
+      {
+        "name": "a_vbound_dec1",
+        "rejected": true,
+        "reason": "512-bit spatial stationarity violated: min_sp=-137430991294614064885749255798061438441290948600916404877554478679853015204120335659"
+      },
+      {
+        "name": "b_r2_c8_gap",
+        "rejected": true,
+        "reason": "R^2 harmonic gap at d=0, c=-61/1000"
+      },
+      {
+        "name": "c_hermitian_im_break",
+        "rejected": true,
+        "reason": "Hermitian symmetry broken"
+      },
+      {
+        "name": "d_lorentz_coseven",
+        "rejected": true,
+        "reason": "Lorentz cone violated"
+      }
+    ],
+    "elapsed_sec": 3201.19
+  },
+  "agreement_12d": true,
+  "total_planted_faults_rejected": 10
+}

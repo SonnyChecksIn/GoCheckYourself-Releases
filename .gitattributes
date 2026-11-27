@@ -1,0 +1,20 @@
+# Global default: normalize newly authored repository text files to LF.
+* text=auto eol=lf
+
+# CRITICAL (GCY-1 Bit-Identical Mirror Preservation):
+# Never transform line endings inside unpacked Zenodo release mirrors.
+# Several archived deposits seal CRLF-encoded certificates or receipts inside
+# their immutable SHA256SUMS.txt manifests (for example gcy-p41, gcy-p54-v2,
+# and gcy-dbn-0170-v1). Marking releases/** as -text preserves exact byte
+# hashes on Windows, Linux, and macOS clones alike.
+releases/** -text
+
+# Keep mirror metadata JSONs clean LF while leaving nested archive payloads untouched.
+releases/*/ZENODO-MIRROR.json text eol=lf
+
+# Explicit binary archives/compressed certificates if ever inspected locally.
+*.gz binary
+*.zip binary
+*.tar binary
+*.png binary
+*.ico binary

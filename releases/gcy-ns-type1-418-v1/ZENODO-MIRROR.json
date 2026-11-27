@@ -1,0 +1,143 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-ns-type1-418-v1",
+  "version": "1.0.0",
+  "title": "Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier–Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and Sharp 256-Bit Arb Structural Ceilings on Isotropic Quadratic Curl Multipliers",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-27",
+  "mirrored_utc": "2026-11-27T15:40:19Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24593291",
+    "version_doi": "10.5281/zenodo.24593291",
+    "concept_doi": "10.5281/zenodo.24593290",
+    "record_url": "https://zenodo.org/records/24593291",
+    "doi_url": "https://doi.org/10.5281/zenodo.24593291",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24593291.svg"
+  },
+  "archive": {
+    "filename": "gcy-ns-type1-418-v1.zip",
+    "size_bytes": 374874,
+    "sha256": "f2a27205ca709b1ff3f2347051289de74e9edc4a3a7c054366f531ebe3373026",
+    "md5": "7f55650c7fe087f56604ff280eb77218",
+    "download_url": "https://zenodo.org/records/24593291/files/gcy-ns-type1-418-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-ns-type1-418-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 11,
+    "sha256sums_entries": 10,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/NSType1Cert418.lean"
+    ],
+    "target_declarations": 43,
+    "constants_replayed": 300,
+    "zero_axiom_declarations": 1,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 5,
+    "planted_python_controls_rejected": 13
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~8.5 min (full Arb + Lean 4.34.1) / ~11s (--skip-lean) / ~13s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 10,
+    "total_inner_files": 11,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert verifier supporting both 256-bit Arb and zero-dependency pure-Python 280-bit dyadic --exact-stdlib mode, symbolic Fraction rebuild against JSON + Lean literals, B3+ pinning (43 targets, 69 helpers), and 13/13 Python (incl. NC-13 M = 4.19) + 5/5 Lean planted controls."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 79787,
+      "sha256": "db43271ede324d7a2926edcd19e2eedf3df12e7a54599a6ffc2d67a87fa48606",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7822,
+      "sha256": "0485ccde9d8df2c73471177021eded6e6d0c764a0c64aa385dbf7a6fc8aea298",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 918,
+      "sha256": "e11d7a0581b0479184e565eb0bcdc87dbaa9fe404ccf3ef5351c14e1ae1cf62b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certs/cert_proposition_B_Glin.json",
+      "size_bytes": 157203,
+      "sha256": "553183581269a871aecaf17830df49d1e61b1718f8cda68d7859b8f7ffd66383",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certs/cert_theorem_A_Wmod.json",
+      "size_bytes": 573041,
+      "sha256": "a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686",
+      "line_ending": "LF"
+    },
+    {
+      "path": "certs/cert_theorem_C_witnesses.json",
+      "size_bytes": 43259,
+      "sha256": "59de3262c40f785dc509b03cf8c5bd7b7f5f24fce72c0e18d7e30f5855ca8cb7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 30924,
+      "sha256": "78121c8a3af46b7ddcd0213d402b265f60fd7764c23545bbae5920dc4d106984",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/NSType1Cert418.lean",
+      "size_bytes": 631824,
+      "sha256": "d09b750032ac9031a8d1f13e4267fb74f92cafb8d87a0b1c7803b833dca12bbc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/NSType1Cert418_planted_fail.lean",
+      "size_bytes": 1912,
+      "sha256": "81b1a04b612cdfd8187e44d655db3a9ebc1eac51ebfd3e071fe1706445b58764",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 141087,
+      "sha256": "dc07d406cae67b353c21113c32372095e0f6c5bfc399cbc2828dfa7e2893d9ee",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

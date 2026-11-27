@@ -1,0 +1,52 @@
+{
+  "label": "COMPUTED",
+  "gate_status": "PASS",
+  "credit": "Sonny",
+  "tuple": {
+    "T": "3271/20000",
+    "y0": "13/100",
+    "Y": "820305/1000000",
+    "J": 12000000
+  },
+  "legs": {
+    "6": {
+      "total": {
+        "type": "TOTAL",
+        "k": 6,
+        "nlo": 691008,
+        "nhi": 1027999,
+        "cells": 19,
+        "splits": 18,
+        "block_k": 0,
+        "ylo": "0.12999999999999997",
+        "yhi": "0.82030500000000007",
+        "R_upper_worst": "-0.086408839498814019",
+        "theta_lower_below_y1": "0"
+      },
+      "block": null,
+      "exact_cover_checked": true,
+      "logged_total_cells": 19,
+      "logged_block_cells": 0
+    },
+    "2": {
+      "total": {
+        "type": "TOTAL",
+        "k": 2,
+        "nlo": 1028000,
+        "nhi": 12000000,
+        "cells": 76,
+        "splits": 75,
+        "block_k": 0,
+        "ylo": "0.12999999999999997",
+        "yhi": "0.82030500000000007",
+        "R_upper_worst": "-0.092512717429991675",
+        "theta_lower_below_y1": "0"
+      },
+      "block": null,
+      "exact_cover_checked": true,
+      "logged_total_cells": 76,
+      "logged_block_cells": 0
+    }
+  },
+  "method": "Directed decimal endpoints from logged dyadics; exact leaf cover. No height evaluation."
+}

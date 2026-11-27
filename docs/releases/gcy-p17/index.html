@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gcy-p17 — Heilbronn Convex Problem (n = 13, 14) | Go Check Yourself Mirror</title>
+  <meta name="description" content="Zero-float integer-lattice certificates for Heilbronn&#x27;s triangle problem in arbitrary planar convex regions at n = 13 (286 triangles) and n = 14 (364 triangles), formally replayed in standalone Lean 4.34.1 (27 targets, 248 constants, 0 Classical.choice) paired with second-order KKT active-set geometry.">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Go Check Yourself Zenodo Mirror Home">
+        <span class="brand-mark">GCY</span>
+        <span class="brand-text">
+          <span class="brand-name">GO CHECK YOURSELF</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../../index.html" class="is-active">Releases</a>
+          <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+          <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+          <a href="../../index.html#verify">Verify Locally</a>
+          <a href="../../index.html#shoulders">Prior Work</a>
+          <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+          <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">Night</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../index.html">Archive</a> <span>/</span> <span>Discrete Geometry &amp; Extremal Polynomials</span> <span>/</span> <span>gcy-p17</span>
+    </nav>
+
+    <section class="release-hero">
+      <div class="card-meta">
+        <span class="slug-code">gcy-p17</span>
+        <span class="meta-sep">&middot;</span>
+        <span class="domain-label">Discrete Geometry &amp; Extremal Polynomials</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Version 1.0.0</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Published UTC 2026-11-26</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Author: Sonny</span>
+        <span class="meta-sep">&middot;</span>
+        <span>CC-BY-4.0</span>
+      </div>
+      <h1>Certified Exact Integer-Lattice Lower Bounds and Machine-Checked Lean 4 Proofs for Heilbronn&#x27;s Problem in Convex Regions at n = 13 and n = 14</h1>
+      
+      <p class="hero-lead">Exact kernel-checked rational lower bounds: <code>Delta_conv(13) &gt; 0.030937207921</code> and <code>Delta_conv(14) &gt; 0.027835580517</code> (<code>D = 10^12</code> integer lattice; within ~1.5e-13 of 2026 unformalized exact fractions).</p>
+      <div class="card-tags"><span class="ev-tag ev-proved">PROVED</span><span class="ev-tag ev-computed">COMPUTED</span><span class="ev-tag ev-cited">CITED</span><span class="ev-tag ev-open">OPEN</span></div>
+      <div class="badge-row">
+        <a href="https://doi.org/10.5281/zenodo.24571208" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="225" height="22" role="img" aria-label="DOI: 10.5281/zenodo.24571208"><rect width="46" height="22" rx="2" fill="#232A34"/><rect x="46" width="179" height="22" rx="2" fill="#1B4965"/><rect x="46" width="3" height="22" fill="#1B4965"/><text x="23" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">DOI</text><text x="135" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24571208</text></svg></a>
+        
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="https://zenodo.org/records/24571208" target="_blank" rel="noopener">Open Zenodo Record</a>
+        <a class="btn btn-secondary" href="https://zenodo.org/records/24571208/files/gcy-p17-heilbronn-convex-13-14-v1.zip?download=1" target="_blank" rel="noopener">Download Official Zip (30.98 KiB · 31,723 B)</a>
+        <a class="btn btn-secondary" href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/tree/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1" target="_blank" rel="noopener">Browse Unpacked Tree on GitHub</a>
+      </div>
+      <p class="scope-callout"><strong>Scope Note:</strong> Both witnesses are formally kernel-checked exact rational lower bounds at integer-lattice scale D = 10^12 sitting roughly 1.5e-13 below the highest public (unformalized) 2026 exact fractions due to grid discretization, rather than claims to surpass those 2026 unformalized optima.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Archive Cryptographic Identity</h2>
+      <div class="hash-grid">
+        <div class="hash-line">
+          <span class="hash-label">Archive Filename</span>
+          <code>gcy-p17-heilbronn-convex-13-14-v1.zip</code>
+          <span class="small-note">30.98 KiB · 31,723 B</span>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive SHA-256</span>
+          <code>8cc83f6fd78c1615a784bcd344c316cb9cfac5b8f5a93c34debcff35624c0086</code>
+          <button type="button" class="copy-btn" data-copy="8cc83f6fd78c1615a784bcd344c316cb9cfac5b8f5a93c34debcff35624c0086">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive MD5</span>
+          <code>1dd814883e06efb42ace0e52914c5f21</code>
+          <button type="button" class="copy-btn" data-copy="1dd814883e06efb42ace0e52914c5f21">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Version DOI</span>
+          <code>10.5281/zenodo.24571208</code>
+          <button type="button" class="copy-btn" data-copy="10.5281/zenodo.24571208">Copy</button>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="panel">
+      <h2>Lean 4.34.1 &amp; Offline Verification Receipt</h2>
+      <dl class="receipt-grid">
+        <div><dt>Verification Standard &amp; Tier</dt><dd>GCY-1 &middot; Tier 5</dd></div>
+        <div><dt>Lean Toolchain</dt><dd><code>leanprover/lean4:v4.34.1</code> (Zero Mathlib)</dd></div>
+        <div><dt>Kernel Replay</dt><dd><code>trustLevel = 0</code> &middot; 1 module(s) &middot; 27 targets &middot; 248 constants</dd></div>
+        <div><dt>Axiom Footprint</dt><dd><code>propext, Quot.sound</code> &middot; <code>0 Classical.choice</code></dd></div>
+        <div><dt>Planted Negative Controls</dt><dd>2 Lean + 8 Python rejected</dd></div>
+        <div><dt>Payload Integrity</dt><dd>8 entries in <code>SHA256SUMS.txt</code> &middot; 9 total inner files &middot; 0 CRLF-preserved</dd></div>
+        <div><dt>Python Dependencies</dt><dd><code>stdlib</code></dd></div>
+        <div><dt>Expected Runtime</dt><dd>~7s (full Lean) / &lt;1s (--skip-lean)</dd></div>
+      </dl>
+
+      <h3>Offline Verification Commands</h3>
+      <div class="cmd-stack">
+        <div class="cmd-line">
+          <span class="hash-label">Via Mirror Runner</span>
+          <code>python -O -I scripts/verify_all.py --release gcy-p17</code>
+          <button type="button" class="copy-btn" data-copy="python -O -I scripts/verify_all.py --release gcy-p17">Copy</button>
+        </div>
+        <div class="cmd-line">
+          <span class="hash-label">Direct Bundle Run</span>
+          <code>cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 &amp;&amp; python -I scripts/verify_bundle.py</code>
+          <button type="button" class="copy-btn" data-copy="cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 &amp;&amp; python -I scripts/verify_bundle.py">Copy</button>
+        </div>
+        <div class="cmd-line"><span class="hash-label">Python-only (--skip-lean)</span><code>cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 &amp;&amp; python -I scripts/verify_bundle.py --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 &amp;&amp; python -I scripts/verify_bundle.py --skip-lean">Copy</button></div>
+        
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Boundaries &amp; Explicit Open Limits</h2>
+      <div class="ev-breakdown">
+        <div class="ev-row"><span class="ev-tag ev-proved">PROVED</span><p>Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 248 constants, 27/27 target theorems, axioms=[Quot.sound, propext], 0 Classical.choice, 2/2 Lean planted controls refuted) plus elementary real convex-hull reduction (Theorem 2.1 in MANUSCRIPT.md §2) certifying Delta_conv(13) &gt;= 720521051430937727064259 / 23289789216265858322978277 &gt; 0.030937207921 and Delta_conv(14) &gt;= 499999999996617524357834 / 17962621605267944719434237 &gt; 0.027835580517.</p></div><div class="ev-row"><span class="ev-tag ev-computed">COMPUTED</span><p>Second-order KKT active-set and reduced-Hessian geometry directly on both certified witnesses (strict local peak at n = 13; 2D flat moduli space at n = 14), bit-for-bit JSON-vs-Lean cross-check, and 8/8 Python planted negative controls rejected (zero asserts, safe under python -O -I).</p></div><div class="ev-row"><span class="ev-tag ev-cited">CITED</span><p>H. Heilbronn, K. F. Roth (1951), J. Komlós–J. Pintz–E. Szemerédi (1982), A. Cohen–C. Pohoata–D. Zakharov (2025, Inventiones Math.), E. Friedman &amp; D. Cantrell (2007), Novikov et al. (2025), Georgiev et al. (2025, Problem 6.49: 0.0309368890 / 0.0278355715), EinsteinArena (Apr 2026: 0.027835580517553683), and tejstead / spiralulam (Aug 2026 unformalized refinements).</p></div><div class="ev-row"><span class="ev-tag ev-open">OPEN</span><p>Exact optima Delta_conv(13) and Delta_conv(14), as well as surpassing the 2026 unformalized KKT optima, remain OPEN.</p></div>
+      </div>
+      <h3>Open Boundaries <span class="ev-tag ev-open">OPEN</span></h3>
+      <ul class="open-list"><li>Exact values of Delta_conv(13) and Delta_conv(14) remain OPEN.</li><li>Surpassing the 2026 unformalized KKT optima (~1.5e-13 above these D = 10^12 integer-snapped witnesses) remains OPEN.</li></ul>
+    </section>
+
+    <section class="panel manuscript-overview">
+      <h2>Bundled Manuscript Overview (<code>MANUSCRIPT.md</code>)</h2>
+      <p class="small-note">Excerpt rendered directly from the bit-identical mirrored manuscript. Read the complete file in <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a>.</p>
+      <div class="prose">
+        <p><strong>Author:</strong> Sonny <strong>Date:</strong> 2026-11-26 (UTC) <strong>Series / Bundle ID:</strong> <code>GCY-1</code> (<code>gcy-p17-heilbronn-convex-13-14-v1</code>) <strong>Subject Classification:</strong> Discrete Geometry (<code>math.MG</code>), Combinatorics (<code>math.CO</code>), Formal Verification (<code>cs.LO</code>)</p>
+<h3>Abstract</h3>
+<p>Heilbronn&#x27;s triangle problem for convex regions asks for the supremum $\Delta_{\mathrm{conv}}(n)$ of the normalized minimum triangle area $$\Delta_{\mathrm{conv}}(P_1, \dots, P_n) \;=\; \frac{\min_{1 \le i &lt; j &lt; k \le n} \mathrm{Area}(\triangle P_i P_j P_k)}{\mathrm{Area}(\mathrm{conv}(P_1, \dots, P_n))}$$ over all $n$-point subsets $\{P_1, \dots, P_n\} \subset \mathbb{R}^2$ with non-degenerate convex hull. We present explicit integer-lattice configurations in $\mathbb{Z}^2$ at affine scale $D = 10^{12}$ for $n = 13$ and $n = 14$ that establish formally kernel-checked exact rational lower bounds. These witnesses are machine-checked rational lower bounds sitting roughly $1.5 \times 10^{-13}$ below the highest public (unformalized) 2026 exact fractions due to the $D = 10^{12}$ integer-grid discretization, rather than claims to surpass those 2026 unformalized optima:</p>
+<ul><li><strong>[PROVED]</strong> $\Delta_{\mathrm{conv}}(13) \ge \dfrac{720{,}521{,}051{,}430{,}937{,}727{,}064{,}259}{23{,}289{,}789{,}216{,}265{,}858{,}322{,}978{,}277} = 0.03093720792147476741\ldots &gt; \dfrac{30{,}937{,}207{,}921}{10^{12}} = 0.030937207921$, strictly exceeding the published Novikov et al. (2025) / Georgiev et al. (2025) Construction 1 value $0.030936889034895654$ by more than $+3.188865 \times 10^{-7}$ (and the pre-2025 Friedman/Cantrell benchmark $0.0306$), and agreeing to within $1.46 \times 10^{-13}$ of the August 2026 unformalized rational refinement $0.030937207921620639\ldots$ (<code>spiralulam</code> <code>heilbronn_square/csearch</code> pipeline) hosted in the <code>tejstead/heilbronn-site</code> archive <strong>[CITED]</strong>.</li><li><strong>[PROVED]</strong> $\Delta_{\mathrm{conv}}(14) \ge \dfrac{499{,}999{,}999{,}996{,}617{,}524{,}357{,}834}{17{,}962{,}621{,}605{,}267{,}944{,}719{,}434{,}237} = 0.02783558051737733121\ldots &gt; \dfrac{27{,}835{,}580{,}517}{10^{12}} = 0.027835580517$, strictly exceeding the published Novikov et al. (2025) / Georgiev et al. (2025) Construction 2 value $0.027835571458482138$ by more than $+9.058895 \times 10^{-9}$ (and its rounded $0.0278355715$ table value by more than $+9.017377 \times 10^{-9}$, as well as the pre-2025 Friedman/Cantrell benchmark $0.0277$), exceeding the 10-decimal display threshold $0.0278355805$, and agreeing to within $1.77 \times 10^{-13}$ of the April 2026 <code>EinsteinArena</code> ($0.027835580517553683$) and August 2026 <code>tejstead/heilbronn-site</code> (<code>spiralulam</code> pipeline, $0.0278355805175536958\ldots$) unformalized refinements <strong>[CITED]</strong>.</li></ul>
+<p>Every discrete geometric step—pairwise distinctness, strict counterclockwise hull convexity, positive fan triangulation, algebraic fan-to-shoelace equivalence, half-plane containment of all $n$ points, exact minimum doubled triangle area with explicit attainment, and every rational lower-bound inequality—is formalized with zero floating-point arithmetic in a standalone, zero-Mathlib Lean <code>4.34.1</code> module (<code>lean/HeilbronnConvex1314Certified.lean</code>) replayed at kernel <code>trustLevel = 0</code> (<code>248</code> constants, <code>27/27</code> target theorems, <code>0</code> <code>sorry</code>, <code>0</code> warnings, <code>0</code> <code>Classical.choice</code>, <code>0</code> <code>native_decide</code>), paired with two Lean negative controls (<code>n = 13</code> and <code>n = 14</code>) and <code>8/8</code> Python negative controls confirming rejection of unattainable bounds and tampered geometries. Second-order Karush–Kuhn–Tucker (KKT) active-set diagnostics evaluated directly on the certified witnesses <strong>[COMPUTED]</strong> characterize their local geometry: the $n = 13$ configuration sits near a $19$-triangle strictly positive KKT peak whose $2$-dimensional reduced Hessian on the affine-quotient nullspace is strictly negative definite ($\lambda \in \{-0.04260, -0.01999\}$ in unit-area coordinates); the $n = 14$ configuration lies near the boundary of a $2$-dimensional zero-curvature flat moduli space generated by two degree-$1$ hull vertices on a $20$-triangle mirror-symmetric strictly positive KKT support (with a $21$st zero-multiplier contact triangle $(3, 9, 12)$ active on the lattice witness), consistent with the empirical observation that affine-inequivalent $14$-point configurations attain identical values near $0.02783558051755$. Determining the exact values $\Delta_{\mathrm{conv}}(13)$ and $\Delta_{\mathrm{conv}}(14)$, or surpassing the $2026$ KKT optima, remains <strong>[OPEN]</strong>.</p>
+<h3>1. Problem Formulation, Affine Invariance, and Literature Context</h3>
+<h4>1.1 Exact Definition and Affine Invariance</h4>
+<p>For any finite planar configuration $P = (P_0, \dots, P_{n-1}) \subset \mathbb{R}^2$ ($n \ge 3$) whose convex hull $\mathrm{conv}(P)$ has strictly positive planar area, define the normalized minimum triangle area $$\Delta_{\mathrm{conv}}(P) \;=\; \frac{\min_{0 \le i &lt; j &lt; k &lt; n} \mathrm{Area}(\triangle P_i P_j P_k)}{\mathrm{Area}(\mathrm{conv}(P))}, \qquad \Delta_{\mathrm{conv}}(n) \;=\; \sup_{P \in (\mathbb{R}^2)^n,\;\mathrm{Area}(\mathrm{conv}(P)) &gt; 0} \Delta_{\mathrm{conv}}(P).$$</p>
+<p>Let $T(u) = A u + b$ ($A \in \mathrm{GL}_2(\mathbb{R})$, $b \in \mathbb{R}^2$) be any invertible affine transformation. Because $T$ maps convex combinations to convex combinations and scales Lebesgue measure by $|\det A| &gt; 0$, we have $\mathrm{conv}(T(P)) = T(\mathrm{conv}(P))$, $\mathrm{Area}(\mathrm{conv}(T(P))) = |\det A| \cdot \mathrm{Area}(\mathrm{conv}(P))$, and $\mathrm{Area}(\triangle T(P_i) T(P_j) T(P_k)) = |\det A| \cdot \mathrm{Area}(\triangle P_i P_j P_k)$ for every triple $(i, j, k)$. Hence $|\det A|$ cancels identically in the quotient, proving that $\Delta_{\mathrm{conv}}$ is invariant under the $6$-dimensional general affine group $\mathrm{Aff}(2, \mathbb{R})$ <strong>[PROVED]</strong>. In particular, any rational configuration $P \subset \mathbb{Q}^2$ admits a positive integer scaling $D \cdot P \subset \mathbb{Z}^2$ with the exact same ratio $\Delta_{\mathrm{conv}}(D \cdot P) = \Delta_{\mathrm{conv}}(P)$, permitting exact zero-float verification over $\mathbb{Z}$.</p>
+<h4>1.2 Prior Literature (<code>CITED</code>)</h4>
+<p>Heilbronn&#x27;s triangle problem was posed by H. Heilbronn around 1950 (communicated in K. F. Roth, 1951) <strong>[CITED]</strong>:</p>
+<ul><li><strong>Asymptotic upper bounds:</strong> K. F. Roth (1951) proved $O(n^{-1} (\log \log n)^{-1/2})$, W. M. Schmidt (1972) sharpened this to $O(n^{-1} (\log n)^{-1/2})$, Roth (1972, II &amp; III) established polynomial decay $O(n^{-1 - \mu})$, and J. Komlós, J. Pintz, and E. Szemerédi (1981) obtained $O(n^{-8/7 + o(1)})$ <strong>[CITED]</strong>. More recently, A. Cohen, C. Pohoata, and D. Zakharov improved the exponent to $O(n^{-8/7 - 1/2000})$ (<code>arXiv:2305.18253</code>, 2023) and subsequently to $O(n^{-7/6 + o(1)})$ (*Inventiones mathematicae* <strong>240</strong>, pp. 1045–1118, 2025, <code>DOI: 10.1007/s00222-025-01331-2</code>; <code>arXiv:2409.07658</code>) <strong>[CITED]</strong>.</li><li><strong>Asymptotic lower bounds:</strong> Improving on Erdős&#x27;s $\Omega(n^{-2})$ prime-lattice construction (communicated in Roth, 1951), J. Komlós, J. Pintz, and E. Szemerédi (1982) disproved Heilbronn&#x27;s $O(n^{-2})$ conjecture by proving $\Delta(n) = \Omega((\log n) / n^2)$ <strong>[CITED]</strong>.</li><li><strong>Small-$n$ constructions and exact values:</strong> Classical unit-square constructions were developed by M. Goldberg (1972) and F. Comellas and J. L. A. Yebra (2002, $7 \le n \le 12$ in the unit square) <strong>[CITED]</strong>. For general convex regions, sharp bounds $\Delta_{\mathrm{conv}}(6) = 1/6$ (Dress, Yang, and Zeng, 1995) and $\Delta_{\mathrm{conv}}(7) = 1/9$ (Yang and Zeng, 1995) are known <strong>[CITED]</strong>, while D. W. Cantrell (June 2007, historically compiled on E. Friedman&#x27;s Packing Center—whose Heilbronn tables went offline in 2026 and are continued at <code>tejstead/heilbronn-site</code>) established numerical candidates for $8 \le n \le 16$, with pre-2025 benchmarks cited in Novikov et al. (2025) and Georgiev et al. (2025) as $0.0306$ at $n = 13$ and $0.0277$ at $n = 14$ <strong>[CITED]</strong>.</li><li><strong>2025–2026 computational refinements:</strong></li><li>A. Novikov et al. (2025, <code>arXiv:2506.13131</code>; companion notebook <code>mathematical_results.ipynb</code>, Section B.10) and B. Georgiev, J. Gómez-Serrano, T. Tao, and A. Z. Wagner (2025, <code>arXiv:2511.02864</code>, Section 6.29, Problem 6.49) reported improved convex-region lower bounds of $\ge 0.0309$ ($n = 13$, Construction 1) and $\ge 0.0278$ ($n = 14$, Construction 2) <strong>[CITED]</strong>. Evaluating the published coordinates in Section B.10 yields <code>0.030936889034895654</code> in <code>float64</code> (exact rational evaluation <code>0.030936889034895589...</code>, <code>hull = 10</code>) for $n = 13$ and <code>0.027835571458482138</code> in <code>float64</code> (exact rational evaluation <code>0.027835571458482136...</code>, <code>hull = 10</code>) for $n = 14$ <strong>[CITED]</strong>.</li><li>On <code>EinsteinArena</code> (April 2026, <code>togethercomputer/EinsteinArena-new-SOTA</code>), an $n = 14$ convex configuration (<code>solutions/ours_2026.json</code>) is displayed rounded to $10$ decimals as <code>0.0278355805</code> against the rounded 2025 table value <code>0.0278355715</code>, with exact floating-point evaluation <code>0.027835580517553683</code> (<code>hull = 10</code>) <strong>[CITED]</strong>.</li><li>In the <code>tejstead/heilbronn-site</code> archive (August 2026, <code>https://github.com/tejstead/heilbronn-site</code>, continuing Friedman&#x27;s tables), unformalized rational refinements generated by the external <code>spiralulam</code> (<code>heilbronn_square/csearch</code>, ruin-and-recreate sweep <code>2026-08-25</code>/<code>26</code>) pipeline report <code>2505272844930267185246450399401 / 80979280718459515057579454824957 = 0.030937207921620639...</code> (<code>19</code> tied triangles, <code>hull = 10</code>, with historical <code>credit.found</code> listing David Cantrell, June 2007 alongside reference <code>alphaevolve-2025</code>) for $n = 13$, and <code>63824556125183472716340220863175 / 2292912701602698050670403583555577 = 0.0278355805175536958...</code> (<code>21</code> tied triangles, <code>hull = 10</code>, with <code>credit.found</code> listing AlphaEvolve, June 2025) for $n = 14$ <strong>[CITED]</strong>.</li></ul>
+<h3>2. Self-Contained Reduction from Integer Geometry to $\Delta_{\mathrm{conv}}(n)$</h3>
+<p>Let $P = (P_0, \dots, P_{n-1})$ be a sequence of $n$ points in $\mathbb{Z}^2 \subset \mathbb{R}^2$, and let $H = (H_0, \dots, H_{h-1})$ be the prefix $(P_0, \dots, P_{h-1})$ with $3 \le h \le n$. For $a, b, c \in \mathbb{Z}^2$, define the exact signed and unsigned doubled triangle areas and cyclic shoelace term: $$\mathrm{cross}(a, b, c) = (b_x - a_x)(c_y - a_y) - (b_y - a_y)(c_x - a_x), \qquad \mathrm{triArea2}(a, b, c) = |\mathrm{cross}(a, b, c)|,$$ $$\det_2(a, b) = a_x b_y - a_y b_x, \qquad \mathrm{shoelace2}(H) = \sum_{r=0}^{h-1} \det_2(H_r, H_{(r+1)\bmod h}), \qquad \mathrm{fanArea2}(H) = \sum_{r=1}^{h-2} \mathrm{cross}(H_0, H_r, H_{r+1}).$$</p>
+<h4>Theorem 2.1 (Exact Integer-Lattice Lower-Bound Reduction) <code>[PROVED]</code></h4>
+<p>Suppose the integer point list $P = (P_0, \dots, P_{n-1}) \subset \mathbb{Z}^2$ and its prefix $H = (P_0, \dots, P_{h-1})$ ($3 \le h \le n$) satisfy:</p>
+<ul><li><strong>Pairwise distinctness:</strong> $P_i \ne P_j$ for all $0 \le i &lt; j &lt; n$.</li></ul>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Bit-Identical Unpacked File Manifest (9 files)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Path inside <code>gcy-p17-heilbronn-convex-13-14-v1/</code></th><th class="num">Size</th><th>Line Ending</th><th>SHA-256</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a></td><td class="num">34,962 B</td><td><span class="le-tag">LF</span></td><td><code title="8b865a0aced27958b286b70ca7d1856eca84f05dcb3c552ea660b9cb2776cbe6">8b865a0aced27958&hellip;</code> <button type="button" class="copy-btn" data-copy="8b865a0aced27958b286b70ca7d1856eca84f05dcb3c552ea660b9cb2776cbe6">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/README.md" target="_blank" rel="noopener"><code>README.md</code></a></td><td class="num">4,317 B</td><td><span class="le-tag">LF</span></td><td><code title="e09de9c60d862d25d09344d07b5a387871523842a2ee561626c661555b89a3e4">e09de9c60d862d25&hellip;</code> <button type="button" class="copy-btn" data-copy="e09de9c60d862d25d09344d07b5a387871523842a2ee561626c661555b89a3e4">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/SHA256SUMS.txt" target="_blank" rel="noopener"><code>SHA256SUMS.txt</code></a></td><td class="num">803 B</td><td><span class="le-tag">LF</span></td><td><code title="d7567c6dbcd686343cc1a9816c288029913373743b73ab7594a90486ffe25da8">d7567c6dbcd68634&hellip;</code> <button type="button" class="copy-btn" data-copy="d7567c6dbcd686343cc1a9816c288029913373743b73ab7594a90486ffe25da8">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/certificates/heilbronn_13_14_exact_certificates.json" target="_blank" rel="noopener"><code>certificates/heilbronn_13_14_exact_certificates.json</code></a></td><td class="num">3,048 B</td><td><span class="le-tag">LF</span></td><td><code title="534f3c7749f49008bef4116feecfc57ccbed12961821a2ce6d3cf12f48cc6441">534f3c7749f49008&hellip;</code> <button type="button" class="copy-btn" data-copy="534f3c7749f49008bef4116feecfc57ccbed12961821a2ce6d3cf12f48cc6441">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/lean/CheckReplay.lean" target="_blank" rel="noopener"><code>lean/CheckReplay.lean</code></a></td><td class="num">4,239 B</td><td><span class="le-tag">LF</span></td><td><code title="784896a62da71ee58fe43120710745271347925e51c579dddb0baa852f0a1ce8">784896a62da71ee5&hellip;</code> <button type="button" class="copy-btn" data-copy="784896a62da71ee58fe43120710745271347925e51c579dddb0baa852f0a1ce8">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/lean/HeilbronnConvex1314Certified.lean" target="_blank" rel="noopener"><code>lean/HeilbronnConvex1314Certified.lean</code></a></td><td class="num">26,456 B</td><td><span class="le-tag">LF</span></td><td><code title="6a575fa3f334d9c5222de3c882270fb43edfb8ef5e97108c814c61559c9e0648">6a575fa3f334d9c5&hellip;</code> <button type="button" class="copy-btn" data-copy="6a575fa3f334d9c5222de3c882270fb43edfb8ef5e97108c814c61559c9e0648">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/lean/HeilbronnConvex1314Certified_planted_fail_n13.lean" target="_blank" rel="noopener"><code>lean/HeilbronnConvex1314Certified_planted_fail_n13.lean</code></a></td><td class="num">500 B</td><td><span class="le-tag">LF</span></td><td><code title="bc5e27034d47f51bf2134ff1f85643331d6ec8c9368b54a1b704b2b4efab4b00">bc5e27034d47f51b&hellip;</code> <button type="button" class="copy-btn" data-copy="bc5e27034d47f51bf2134ff1f85643331d6ec8c9368b54a1b704b2b4efab4b00">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/lean/HeilbronnConvex1314Certified_planted_fail_n14.lean" target="_blank" rel="noopener"><code>lean/HeilbronnConvex1314Certified_planted_fail_n14.lean</code></a></td><td class="num">500 B</td><td><span class="le-tag">LF</span></td><td><code title="4ad890de9faf3e4ec20e1deefe3cc2bb4802aeaacb67b3fd14190e8ca660a146">4ad890de9faf3e4e&hellip;</code> <button type="button" class="copy-btn" data-copy="4ad890de9faf3e4ec20e1deefe3cc2bb4802aeaacb67b3fd14190e8ca660a146">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1/scripts/verify_bundle.py" target="_blank" rel="noopener"><code>scripts/verify_bundle.py</code></a></td><td class="num">21,477 B</td><td><span class="le-tag">LF</span></td><td><code title="08e31d3fffa5bf1369f481f1d05e046d4cebdfa3fbbe5e74df424cc187cbf15a">08e31d3fffa5bf13&hellip;</code> <button type="button" class="copy-btn" data-copy="08e31d3fffa5bf1369f481f1d05e046d4cebdfa3fbbe5e74df424cc187cbf15a">Copy</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Prior Work Credited <span class="ev-tag ev-cited">CITED</span></h2>
+      <ul><li>H. Heilbronn &amp; K. F. Roth (1951)</li><li>J. Komlós, J. Pintz &amp; E. Szemerédi (1982)</li><li>A. Cohen, C. Pohoata &amp; D. Zakharov (2025, Inventiones Mathematicae, DOI 10.1007/s00222-025-01331-2)</li><li>E. Friedman &amp; D. Cantrell (June 2007)</li><li>A. Novikov et al. (2025, arXiv:2506.13131) &amp; B. Georgiev, J. Gómez-Serrano, T. Tao &amp; A. Z. Wagner (2025, arXiv:2511.02864, Problem 6.49)</li><li>EinsteinArena (April 2026, n = 14: 0.027835580517553683)</li><li>tejstead / spiralulam (heilbronn-site, August 2026 unformalized exact fractions)</li></ul>
+      <div class="subpanel"><h3>Related Links</h3><ul><li><strong>Supplemented By:</strong> <a href="https://gocheckyourself.org" target="_blank" rel="noopener">Go Check Yourself Portal</a></li></ul></div>
+      <div class="subpanel">
+        <h3>BibTeX Citation</h3>
+        <div class="bibtex-wrap">
+          <pre class="code-block"><code>@misc{sonny2026_gcy_p17,
+  author       = {Sonny},
+  title        = {{Certified Exact Integer-Lattice Lower Bounds and Machine-Checked Lean 4 Proofs for Heilbronn&#x27;s Problem in Convex Regions at n = 13 and n = 14}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24571208},
+  url          = {https://doi.org/10.5281/zenodo.24571208}
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy="@misc{sonny2026_gcy_p17,
+  author       = {Sonny},
+  title        = {{Certified Exact Integer-Lattice Lower Bounds and Machine-Checked Lean 4 Proofs for Heilbronn&#x27;s Problem in Convex Regions at n = 13 and n = 14}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24571208},
+  url          = {https://doi.org/10.5281/zenodo.24571208}
+}">Copy BibTeX</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Go Check Yourself</strong> &middot; Author: Sonny (<code>@SonnyChecksIn</code>) &middot; License: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+        <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+        <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+        <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

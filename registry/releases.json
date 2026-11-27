@@ -1,0 +1,1849 @@
+{
+  "schema_version": "gcy-github-mirror-registry-v1",
+  "repository": "SonnyChecksIn/GoCheckYourself-Releases",
+  "community_name": "Go Check Yourself",
+  "community_url": "https://zenodo.org/communities/gocheckyourself",
+  "portal_url": "https://gocheckyourself.org",
+  "author": "Sonny",
+  "github_handle": "SonnyChecksIn",
+  "standard": "GCY-2",
+  "generated_utc": "2026-11-27T15:40:19Z",
+  "releases": [
+    {
+      "slug": "gcy-p41",
+      "version": "1.0.0",
+      "title": "Certified Bounds for Erdős' Minimum Overlap Problem (#36): 0.380600332185 <= c <= 0.380873604599",
+      "short_title": "Erdős Problem #36 Minimum Overlap",
+      "domain": "Additive Combinatorics & Harmonic Analysis",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24565495",
+      "version_doi": "10.5281/zenodo.24565495",
+      "concept_doi": "10.5281/zenodo.24565494",
+      "record_url": "https://zenodo.org/records/24565495",
+      "doi_url": "https://doi.org/10.5281/zenodo.24565495",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24565495.svg",
+      "archive_filename": "gcy-p41-erdos36-minimum-overlap-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24565495/files/gcy-p41-erdos36-minimum-overlap-v1.zip?download=1",
+      "archive_size_bytes": 3890738,
+      "archive_sha256": "51bc544d6054805e9e3ea8c1148b5d8df6ef8c790c589f656e2cbe81413251b6",
+      "archive_md5": "09c9c0be62bacb8353523c6c46756851",
+      "bundle_root_dir": "gcy-p41-erdos36-minimum-overlap-v1",
+      "manuscript_relpath": "ERDOS36-DEBUT.md",
+      "summary": "Standalone offline verification deposit combining an exact 600-step asymmetric rational upper-bound witness kernel-replayed in zero-Mathlib Lean 4.34.1 (1,199 shifts, max at k = +-45) with a 413-leaf / 331-3D-box / 29,520-cell exact dual lower bound exceeding 0.38060, plus complete self-contained relaxation derivation (RELAXATION.md).",
+      "headline_result": "Two-sided certified bracket `0.380600332185 <= c <= 1190230014371 / 3125000000000 = 0.380873604599` (width `< 0.000274`; upper bound `PROVED`, lower bound `COMPUTED` across 413 leaves).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Upper bound c <= 1190230014371 / 3125000000000 = 0.380873604599 via 600-step asymmetric rational witness replayed in Lean 4.34.1 (trustLevel = 0, 2 modules, 14/14 targets, 330 constants, 0 Classical.choice) paired with piecewise-linear grid-node continuum reduction in RELAXATION.md §6, plus generic integer duality/cover soundness lemmas.",
+        "COMPUTED": "Full-domain lower bound c >= 0.380600332185 and bracket width 0.000273272413 < 0.000274 via exact outward interval/rational dual verification across 413 leaves (331 3D boxes / 29,520 elementary cells + 9 exhaustive R^2 harmonic covers), dual-checked by 400-bit Arb and zero-flint 512-bit dyadic Bareiss, with 5/5 Python + 2/2 Lean planted negative controls rejected.",
+        "CITED": "Erdős (1955), Moser (1959), Haugland (1996, 2016), White (2022), Georgiev–Gómez-Serrano–Tao–Wagner (2025), Kim–Pilanci (2026), Yuksekgonul et al. (2026), Liam Price (2026, lower 0.38055470), and Atris Labs (2026, upper 0.3808585504).",
+        "OPEN": "The exact value of Erdős's minimum overlap constant c inside the combined bracket [0.380600332185, 0.3808585504] remains OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 2,
+        "module_files": [
+          "lean/Erdos36Paper41CertifiedBounds.lean",
+          "lean/Erdos36Paper41Foundations.lean"
+        ],
+        "target_declarations": 14,
+        "constants_replayed": 330,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 2,
+        "planted_python_controls_rejected": 5
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p41/gcy-p41-erdos36-minimum-overlap-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p41/gcy-p41-erdos36-minimum-overlap-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "numpy"
+        ],
+        "verifier_ast_asserts": 9,
+        "expected_runtime_seconds": "~78s (full Lean + limiter leaf)",
+        "sha256sums_entries": 14,
+        "total_inner_files": 15,
+        "crlf_preserved_files": 5,
+        "notes": "Starter bundle verifies global limiter leaf + manifest + 14 Lean targets; companion .tar on Zenodo enables full 413/413 zero-trust leaf replay."
+      },
+      "credits": [
+        "P. Erdős (1955) — Minimum Overlap Problem (#36)",
+        "L. Moser (1959) — Lower bound sqrt(4 - sqrt(15))",
+        "J. K. Haugland (1996, 2016) — Step-function upper bounds (0.380927)",
+        "E. P. White (2022) — Lower bound (0.379005)",
+        "B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025) — Extremal benchmarks",
+        "S. Kim & M. Pilanci (2026) — Lower bound (0.37912)",
+        "M. Yuksekgonul et al. (2026) — Upper bound (0.380876)",
+        "Liam Price (2026) — Lower bound (0.38055470)",
+        "Atris Labs (2026) — Tighter upper bound (0.3808585504)"
+      ],
+      "open_boundaries": [
+        "Exact value of Erdős's minimum overlap constant c inside [0.380600332185, 0.3808585504] remains OPEN.",
+        "Atris Labs (2026) holds a tighter upper bound (0.3808585504) than this bundle's standalone upper witness (0.380873604599).",
+        "Full zero-trust replay of all 413/413 leaves requires downloading the companion 509.30 MiB .tar archive from Zenodo."
+      ],
+      "related_links": [
+        {
+          "label": "Version 2.0.0 (gcy-p41-v2) — 17-Leaf 1D Bessel SDP (0.380623402716 <= c* <= 0.380871622293)",
+          "url": "https://doi.org/10.5281/zenodo.24592093",
+          "relation": "Superseded By v2.0.0"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24565494",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "erdosproblems.com Problem #36 — GitHub Issue #557",
+          "url": "https://github.com/teorth/erdosproblems/issues/557",
+          "relation": "Public Problem Thread"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [
+        {
+          "filename": "gcy-p41-erdos36-all-413-leaf-certs-v1.tar",
+          "size_bytes": 534036480,
+          "sha256": "8df01565668f1692bf62642ae9101d167f1f8458f8945180d8f5e041a06b0a17",
+          "md5": "67f9f18b1d7f3fa4b9d563c68820f8d2",
+          "download_url": "https://zenodo.org/records/24565495/files/gcy-p41-erdos36-all-413-leaf-certs-v1.tar?download=1",
+          "description": "Complete 413/413 compressed exact integer dual leaf certificates + ALL_413_LEAVES_SHA256SUMS.txt (509.30 MiB, hosted on Zenodo).",
+          "mirrored_in_git": false
+        }
+      ],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "Erdős Problem #36",
+        "minimum overlap",
+        "additive combinatorics",
+        "Fourier analysis",
+        "semidefinite programming"
+      ],
+      "scope_note": "The ~78s starter check replays the global limiter leaf directly alongside all 14 Lean targets and verifies the remaining 412 leaf bounds from the manifest; full zero-trust replay of all 413/413 leaves uses the companion 509.30 MiB .tar archive hosted on Zenodo. Atris Labs (2026) holds a tighter upper bound (0.3808585504, CITED).",
+      "category": "Extremal & Additive Combinatorics"
+    },
+    {
+      "slug": "gcy-p38",
+      "version": "1.0.0",
+      "title": "Zero-Float Exact Fejér–Riesz Sum-of-Squares Certified Bounds for High-Degree Flat Littlewood Polynomials (N = 81, 73, 105)",
+      "short_title": "Flat Littlewood Polynomials (N = 81, 73, 105)",
+      "domain": "Harmonic Analysis & Extremal Polynomials",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24569649",
+      "version_doi": "10.5281/zenodo.24569649",
+      "concept_doi": null,
+      "record_url": "https://zenodo.org/records/24569649",
+      "doi_url": "https://doi.org/10.5281/zenodo.24569649",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24569649.svg",
+      "archive_filename": "gcy-p38-flat-littlewood-n81-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24569649/files/gcy-p38-flat-littlewood-n81-v1.zip?download=1",
+      "archive_size_bytes": 45457,
+      "archive_sha256": "b29d899950a56c813318b64115f078de1ddfe8911181709b5b2a71f45d935dda",
+      "archive_md5": "068ef6a051b3ce0c248389a678bccc9d",
+      "bundle_root_dir": "gcy-p38-flat-littlewood-n81-v1",
+      "manuscript_relpath": "FLAT-LITTLEWOOD-N81.md",
+      "summary": "Certifies strict Parseval flatness ratios C+(P) = sup_{|z|=1} |P(z)| / sqrt(N) for three skew-symmetric odd-length binary Littlewood polynomials (N = 81, 73, 105) with zero floating-point arithmetic and zero grid discretization error, paired with a 71-length computational scaling curve (N = 13..307).",
+      "headline_result": "Zero-float Fejér–Riesz SOS upper bounds: `C+(g_81) < 1.266864`, `C+(g_73) < 1.274103`, `C+(g_105) < 1.279819` (`PROVED` over all `OrdCommRing R`, real instantiation on paper).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Exact integer Fejér–Riesz SOS certificates for N = 81 (C+ < 1.2668630055 < 1.266864), N = 73 (< 1.274103), and N = 105 (< 1.279819) formalized over every linearly ordered commutative ring OrdCommRing R in Lean 4.34.1 (trustLevel = 0, 290 constants, 30/30 targets, axioms=[propext], 0 Classical.choice, 0 Quot.sound, 1/1 Lean planted control refuted) + explicit real-analysis instantiation bridge in FLAT-LITTLEWOOD-N81.md §4.1.",
+        "COMPUTED": "71-length computational scaling curve (N = 13..307) and 9 supplementary binary witnesses (including N = 70) re-evaluated offline with curve-vs-witness cross-checks and 5/5 Python planted negative controls rejected.",
+        "CITED": "Fejér (1916), Riesz (1916), Erdős (1957), Littlewood (1966), Golay (1977), Kahane (1980), Bernasconi (1987), Mertens (1996), Jedwab (2005), Odlyzko (2018), Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2020, Annals of Math.), Georgiev et al. (2025, Problem 6.28: 1.340925), and EinsteinArena (2026, degree-69: 1.280727).",
+        "OPEN": "Fixed degree 69 (N = 70) below 1.280727, exact infimum of C+(P) at fixed large N, and asymptotic infimum as N -> infinity remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/FlatLittlewoodSOS.lean"
+        ],
+        "target_declarations": 30,
+        "constants_replayed": 290,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext"
+        ],
+        "planted_lean_controls_rejected": 1,
+        "planted_python_controls_rejected": 5
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p38/gcy-p38-flat-littlewood-n81-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": null,
+        "skip_lean_supported": false,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 45,
+        "expected_runtime_seconds": "~18s (Python + Lean 4.34.1)",
+        "sha256sums_entries": 8,
+        "total_inner_files": 9,
+        "crlf_preserved_files": 0,
+        "notes": "Frozen verify_bundle.py always executes full Lean 4.34.1 verification (no --skip-lean flag)."
+      },
+      "credits": [
+        "L. Fejér (1916) & F. Riesz (1916) — Fejér–Riesz spectral factorization theorem",
+        "P. Erdős (1957) & J. E. Littlewood (1966) — Flat Littlewood polynomial problems",
+        "M. J. E. Golay (1977), J.-P. Kahane (1980), J. Bernasconi (1987), S. Mertens (1996)",
+        "J. Jedwab (2005) & A. M. Odlyzko (2018) — Merit factor and peak-sidelobe constructions",
+        "P. Balister, B. Bollobás, R. Morris, J. Sahasrabudhe & M. Tiba (2020, Annals of Mathematics)",
+        "B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025, arXiv:2511.02864, Problem 6.28)",
+        "EinsteinArena Flat Polynomials (degree 69) benchmark (2026)"
+      ],
+      "open_boundaries": [
+        "Fixed degree 69 (N = 70 under /sqrt(71)) below EinsteinArena's 1.280727 remains OPEN.",
+        "Exact infimum of C+(P) at fixed large N and asymptotically as N -> infinity remains OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "Littlewood polynomials",
+        "flat polynomials",
+        "Fejér–Riesz theorem",
+        "sum of squares",
+        "harmonic analysis"
+      ],
+      "scope_note": "On EinsteinArena's distinct fixed degree-69 (N = 70 coefficients evaluated under /sqrt(71)) benchmark (1.280727, CITED), our fixed-N = 70 search reached 1.301541 (/sqrt(71)) / 1.310805 (/sqrt(70)) (COMPUTED), leaving fixed N = 70 below 1.280727 OPEN.",
+      "category": "Discrete Geometry & Extremal Polynomials"
+    },
+    {
+      "slug": "gcy-p34",
+      "version": "1.0.0",
+      "title": "Certified Exact Bounds for Flat Littlewood Polynomials (N = 71), Autocorrelation C1, and Heilbronn's Unit Square Problem (n = 13)",
+      "short_title": "Flat Littlewood N = 71, C1 & Heilbronn Unit Square n = 13",
+      "domain": "Harmonic Analysis & Discrete Geometry",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24569815",
+      "version_doi": "10.5281/zenodo.24569815",
+      "concept_doi": null,
+      "record_url": "https://zenodo.org/records/24569815",
+      "doi_url": "https://doi.org/10.5281/zenodo.24569815",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24569815.svg",
+      "archive_filename": "gcy-p34-littlewood-c1-unit-square-13-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24569815/files/gcy-p34-littlewood-c1-unit-square-13-v1.zip?download=1",
+      "archive_size_bytes": 234341,
+      "archive_sha256": "2910a3f24f4f15565b424e2e5c1bf5418979655dee153e9fce67f5727a1a4839",
+      "archive_md5": "6b0275396ceadfb8da0dc76ba8208cb8",
+      "bundle_root_dir": "gcy-p34-littlewood-c1-unit-square-13-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Standalone zero-float verification bundle pairing three Lean 4.34.1 kernel-checked modules (31 targets, 418 constants, 0 Classical.choice, 3 Lean + 7 Python planted negative controls) with exact Kronecker base-2^64 reflection and integer-lattice geometry.",
+      "headline_result": "Three zero-float exact rational witnesses: `C+(g_71) < 1.285249`, `C_1 < 1.504920` (Lean `n = 2,880`) / `< 1.504764` (`n = 77,760`), and `H_sq(13) > 0.027019916668`.",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "3 standalone zero-Mathlib Lean 4.34.1 modules (trustLevel = 0, 418 constants, 31/31 targets, 0 Classical.choice, 3/3 planted Lean controls refuted): Flat Littlewood N = 71 algebraic SOS bound (real instantiation on paper), Autocorrelation C1 n = 2,880 discrete rational core (continuum step reduction proved in MANUSCRIPT.md §4.1), and Heilbronn unit square n = 13 integer lattice [0, 10^12]^2 (1/(2*S^2) scaling on paper).",
+        "COMPUTED": "Exact integer Kronecker witness for C1 at n = 77,760 (C1 <= 1.50476382617616... < 1.504764), JSON-vs-Lean bit-for-bit witness cross-check, and 7/7 real Python planted negative controls rejected (zero assert statements, safe under python -O -I).",
+        "CITED": "Fejér (1916), Riesz (1916), Matolcsi & Vinuesa (2010), Cloninger & Steinerberger (2017), Karpov (2011), Friedman & Stead, Novikov et al. (2025, C1 1.5053), Georgiev et al. (2025, C1 1.5032), Wang et al. / ThetaEvolve (2025, C1 1.50314), Yuksekgonul et al. (2026, C1 < 1.5029), and EinsteinArena (2026, C1 1.502745).",
+        "OPEN": "Exact optimal constants for N = 71, C1, and H_sq(13), closing the C1 gap below 1.502745, and surpassing 0.02701991666911110 on H_sq(13) remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 3,
+        "module_files": [
+          "lean/AutocorrelationC1Certified.lean",
+          "lean/FlatLittlewoodFejerRiesz.lean",
+          "lean/HeilbronnSquare13Certified.lean"
+        ],
+        "target_declarations": 31,
+        "constants_replayed": 418,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 3,
+        "planted_python_controls_rejected": 7
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p34/gcy-p34-littlewood-c1-unit-square-13-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p34/gcy-p34-littlewood-c1-unit-square-13-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~26s (full Lean) / ~1s (--skip-lean)",
+        "sha256sums_entries": 11,
+        "total_inner_files": 12,
+        "crlf_preserved_files": 0,
+        "notes": "Zero assert statements in verify_bundle.py; enforces exact 11-file manifest and 0 extra files."
+      },
+      "credits": [
+        "L. Fejér (1916) & F. Riesz (1916)",
+        "M. Matolcsi & C. Vinuesa (2010, arXiv:0907.1379)",
+        "A. Cloninger & S. Steinerberger (2017)",
+        "P. Karpov (2011), E. Friedman & T. Stead — Heilbronn unit square n = 13 (0.02701991666911110)",
+        "A. Novikov et al. (2025, arXiv:2506.13131, C1 1.5053)",
+        "B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025, arXiv:2511.02864, C1 1.5032)",
+        "Wang et al. / ThetaEvolve (2025, arXiv:2511.23473, C1 1.50314)",
+        "M. Yuksekgonul et al. (2026, arXiv:2601.16175, C1 < 1.5029)",
+        "EinsteinArena (2026, C1 1.502745 & deg-69 Littlewood 1.280727)"
+      ],
+      "open_boundaries": [
+        "Exact minimum flatness at N = 71 remains OPEN (distinct from degree-69 N = 70 benchmarks).",
+        "Closing the Autocorrelation C1 gap below Georgiev et al. (1.5032), ThetaEvolve (1.50314), Yuksekgonul et al. (< 1.5029), and EinsteinArena (1.502745) remains OPEN.",
+        "Surpassing the Karpov–Friedman–Stead value 0.02701991666911110 for H_sq(13) remains OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "Flat Littlewood polynomials",
+        "Fejér-Riesz spectral factorization",
+        "autocorrelation inequality",
+        "Heilbronn triangle problem"
+      ],
+      "scope_note": "N = 71 (degree 70) is distinct from the 70-coefficient (degree-69) Problem 6.28 benchmark; C1 witnesses remain above tighter 2025–2026 bounds (1.5032 / 1.50314 / 1.5029 / 1.502745, OPEN); H_sq(13) agrees to within 3.46e-13 of Karpov–Friedman–Stead (0.02701991666911110, OPEN).",
+      "category": "Discrete Geometry & Extremal Polynomials"
+    },
+    {
+      "slug": "gcy-p54-v2",
+      "version": "2.0.0",
+      "title": "All-SU(N) Shared-Link Adjoint Hopping Suppression, Dual-Normalization Kogut–Susskind Mass-Gap Bounds on Z^2 and Z^3, and Exact 2x2 Spin-Network Diagonalization",
+      "short_title": "Yang–Mills All-SU(N) Adjoint Hopping Suppression (v2)",
+      "domain": "Lattice Gauge Theory (Yang–Mills)",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24570349",
+      "version_doi": "10.5281/zenodo.24570349",
+      "concept_doi": null,
+      "record_url": "https://zenodo.org/records/24570349",
+      "doi_url": "https://doi.org/10.5281/zenodo.24570349",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24570349.svg",
+      "archive_filename": "gcy-p54-ym-all-sun-adjoint-gap-v2.zip",
+      "archive_download_url": "https://zenodo.org/records/24570349/files/gcy-p54-ym-all-sun-adjoint-gap-v2.zip?download=1",
+      "archive_size_bytes": 56178,
+      "archive_sha256": "0b01ee67566267e2793916e9e510e77f8aa930285492e22e1b0f021a21fbc7b5",
+      "archive_md5": "e754e6ca243dc75bc3b763a2efc09c95",
+      "bundle_root_dir": "gcy-p54-ym-all-sun-adjoint-gap-v2",
+      "manuscript_relpath": "YM-ALL-SUN-ADJOINT-GAP.md",
+      "summary": "Analyzes shared-link adjoint hopping deflection across all SU(N) (N >= 2) versus the compact Abelian U(1) decoy in Hamiltonian Kogut–Susskind lattice gauge theory on Z^2 and Z^3 under both bare-g and canonical equal-g_phys normalizations, with 5/5 strictly zero-axiom Lean 4.34.1 theorems and exact sparse diagonalization.",
+      "headline_result": "Zero-axiom Lean 4 (`5/5` targets strictly `axioms = []`) exact 2nd-order SW bare-`g` suppression (`42x` SU(2), `8704/27`–`8704/11` SU(3)) + canonical equal-`g_phys` rescaling + exact `2x2` spin-network diagonalization (`dim = 3,745`).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 module (trustLevel = 0, 93 constants, 5/5 target theorems strictly axioms = [], 0 Classical.choice, 0 propext, 0 Quot.sound, 1/1 Lean planted control rejected) covering shared-link split and Casimir ratio, exact O(N^4)/O(N^3) SW2 cancellations and suppression laws, signed-Int Gershgorin Z^2/Z^3 band lifts (+3/(70g^6) bare / +24/(35g_phys^6) canonical > 0 for SU(2)), illustrative proxy algebra, and constructive Theorem D scope witness.",
+        "COMPUTED": "Exact rational dual-normalization tables, finite-lattice 1x1–2x2 sparse spin-network diagonalization (SU(2) dim = 3,745 at j_max = 3/2; U(1) m_max = 5 dim = 14,641; max |[W_a, W_b]| = 4.441e-16; bare-g = 0.7 lift +19.40% vs. equal-g_phys = 1.1773 reversal -6.29%; intrinsic SU(2) weights 35.79% s_ab >= 1 and 18.26% i_c >= 1), and 8/8 real Python planted negative controls rejected (zero asserts, safe under python -O -I).",
+        "CITED": "Schrieffer–Wolff (1966), Wilson (1974), Kogut–Susskind (1975), Osterwalder–Seiler (1978), Datta–Fernández–Fröhlich (1996), Karabali–Nair (1996), Jaffe–Witten (2000/2006), Yarotsky (2006), Bravyi–Hastings–Michalakis (2010), Bravyi–DiVincenzo–Loss (2011), Fröhlich–Pizzo (2020), Del Vecchio–Fröhlich–Pizzo–Rossi (2022), and Del Vecchio–Fröhlich–Pizzo (2023).",
+        "OPEN": "Extending uniform-in-volume Kogut–Susskind mass-gap bounds from finite strong coupling g >= g_*(N, d) > 0 down to the weak-coupling continuum scaling limit g -> 0 on infinite Z^2, Z^3, or Z^4 (Jaffe–Witten 2000) remains OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/YMAllSUNAdjointUniformGap.lean"
+        ],
+        "target_declarations": 5,
+        "constants_replayed": 93,
+        "zero_axiom_declarations": 5,
+        "classical_choice_count": 0,
+        "allowed_axioms": [],
+        "planted_lean_controls_rejected": 1,
+        "planted_python_controls_rejected": 8
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p54-v2/gcy-p54-ym-all-sun-adjoint-gap-v2 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p54-v2/gcy-p54-ym-all-sun-adjoint-gap-v2 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "numpy",
+          "scipy"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~7s (Python + numpy/scipy + Lean 4.34.1)",
+        "sha256sums_entries": 7,
+        "total_inner_files": 9,
+        "crlf_preserved_files": 2,
+        "notes": "Requires numpy and scipy for the exact 1x1–2x2 sparse spin-network diagonalization suite; zero assert statements."
+      },
+      "credits": [
+        "J. R. Schrieffer & P. A. Wolff (1966) — Perturbative canonical transformation",
+        "K. G. Wilson (1974) & J. B. Kogut & L. Susskind (1975) — Lattice gauge theory & Hamiltonian formulation",
+        "K. Osterwalder & E. Seiler (1978, Ann. Phys. 110) — Strong-coupling cluster expansion",
+        "N. Datta, R. Fernández & J. Fröhlich (1996) & D. Karabali & V. P. Nair (1996)",
+        "A. Jaffe & E. Witten (2000/2006) — Clay Millennium Yang–Mills problem statement",
+        "D. A. Yarotsky (2006) — Unbounded diagonal H_E spectral-gap stability on tensor products",
+        "S. Bravyi, M. B. Hastings & S. Michalakis (2010) & S. Bravyi, D. P. DiVincenzo & D. Loss (2011)",
+        "J. Fröhlich & A. Pizzo (2020), S. Del Vecchio–J. Fröhlich–A. Pizzo–S. Rossi (2022), S. Del Vecchio–J. Fröhlich–A. Pizzo (2023)"
+      ],
+      "open_boundaries": [
+        "Theorem D (PROVED, Lean 4 axioms = []): every certified uniform-in-volume coupling threshold satisfies g_*(N, d) > 0.",
+        "Extending uniform-in-volume Kogut–Susskind mass gaps all the way to the weak-coupling continuum limit g -> 0 on infinite Z^2, Z^3, or Z^4 remains OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "lattice gauge theory",
+        "Kogut-Susskind Hamiltonian",
+        "Yang-Mills mass gap",
+        "Schrieffer-Wolff perturbation theory",
+        "spin networks"
+      ],
+      "scope_note": "The 42x SU(2) and 8704/27–8704/11 SU(3) factors are strictly bare-g 2nd-order perturbative bandwidth suppression ratios vs. U(1), NOT physical mass-gap ratios; under canonical equal-g_phys normalization SU(2) rescales to 21/128 = 0.1641x while SU(N) for N >= 3 retains > 1 dominance (SU(3): 34/27 and 34/11). Continuum limit g -> 0 remains OPEN.",
+      "category": "Lattice Gauge Theory & Mathematical Physics"
+    },
+    {
+      "slug": "gcy-p17",
+      "version": "1.0.0",
+      "title": "Certified Exact Integer-Lattice Lower Bounds and Machine-Checked Lean 4 Proofs for Heilbronn's Problem in Convex Regions at n = 13 and n = 14",
+      "short_title": "Heilbronn Convex Problem (n = 13, 14)",
+      "domain": "Discrete & Combinatorial Geometry",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24571208",
+      "version_doi": "10.5281/zenodo.24571208",
+      "concept_doi": null,
+      "record_url": "https://zenodo.org/records/24571208",
+      "doi_url": "https://doi.org/10.5281/zenodo.24571208",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24571208.svg",
+      "archive_filename": "gcy-p17-heilbronn-convex-13-14-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24571208/files/gcy-p17-heilbronn-convex-13-14-v1.zip?download=1",
+      "archive_size_bytes": 31723,
+      "archive_sha256": "8cc83f6fd78c1615a784bcd344c316cb9cfac5b8f5a93c34debcff35624c0086",
+      "archive_md5": "1dd814883e06efb42ace0e52914c5f21",
+      "bundle_root_dir": "gcy-p17-heilbronn-convex-13-14-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Zero-float integer-lattice certificates for Heilbronn's triangle problem in arbitrary planar convex regions at n = 13 (286 triangles) and n = 14 (364 triangles), formally replayed in standalone Lean 4.34.1 (27 targets, 248 constants, 0 Classical.choice) paired with second-order KKT active-set geometry.",
+      "headline_result": "Exact kernel-checked rational lower bounds: `Delta_conv(13) > 0.030937207921` and `Delta_conv(14) > 0.027835580517` (`D = 10^12` integer lattice; within ~1.5e-13 of 2026 unformalized exact fractions).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 248 constants, 27/27 target theorems, axioms=[Quot.sound, propext], 0 Classical.choice, 2/2 Lean planted controls refuted) plus elementary real convex-hull reduction (Theorem 2.1 in MANUSCRIPT.md §2) certifying Delta_conv(13) >= 720521051430937727064259 / 23289789216265858322978277 > 0.030937207921 and Delta_conv(14) >= 499999999996617524357834 / 17962621605267944719434237 > 0.027835580517.",
+        "COMPUTED": "Second-order KKT active-set and reduced-Hessian geometry directly on both certified witnesses (strict local peak at n = 13; 2D flat moduli space at n = 14), bit-for-bit JSON-vs-Lean cross-check, and 8/8 Python planted negative controls rejected (zero asserts, safe under python -O -I).",
+        "CITED": "H. Heilbronn, K. F. Roth (1951), J. Komlós–J. Pintz–E. Szemerédi (1982), A. Cohen–C. Pohoata–D. Zakharov (2025, Inventiones Math.), E. Friedman & D. Cantrell (2007), Novikov et al. (2025), Georgiev et al. (2025, Problem 6.49: 0.0309368890 / 0.0278355715), EinsteinArena (Apr 2026: 0.027835580517553683), and tejstead / spiralulam (Aug 2026 unformalized refinements).",
+        "OPEN": "Exact optima Delta_conv(13) and Delta_conv(14), as well as surpassing the 2026 unformalized KKT optima, remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/HeilbronnConvex1314Certified.lean"
+        ],
+        "target_declarations": 27,
+        "constants_replayed": 248,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 2,
+        "planted_python_controls_rejected": 8
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p17/gcy-p17-heilbronn-convex-13-14-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~7s (full Lean) / <1s (--skip-lean)",
+        "sha256sums_entries": 8,
+        "total_inner_files": 9,
+        "crlf_preserved_files": 0,
+        "notes": "Zero assert statements; enforces exact 8-file manifest and 0 extra files."
+      },
+      "credits": [
+        "H. Heilbronn & K. F. Roth (1951)",
+        "J. Komlós, J. Pintz & E. Szemerédi (1982)",
+        "A. Cohen, C. Pohoata & D. Zakharov (2025, Inventiones Mathematicae, DOI 10.1007/s00222-025-01331-2)",
+        "E. Friedman & D. Cantrell (June 2007)",
+        "A. Novikov et al. (2025, arXiv:2506.13131) & B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025, arXiv:2511.02864, Problem 6.49)",
+        "EinsteinArena (April 2026, n = 14: 0.027835580517553683)",
+        "tejstead / spiralulam (heilbronn-site, August 2026 unformalized exact fractions)"
+      ],
+      "open_boundaries": [
+        "Exact values of Delta_conv(13) and Delta_conv(14) remain OPEN.",
+        "Surpassing the 2026 unformalized KKT optima (~1.5e-13 above these D = 10^12 integer-snapped witnesses) remains OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "Heilbronn triangle problem",
+        "discrete geometry",
+        "convex hull",
+        "integer lattice witness",
+        "combinatorial geometry"
+      ],
+      "scope_note": "Both witnesses are formally kernel-checked exact rational lower bounds at integer-lattice scale D = 10^12 sitting roughly 1.5e-13 below the highest public (unformalized) 2026 exact fractions due to grid discretization, rather than claims to surpass those 2026 unformalized optima.",
+      "category": "Discrete Geometry & Extremal Polynomials"
+    },
+    {
+      "slug": "gcy-p18",
+      "version": "1.0.0",
+      "title": "Certified Exact Integer-Lattice Upper Bounds for the Min-to-Max Distance Ratio Problem in 3D (n = 14) and 2D (n = 16)",
+      "short_title": "Distance Ratio 3D (n = 14) & 2D (n = 16)",
+      "domain": "Discrete & Combinatorial Geometry",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24571838",
+      "version_doi": "10.5281/zenodo.24571838",
+      "concept_doi": null,
+      "record_url": "https://zenodo.org/records/24571838",
+      "doi_url": "https://doi.org/10.5281/zenodo.24571838",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24571838.svg",
+      "archive_filename": "gcy-p18-distance-ratio-3d14-2d16-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24571838/files/gcy-p18-distance-ratio-3d14-2d16-v1.zip?download=1",
+      "archive_size_bytes": 28293,
+      "archive_sha256": "fffe9086bdba19c394ee2ff87ddbca9b2524af34004e788f6bdca42b588ae5a5",
+      "archive_md5": "aea36b78a268401a5ef2e1ae3d79f8db",
+      "bundle_root_dir": "gcy-p18-distance-ratio-3d14-2d16-v1",
+      "manuscript_relpath": "DISTANCE-RATIO-3D14-2D16.md",
+      "summary": "Zero-float integer-lattice certificates (scale D = 10^12) for minimizing the max-to-min pairwise Euclidean distance ratio in 3D (n = 14, 91 pairs) and 2D (n = 16, 120 pairs), verified in standalone Lean 4.34.1 (25 targets, 108 constants, 0 Classical.choice, 4 Lean + 6 Python planted controls).",
+      "headline_result": "Exact kernel-checked upper bounds: `R_3(14) < 4.1657834746` (`rho_3 < 2.0410251039`) and `R_2(16) < 12.889229908` (`rho_2 < 3.5901573654`), rounded outward strictly up.",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 108 constants, 25/25 target declarations, axioms=[propext], 0 Classical.choice, 0 Quot.sound, 4/4 planted 1-ULP Lean controls refuted by decide) for integer-lattice pairwise bounds and cross-multiplied inequalities, plus elementary real embedding and square-root monotonicity (Propositions 2.1–2.2 in DISTANCE-RATIO-3D14-2D16.md).",
+        "COMPUTED": "Exact integer active-set counts ((30 min, 9 max) in 3D n = 14; (22 min, 8 max) in 2D n = 16 at <= 10^-10), JSON/Lean/Manuscript parity check, and 6/6 genuine Python planted negative controls rejected (zero asserts, safe under python -O -I).",
+        "CITED": "Bateman–Erdős (1951), Bezdek–Fodor (1999), Schürmann (2002), Brass–Moser–Pach (2005), Rechenberg (2006), Friedman/Cantrell (2009), Audet–Fournier–Hansen–Messine (2010, pp. 585–595), Novikov et al. (2025), Georgiev et al. (2025, Problem 6.50), Berthold/FICO (2025, 2026), EvoX (2026), EinsteinArena/Together AI/CHRONOS (2026), Wu et al./AdaEvolve & HeurEvo (2026), M. Sun & E. Samanta (2026), Ryan Chi & d/dx (2026).",
+        "OPEN": "Exact optima R_3(14) and R_2(16), as well as tighter formal kernel-checked bounds below 4.1657834746 and 12.889229908, remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/MinMaxDistanceRatioCertified.lean"
+        ],
+        "target_declarations": 25,
+        "constants_replayed": 108,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext"
+        ],
+        "planted_lean_controls_rejected": 4,
+        "planted_python_controls_rejected": 6
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p18/gcy-p18-distance-ratio-3d14-2d16-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~5s (full Lean) / <1s (--skip-lean)",
+        "sha256sums_entries": 7,
+        "total_inner_files": 8,
+        "crlf_preserved_files": 0,
+        "notes": "Zero assert statements; enforces exact 7-file manifest, 0 extra files, and JSON/Lean/Manuscript parity."
+      },
+      "credits": [
+        "P. T. Bateman & P. Erdős (1951), K. Bezdek & F. Fodor (1999), A. Schürmann (2002)",
+        "P. Brass, W. Moser & J. Pach (2005) & I. Rechenberg (2006)",
+        "E. Friedman & D. Cantrell (2009) & C. Audet, P. Fournier, P. Hansen & F. Messine (2010, pp. 585–595)",
+        "A. Novikov et al. (2025) & B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025, Problem 6.50)",
+        "T. Berthold / FICO Xpress (June 2025 & arXiv:2601.05943) & Liu et al. / EvoX (arXiv:2602.23413)",
+        "EinsteinArena / Together AI / CHRONOS (2026, 2D 12.889229907717521)",
+        "Wu et al. / AdaEvolve & HeurEvo (2026, arXiv:2609.36303, 3D 4.1657820926 / 2D 12.8892291072)",
+        "M. Sun & E. Samanta (June 2026) & Ryan Chi & d/dx (September 2026)"
+      ],
+      "open_boundaries": [
+        "Exact optimal distance ratios R_3(14) and R_2(16) remain OPEN.",
+        "Tighter formal kernel-checked certificates matching or surpassing 2026 uncertified float64 benchmarks (HeurEvo 4.1657820926 in 3D; Together-AI/CHRONOS & HeurEvo in 2D) remain OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "discrete geometry",
+        "distance ratio",
+        "point configurations",
+        "sphere packing",
+        "integer lattice"
+      ],
+      "scope_note": "Equal or lower uncertified 2026 float64 values exist (HeurEvo 4.1657820926 in 3D; Together-AI/CHRONOS 12.889229907717521, AdaEvolve 12.8892299077, and HeurEvo 12.8892291072 in 2D, CITED). This deposit supplies formal zero-float kernel-checked upper bounds rather than claiming to surpass those float64 marks.",
+      "category": "Discrete Geometry & Extremal Polynomials"
+    },
+    {
+      "slug": "gcy-dbn-0170-v1",
+      "version": "1.0.0",
+      "title": "Certified Conditional Upper-Bound Certificates for the de Bruijn–Newman Constant (Lambda <= 17/100, 343/2000, and 43/250)",
+      "short_title": "Conditional de Bruijn–Newman Bounds (Lambda <= 17/100, 343/2000, 43/250)",
+      "domain": "Analytic Number Theory",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-26",
+      "zenodo_record_id": "24573020",
+      "version_doi": "10.5281/zenodo.24573020",
+      "concept_doi": "10.5281/zenodo.24573019",
+      "record_url": "https://zenodo.org/records/24573020",
+      "doi_url": "https://doi.org/10.5281/zenodo.24573020",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24573020.svg",
+      "archive_filename": "gcy-dbn-0170-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24573020/files/gcy-dbn-0170-v1.zip?download=1",
+      "archive_size_bytes": 127231,
+      "archive_sha256": "2e50edec2164cb893b74f7d945942203f0256c6d5194348036cd6adee28316ea",
+      "archive_md5": "0a07fc02bd98de36f1bc179d75ee3cf5",
+      "bundle_root_dir": "gcy-dbn-0170-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained 50-file offline verification deposit packaging 42 immutable stage/gate/export certificate files, 95-digit outward-rounded Machin-pi recomputations, structured MANUSCRIPT.md parity checks, and standalone Lean 4.34.1 kernel formalization (30 targets, 64 constants, 0 Classical.choice, 4 Lean + 6 Python planted controls).",
+      "headline_result": "Three CONDITIONAL certificate sets (`Lambda <= 17/100`, `343/2000`, `43/250`) along Polymath15/Platt–Trudgian/Gomila, with `76/76` strict positive final gates and `42` directed exports checked in Lean 4.34.1.",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 64 constants, 30/30 target declarations, axioms=[propext], 0 Classical.choice, 0 Quot.sound, 4/4 planted Lean controls refuted) covering general algebraic soundness over Z with cleared denominators for changed steps, general frozen-radius rational bound (0 < t <= 1/2), exact tuple/height-cover/Platt–Trudgian/wall-geometry identities, 15 frozen-radius subshards, 42 directed binary64-to-decimal exports, wrong-direction control refutation, all 76 strict positive final gates, and margin recompositions; plus paper derivations in MANUSCRIPT.md §3.",
+        "COMPUTED": "42 immutable stage/gate/export certificate files verified against historical SHA-256 digests, all 6 exact-rational verification recipes, 95-digit outward-rounded interval CORRECTION-CAP and H4 recomputations, structured MANUSCRIPT.md headline/table parity checks, and 6/6 Python planted negative controls rejected (zero asserts, safe under python -O -I).",
+        "CITED": "de Bruijn (1950), Newman (1976), Csordas–Smith–Varga (1994), Ki–Kim–Lee (2009), Polymath15 (2019), Rodgers & Tao (2020, Lambda >= 0), Platt & Trudgian (2021, Lambda <= 0.2, H = 3,000,175,332,800), Gomila (2026), plus unrefereed 2026 preprints by Kornaus, Mosaic, Gordon, and Raymond.",
+        "OPEN": "Headline bounds Lambda <= 17/100, 343/2000, and 43/250 remain CONDITIONAL pending inherited referee questions (I1–I7), independent native FLINT/Arb stage regeneration, and held 0.170 .tab weights; the Riemann hypothesis (Lambda = 0) remains OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/DeBruijnNewmanCertified.lean"
+        ],
+        "target_declarations": 30,
+        "constants_replayed": 64,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext"
+        ],
+        "planted_lean_controls_rejected": 4,
+        "planted_python_controls_rejected": 6
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-dbn-0170-v1/gcy-dbn-0170-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-dbn-0170-v1/gcy-dbn-0170-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~30–50s (full Lean) / ~25–43s (--skip-lean)",
+        "sha256sums_entries": 49,
+        "total_inner_files": 50,
+        "crlf_preserved_files": 27,
+        "notes": "Zero assert statements; verifies 49/49 payload SHA-256 + 42/42 immutable historical certificate hashes + 0 extra files."
+      },
+      "credits": [
+        "N. G. de Bruijn (1950) & C. M. Newman (1976) — Definition and conjecture on Lambda",
+        "G. Csordas, W. Smith & R. S. Varga (1994) & H. Ki, Y.-O. Kim & J. Lee (2009)",
+        "D. H. J. Polymath / Polymath15 (2019, Research in the Mathematical Sciences) — Effective Lambda <= 0.22 framework",
+        "B. Rodgers & T. Tao (2020, Forum of Mathematics, Pi) — Proof of Newman's conjecture Lambda >= 0",
+        "D. Platt & T. Trudgian (2021, Bull. LMS) — Verified Riemann height H = 3,000,175,332,800 and peer-reviewed Lambda <= 0.2",
+        "J. Gomila (2026) — Open effective pipeline",
+        "Unrefereed 2026 preprints credited in MANUSCRIPT.md: Kornaus (0.172422), Mosaic (0.1595), Gordon (0.158), Raymond (0.10796)"
+      ],
+      "open_boundaries": [
+        "All three headline bounds (Lambda <= 17/100, 343/2000, 43/250) remain CONDITIONAL on inherited pipeline referee questions (I1–I7) and independent native 64-bit FLINT/Arb regeneration of the 1–2 hour server stages.",
+        "Raw 0.170 mollifier .tab weight files are held per release policy (SHA-256 pinned in 0p170/tuple.json).",
+        "The Riemann hypothesis (Lambda = 0, given Rodgers & Tao 2020 Lambda >= 0) remains OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Version 2.0.0 (gcy-dbn-v2) — Self-Contained 256-Bit Arb Multi-Anchor Bound (Lambda < 19/125 = 0.152)",
+          "url": "https://doi.org/10.5281/zenodo.24592225",
+          "relation": "Superseded By v2.0.0"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24573019",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "de Bruijn-Newman constant",
+        "Riemann zeta function",
+        "analytic number theory",
+        "interval arithmetic",
+        "Polymath15"
+      ],
+      "scope_note": "CONDITIONAL on inherited pipeline referee questions (I1–I7) and independent native 64-bit FLINT/Arb regeneration of the 1–2 hour server stages (producer programs are not shipped; raw 0.170 mollifier .tab weight files are held with SHA-256 pinned in 0p170/tuple.json). Uses only peer-reviewed Platt–Trudgian (2021) height H plus Gomila (2026); unrefereed 2026 preprints report lower figures (credited in MANUSCRIPT.md). Riemann hypothesis (Lambda = 0) remains OPEN.",
+      "category": "Analytic Number Theory"
+    },
+    {
+      "slug": "gcy-p35",
+      "version": "1.0.0",
+      "title": "Certified Binary Strength-4 Covering Arrays CAN(4, k, 2), a Machine-Checked 66-Toffoli GF(2^12) Reversible DQI Inverter, and a Three-Gate Anti-Spoofing Verification Harness",
+      "short_title": "CAN(4, k, 2) Covering Arrays (15 Arrays, 77 Widths) & 66-Toffoli GF(2^12) DQI Inverter",
+      "domain": "Combinatorial Design & Quantum Reversible Arithmetic",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24574179",
+      "version_doi": "10.5281/zenodo.24574179",
+      "concept_doi": "10.5281/zenodo.24574178",
+      "record_url": "https://zenodo.org/records/24574179",
+      "doi_url": "https://doi.org/10.5281/zenodo.24574179",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24574179.svg",
+      "archive_filename": "gcy-p35-covering-arrays-can4-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24574179/files/gcy-p35-covering-arrays-can4-v1.zip?download=1",
+      "archive_size_bytes": 179140,
+      "archive_sha256": "dc1b897fc3dece13e59245ff5b330d58b7d2c34e75dc61a82c6cbc3948cf3674",
+      "archive_md5": "f50571c4da6f853ab3df4a7cfd15ba19",
+      "bundle_root_dir": "gcy-p35-covering-arrays-can4-v1",
+      "manuscript_relpath": "COVERING-ARRAYS-CAN4-AND-DQI-CERTIFIED.md",
+      "summary": "Self-contained 30-file offline verification archive combining 15 maximal-width binary strength-4 covering arrays covering 77 distinct widths (5,599,451,567 four-subsets exhaustively verified by default; 48 widths 1–4 runs below live 2026-11-26 ca-tools, 29 matching PR-46; 9 own half-Paley 359 + 6 derived from C. P. B. Smolen's CC BY 4.0 S8 arrays), a machine-checked 66-Toffoli GF(2^12) composite-tower reversible DQI inverter with 0-Toffoli MBUC reverse pass (> 4.7727x vs Khattar et al.'s 315-Toffoli baseline), and a reusable zero-assert three-gate anti-spoofing harness (Lean 4.34.1 trustLevel = 0, 2 modules, 502 constants, 18/18 targets, 0 Classical.choice, 5 Lean + 5 Python planted controls rejected).",
+      "headline_result": "15 maximal-width `CAN(4, k, 2)` arrays covering `77` widths (`48` widths `1`–`4` runs below live `2026-11-26` `ca-tools`, `29` PR-46; `5,599,451,567` four-subsets `COMPUTED`) + `66`-Toffoli `GF(2^12)` DQI inverter (`> 4.7727x` vs `315`; `0`-Toffoli MBUC; classical semantics `PROVED` in Lean 4.34.1).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "CONJECTURED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 2 modules, 502 constants, 18/18 targets, 2 zero-axiom declarations, axioms subset of [propext, Quot.sound], 0 Classical.choice, 5/5 Lean planted controls refuted by decide): constructive checkQuad_sound / checkCA4_sound / col_delete_monotone, 5 semantic IsCA4 showcase arrays (1,985 kernel four-tuples), 15-array frontier ledger arithmetic, GF(2^12) composite-tower isomorphism + 4,096 bijection, WireTree/initState42/MBUC soundness bridges, and quantified end-to-end 66-Toffoli inverter & classical MBUC uncomputation across all 4,096 inputs. Quantum Clifford phase-kickback bridge (0 phase error across 4,398,046,511,104 trajectories) is PROVED on paper in COVERING-ARRAYS-CAN4-AND-DQI-CERTIFIED.md.",
+        "COMPUTED": "Exhaustive strength-4 verification by default of all 15/15 shipped covering arrays totaling 5,599,451,567 four-subsets (NumPy uint64 multi-process with automatic pure-Python fallback, plus portable C99 scripts/check_ca4_exhaustive.c), offline recomputation against pinned 110-row live ca-tools CSV index (commit 808945f6, 2026-11-26), manuscript/README table parity, streaming Chien–Forney (80 vs 351 = 4.3875x), 5/5 Python planted negative controls rejected (including 1-bit flipped k348-N170_one_flip.txt), and reusable zero-assert three-gate anti-spoofing harness.",
+        "CITED": "Paley (1933), Katona (1973), Kleitman–Spencer (1973), Itoh–Tsujii (1988), Satoh et al. (2001), Proos–Zalka (2003), Colbourn (2004), Hartman–Raskin (2004), Canright (2005), Maslov–Dueck–Miller (2005), Nayeri–Colbourn–Konjevod (2009, 2013), Lawrence et al. (2011), Torres-Jimenez & Rodriguez-Tello (2012), Jones (2013), Gidney (2018), Grömping (CAs), Jordan et al. (2024/2025, DQI), Khattar et al. (2025, 2026, arXiv:2610.23832, 315-Toffoli baseline), C. P. B. Smolen (ca-tools & CC BY 4.0 S8 arrays, live commit 808945f6), and Lean FRO (lean4checker).",
+        "CONJECTURED": "Full t = 35 Half-GCD RS(4095, 4025, 71) quantum decoder scheduling remains CONJECTURED (no full-decoder multiplier beyond the proved 66-Toffoli inverter and computed 80-Toffoli Chien–Forney step is claimed).",
+        "OPEN": "Exact binary strength-4 covering array numbers CAN(4, k, 2) for k >= 200 and full t = 35 Half-GCD RS(4095, 4025, 71) quantum decoder scheduling remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 2,
+        "module_files": [
+          "lean/CoveringArrayCAN4Cert.lean",
+          "lean/QuantumDQIGF212Inverter.lean"
+        ],
+        "target_declarations": 18,
+        "constants_replayed": 502,
+        "zero_axiom_declarations": 2,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 5,
+        "planted_python_controls_rejected": 5
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p35/gcy-p35-covering-arrays-can4-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p35/gcy-p35-covering-arrays-can4-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "numpy (optional acceleration; automatic pure-Python fallback)"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~360s (full 15/15 exhaustive 5.599B four-subsets + Lean 4.34.1) / ~70s (--skip-lean)",
+        "sha256sums_entries": 29,
+        "total_inner_files": 30,
+        "crlf_preserved_files": 0,
+        "notes": "Zero assert statements (safe under python -O -I); exhaustively verifies ALL 15/15 covering arrays (5,599,451,567 four-subsets) by default, checks 29/29 SHA256SUMS + 0 extra files, and includes portable C99 checker scripts/check_ca4_exhaustive.c."
+      },
+      "credits": [
+        "R. E. A. C. Paley (1933) — Quadratic-residue construction (order-359 basis for 9 pure own-ancestry arrays)",
+        "G. O. H. Katona (1973) & D. J. Kleitman & J. Spencer (1973) — Binary covering-array foundations",
+        "T. Itoh & S. Tsujii (1988), A. Satoh et al. (2001) & D. Canright (2005) — Composite-tower GF(2^m) inversion",
+        "J. Proos & C. Zalka (2003) & D. Maslov, G. W. Dueck & D. M. Miller (2005) — Reversible logic synthesis",
+        "C. J. Colbourn (2004), A. Hartman & L. Raskin (2004), P. Nayeri, C. J. Colbourn & G. Konjevod (2009, 2013)",
+        "J. Lawrence et al. (2011), J. Torres-Jimenez & E. Rodriguez-Tello (2012) & U. Grömping (CAs)",
+        "C. Jones (2013) & C. Gidney (2018) — Measurement-Based Uncomputation (MBUC)",
+        "S. P. Jordan et al. (2024/2025) & T. Khattar et al. (2025, 2026, arXiv:2610.23832) — DQI & 315-Toffoli GF(2^12) baseline",
+        "C. P. B. Smolen — ca-tools living table (commit 808945f6, 2026-11-26) & CC BY 4.0 S8 arrays (source of 6 derived arrays)",
+        "Lean FRO — lean4checker environment-replay architecture"
+      ],
+      "open_boundaries": [
+        "Exact covering array numbers CAN(4, k, 2) for k >= 200 remain OPEN (the 15 shipped arrays certify upper bounds across 77 widths: 48 strictly below live 2026-11-26 ca-tools commit 808945f6, 29 matching Sonny's merged PR-46).",
+        "6 of the 15 shipped arrays derive from Christopher P. B. Smolen's CC BY 4.0 ca-tools S8 arrays (CA(141;4,199,2) and CA(165;4,324,2)); the remaining 9 use pure own half-Paley 359 ancestry.",
+        "Classical gate and phase-polynomial semantics of the 66-Toffoli GF(2^12) inverter and 0-Toffoli MBUC reverse pass are PROVED in Lean 4.34.1; linear basis-change CNOTs are accounted separately at 0 Toffolis; the quantum Clifford phase-kickback bridge is PROVED on paper.",
+        "Full t = 35 Half-GCD RS(4095, 4025, 71) quantum decoder scheduling remains CONJECTURED / OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24574178",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "covering arrays",
+        "combinatorial design",
+        "quantum circuits",
+        "decoded quantum interferometry",
+        "finite fields"
+      ],
+      "scope_note": "Of the 15 maximal-width CAN(4, k, 2) arrays covering 77 widths (48 widths 1–4 runs below live 2026-11-26 ca-tools commit 808945f6, 29 matching merged PR-46, all 77 1–7 runs below third-party entries), 9 use pure own half-Paley 359 ancestry and 6 derive from C. P. B. Smolen's CC BY 4.0 S8 arrays. For the 66-Toffoli GF(2^12) DQI inverter (> 4.7727x vs Khattar et al.'s 315-Toffoli baseline), linear basis-change CNOTs are accounted separately at 0 Toffolis, classical reversible semantics are PROVED in Lean 4.34.1, the quantum Clifford bridge is PROVED on paper, streaming Chien–Forney (4.3875x) is COMPUTED, and full t = 35 Half-GCD decoder scheduling remains CONJECTURED / OPEN.",
+      "category": "Extremal & Additive Combinatorics",
+      "secondary_categories": [
+        "Quantum Circuits, Proof Complexity & Verification"
+      ],
+      "secondary_category_note": "66-Toffoli GF(2^12) composite-tower reversible DQI inverter (> 4.7727x vs Khattar et al.'s 315-Toffoli baseline; linear basis-change CNOTs separate at 0 Toffolis) with 0-Toffoli MBUC reverse pass across 4.398e12 trajectories, plus reusable zero-assert three-gate anti-spoofing verification harness (Lean 4.34.1, 373 inverter constants, 12/12 inverter targets, 0 Classical.choice)."
+    },
+    {
+      "slug": "gcy-p66",
+      "version": "1.0.0",
+      "title": "Certified Strong-Coupling Block-Contraction Bounds, with Conditional Correlation-Decay and Langevin Spectral-Gap Consequences, for Four-Dimensional Lattice Yang–Mills Theory: SU(3) to beta_W = 0.6800, SU(2) to beta_W = 0.5073, and Closed-2-Surface Fernández–Procacci Expansions",
+      "short_title": "4D Lattice Yang–Mills Strong-Coupling Block Contractions (SU(3) 0.6800, SU(2) 0.5073) & FP > KP",
+      "category": "Lattice Gauge Theory & Mathematical Physics",
+      "domain": "Lattice Gauge Theory & Mathematical Physics",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24574537",
+      "version_doi": "10.5281/zenodo.24574537",
+      "concept_doi": "10.5281/zenodo.24574536",
+      "record_url": "https://zenodo.org/records/24574537",
+      "doi_url": "https://doi.org/10.5281/zenodo.24574537",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24574537.svg",
+      "archive_filename": "gcy-p66-ym-su3-06800-strong-end-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24574537/files/gcy-p66-ym-su3-06800-strong-end-v1.zip?download=1",
+      "archive_size_bytes": 79332,
+      "archive_sha256": "5218b388272394d6854c517bbf20b2c0a0c91d49af35194417112794d7a99297",
+      "archive_md5": "790fd3d589dc41ad9c2865e16e8d7c0a",
+      "bundle_root_dir": "gcy-p66-ym-su3-06800-strong-end-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained 8-file offline verification archive presenting three strong-coupling verification suites (Theorems 1–3) for 4D Euclidean lattice Yang–Mills theory on periodic even hypercubic tori (SU(3) direct-variance Schur TM4 push to beta_W = 0.6800; SU(2) parity-code decimation to beta_W = 0.5073 + bare multi-link incidence ceilings < 1/2; exhaustive 4D DFS c(13) = 0, c(14) = 1316 + strict FP > KP convergence across U(1), SU(2), SU(3), SU(4) + non-discriminating U(1) consistency check), with global correlation-decay (H2), SC_Lip, and Langevin spectral-gap consequences explicitly conditional on Section 2.4 analytical block-to-global bridges in MANUSCRIPT.md.",
+      "headline_result": "Certified 4D strong-coupling block contractions: `SU(3)` to `beta_W = 0.6800` (`Gamma_0 <= 0.980858`, `G_eta <= 0.986749`; conditional `§2.4` Langevin gaps `>= 3.937e-5` $L^2_{\\mathrm{GI}}$ / `4.947e-6` unr.), `SU(2)` to `0.5073` (`Gamma_0 <= 0.999860`), exhaustive 4D DFS `c(13) = 0, c(14) = 1316`, and strict `FP > KP` (`SU(3) 0.4570`, `SU(4) 0.6905`).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 kernel replay (trustLevel = 0, 18 constants, 12/12 targets: 7 all-quantified algebraic theorems + 5 exact rational linear-algebra and arithmetic checks, 6/12 strictly axioms = [], axioms subset of [propext], 0 Classical.choice, 0 Quot.sound, 4/4 planted Lean controls refuted by decide) plus analytic derivations in MANUSCRIPT.md §§2.2–2.3, 3.1–3.2, 4.1–4.2 (18D Schur/TM4/16-corner reductions, Barta–Poincaré C_#(b) <= 1/4, bare multi-link incidence ceilings 1/4, 4/15, 1/3, 4/9 < 1/2).",
+        "COMPUTED": "256-bit FLINT Arb Cholesky SPD certification across 1,482 adaptive boxes (SU(3) S-P_50 @ 0.6800, S-P_30 @ 0.6800, S-P_1 @ 0.6360), 502x502 Arb inversion (SU(2) SE-P_100 @ 0.5073 / SC_Lip @ 0.5068, V_{1,3} @ 0.4682, V_2 @ 0.4706), exhaustive rooted 4D DFS (sound bound len(d1) <= 4*rem only) giving c(13) = 0 and c(14) = 1316, exact N x N Bars–Green Toeplitz norms showing FP > KP (U(1) 0.1618, SU(2) 0.2343, SU(3) 0.4570, SU(4) 0.6905), periodic L = 6 axial-gauge 14/16/18 active neighbors, 9 non-discriminating U(1) consistency checks <= 0.3798 < 0.45 << 1.01, Computed/Lean/MANUSCRIPT parity, and 10/10 isolated python -O -I planted Python controls rejected.",
+        "CITED": "Barta (1937), Wilson (1974), Osterwalder–Seiler (1978), Bars–Green (1979), Guth (1980), Fröhlich–Spencer (1982), Seiler (1982), Dobrushin–Shlosman (1985), Bakry–Émery (1985), Kotecký–Preiss (1986), Holley–Stroock (1987), Jaffe–Witten (2000/2006), Fernández–Procacci (2007), Otto–Reznikoff (2007), Bauerschmidt–Bodineau (2019), and Shen–Zhu–Zhu (2023; 19 verified primary-source references with DOIs/arXiv IDs).",
+        "OPEN": "Global (H2) correlation decay, SC_Lip global lift, and marginal Langevin spectral-gap transfer bounds are CONDITIONAL / STATED on the Section 2.4 analytical block-to-global bridges in MANUSCRIPT.md (not proved in this deposit); intermediate crossover above beta_W = 0.6800 (SU(3)) / 0.5073 (SU(2)) and continuum 4D Yang–Mills existence and mass gap (Jaffe–Witten) remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/YMStrongEndCertified.lean"
+        ],
+        "target_declarations": 12,
+        "constants_replayed": 18,
+        "zero_axiom_declarations": 6,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext"
+        ],
+        "planted_lean_controls_rejected": 4,
+        "planted_python_controls_rejected": 10
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p66/gcy-p66-ym-su3-06800-strong-end-v1 && python -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p66/gcy-p66-ym-su3-06800-strong-end-v1 && python -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint",
+          "numpy",
+          "scipy"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~200s (full Lean 4.34.1 + 256-bit Arb suite) / ~195s (--skip-lean)",
+        "sha256sums_entries": 7,
+        "total_inner_files": 8,
+        "crlf_preserved_files": 0,
+        "notes": "Zero assert statements (safe under python -I and python -O -I); verifies 7/7 sealed SHA256SUMS + 0 extra files, 12/12 Lean targets (0 Classical.choice, 0 Quot.sound), 4/4 Lean + 10/10 Python planted controls, and optional --full-dfs14."
+      },
+      "credits": [
+        "J. Barta (1937) — Barta–Poincaré spectral inequality",
+        "K. G. Wilson (1974), K. Osterwalder & E. Seiler (1978), E. Seiler (1982) — Euclidean lattice gauge theory",
+        "I. Bars & F. Green (1979) — Exact U(N) single-plaquette Toeplitz integrals",
+        "A. H. Guth (1980) & J. Fröhlich & T. Spencer (1982) — Compact 4D U(1) deconfinement transition",
+        "R. L. Dobrushin & S. B. Shlosman (1985), D. Bakry & M. Émery (1985), R. Holley & D. Stroock (1987)",
+        "R. Kotecký & D. Preiss (1986) & R. Fernández & A. Procacci (2007) — Cluster expansion convergence criteria",
+        "F. Otto & M. G. Reznikoff (2007), R. Bauerschmidt & T. Bodineau (2019), H. Shen, R. Zhu & X. Zhu (2023)",
+        "A. Jaffe & E. Witten (2000/2006) — Four-dimensional Yang–Mills existence and mass gap problem"
+      ],
+      "open_boundaries": [
+        "CONDITIONAL / STATED (§2.4): Global correlation decay (H2), unbounded-polymer SC_Lip global lift, and marginal Langevin spectral-gap transfer bounds (3.937e-5 L^2_GI / 4.947e-6 unrestricted for SU(3) S-P_50 @ 0.6800; 1.451e-5 L^2_GI / 1.162e-6 S_E-GI rho_8 + Holley–Stroock unrestricted for SU(2) SE-P_100 @ 0.5073) rely on the analytical block-to-global bridges stated explicitly in Section 2.4 of MANUSCRIPT.md (not proved in this deposit).",
+        "All 9 strong-coupling criteria on compact 4D U(1) remain <= 0.3798 < 0.45 << beta_c^{U(1)} ~ 1.01, explicitly scoped as a non-discriminating strong-coupling consistency check.",
+        "Bridging the intermediate crossover window (beta_W > 0.6800 for SU(3), beta_W > 0.5073 for SU(2)) and constructing a continuum 4D Yang–Mills mass gap remain OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Continued by gcy-p67 — Unconditional 4D SU(3) to 0.7230, SU(2) to 0.5325 & c(15)–c(20)",
+          "url": "https://doi.org/10.5281/zenodo.24592592",
+          "relation": "Continued By"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24574536",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-1",
+        "Lean 4",
+        "lattice gauge theory",
+        "Yang-Mills theory",
+        "Dobrushin-Shlosman criterion",
+        "Langevin spectral gap",
+        "cluster expansion"
+      ],
+      "scope_note": "Block-contraction bounds (SU(3) to beta_W = 0.6800, SU(2) to beta_W = 0.5073) are certified via 256-bit Arb + Lean 4.34.1; global correlation-decay (H2), SC_Lip global lift, and Langevin spectral-gap consequences are explicitly CONDITIONAL / STATED on the Section 2.4 analytical block-to-global bridges in MANUSCRIPT.md. U(1) bounds <= 0.3798 are explicitly scoped as a non-discriminating consistency check; intermediate crossover and continuum 4D Yang–Mills mass gap remain OPEN."
+    },
+    {
+      "slug": "gcy-p41-v2",
+      "version": "2.0.0",
+      "title": "Certified Continuum Bounds and Minimizer Localization for Erdős Problem #36 (Minimum Overlap): 0.380623402716 <= c* <= 0.380871622293 via a 17-Leaf 1D Bessel Random-Offset SDP",
+      "short_title": "Erdős Problem #36 Minimum Overlap (v2.0.0, 17-Leaf 1D Bessel SDP)",
+      "category": "Extremal & Additive Combinatorics",
+      "domain": "Additive Combinatorics & Harmonic Analysis",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24592093",
+      "version_doi": "10.5281/zenodo.24592093",
+      "concept_doi": "10.5281/zenodo.24565494",
+      "record_url": "https://zenodo.org/records/24592093",
+      "doi_url": "https://doi.org/10.5281/zenodo.24592093",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24592093.svg",
+      "archive_filename": "gcy-p41-erdos36-v2.zip",
+      "archive_download_url": "https://zenodo.org/records/24592093/files/gcy-p41-erdos36-v2.zip?download=1",
+      "archive_size_bytes": 111292,
+      "archive_sha256": "c7bbe8488fe8b91b14fe0d99765e3c7614bccb785f0db97e3030fcd32495ba8c",
+      "archive_md5": "51d6118240aab99e23749a433a25f6c7",
+      "bundle_root_dir": "gcy-p41-erdos36-v2-rc2",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Standalone GCY-2 Version 2.0.0 offline verification deposit (superseding v1.0.0 DOI 10.5281/zenodo.24565495) replacing the 534 MiB 413-leaf 5D archive with a 108.68 KiB 17-leaf 1D Bessel random-offset SDP partition certifying c* >= 0.380623402716, two self-contained upper witnesses (PWL600 <= 0.380871622293 and Step1200 <= 0.380871622313), and a self-contained minimizer localization corollary |h(f)| < 0.006, verified in both 256-bit Arb and zero-dependency pure-Python --exact-stdlib alongside standalone zero-Mathlib Lean 4.34.1.",
+      "headline_result": "Certified continuum bracket `0.380623402716 <= c* <= 0.380871622293` (width `< 0.000249`) plus self-contained minimizer localization `|h(f)| < 0.006` (`17`-leaf 1D Bessel SDP; `108.68 KiB`; dual 256-bit Arb & pure-Python `--exact-stdlib` + Lean 4.34.1).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Global continuum lower bound c* >= 0.380623402716 (16-dec floor 0.3806234027168730), outer [0.006, 1.000] bound >= 0.380884317851, self-contained upper witnesses PWL600 (<= 0.380871622293) and Step1200 (<= 0.380871622313), and minimizer localization |h(f)| < 0.006 (paper continuum reduction + dual 256-bit Arb & exact-integer certification + standalone zero-Mathlib Lean 4.34.1 core: trustLevel = 0, 180 constants, 11/11 pinned targets, 41/41 pinned helpers, 2 zero-axiom targets, axioms subset of [propext, Quot.sound], 0 Classical.choice, 4/4 planted Lean controls refuted by decide).",
+        "COMPUTED": "All 17/17 unrestricted (n+3)x(n+3) dual matrices (112.96 KiB JSON, including 223x223 Leaf 0) certified strictly PSD with zero diagonal shift by BOTH 256-bit Arb (Gershgorin + zero-shift Cholesky) and zero-dependency pure Python 3 stdlib (--exact-stdlib), exact 202-peak PWL600 and carry-free Kronecker Step1200 upper checks, Stage 3 parity, and 18/18 built-in planted Python negative controls rejected (0 AST asserts, 0 writes).",
+        "CITED": "Erdős (1955), Moser (1959), Swinnerton-Dyer / Haugland (1996, 2016), Anstreicher (2009), White (2022), Georgiev–Gómez-Serrano–Tao–Wagner (2025), Yuksekgonul et al. (2026), Bicker (2026, Aster, 0.380874), Kim–Pilanci (2026), Liam Price (2026, 0.38055470), Atris Labs (2026, 0.3808585504), and Will Kirschenman (willk30, PR #420, 2026-11-27, 0.38059129 Arb).",
+        "OPEN": "The exact value of Erdős's minimum overlap constant c* inside the combined bracket [0.380623402716, 0.3808585504] remains OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/Erdos36V2Certified.lean"
+        ],
+        "target_declarations": 11,
+        "constants_replayed": 180,
+        "zero_axiom_declarations": 2,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 4,
+        "planted_python_controls_rejected": 18
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p41-v2/gcy-p41-erdos36-v2-rc2 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p41-v2/gcy-p41-erdos36-v2-rc2 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "numpy",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~20–35s (full Arb + Lean 4.34.1) / ~10s (--skip-lean) / ~3–4s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 10,
+        "total_inner_files": 11,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p41-v2/gcy-p41-erdos36-v2-rc2 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert verifier supporting both 256-bit Arb and pure-Python --exact-stdlib backends (zero third-party pip packages), B3+ canonical Expr target/helper pinning (11 targets, 41 helpers), fail-closed --lean/LEAN_BIN, and 18/18 Python + 4/4 Lean planted controls."
+      },
+      "credits": [
+        "P. Erdős (1955) — Minimum Overlap Problem (#36)",
+        "L. Moser (1959) — Lower bound sqrt(4 - sqrt(15))",
+        "P. Swinnerton-Dyer & J. K. Haugland (1996, 2016, arXiv:1609.08000) — Continuum equivalence & step-function bounds",
+        "K. M. Anstreicher (2009) & E. P. White (2022, arXiv:2201.05704) — Semidefinite lower bounds",
+        "B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025, arXiv:2511.02864)",
+        "M. Yuksekgonul et al. (2026, arXiv:2601.16175), J. Bicker (2026, Aster, arXiv:2602.07040), S. Kim & M. Pilanci (2026, arXiv:2606.31182)",
+        "Liam Price (2026, 0.38055470), Atris Labs (2026, 0.3808585504), and Will Kirschenman (2026, PR #420, 0.38059129 Arb)"
+      ],
+      "open_boundaries": [
+        "The exact value of Erdős's minimum overlap constant c* inside [0.380623402716, 0.3808585504] remains OPEN.",
+        "Atris Labs (2026) holds a tighter upper bound (0.3808585504) than this bundle's standalone PWL600 (0.380871622293) and Step1200 (0.380871622313) witnesses.",
+        "Lean 4.34.1 formally checks the 11-target integer/rational algebraic and frozen-constant core; the L^1 continuum density and Bessel-random-offset reduction are proved analytically in MANUSCRIPT.md."
+      ],
+      "related_links": [
+        {
+          "label": "Version 1.0.0 (gcy-p41) — 413-Leaf 5D Harmonic Archive (0.380600332185 <= c <= 0.380873604599)",
+          "url": "https://doi.org/10.5281/zenodo.24565495",
+          "relation": "Supersedes v1.0.0"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24565494",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "erdosproblems.com Problem #36 — GitHub Issue #557",
+          "url": "https://github.com/teorth/erdosproblems/issues/557",
+          "relation": "Public Problem Thread"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Erdős Problem #36",
+        "minimum overlap",
+        "additive combinatorics",
+        "semidefinite programming",
+        "interval arithmetic"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Supersedes Version 1.0.0 (10.5281/zenodo.24565495) under Concept DOI 10.5281/zenodo.24565494. Atris Labs (2026) holds a tighter upper bound (0.3808585504, CITED); our self-contained upper witnesses (PWL600 <= 0.380871622293 and Step1200 <= 0.380871622313) suffice independently for the |h(f)| < 0.006 localization corollary. Exact c* remains OPEN."
+    },
+    {
+      "slug": "gcy-dbn-v2",
+      "version": "2.0.0",
+      "title": "Certified Conditional Upper Bound Λ < 19/125 = 0.152 for the de Bruijn–Newman Constant via Self-Contained 256-Bit Arb Multi-Anchor Rough-Mollified Collision Exclusion and Standalone Zero-Mathlib Lean 4",
+      "short_title": "Conditional de Bruijn–Newman Bound Λ < 19/125 = 0.152 (v2.0.0)",
+      "category": "Analytic Number Theory",
+      "domain": "Analytic Number Theory",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24592225",
+      "version_doi": "10.5281/zenodo.24592225",
+      "concept_doi": "10.5281/zenodo.24573019",
+      "record_url": "https://zenodo.org/records/24592225",
+      "doi_url": "https://doi.org/10.5281/zenodo.24592225",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24592225.svg",
+      "archive_filename": "gcy-dbn-v2.zip",
+      "archive_download_url": "https://zenodo.org/records/24592225/files/gcy-dbn-v2.zip?download=1",
+      "archive_size_bytes": 868571,
+      "archive_sha256": "f249fbb91918cb83fe1e11862f5b55b174e50f3e4a3bba2f85b9c62a440c7f7d",
+      "archive_md5": "fcb1b89d56361feb0d1d3ba196d6aefb",
+      "bundle_root_dir": "gcy-dbn-v2",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained GCY-2 Version 2.0.0 offline verification deposit (superseding v1.0.0 DOI 10.5281/zenodo.24573020) certifying the conditional upper bound Lambda < 19/125 = 0.152 anchored exclusively on peer-reviewed Platt–Trudgian (2021) and Polymath15 (2019), eliminating all I1–I7 premises and held .tab files via live 256-bit Arb replay of all 43,040/43,040 rough-mollified 4-torus leaves, 41 continuation leaves + infinite branch, 313-box stationary separator, 277 half-line intervals, and standalone zero-Mathlib Lean 4.34.1.",
+      "headline_result": "Conditional upper bound `Lambda < 19/125 = 0.152` anchored solely on peer-reviewed Platt–Trudgian (2021) & Polymath15 (2019): `43,040/43,040` 4-torus leaves + `313`-box separator + `277` half-line intervals live in 256-bit Arb + `23/23` Lean 4.34.1 targets (`0` I1–I7 premises, `0` held `.tab` files).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/RiemannDBNV2.lean, trustLevel = 0, 49 constants, 23/23 pinned canonical Expr targets, 13 local non-theorem declarations / 33 distinct pinned SHA-256 hashes, exact == axioms: 8 empty, 15 [propext], 0 Classical.choice, 0 Quot.sound, 6/6 planted Lean controls refuted by decide) proving quantified algebraic, Cauchy–Schwarz, mollifier-division, Fourier tail-truncation, diagonal-Hessian, 4-anchor stitching, Lax drift, and exact rational margin lemmas, paired with complete real/complex analytic derivations in MANUSCRIPT.md §2.",
+        "COMPUTED": "Clean-room 256-bit Arb replay live by default across all 4 anchors (43,040/43,040 exact half-torus dyadic leaves, 0 holes/overlaps, min_net_lb >= 2.0872e-4), 41 continuation leaves + infinite branch H = 4,000,000, 4-patch 313-box stationary separator on [0, 1/5] x [0, 1] with 4/4 direct 691,008-term checks within 2.07e-61, 277-interval half-line Proposition H caps (g >= 13.4459 > 12, |u'| >= 2.27795e-5 > 0), exact Lean/MANUSCRIPT/README parity, and 15/15 planted Python/Arb controls rejected (0 AST asserts, 0 writes).",
+        "CONDITIONAL": "Lambda < 19/125 = 0.152 is explicitly labeled CONDITIONAL on cited peer-reviewed external theorems (Platt–Trudgian 2021, Polymath15 2019, Pólya 1927, Lax 1944, de Bruijn 1950, Csordas–Norfolk–Varga 1986, Csordas–Smith–Varga 1994, Ki–Kim–Lee 2009) and independent specialist review; zero reliance on unrefereed 2026 preprints.",
+        "CITED": "Pólya (1927), Lax (1944), de Bruijn (1950), Newman (1976), Csordas–Norfolk–Varga (1986), Csordas–Smith–Varga (1994), Ki–Kim–Lee (2009), Johansson (2017, Arb/FLINT), Polymath15 (2019), Rodgers–Tao (2020), Platt–Trudgian (2021, H = 3,000,175,332,800, Lambda <= 0.20); two-tier transparency comparison separates unrefereed 2026 preprints (Gomila, Kornaus, Mosaic Intelligence, Gordon, Planat–Raymond arXiv:2611.06245, Raymond, Hakimoglu-Brown).",
+        "OPEN": "The Riemann hypothesis (Lambda = 0, given Rodgers–Tao Lambda >= 0), external peer review, and full formalization of complex analysis and Arb/Acb ball evaluations in Lean remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/RiemannDBNV2.lean"
+        ],
+        "target_declarations": 23,
+        "constants_replayed": 49,
+        "zero_axiom_declarations": 8,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext"
+        ],
+        "planted_lean_controls_rejected": 6,
+        "planted_python_controls_rejected": 15
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-dbn-v2/gcy-dbn-v2 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-dbn-v2/gcy-dbn-v2 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "numpy",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~167–210s (full 43,040 leaves + Lean 4.34.1) / ~179s (--skip-lean)",
+        "sha256sums_entries": 10,
+        "total_inner_files": 11,
+        "crlf_preserved_files": 0,
+        "notes": "GCY-2 zero-write, zero-assert verifier replaying all 43,040/43,040 half-torus leaves live in 256-bit Arb by default, 33 distinct B3+ Lean SHA-256 pins, exact == axiom checks, and 15/15 Python + 6/6 Lean planted controls."
+      },
+      "credits": [
+        "G. Pólya (1927), P. D. Lax (1944), N. G. de Bruijn (1950) & C. M. Newman (1976)",
+        "G. Csordas, T. S. Norfolk & R. S. Varga (1986); G. Csordas, W. Smith & R. S. Varga (1994); H. Ki, Y.-O. Kim & J. Lee (2009)",
+        "F. Johansson (2017) — Arb arbitrary-precision ball arithmetic (FLINT)",
+        "D. H. J. Polymath / Polymath15 (2019, Res. Math. Sci. 6, Paper 31) — Effective collision-exclusion framework",
+        "B. Rodgers & T. Tao (2020, Forum of Mathematics, Pi) — Proof of Newman's conjecture Lambda >= 0",
+        "D. Platt & T. Trudgian (2021, Bull. LMS 53(3)) — Finite RH to H = 3,000,175,332,800 and peer-reviewed Lambda <= 0.20",
+        "Unrefereed 2026 preprints transparently compared in MANUSCRIPT.md: Gomila, Kornaus, Mosaic Intelligence, Gordon, Planat–Raymond (arXiv:2611.06245), Raymond, Hakimoglu-Brown (arXiv:2610.12803)"
+      ],
+      "open_boundaries": [
+        "By Rodgers & Tao (2020), Lambda >= 0 (CITED); the Riemann hypothesis (Lambda = 0) remains strictly OPEN.",
+        "Theorem 2.1 is explicitly CONDITIONAL on cited peer-reviewed external theorems (Platt–Trudgian 2021, Polymath15 2019, and classical analytic prerequisites) and independent external specialist review.",
+        "Full formalization of complex analysis and Arb/Acb ball evaluations inside Lean remains OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Version 1.0.0 (gcy-dbn-0170-v1) — Earlier Conditional Certificate Sets (17/100, 343/2000, 43/250)",
+          "url": "https://doi.org/10.5281/zenodo.24573020",
+          "relation": "Supersedes v1.0.0"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24573019",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "de Bruijn-Newman constant",
+        "Riemann hypothesis",
+        "Arb interval arithmetic",
+        "collision exclusion",
+        "Dirichlet mollifier"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "CONDITIONAL exclusively on cited peer-reviewed external theorems (Platt–Trudgian 2021, Polymath15 2019, Pólya 1927, Lax 1944, de Bruijn 1950, Csordas–Norfolk–Varga 1986, Csordas–Smith–Varga 1994, Ki–Kim–Lee 2009) and independent specialist review; zero unrefereed Re(s) > 7/8 zero-free strip imports, zero I1–I7 premises, zero held .tab files. By Rodgers–Tao (2020), Lambda >= 0 (CITED), so the Riemann hypothesis (Lambda = 0) remains strictly OPEN."
+    },
+    {
+      "slug": "gcy-ns-clay2000-v1",
+      "version": "1.0.0",
+      "title": "Clay 2000 Navier–Stokes Wording, Fefferman's Errata, and Competitor Obstructions: All-Time Escape from Rest, Unforced Equivalence, Literal-Erratum Analysis, and a Complete 440,401,920-Reading Map",
+      "short_title": "Clay 2000 Navier–Stokes Wording, Errata & 440,401,920-Reading Map",
+      "category": "Fluid Dynamics & PDE",
+      "domain": "Fluid Dynamics & Partial Differential Equations",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24592416",
+      "version_doi": "10.5281/zenodo.24592416",
+      "concept_doi": "10.5281/zenodo.24592415",
+      "record_url": "https://zenodo.org/records/24592416",
+      "doi_url": "https://doi.org/10.5281/zenodo.24592416",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24592416.svg",
+      "archive_filename": "gcy-ns-clay2000-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24592416/files/gcy-ns-clay2000-v1.zip?download=1",
+      "archive_size_bytes": 81628,
+      "archive_sha256": "bf5e02a317cee2e09d62cc3b64ccc098b27fe3511d309496551afc524bc1fa41",
+      "archive_md5": "d420b8581b35608d6486da109cda1654",
+      "bundle_root_dir": "gcy-ns-clay2000-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible GCY-2 mathematical audit and standalone zero-Mathlib Lean 4.34.1 verification deposit examining Fefferman's 2000 Clay Navier–Stokes wording (A)–(D) and official undated Errata: proving all-time slide-through escape from rest for printed (D), unforced (B) equivalence across printed and periodic-pressure wordings, literal-erratum competitor obstructions and exact rational/Gauss–Legendre sign-pattern checks, Tychonoff heat-shear non-uniqueness, and the exact 16-clause 440,401,920-reading decision map.",
+      "headline_result": "Master audit of Clay 2000 Navier–Stokes (A)–(D) & official Errata: unforced `(A)` & `(B)` remain strictly `OPEN`; printed `(D)` from rest has NO breakdown (all-time smooth slide-through escape, `PROVED`); unforced `(B)` wording equivalence (`PROVED`); exact `440,401,920`-reading map (`81.61%` decided) & `14/14` Lean 4.34.1 core targets.",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 algebraic, logical, Diophantine, and arithmetic core (lean/NSClay2000Certified.lean, trustLevel = 0, 113 constants, 14/14 pinned canonical Expr theorem types, 27/27 pinned local helper definitions, 5 targets strictly axioms = [], 9 targets axioms = [propext], 0 Classical.choice, 0 Quot.sound, 6/6 standalone planted Lean controls refuted by decide) plus written PDE derivations and summaries in MANUSCRIPT.md §§2–5 (Theorem 1 all-time slide-through escape from rest with H^3 barrier comparison, Theorem 2 unforced (B) equivalence, and Theorem 3 bounded-gradient weighted L^2 periodicity recovery and competitor exclusions).",
+        "COMPUTED": "Pure Python 3 stdlib verification from scratch (scripts/verify_bundle.py, 0 AST asserts, 0 writes): exact rational polynomial weak-form sign witness (-180,-50,648,-94,-324)/248,935,680,000 + 2-panel composite 12-point Gauss–Legendre 24-node check, exact N = 800 Tychonoff heat-shear sign-change enclosure and Cauchy tail bound (4.3), exact 440,401,920-reading combinatorial recount (68.66%/88.40%/77.30%/92.09%, 81.61% combined), Stage 1B algebraic checks, live bridge-axiom cross-check, and 10/10 isolated planted Python controls rejected.",
+        "CONDITIONAL": "Refutation of Tao Conjecture 1.8 (NO for every spatial period L > 0) and L_{per,p} superlinear growth lower bound are CONDITIONAL on the CITED periodic breakdown corollary (NavierStokesAndEuler, Apache-2.0 commit f9e8bc5b, MANUSCRIPT.md [3]); common-force (C) meaning 1 is CONDITIONAL on CITED small-data global existence.",
+        "CITED": "17 primary references in MANUSCRIPT.md §6: Fefferman (2000 & undated CMI Errata), Leray (1934), Tychonoff (1935), Hopf (1951), Seeley (1964), Fujita–Kato (1964), Ladyzhenskaya (1969), Caffarelli–Kohn–Nirenberg (1982), Kato (1984), Giga–Miyakawa (1985), Temam (2001), Tao (2011/2013, Analysis & PDE 6(1)), Córdoba–Martínez-Zoroa (2023, 2024), Cheskidov–Dai–Palasek (2025/2026), NavierStokesAndEuler (2026, Apache-2.0 commit f9e8bc5b, full primary citation in MANUSCRIPT.md [3]), The Formal Conjectures Authors (2026), and Bastounis–Circelli–Hansen (2026, arXiv:2610.08144).",
+        "OPEN": "Unforced 3D Navier–Stokes global regularity and smooth breakdown — Clay statements (A) and (B) — non-rest printed (D), literal-erratum L_{per,p} without growth bounds, and independent correctness of the natural-language PDF accompanying NavierStokesAndEuler (commit f9e8bc5b) remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/NSClay2000Certified.lean"
+        ],
+        "target_declarations": 14,
+        "constants_replayed": 113,
+        "zero_axiom_declarations": 5,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext"
+        ],
+        "planted_lean_controls_rejected": 6,
+        "planted_python_controls_rejected": 10
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-ns-clay2000-v1/gcy-ns-clay2000-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-ns-clay2000-v1/gcy-ns-clay2000-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~15s (full Lean 4.34.1) / ~3s (--skip-lean)",
+        "sha256sums_entries": 8,
+        "total_inner_files": 9,
+        "crlf_preserved_files": 0,
+        "notes": "GCY-2 pure Python 3 stdlib (zero third-party pip deps), 0 AST asserts, 0 writes, B3+ canonical Expr target/helper pinning (14 targets, 27 helpers), live bridge-axiom parity cross-check, and 10/10 Python + 6/6 Lean planted controls."
+      },
+      "credits": [
+        "C. L. Fefferman (2000 & official undated CMI Errata page) — Clay Millennium Navier–Stokes problem statement",
+        "J. Leray (1934), A. N. Tychonoff (1935), E. Hopf (1951), R. T. Seeley (1964) & O. A. Ladyzhenskaya (1969)",
+        "H. Fujita & T. Kato (1964), L. Caffarelli, R. Kohn & L. Nirenberg (1982), T. Kato (1984), Y. Giga & T. Miyakawa (1985), R. Temam (2001)",
+        "T. Tao (2011/2013, arXiv:1108.1165, Analysis & PDE 6(1)) — Localisation and compactness properties",
+        "D. Córdoba & L. Martínez-Zoroa (2023 arXiv:2309.08495; 2024 arXiv:2410.22920) & A. Cheskidov, M. Dai & S. Palasek (2025/2026 arXiv:2511.09556v2)",
+        "NavierStokesAndEuler (2026, Apache-2.0 commit f9e8bc5b) — Formal Lean statements for (C) and intended-erratum (D) (full primary author & repository citation in MANUSCRIPT.md [3])",
+        "A. Bastounis, F. Circelli & A. C. Hansen (2026, arXiv:2610.08144) — NL-vs-Lean mismatch audit"
+      ],
+      "open_boundaries": [
+        "Classical unforced 3D Navier–Stokes global regularity and smooth breakdown — Clay statements (A) on R^3 and (B) on R^3/Z^3 — remain strictly OPEN.",
+        "Non-rest initial data under printed (D), unconditional velocity-periodicity recovery without growth bounds in L_{per,p}, and independent correctness of the natural-language PDF accompanying NavierStokesAndEuler remain OPEN.",
+        "Companion Mathlib formalizations listed in manifest/legacy_mathlib_modules.json are archival inventory pending public release and are not claimed as publicly verified from this standalone zip."
+      ],
+      "related_links": [
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24592415",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Navier-Stokes equations",
+        "Clay Millennium Problem",
+        "spatially periodic PDE",
+        "errata audit",
+        "Galilean invariance"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "CRITICAL SCOPE STATEMENT: Classical unforced 3D Navier–Stokes global regularity and smooth breakdown — Clay statements (A) on R^3 and (B) on R^3/Z^3 — remain strictly OPEN. Forced (C) and intended-erratum (D) YES (Lean-certified statement) cells are strictly CITED from NavierStokesAndEuler (2026, Apache-2.0 commit f9e8bc5b; full author citation in MANUSCRIPT.md [3]), with Bastounis–Circelli–Hansen (2026, arXiv:2610.08144) reporting concrete NL-vs-Lean mismatches while disclaiming claims on NL proof correctness (which remains OPEN). Companion Mathlib modules in manifest/legacy_mathlib_modules.json are archival pointers pending public release and are NOT claimed as publicly verifiable from this standalone zip.",
+      "overview_summary_paragraphs": [
+        "This standalone GCY-2 archive audits the literal 2000 wording and official undated Errata page of Charles L. Fefferman's Clay Mathematics Institute Navier–Stokes Millennium Prize Problem statement (A)–(D) (audited CMI PDF SHA-256 `c1b5f27b1a64705cfaf1afceea513db5deedca8a18ca56ab32e7f86445a06d0c`). Classical unforced 3D Navier–Stokes global regularity and smooth breakdown — Clay statements **(A)** on `R^3` and **(B)** on `R^3/Z^3` — remain strictly **OPEN**.",
+        "**Theorem 1 (Printed 2000 `(D)` from Rest — `PROVED` paper derivation; algebraic/Diophantine core Lean-checked):** Because printed equations `(8)` and `(10)` omit spatial periodicity of the pressure `p`, every viscosity `nu > 0` and every admissible spatially periodic force admits a global smooth slide-through escape from rest with periodic velocity and linearly tilting pressure, establishing NO breakdown from rest under the printed 2000 wording (with explicit `H^3` energy inequality and barrier comparison; non-rest printed `(D)` remains **OPEN**).",
+        "**Theorem 2 (Unforced `(B)` Equivalence — `PROVED` paper derivation; Galilean core Lean-checked):** Makes explicit Tao (2011/2013, §3 & Lemma 4.1(ii)), proving full equivalence of unforced `(B)` between the printed 2000 wording and the periodic-pressure Errata.",
+        "**Theorem 3 (Literal-Erratum Analysis & Competitor Obstructions — `PROVED` / `COMPUTED` / `CONDITIONAL` / `OPEN`):** Under literal replacement of `(10)` by `(E2)` without periodic pressure, there is NO breakdown from rest. With periodic pressure (`L_{per,p}`), the weak-form sign error between printed `(12)` and `(E2)` is verified from scratch by exact rational integration (`(-180, -50, 648, -94, -324) / 248,935,680,000`) and 2-panel composite 12-point Gauss–Legendre quadrature (`24` nodes), weighted `L^2` energy recovers velocity periodicity under bounded velocity and gradient, additive-shear/linear/polynomial/one-cell competitors are excluded, and Tychonoff's heat shear provides a zero-force non-periodic control (`N = 800` exact rational sign-change enclosure and Cauchy tail bound `(4.3)`). Unrestricted `L_{per,p}` remains **OPEN**.",
+        "**Theorem 4 (16-Clause `440,401,920`-Reading Map & Tao Conjecture 1.8 — `PROVED` arithmetic core + `COMPUTED` + `CONDITIONAL`):** Verifies the exact 16-clause product `440,401,920` and five decision-list columns (`(A)` `68.66%`, `(B)` `88.40%`, `(C)` `77.30%`, `(D)` `92.09%`, overall `81.61%`), and derives that Tao Conjecture 1.8 is false (`NO`) for every period `L > 0` conditionally on the cited periodic breakdown corollary (`NavierStokesAndEuler`, commit `f9e8bc5b`, full primary citation in `MANUSCRIPT.md [3]`).",
+        "Read the complete, unmodified bit-identical manuscript including the Master Answer Key, Formal-to-Informal Bridge table, and all 17 primary references directly in `MANUSCRIPT.md` above."
+      ]
+    },
+    {
+      "slug": "gcy-p67",
+      "version": "1.0.0",
+      "title": "Unconditional Strong-Coupling Correlation-Decay and Unrestricted L^2 Langevin Spectral-Gap Bounds for Four-Dimensional Lattice Yang–Mills Theory (SU(3) to beta_W = 0.7230, SU(2) to beta_W = 0.5325), Exact Rooted Minimum-Edge-Degree-2 Plaquette-Complex Counts c(15)–c(20) with Fernández–Procacci Cluster Bounds, and Finite-Volume (2 × 2) × ∞ SU(2) Transfer-Matrix Gaps",
+      "short_title": "4D Lattice Yang–Mills Unconditional Strong-Coupling Bounds (SU(3) 0.7230, SU(2) 0.5325) & c(15)–c(20)",
+      "category": "Lattice Gauge Theory & Mathematical Physics",
+      "domain": "Lattice Gauge Theory & Mathematical Physics",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24592592",
+      "version_doi": "10.5281/zenodo.24592592",
+      "concept_doi": "10.5281/zenodo.24592591",
+      "record_url": "https://zenodo.org/records/24592592",
+      "doi_url": "https://doi.org/10.5281/zenodo.24592592",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24592592.svg",
+      "archive_filename": "gcy-p67-ym-su3-07230-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24592592/files/gcy-p67-ym-su3-07230-v1.zip?download=1",
+      "archive_size_bytes": 153397,
+      "archive_sha256": "10e1a86bc3c4bd96b6ffd1e8d9038559a055665d287423c0136c84b4f54dd61e",
+      "archive_md5": "934f27b8a828dac9dcbd1805cbef1a18",
+      "bundle_root_dir": "gcy-p67-ym-su3-07230-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "In the strong-coupling (small beta_W) lattice regime (not a continuum 4D Yang–Mills mass gap), this GCY-2 deposit continues gcy-p66 (10.5281/zenodo.24574537) by proving every Section 2.4 analytical block-to-global bridge unconditionally in Sections 2–5, pushing 4D SU(3) to beta_W = 0.7230 and SU(2) to beta_W = 0.5325 for correlation decay (H2) and unrestricted L^2 Langevin spectral gaps, computing exact rooted minimum-edge-degree-2 plaquette-complex counts c(15)–c(20) with Fernández–Procacci vs. Kotecký–Preiss cluster thresholds, and certifying finite-volume (2 x 2) x inf SU(2) transfer-matrix gaps.",
+      "headline_result": "Unconditional 4D strong-coupling (H2) & unrestricted `L^2` Langevin gaps: `SU(3)` to `beta_W = 0.7230` (`3.856x` SZZ; `rho_unr >= 2.684e-7`), `SU(2)` to `0.5325` (`6.390x` SZZ; `rho_unr >= 2.337e-6`), exact `c(15)..c(20)` (`c(20) = 456,960`) with `FP > KP`, `(2x2)xinf` `SU(2)` gap `>= 0.4195`, and `30/30` Lean 4.34.1 targets.",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Complete analytical block-to-global proofs in MANUSCRIPT.md §§2–5 (overlapping-block Glauber–Poisson (H2) decay, SC_Lip perturbation lift, 2^k-Cauchy–Schwarz spectral transfer, M-matrix weighted-Glauber block Poincaré, Two-Scale Variance combiner, 48-class weighted-PF contraction, su(3) 8/9 and shifted root-block bounds, CD(K_l, 8) Lichnerowicz boost, 6-staple alignment, Holley–Stroock rho_u dominance, SU(2) Hölder and 4-plaquette Weyl bounds) paired with standalone zero-Mathlib Lean 4.34.1 core (lean/YMWaveKCertified.lean, trustLevel = 0, 362 constants, 30/30 all-quantified Int/Nat/List targets with B3+ pinned types and 62/62 pinned local helpers, exact == axioms: 1 [propext], 29 [Quot.sound, propext], 0 Classical.choice, 9/9 planted Lean controls refuted by decide).",
+        "COMPUTED": "256-bit FLINT Arb / exact fmpq_mat certification of 4D SU(3) (S-P_1 @ 0.6720, S-P_{150} @ 0.7110, weighted-PF SC_Lip @ 0.7200, (H2) & unrestricted L^2 Langevin gap @ 0.7230) and 4D SU(2) (weighted-PF SC_Lip @ 0.5305, (H2) & unrestricted L^2 Langevin gap @ 0.5325), exact 4D rooted minimum-edge-degree-2 counts c(15) = 2,520 through c(20) = 456,960 (reproduced in < 60 MB RAM by bundled Rust src/dfs_c20.rs across min/sym-b2/mrv pivot orders) with c(20) FP > KP cluster bounds across U(1), SU(2), SU(3), SU(4), finite-volume (2 x 2) x inf SU(2) 16-subsector transfer-matrix gaps (beta in {1/2, 1, 3/2, 2}, global gap >= 0.4195 at beta = 2), and 16/16 planted Python controls rejected (0 AST asserts, 0 writes).",
+        "CITED": "28 primary-source references in MANUSCRIPT.md §7.2: Wilson (1974), Osterwalder–Seiler (1978), Bars–Green (1979), Münster–Weisz (1980), Münster (1981), Seiler (1982), Drouffe–Zuber (1983), Bakry–Émery (1985), Dobrushin–Shlosman (1985), Kotecký–Preiss (1986), Holley–Stroock (1987), Balaban (1989), Zegarlinski (1992), Fernández–Procacci (2007), Otto–Reznikoff (2007), Johansson (2017), Chatterjee (2019), Bauerschmidt–Bodineau (2019), Shen–Zhu–Zhu (2023), and Jaffe–Witten (2000/2006).",
+        "OPEN": "Intermediate-coupling crossover (beta_W > 0.7230 for 4D SU(3), beta_W > 0.5325 for 4D SU(2)), thermodynamic-limit transfer matrices (L_s -> inf), and the 4D continuum Yang–Mills existence and mass-gap problem remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/YMWaveKCertified.lean"
+        ],
+        "target_declarations": 30,
+        "constants_replayed": 362,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 9,
+        "planted_python_controls_rejected": 16
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p67/gcy-p67-ym-su3-07230-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p67/gcy-p67-ym-su3-07230-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "numpy",
+          "scipy",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~290s (full Arb + Lean 4.34.1) / ~285s (--skip-lean) / ~30s (--only-lean)",
+        "sha256sums_entries": 12,
+        "total_inner_files": 13,
+        "crlf_preserved_files": 0,
+        "notes": "GCY-2 zero-write, zero-assert verifier (16/16 Python + 9/9 Lean planted controls, 30/30 pinned targets + 62/62 pinned helpers); optional --recompute-boxes --run-rust-c20 replays upstream 4D TM4 boxes and compiles bundled src/dfs_c20.rs (~30 min)."
+      },
+      "credits": [
+        "K. G. Wilson (1974), K. Osterwalder & E. Seiler (1978), I. Bars & F. Green (1979), E. Seiler (1982)",
+        "G. Münster & P. Weisz (1980), G. Münster (1981), J.-M. Drouffe & J.-B. Zuber (1983) — Strong-coupling surface & cluster expansions",
+        "D. Bakry & M. Émery (1985), R. L. Dobrushin & S. B. Shlosman (1985), R. Kotecký & D. Preiss (1986), R. Holley & D. Stroock (1987)",
+        "T. Balaban (1989), B. Zegarlinski (1992), R. Fernández & A. Procacci (2007), F. Otto & M. G. Reznikoff (2007)",
+        "F. Johansson (2017, Arb/FLINT), S. Chatterjee (2019), R. Bauerschmidt & T. Bodineau (2019), H. Shen, R. Zhu & X. Zhu (2023)",
+        "A. Jaffe & E. Witten (2000/2006) — Clay Millennium Yang–Mills problem statement"
+      ],
+      "open_boundaries": [
+        "Intermediate-coupling crossover above beta_W = 0.7230 for 4D SU(3) and beta_W = 0.5325 for 4D SU(2) remains OPEN (0.7240 SU(3) saturates at 1.002203; 0.5330 SU(2) saturates at 1.000559).",
+        "Thermodynamic-limit (L_s -> inf) transfer-matrix spectral gaps beyond finite (2 x 2) x inf remain OPEN.",
+        "Constructing four-dimensional continuum Yang–Mills theory and proving a continuum mass gap (Jaffe–Witten 2000) remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Continues gcy-p66 — 4D Strong-Coupling Block Contractions (SU(3) 0.6800, SU(2) 0.5073)",
+          "url": "https://doi.org/10.5281/zenodo.24574537",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24592591",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "lattice Yang-Mills theory",
+        "strong coupling",
+        "Dobrushin uniqueness",
+        "Langevin spectral gap",
+        "Fernandez-Procacci cluster expansion",
+        "plaquette-complex enumeration"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Strictly quantitative strong-coupling (small beta_W) lattice regime (Osterwalder–Seiler 1978 already establishes a qualitative strong-coupling gap for sufficiently small beta_W > 0); NOT a continuum 4D Yang–Mills mass gap. Continues gcy-p66 (10.5281/zenodo.24574537), proving all gcy-p66 Section 2.4 analytical bridges unconditionally in MANUSCRIPT.md Sections 2–5. Intermediate crossover (beta_W > 0.7230 SU(3), > 0.5325 SU(2)), thermodynamic-limit transfer matrices, and 4D continuum Yang–Mills existence and mass gap remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-ens-count3-v1",
+      "version": "1.0.0",
+      "title": "Higher-Arity Base-Dual Density Bounds, Matching-Complex Loose-Triangle Euler Laws, All-Rank Symplectic Non-Factorable Annihilators, and Reed-Muller Seam-1B Boundaries in Algebraic Proof Complexity over F_2",
+      "short_title": "Higher-Arity ENS/Count_3(H) Proof Complexity, Euler Laws & Symplectic Annihilators",
+      "category": "Quantum Circuits, Proof Complexity & Verification",
+      "domain": "Algebraic Proof Complexity",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24592841",
+      "version_doi": "10.5281/zenodo.24592841",
+      "concept_doi": "10.5281/zenodo.24592840",
+      "record_url": "https://zenodo.org/records/24592841",
+      "doi_url": "https://doi.org/10.5281/zenodo.24592841",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24592841.svg",
+      "archive_filename": "gcy-ens-count3-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24592841/files/gcy-ens-count3-v1.zip?download=1",
+      "archive_size_bytes": 103845,
+      "archive_sha256": "0e15ada7e9cd451b1816710a6ef256d31e88e1554d96bb758c974046c4457607",
+      "archive_md5": "6707ca53406d258a9fd3f2c3b5e80679",
+      "bundle_root_dir": "gcy-ens-count3-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible GCY-2 algebraic proof-complexity manuscript and pure-stdlib Python + standalone zero-Mathlib Lean 4.34.1 verification deposit over F_2 studying four concrete seams for Count_3(H) refutations: all-arity step-r dual-density no-go ceilings (Theta(s^{1-1/r})), exact matching-complex loose-triangle Euler polynomial laws, complete all-rank general symplectic annihilator classification with constructive HasF2Dim isomorphisms (ordinary AI = 2 vs. facAnnDeg), and constructive Reed–Muller minimum-weight / conditional narrow-regime Seam-1B boundaries.",
+      "headline_result": "Four `F_2` proof-complexity theorems (`6/6` Lean 4.34.1 targets, `799` constants, `112` pinned helpers, `0 Classical.choice`, `2` strictly `axioms = []`): all-arity `Theta(s^{1-1/r})` no-go ceiling, exact `Count_3(H)` degree-3 loose-triangle Euler law, all-rank symplectic `Ann_{<=d}` classification (`AI = 2` vs `facAnnDeg`), and conditional narrow-regime Seam-1B bound (`M >= 2^Delta`).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "CONJECTURED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Complete derivations in MANUSCRIPT.md §§1–8 paired with standalone zero-Mathlib Lean 4.34.1 algebraic/combinatorial core (lean/ENSCount3.lean, trustLevel = 0, 799 constants, 6/6 pinned canonical Expr headline targets, 112/112 pinned transitive local helpers, exact == axioms: 2 strictly [], 1 [propext], 3 [propext, Quot.sound], 0 Classical.choice across all 799 constants, 5/5 planted Lean controls refuted with exact diagnostics + 5/5 compiling true twins): step-r binomial ratio and mixed-degree dual-density law, matching-complex Koszul syzygy and exact degree-3 loose-triangle Euler polynomial, all-rank symplectic Ann_{<=d}(1+Q_t) and Ann_{<=d}(Q_t) with constructive HasF2Dim isomorphisms and AI = 2, constructive Reed–Muller 2^{s-d} <= wt(p), and zero-axiom substSmall recursion inequality.",
+        "COMPUTED": "Pure Python 3 stdlib exact F_2 RREF verification (scripts/verify_bundle.py, 0 third-party pip packages, 0 AST asserts, 0 writes): exact step-r ceilings (11, 48, 97, 144), sparse cubic RREF (1171/1471), 11 linear Count_3(H) hypergraph RREF matrices confirming dual_3 = chi_3(H) (plus 1 not in I_3 establishing d_NS >= 4 at n = 28, c = 3; Goodman lower floor T_3 >= 702 and 60,000 SA swaps T_3 = 785 at n = 26, c = 3), all t = 1..4 symplectic annihilators + dummy lifts + Arf-1 + NAND_2/OR_2 RREF, exhaustive 65,808-function RM verification for s = 1..4 + 300 random s = 10/12 checks, and 15/15 real-path planted Python mutation controls rejected.",
+        "CONDITIONAL": "Theorem 4 narrow-regime Seam-1B gate lower bound M >= 2^Delta is CONDITIONAL on 1 not in I_{<=d'}(F|_{a+V}) and an arity gap r' >= d' + Delta (with Seam-1B placement 12 > d_NS on the illustrative s' = 56 instance additionally CONDITIONAL on d_NS < 12); Theorem 2 survival-cliff explanation is CONDITIONAL on degree-3 Koszul acyclicity.",
+        "CITED": "Cook–Reckhow (1979), Razborov (1987), Smolensky (1987), Razborov–Rudich (1997), Clegg–Edmonds–Impagliazzo (1996), BIKPP (1996), BIKPRS (1996/97), Grigoriev (1998, 2001), Impagliazzo–Pudlák–Sgall (1999), Ben-Sasson–Impagliazzo (1999), Buss–Grigoriev–Impagliazzo–Pitassi (2001), Ben-Sasson–Wigderson (2001), Grochow–Pitassi (2014), Krajíček (1994, 1995, 2019), Dickson (1901), Reed (1954), Muller (1954), Goodman (1959), Dillon (1974), Rothaus (1976), Courtois–Meier (2003), and Carlet–Feng (2008).",
+        "CONJECTURED": "Non-existence of a linear 3-uniform vertex-degree-9-regular hypergraph on n = 26 vertices with T_3 <= 728 (between Goodman floor 702 and 60k-step SA best 785) is CONJECTURED (existence remains strictly OPEN).",
+        "OPEN": "Existence of a linear vertex-degree-9-regular 3-uniform hypergraph on 26 vertices with T_3 <= 728, continuous-spectrum mixed-arity Seam 1B, linear-degree Seam 3 survival/decay on sparse Count_3(H), general k >= 3 composite annihilator classification, full AC^0[2]-Frege, Frege, Extended Frege super-polynomial lower bounds, and unconditional P != NP remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/ENSCount3.lean"
+        ],
+        "target_declarations": 6,
+        "constants_replayed": 799,
+        "zero_axiom_declarations": 2,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 5,
+        "planted_python_controls_rejected": 15
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-ens-count3-v1/gcy-ens-count3-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-ens-count3-v1/gcy-ens-count3-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~250s (full F_2 RREF + Lean 4.34.1) / ~240s (--skip-lean)",
+        "sha256sums_entries": 13,
+        "total_inner_files": 14,
+        "crlf_preserved_files": 0,
+        "notes": "GCY-2 pure Python 3 stdlib (zero third-party pip packages), 0 AST asserts, 0 writes, FIPS 180-4 SHA-256 B3+ pinning of 6/6 target types + 112/112 transitive helpers, 5/5 planted Lean fails + 5/5 compiling true twins, and 15/15 real-path Python mutation controls."
+      },
+      "credits": [
+        "S. A. Cook & R. A. Reckhow (1979), A. A. Razborov (1987), R. Smolensky (1987), A. A. Razborov & S. Rudich (1997)",
+        "M. Clegg, J. Edmonds & R. Impagliazzo (1996); P. Beame, R. Impagliazzo, J. Krajíček, T. Pitassi & P. Pudlák (BIKPP, 1996)",
+        "S. Buss, R. Impagliazzo, J. Krajíček, P. Pudlák, A. Razborov & J. Sgall (BIKPRS, 1996/97)",
+        "D. Grigoriev (1998, 2001), R. Impagliazzo, P. Pudlák & J. Sgall (1999), E. Ben-Sasson & R. Impagliazzo (1999)",
+        "S. Buss, D. Grigoriev, R. Impagliazzo & T. Pitassi (2001), E. Ben-Sasson & A. Wigderson (2001), J. A. Grochow & T. Pitassi (2014), J. Krajíček (1994, 1995, 2019)",
+        "L. E. Dickson (1901), I. S. Reed (1954), D. E. Muller (1954), A. W. Goodman (1959), J. F. Dillon (1974), O. S. Rothaus (1976)",
+        "N. T. Courtois & W. Meier (2003) & C. Carlet & K. Feng (2008) — Algebraic immunity over F_2"
+      ],
+      "open_boundaries": [
+        "Unconditional super-polynomial lower bounds for full AC^0[2]-Frege, Frege, Extended Frege, and unconditional P != NP remain strictly OPEN.",
+        "Continuous-spectrum mixed-arity Seam 1B (d' + r' > d_NS without an arity gap), linear-degree (k = Theta(s)) Seam 3 survival on sparse Count_3(H), and general k >= 3 composite annihilator classification remain OPEN.",
+        "Existence of a linear 3-uniform vertex-degree-9-regular hypergraph on 26 vertices with T_3 <= 728 remains strictly OPEN (non-existence CONJECTURED)."
+      ],
+      "related_links": [
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24592840",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "algebraic proof complexity",
+        "Polynomial Calculus",
+        "Extended Nullstellensatz",
+        "algebraic immunity",
+        "Reed-Muller codes"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "CRITICAL SCOPE STATEMENT (OPEN): Unconditional super-polynomial lower bounds for full AC^0[2]-Frege, Frege, Extended Frege, continuous-spectrum mixed-arity Seam 1B (without an arity gap), linear-degree (k = Theta(s)) Seam 3 survival on sparse Count_3(H), existence of a linear vertex-degree-9-regular 3-uniform hypergraph on 26 vertices with T_3 <= 728, general k >= 3 composite annihilator classification, and unconditional P != NP remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-3body-orbits-v1",
+      "version": "1.0.0",
+      "title": "Computer-Assisted Arb Certification of 34 Planar Three-Body Periodic Orbits, Exact Broken-Geodesic Morse Indices, and Conditional KAM Twist Diagnostics",
+      "short_title": "34 Planar Three-Body Periodic Orbits, Morse Indices & KAM Diagnostics",
+      "category": "Celestial Mechanics & Dynamical Systems",
+      "domain": "Celestial Mechanics & Periodic Orbits",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24593127",
+      "version_doi": "10.5281/zenodo.24593127",
+      "concept_doi": "10.5281/zenodo.24593126",
+      "record_url": "https://zenodo.org/records/24593127",
+      "doi_url": "https://doi.org/10.5281/zenodo.24593127",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24593127.svg",
+      "archive_filename": "gcy-3body-orbits-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24593127/files/gcy-3body-orbits-v1.zip?download=1",
+      "archive_size_bytes": 157036,
+      "archive_sha256": "2a22912a12f38541daf3d56bdfce6cd6c6549768430132ed5274ba30512e0ea2",
+      "archive_md5": "4bc2d531d5b3add6ca111d2a5e19fff3",
+      "bundle_root_dir": "gcy-3body-orbits-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained GCY-2 256/384-bit Arb (python-flint) and standalone zero-Mathlib Lean 4.34.1 computer-assisted verification deposit auditing 35 planar Newtonian three-body periodic orbit candidates with masses (1, 1, m3), m3 in {1, 3/2, 31/16, 97/80}: certifying 34/35 periodic orbit boxes (>= 32 pairwise distinct via Q = T^2 |H|^3), 34/34 exact broken-geodesic Morse indices, 32/34 symplectic linear stabilities, monodromy order-4 non-resonance, and Cartesian Darboux KAM twist diagnostics, while transparently reporting two honest limits (butterfly-IV FAIL; yin-yang-II stability UNDETERMINED).",
+      "headline_result": "`34/35` Krawczyk-certified planar 3-body periodic orbits (`>= 32` pairwise distinct), `34/34` exact broken-geodesic Morse indices (`19` newly certified; `97/80` moth I `= 10 = 5+5`), `32/34` linear stabilities (`#29/#67/#87` stable; `#27–#32` unstable), `40/40` Lean 4.34.1 targets, and `2` honest limits (`#10` FAIL, `#15/#16` UNDETERMINED).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Paper + 256/384-bit Arb Krawczyk certification of 34/35 periodic orbit boxes with strict (vx, vy, T) containment, collision clearance, conserved integrals, and >= 32 pairwise distinct orbits (Proposition 33); 34/34 exact broken-geodesic Morse indices via Wirtinger-safe grouping (max ratio 0.819999 < 1) and Rump Sylvester congruence; 32/34 linear stabilities decided (0 conflicts); monodromy-derived order-4 non-resonance on figure-eight, moth I, and 97/80 moth I; paired with standalone zero-Mathlib Lean 4.34.1 core (lean/ThreeBodyCertified.lean, trustLevel = 0, 322 constants, 40/40 pinned canonical Expr target types, 29/29 pinned helpers, exact == axioms: 3 [], 3 [propext], 34 [Quot.sound, propext], 0 Classical.choice, 6/6 planted Lean controls refuted by decide).",
+        "COMPUTED": "Independent Cartesian Darboux 3rd-order jet + exact symplectic Lie-transform KAM twist cross-checks (Kepler-scaled figure-eight -15.372380 matching Kapela–Simó 2017 [-15.373, -15.372], equal-mass moth I -1230.088593134349, 97/80 moth I -232948.9002299600; 112/112 non-structural cubic divisors > 1e-10; 4 diagnostic flags explicitly disclosed), live Stage 2 Arb Krawczyk/monodromy/Morse replays, table/prose parity, and unified 12/12 NC01–NC12 planted Python/Arb controls rejected (0 AST asserts, 0 writes).",
+        "CONDITIONAL": "Accumulation of invariant 2-tori around equal-mass moth I and 97/80 moth I is explicitly CONDITIONAL on rigorous C^3 Picard jet remainder enclosures and classical KAM theory (Kolmogorov 1954; Arnold 1963; Moser 1962).",
+        "CITED": "21 references: Moore (1993), Chenciner–Montgomery (2000), Kapela–Zgliczyński (2003), Kapela–Simó (2007, 2017), Šuvakov–Dmitrašinović (2013), Li–Liao (2017), Li–Jing–Liao (2018), Dmitrašinović et al. (2018), Hristov et al. (2023), Hristov–Hristova (2024), Hristov–Hristova–Tanikawa (2025, 2026), Kolmogorov (1954), Arnold (1963), Moser (1962), Morse (1934), Bott (1956), Long (2002), Hu–Sun (2009), Rump (1994, 2010), Lohner (1987), and Johansson (2017, Arb/FLINT).",
+        "OPEN": "Item #10 (butterfly-IV, r_min = 2.869e-5) failed unregularized Cartesian Krawczyk contraction (requires Levi-Civita / Sundman regularization); yin-yang-II (#15/#16) linear stability remained UNDETERMINED at 384-bit; rigorous C^3 Picard jet remainder bounds, quantitative KAM torus size, and Arnold diffusion remain OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/ThreeBodyCertified.lean"
+        ],
+        "target_declarations": 40,
+        "constants_replayed": 322,
+        "zero_axiom_declarations": 3,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 6,
+        "planted_python_controls_rejected": 12
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-3body-orbits-v1/gcy-3body-orbits-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~157–214s (full Arb + Lean 4.34.1) / ~79s (--skip-lean)",
+        "sha256sums_entries": 10,
+        "total_inner_files": 11,
+        "crlf_preserved_files": 0,
+        "notes": "GCY-2 zero-write, zero-assert verifier (python-flint Arb + Lean 4.34.1, 40/40 pinned target types + 29/29 pinned helpers, unified 12/12 NC01–NC12 Python/Arb controls + 6/6 Lean controls; optional --recertify-all-orbits and --recertify-kam)."
+      },
+      "credits": [
+        "C. Moore (1993) & A. Chenciner & R. Montgomery (2000) — Figure-eight three-body choreography",
+        "T. Kapela & P. Zgliczyński (2003); T. Kapela & C. Simó (2007, 2017) — Computer-assisted 3-body periodic orbit & KAM certification",
+        "M. Šuvakov & V. Dmitrašinović (2013), X. Li & S. Liao (2017), X. Li, Y. Jing & S. Liao (2018), V. Dmitrašinović et al. (2018)",
+        "I. Hristov et al. (2023), I. Hristov & R. Hristova (2024), I. Hristov, R. Hristova & K. Tanikawa (2025, 2026) — 971-orbit stability catalogues",
+        "A. N. Kolmogorov (1954), V. I. Arnold (1963), J. Moser (1962) — KAM theory",
+        "M. Morse (1934), R. Bott (1956), Y. Long (2002), X. Hu & S. Sun (2009) — Morse index & symplectic stability",
+        "R. J. Lohner (1987), S. M. Rump (1994, 2010) & F. Johansson (2017, Arb/FLINT) — Validated ODE & interval matrix enclosures"
+      ],
+      "open_boundaries": [
+        "Item #10 (butterfly-IV, closest approach 2.869e-5) failed unregularized Cartesian Krawczyk contraction (status FAIL) and requires Levi-Civita / Sundman collision regularization.",
+        "yin-yang-II (#15/#16) linear stability remained UNDETERMINED at 384-bit (box straddles 1.0).",
+        "Rigorous C^3 Picard jet remainder enclosures for the Cartesian Darboux twist, quantitative KAM torus size, and Arnold diffusion remain OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24593126",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "three-body problem",
+        "periodic orbits",
+        "Morse index",
+        "KAM theory",
+        "interval arithmetic"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Darboux 3rd-order jet twist values (figure-eight -15.372380 Kepler-scaled, equal-mass moth I -1230.088593, 97/80 moth I -232948.900230) are explicitly classified as COMPUTED numerical cross-checks (4 diagnostic flags disclosed; no C^3 Picard jet remainder balls), invariant 2-tori accumulation stays CONDITIONAL on classical KAM theory, and item #10 butterfly-IV (FAIL under unregularized Cartesian Krawczyk) plus yin-yang-II #15/#16 (384-bit stability UNDETERMINED) are reported prominently as OPEN limits."
+    },
+    {
+      "slug": "gcy-ns-type1-418-v1",
+      "version": "1.0.0",
+      "title": "Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier–Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and Sharp 256-Bit Arb Structural Ceilings on Isotropic Quadratic Curl Multipliers",
+      "short_title": "3D Navier–Stokes Type I Blowup Exclusion (209/50 = 4.1800) & Curl-Multiplier Ceilings",
+      "category": "Fluid Dynamics & PDE",
+      "domain": "Fluid Dynamics & Partial Differential Equations",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-27",
+      "zenodo_record_id": "24593291",
+      "version_doi": "10.5281/zenodo.24593291",
+      "concept_doi": "10.5281/zenodo.24593290",
+      "record_url": "https://zenodo.org/records/24593291",
+      "doi_url": "https://doi.org/10.5281/zenodo.24593291",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24593291.svg",
+      "archive_filename": "gcy-ns-type1-418-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24593291/files/gcy-ns-type1-418-v1.zip?download=1",
+      "archive_size_bytes": 374874,
+      "archive_sha256": "f2a27205ca709b1ff3f2347051289de74e9edc4a3a7c054366f531ebe3373026",
+      "archive_md5": "7f55650c7fe087f56604ff280eb77218",
+      "bundle_root_dir": "gcy-ns-type1-418-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible GCY-2 PDE and Matrix-SOS deposit proving explicit-constant finite-time Type I blowup exclusion at M = 209/50 = 4.1800 for general smooth finite-energy 3D unforced Navier–Stokes solutions without assuming a uniform-in-time L^3(R^3) bound (Theorem A), calibrated against a separate linear spectral inequality at 22/5 = 4.4000 (Proposition B) and sharp zero-quadrature 256-bit Arb upper ceilings <= 4.162875 / <= 4.209634 / <= 4.487782 (Theorem C), verified via symbolic Fraction matrix rebuild, 256-bit Arb, pure-Python --exact-stdlib, and standalone zero-Mathlib Lean 4.34.1.",
+      "headline_result": "Explicit-constant non-ESS 3D Navier–Stokes Type I blowup exclusion at `209/50 = 4.1800` (`PROVED`, `99.29%` of structural ceiling `<= 4.209634`), linear spectral bracket `[4.4000, 4.487782]`, symbolic `Fraction` rebuild (`--exact-stdlib` & 256-bit Arb), and `43/43` Lean 4.34.1 targets (`0 Classical.choice`).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Complete PDE-to-matrix derivations in MANUSCRIPT.md §§1–7 (Theorem A physical-space non-ESS finite-time Type I blowup exclusion at 209/50 = 4.1800 closing smoothness via Leray 1934 / Prodi 1959 / Serrin 1962 / Ladyzhenskaya 1967 with explicit non-ESS solenoidal Schwartz family diverging logarithmically in L^3; Proposition B linear spectral calibration at 22/5 = 4.4000 on D(G_lin); Theorem C zero-quadrature partial-fraction ceilings) paired with exact symbolic Fraction matrix rebuild and standalone zero-Mathlib Lean 4.34.1 Matrix-SOS core over r : Int (lean/NSType1Cert418.lean, trustLevel = 0, 300 constants, 43/43 pinned canonical Expr targets, 69/69 pinned transitive helpers, exact == axioms: 1 [], 1 [propext], 41 [Quot.sound, propext], 0 Classical.choice, 5/5 planted Lean controls refuted by decide; r : Int to R lift is a 1-line paper step in §1.3).",
+        "COMPUTED": "Exact fractions.Fraction symbolic rebuild of all 17 channel matrices (9 Theorem A + 8 Proposition B) bit-for-bit matched against sealed JSON certificates AND literal Lean matrices, zero-quadrature 256-bit Arb & pure-Python 280-bit dyadic (--exact-stdlib) Theorem C ceilings (<= 4.162875, <= 4.209634, <= 4.484883, <= 4.487782), and 13/13 isolated planted Python negative controls rejected including NC-13 swapping M from 209/50 (4.18) to 419/100 (4.19) with exact rational non-PSD witnesses (0 AST asserts, 0 writes).",
+        "CITED": "24 primary references in MANUSCRIPT.md including Leray (1934), Prodi (1959), Serrin (1962), Ladyzhenskaya (1967), Caffarelli–Kohn–Nirenberg (1982), Nečas–Růžička–Šverák (1996), Tsai (1998, 1999), Escauriaza–Seregin–Šverák (2003), Johansson (2017, Arb/FLINT), and B. Pineau & V. Vicol (2026, arXiv:2607.09619).",
+        "OPEN": "Unconditional 3D Navier–Stokes global regularity (Clay Millennium Problem), arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/NSType1Cert418.lean"
+        ],
+        "target_declarations": 43,
+        "constants_replayed": 300,
+        "zero_axiom_declarations": 1,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 5,
+        "planted_python_controls_rejected": 13
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~8.5 min (full Arb + Lean 4.34.1) / ~11s (--skip-lean) / ~13s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 10,
+        "total_inner_files": 11,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert verifier supporting both 256-bit Arb and zero-dependency pure-Python 280-bit dyadic --exact-stdlib mode, symbolic Fraction rebuild against JSON + Lean literals, B3+ pinning (43 targets, 69 helpers), and 13/13 Python (incl. NC-13 M = 4.19) + 5/5 Lean planted controls."
+      },
+      "credits": [
+        "J. Leray (1934), G. Prodi (1959), J. Serrin (1962) & O. A. Ladyzhenskaya (1967) — Prodi–Serrin–Ladyzhenskaya regularity",
+        "L. Caffarelli, R. Kohn & L. Nirenberg (1982) — Partial regularity of suitable weak solutions",
+        "J. Nečas, M. Růžička & V. Šverák (1996) & T.-P. Tsai (1998, 1999) — Non-existence of self-similar Leray profiles",
+        "L. Escauriaza, G. Seregin & V. Šverák (2003) — L_{infinity,3} regularity criterion",
+        "F. Johansson (2017) — Arb arbitrary-precision ball arithmetic (FLINT)",
+        "B. Pineau & V. Vicol (2026, arXiv:2607.09619)"
+      ],
+      "open_boundaries": [
+        "Unconditional 3D Navier–Stokes global regularity (Clay Millennium Problem) remains strictly OPEN.",
+        "Arbitrary-constant non-axisymmetric Type I blowup exclusion and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN.",
+        "Lean 4.34.1 formally checks all 43 polynomial positivity and Matrix-SOS theorems over r : Int and v : Nat -> Int; lifting Z[r] identities to real r >= 0 and the 3D PDE energy derivations live in MANUSCRIPT.md."
+      ],
+      "related_links": [
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24593290",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Navier-Stokes equations",
+        "Type I blowup exclusion",
+        "Prodi-Serrin regularity",
+        "Matrix-SOS",
+        "interval arithmetic"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Explicit OPEN Wall: Unconditional 3D Navier–Stokes global regularity, arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN. Steady/self-similar Leray profiles are already unconditionally zero by NRS (1996), Tsai (1998, 1999), and ESS (2003); Proposition B (22/5 = 4.4000) is strictly a linear spectral calibration, NOT a nonlinear blowup criterion."
+    }
+  ]
+}

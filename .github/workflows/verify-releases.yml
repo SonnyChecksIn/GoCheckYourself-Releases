@@ -1,0 +1,90 @@
+name: Verify GCY-1 / GCY-2 Mirrored Releases
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  hygiene-and-schema:
+    name: Hygiene, Schema & SHA256SUMS Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (preserving exact mirror bytes)
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Confirm deterministic static site build
+        run: |
+          python -B -I scripts/build_pages.py
+          git diff --exit-code README.md docs/
+
+      - name: Run zero-defect GCY-1 / GCY-2 repository audit
+        run: python -B -O -I scripts/audit_repo.py
+
+  verify-release:
+    name: Verify ${{ matrix.release }} (Python 3.12 + Lean 4.34.1)
+    needs: hygiene-and-schema
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        release:
+          - gcy-p41
+          - gcy-p38
+          - gcy-p34
+          - gcy-p54-v2
+          - gcy-p17
+          - gcy-p18
+          - gcy-dbn-0170-v1
+          - gcy-p35
+          - gcy-p66
+          - gcy-p41-v2
+          - gcy-dbn-v2
+          - gcy-ns-clay2000-v1
+          - gcy-p67
+          - gcy-ens-count3-v1
+          - gcy-3body-orbits-v1
+          - gcy-ns-type1-418-v1
+    steps:
+      - name: Checkout repository (preserving exact mirror bytes)
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install NumPy for matrix releases requiring numpy
+        if: contains(fromJSON('["gcy-p41","gcy-p35","gcy-p54-v2","gcy-p66","gcy-p41-v2","gcy-dbn-v2","gcy-p67"]'), matrix.release)
+        run: python -m pip install --disable-pip-version-check numpy
+
+      - name: Install SciPy for matrix releases requiring scipy
+        if: contains(fromJSON('["gcy-p54-v2","gcy-p66","gcy-p67"]'), matrix.release)
+        run: python -m pip install --disable-pip-version-check scipy
+
+      - name: Install python-flint (Arb) for matrix releases requiring python-flint
+        if: contains(fromJSON('["gcy-p66","gcy-p41-v2","gcy-dbn-v2","gcy-p67","gcy-3body-orbits-v1","gcy-ns-type1-418-v1"]'), matrix.release)
+        run: python -m pip install --disable-pip-version-check python-flint
+
+      - name: Install pinned Lean 4.34.1 via elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lean" --version
+
+      - name: Run full offline verification for ${{ matrix.release }}
+        run: python -B -O -I scripts/verify_all.py --release "${{ matrix.release }}"

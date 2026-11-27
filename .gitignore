@@ -1,0 +1,28 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Lean build artifacts (always compiled in temp directories during verification)
+*.olean
+*.ilean
+*.trace
+.lake/
+build/
+
+# Large archive blobs belong on Zenodo, not in git history
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/

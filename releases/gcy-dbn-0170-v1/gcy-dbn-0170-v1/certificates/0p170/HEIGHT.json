@@ -1,0 +1,84 @@
+{
+  "label": "COMPUTED",
+  "gate_status": "PASS",
+  "credit": "Sonny",
+  "tuple": {
+    "T": "3279/20000",
+    "y0": "11/100",
+    "Y": "409909/500000",
+    "J": 14500000
+  },
+  "legs": {
+    "6": {
+      "total": {
+        "type": "TOTAL",
+        "k": 6,
+        "nlo": 691008,
+        "nhi": 1079999,
+        "cells": 25,
+        "splits": 24,
+        "block_k": 0,
+        "band_pos_leaves": 0,
+        "ylo": "0.10999999999999998",
+        "yhi": "0.81981800000000005",
+        "R_upper_worst": "-0.048733577317341229",
+        "theta_lower_below_y1": null,
+        "band_mass_upper": "0"
+      },
+      "block": {
+        "type": "BLOCK",
+        "k": 6,
+        "nlo": 691008,
+        "nhi": 715583,
+        "cells": 1,
+        "splits": 0,
+        "block_k": 3000,
+        "band_pos_leaves": 0,
+        "ylo": "0.10999999999999998",
+        "yhi": "0.125",
+        "R_upper_worst": "-0.5139641799565916",
+        "theta_lower_below_y1": "1.6172943298374977",
+        "band_mass_upper": "0"
+      },
+      "exact_cover_checked": true,
+      "logged_total_cells": 25,
+      "logged_block_cells": 1
+    },
+    "2": {
+      "total": {
+        "type": "TOTAL",
+        "k": 2,
+        "nlo": 1080000,
+        "nhi": 14500000,
+        "cells": 79,
+        "splits": 78,
+        "block_k": 0,
+        "band_pos_leaves": 0,
+        "ylo": "0.10999999999999998",
+        "yhi": "0.81981800000000005",
+        "R_upper_worst": "-0.041971037221339484",
+        "theta_lower_below_y1": null,
+        "band_mass_upper": "0"
+      },
+      "block": {
+        "type": "BLOCK",
+        "k": 2,
+        "nlo": 1080000,
+        "nhi": 1104575,
+        "cells": 1,
+        "splits": 0,
+        "block_k": 300,
+        "band_pos_leaves": 0,
+        "ylo": "0.10999999999999998",
+        "yhi": "0.125",
+        "R_upper_worst": "-0.91055876383246581",
+        "theta_lower_below_y1": "1.4751130951629491",
+        "band_mass_upper": "0"
+      },
+      "exact_cover_checked": true,
+      "logged_total_cells": 79,
+      "logged_block_cells": 1
+    }
+  },
+  "method": "Directed decimal endpoints from logged dyadics; exact leaf cover. No height evaluation."
+}

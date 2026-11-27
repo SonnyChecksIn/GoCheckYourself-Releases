@@ -1,0 +1,129 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p54-v2",
+  "version": "2.0.0",
+  "title": "All-SU(N) Shared-Link Adjoint Hopping Suppression, Dual-Normalization Kogut–Susskind Mass-Gap Bounds on Z^2 and Z^3, and Exact 2x2 Spin-Network Diagonalization",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-26",
+  "mirrored_utc": "2026-11-27T00:13:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24570349",
+    "version_doi": "10.5281/zenodo.24570349",
+    "concept_doi": null,
+    "record_url": "https://zenodo.org/records/24570349",
+    "doi_url": "https://doi.org/10.5281/zenodo.24570349",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24570349.svg"
+  },
+  "archive": {
+    "filename": "gcy-p54-ym-all-sun-adjoint-gap-v2.zip",
+    "size_bytes": 56178,
+    "sha256": "0b01ee67566267e2793916e9e510e77f8aa930285492e22e1b0f021a21fbc7b5",
+    "md5": "e754e6ca243dc75bc3b763a2efc09c95",
+    "download_url": "https://zenodo.org/records/24570349/files/gcy-p54-ym-all-sun-adjoint-gap-v2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p54-ym-all-sun-adjoint-gap-v2",
+    "manuscript_relpath": "YM-ALL-SUN-ADJOINT-GAP.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 9,
+    "sha256sums_entries": 7,
+    "crlf_preserved_files": [
+      "SHA256SUMS.txt",
+      "VERIFY-RECEIPT.txt"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/YMAllSUNAdjointUniformGap.lean"
+    ],
+    "target_declarations": 5,
+    "constants_replayed": 93,
+    "zero_axiom_declarations": 5,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 1,
+    "planted_python_controls_rejected": 8
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p54-v2/gcy-p54-ym-all-sun-adjoint-gap-v2 && python -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p54-v2/gcy-p54-ym-all-sun-adjoint-gap-v2 && python -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "numpy",
+      "scipy"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~7s (Python + numpy/scipy + Lean 4.34.1)",
+    "sha256sums_entries": 7,
+    "total_inner_files": 9,
+    "crlf_preserved_files": 2,
+    "notes": "Requires numpy and scipy for the exact 1x1–2x2 sparse spin-network diagonalization suite; zero assert statements."
+  },
+  "inner_files": [
+    {
+      "path": "README.md",
+      "size_bytes": 8347,
+      "sha256": "589b0948c4348a9b0f5e0bdce3c5d351c6a325f9d48092778636d6bb33f5ae1a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 676,
+      "sha256": "e331e82ad48f96394c79e62bfdf6bd2ea08f446b468dddf4729516c8c4838c17",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "VERIFY-RECEIPT.txt",
+      "size_bytes": 1506,
+      "sha256": "0ad3c42c145a50d5f61875ddda61cad57900053fc968a3e126d24324745dee12",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "YM-ALL-SUN-ADJOINT-GAP.md",
+      "size_bytes": 59753,
+      "sha256": "3bee8a1ec6f01a6d96f3a6e4025c54a70035a027a7bad5491933e632d6854527",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 3160,
+      "sha256": "711abc07ce3910f94150f68312473691513ad911cb7545acabb6f072bbeeb444",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/YMAllSUNAdjointUniformGap.lean",
+      "size_bytes": 40626,
+      "sha256": "f1b353b5c35899e39716424f00485e150d3aa109d2ff61b0702d211aca239537",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/YMAllSUNAdjointUniformGap_planted_fail.lean",
+      "size_bytes": 628,
+      "sha256": "eb12dcefeda5c48ad6273e28a32b12074e75c54ff424d367e296dad15f9698c9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 10296,
+      "sha256": "349f1483563767346a794fcd675defecc8e8f8f203e2c2d863381b0b08960503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_ym_adjoint_gap_suite.py",
+      "size_bytes": 56176,
+      "sha256": "622197c3c194f426e14f10dae6ebe68f8dfa2ad05b30853a039ea5392796d713",
+      "line_ending": "LF"
+    }
+  ]
+}
