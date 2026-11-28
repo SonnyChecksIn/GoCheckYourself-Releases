@@ -152,7 +152,7 @@ PII_RE = re.compile(
 )
 
 LOCAL_PATH_RE = re.compile(
-    r"(?:(?<![A-Za-z0-9_])[A-Za-z]:\\(?!(?:[ntr\"']|(?:mathbb|mathbf|mathrm|mathcal|mathfrak|operatorname|text|left|right)\b))|"
+    r"(?:(?<![A-Za-z0-9_])[A-Za-z]:\\(?!(?:[ntr\"']|\\[\"' ,]|(?:mathbb|mathbf|mathrm|mathcal|mathfrak|operatorname|text|left|right)\b))|"
     + _join(("fi", "le:///"))
     + r"|"
     + _join(("/", "Us", "ers/"))
