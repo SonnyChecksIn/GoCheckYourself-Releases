@@ -79,11 +79,11 @@ jobs:
           python-version: "3.12"
 
       - name: Install NumPy for matrix releases requiring numpy
-        if: contains(fromJSON('["gcy-p41","gcy-p35","gcy-p54-v2","gcy-p66","gcy-p41-v2","gcy-dbn-v2","gcy-p67"]'), matrix.release)
+        if: contains(fromJSON('["gcy-p41","gcy-p35","gcy-p54-v2","gcy-p66","gcy-p41-v2","gcy-dbn-v2","gcy-p67","gcy-p67-ym-c21-and-obstructions-v1"]'), matrix.release)
         run: python -m pip install --disable-pip-version-check numpy
 
       - name: Install SciPy for matrix releases requiring scipy
-        if: contains(fromJSON('["gcy-p54-v2","gcy-p66","gcy-p67"]'), matrix.release)
+        if: contains(fromJSON('["gcy-p54-v2","gcy-p66","gcy-p67","gcy-p67-ym-c21-and-obstructions-v1"]'), matrix.release)
         run: python -m pip install --disable-pip-version-check scipy
 
       - name: Install python-flint (Arb) for matrix releases requiring python-flint
