@@ -1,0 +1,166 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p68-horizon-entropy-jacobson-v1",
+  "version": "1.0.0",
+  "title": "Direction-Dependent Horizon Entropy and Jacobson's Thermodynamic Derivation",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-28",
+  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24632135",
+    "version_doi": "10.5281/zenodo.24632135",
+    "concept_doi": "10.5281/zenodo.24632134",
+    "record_url": "https://zenodo.org/records/24632135",
+    "doi_url": "https://doi.org/10.5281/zenodo.24632135",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632135.svg"
+  },
+  "archive": {
+    "filename": "gcy-p68-horizon-entropy-jacobson-v1.zip",
+    "size_bytes": 102592,
+    "sha256": "0921c1f55bfe52372b0e22109de5c89ca2778c2b9de88fede583f5a7bf094767",
+    "md5": "c61748eec1d32f1a3900338ec03dfd75",
+    "download_url": "https://zenodo.org/records/24632135/files/gcy-p68-horizon-entropy-jacobson-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p68-horizon-entropy-jacobson-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 15,
+    "sha256sums_entries": 14,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/HorizonAlgebra.lean"
+    ],
+    "target_declarations": 20,
+    "constants_replayed": 287,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 3,
+    "planted_python_controls_rejected": 12
+  },
+  "verification": {
+    "gcy_tier": 3,
+    "command": "cd releases/gcy-p68-horizon-entropy-jacobson-v1/gcy-p68-horizon-entropy-jacobson-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p68-horizon-entropy-jacobson-v1/gcy-p68-horizon-entropy-jacobson-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~25-45s (full Python + Lean 4.34.1) / ~5-10s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 14,
+    "total_inner_files": 15,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p68-horizon-entropy-jacobson-v1/gcy-p68-horizon-entropy-jacobson-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (20 pinned target types + 117 pinned helpers, axioms subset of [propext, Quot.sound], 0 Classical.choice, 3/3 Lean + 12/12 Python controls rejected)."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 1010,
+      "sha256": "7a9a177cebaac83223c6a599ea37026ed91ee536777e85b4f19484ad9bf19682",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 55105,
+      "sha256": "baa30c3ea4b185fd1859c2d58cca2f7e7a3eae0e9c6974be0de8bc994325f4a8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7420,
+      "sha256": "8a57f99af0a692e2a221616d2d9d22b5b12c9237b153c89ef91daa4d12ecd3d8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1283,
+      "sha256": "8d42b2949534e75a7bb280505ab5fdc8edf9e08d168f5f737808ad7dba6580ab",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/core_lemma_52pt_cert.json",
+      "size_bytes": 30923,
+      "sha256": "27358400ec51be76dc30640406cf6178e7315c2c124f006b676c7ba1f6f507a4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/detector_2d_3d.json",
+      "size_bytes": 2666,
+      "sha256": "717aa1eb2774d82c90f4d0e8e132194851b3fc3f7ac07d64317f58b1e1ba1f58",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/lattice_2d_3d_tables.json",
+      "size_bytes": 15897,
+      "sha256": "583ff29bdaedb9edd7f024fd07a5f0dac3d7bf8ef6287584143f0195b5874b6d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/modes3d_accounting.json",
+      "size_bytes": 12194,
+      "sha256": "2c9eeb463e5d43a53a2a8f78eb65a6cf58b29deb74275a4e38c051cb5027af2b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/species_wilson_r.json",
+      "size_bytes": 29836,
+      "sha256": "2f7ed55982b7404b82a12a45dd5b39f5e258626ccdbee29c681b1e11aa7c5dc2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 6323,
+      "sha256": "02e7182a720cbd34eaadf5d02efe34365dfae94d9cb3cf3d15c0f56a3c2e7573",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CoreLemma_planted_fail.lean",
+      "size_bytes": 478,
+      "sha256": "23fd7b0badd37b31e756b67c267a5e469522fe04bee626528323b2b2ca63d643",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Cycle_planted_fail.lean",
+      "size_bytes": 471,
+      "sha256": "d73c21232406f2b5ba3e9fad02af2636dd82f4a8eb3c237b5bc8b801a0506ed2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HorizonAlgebra.lean",
+      "size_bytes": 105955,
+      "sha256": "36ff42dc70030e710a481f455352398e69d902195d32ba99b3732e9e2610396e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/SpeciesRatio_planted_fail.lean",
+      "size_bytes": 523,
+      "sha256": "84c27fd48d3e60fe3cbb859eb6da660dbde5e7414c7ccdfa4b3de12da433eca2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 75542,
+      "sha256": "f61371da9bc86173702ae07eaa32b504b48c7ea3c3e441c554ce1c40ce59b34b",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

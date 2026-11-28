@@ -1,0 +1,130 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-erdos128-0253-v1",
+  "version": "1.0.0",
+  "title": "Unconditional 253/10000 Sparse Halves in Triangle-Free Graphs (Erdős Problem #128): Exact Level-8 Flag-Algebra Certificate, Finite-Sampling Implication, and Standalone Zero-Mathlib Lean 4 Core",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-28",
+  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24632351",
+    "version_doi": "10.5281/zenodo.24632351",
+    "concept_doi": "10.5281/zenodo.24632350",
+    "record_url": "https://zenodo.org/records/24632351",
+    "doi_url": "https://doi.org/10.5281/zenodo.24632351",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632351.svg"
+  },
+  "archive": {
+    "filename": "gcy-erdos128-0253-v1.zip",
+    "size_bytes": 648394,
+    "sha256": "8c0ad99400b45628c7d32c224b86ec3731ae494b018494d8a03e1f6d6bde8724",
+    "md5": "4a58820d2869384afe14f20deb644189",
+    "download_url": "https://zenodo.org/records/24632351/files/gcy-erdos128-0253-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-erdos128-0253-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 9,
+    "sha256sums_entries": 8,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/Erdos128Certified.lean"
+    ],
+    "target_declarations": 12,
+    "constants_replayed": 172,
+    "zero_axiom_declarations": 2,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 6,
+    "planted_python_controls_rejected": 9
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-erdos128-0253-v1/gcy-erdos128-0253-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-erdos128-0253-v1/gcy-erdos128-0253-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~25-50s (full Python + Lean 4.34.1) / ~10-25s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 8,
+    "total_inner_files": 9,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-erdos128-0253-v1/gcy-erdos128-0253-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (410/410 hosts, 59/61 live Bareiss default or 61/61 under --bareiss-all-61, 12 pinned targets + 41 pinned helpers, 6/6 Lean + 9/9 Python controls rejected)."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 42482,
+      "sha256": "19dc5a160abfe1c84f8246bc842bdfc1bc0c99e940efc94eee640b463f04662d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5278,
+      "sha256": "35607256acee5dac1f2fa1dcb440309a78cbfe76a072f370e86665564d4fbb58",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 715,
+      "sha256": "029bd1d5ef94842c686e940db4bc25299c7910135243940b187a5b70f790089b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_full_0253.json",
+      "size_bytes": 3111369,
+      "sha256": "d832965c232e40e2001afddd3d4a7fd6641cae86c4c65becd6bd71e76d3045a8",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 19982,
+      "sha256": "eb93d797c46d97576861e0540d0144f1633daa9b2be041fe857eaf7dca488414",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos128Certified.lean",
+      "size_bytes": 26515,
+      "sha256": "2347b09df6847d41cf71899f76a711faacf2918b192a35276d22d46d2e5883f6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos128Certified_planted_fail.lean",
+      "size_bytes": 2038,
+      "sha256": "da0a527d5353f44b7ae71bae0deef518b451063a57dc1a73165da289a61611d0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 80282,
+      "sha256": "1679cb6df701ba870eb277c3b6a232d2ba940d7f6d8bc0c53e82f3fab83a2728",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

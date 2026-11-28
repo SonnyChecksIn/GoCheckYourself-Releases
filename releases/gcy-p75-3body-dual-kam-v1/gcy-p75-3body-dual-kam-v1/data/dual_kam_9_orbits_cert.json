@@ -1,0 +1,1602 @@
+{
+  "schema": "gcy-p75-dual-kam-9orbits/1",
+  "total_dual_certified": 9,
+  "sign_counts": {
+    "negative": 7,
+    "positive": 2
+  },
+  "ineligible_unequal_mass_catalogue_orbit": {
+    "item_num": 44,
+    "slug": "masses-1-1-3-2",
+    "m3": "3/2",
+    "stability_verdict": "unstable",
+    "c1_approx": 1.0650238,
+    "c2_approx": -213.50799,
+    "kam_eligibility": "ineligible_linearly_unstable",
+    "note": "With masses-1-1-97-80 and masses-1-1-31-16 both dual-certified, 2/2 (100%) of elliptic unequal-mass catalogue orbits are dual-certified."
+  },
+  "anti_wrapping_conjugation_benchmarks": [
+    {
+      "slug": "hristov-9",
+      "returns_K": 24,
+      "engine": "Whittaker 288-bit Arb",
+      "naive_det_width": "6.59e+9",
+      "naive_verdict": "REFUSE (encloses 0)",
+      "conjugated_det_width": "4.79e-7",
+      "conjugated_verdict": "ACCEPT",
+      "tightening_factor": "1.38e+16x"
+    },
+    {
+      "slug": "hristov-9",
+      "returns_K": 24,
+      "engine": "check2.py 640-bit mpmath.iv",
+      "naive_det_width": "8.99e+6",
+      "naive_verdict": "FAIL (encloses 0)",
+      "conjugated_det_width": "1.10e-7",
+      "conjugated_verdict": "PASS",
+      "tightening_factor": "8.17e+13x"
+    },
+    {
+      "slug": "hristov-10",
+      "returns_K": 24,
+      "engine": "Cartesian Darboux 256-bit Arb",
+      "naive_det_width": "2.20e+40",
+      "naive_verdict": "FAIL (encloses 0)",
+      "conjugated_det_width": "9.72e-1",
+      "conjugated_verdict": "CERTIFIED",
+      "tightening_factor": "2.27e+40x"
+    },
+    {
+      "slug": "butterfly-III",
+      "returns_K": 12,
+      "engine": "Cartesian Darboux 256->384-bit Arb",
+      "naive_det_width": "5.17e+12",
+      "naive_verdict": "FAIL (256-bit naive)",
+      "conjugated_det_width": "1.06e-12",
+      "conjugated_verdict": "CERTIFIED (384-bit)",
+      "tightening_factor": "4.86e+24x"
+    },
+    {
+      "slug": "bumblebee",
+      "returns_K": 33,
+      "engine": "Cartesian Darboux 256-bit Arb",
+      "naive_det_width": "D_stab = +/- 5.49e+10 (linearly undecided)",
+      "naive_verdict": "FAIL (ellipticity undecided)",
+      "conjugated_det_width": "4.06e-5",
+      "conjugated_verdict": "CERTIFIED (10-digit det)",
+      "tightening_factor": "From undecided to 10-digit proof"
+    }
+  ],
+  "orbits": [
+    {
+      "item_num": 1,
+      "slug": "figure-eight",
+      "tier": "Control (Phase 0+1)",
+      "m3": "1",
+      "returns_K": 3,
+      "T_approx": 6.283185308,
+      "h_exact_me": {
+        "m": "-37428949213748299394198513621754339165644880581377534635015213552465233503025",
+        "e": -254
+      },
+      "h_str": "[-1.292970857000000000000000 +/- 3e-29]",
+      "whittaker_arb": {
+        "prec_wide": 256,
+        "order_wide": 28,
+        "prec_point": 384,
+        "order_point": 36,
+        "R": "1e-36",
+        "max_wide_rad_jet": 3.1712579312534745e-18,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 6.706747729809055e-05,
+          "contraction_norm_upper": 3.372404532665113e-20
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 1.0386857285145776e-20,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          1,
+          0
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.05291536464887323,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "min_nonstructural_divisor": 0.05291536464887323,
+        "det_re": {
+          "mid": [
+            "-5356492568970270214781535588119939290721701",
+            -138
+          ],
+          "rad": [
+            "139095849",
+            -63
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "555397587",
+            -65
+          ]
+        }
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-15.372379773062249862",
+          "-15.372379773061357957"
+        ]
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 28,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 1.2266096590372467e-17,
+          "contraction_norm_upper": 1.9195596350145388e-25
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 1.4372604791355034e-25,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 3.866935593070718e-18,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 3.666368768732983e-17,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          3,
+          3
+        ],
+        "cosines": [
+          "[[0.99859998209203838852 +/- 4.76e-21], [0.99859998209203838852 +/- 4.76e-21]]",
+          "[[-0.29759666751871294868 +/- 4.97e-21], [-0.29759666751871294868 +/- 4.97e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[-37.6092183715204806 +/- 2.78e-17], [-37.6092183715204806 +/- 2.82e-18]]",
+            "[[3.51008208057440225 +/- 3.68e-18], [3.51008208057440225 +/- 3.41e-19]]"
+          ],
+          [
+            "[[3.51008208057440225 +/- 3.59e-18], [3.51008208057440225 +/- 2.52e-19]]",
+            "[[0.0811424350951993448 +/- 2.98e-20], [0.0811424350951993467 +/- 4.89e-20]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.05291536464887323,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.05291536464887323,
+        "det_re": {
+          "mid": [
+            "-148672534532608708179487169",
+            -83
+          ],
+          "rad": [
+            "237133263",
+            -82
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "954488105",
+            -84
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 546.92
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-15.372379773061803959",
+        "hi_outward_dec18": "-15.372379773061803860",
+        "width_exact_sci": "9.807602e-17",
+        "whittaker_width_sci": "3.016160e-11",
+        "check2_width_sci": "8.919050e-13",
+        "darboux_width_sci": "9.807602e-17"
+      }
+    },
+    {
+      "item_num": 46,
+      "slug": "masses-1-1-97-80",
+      "tier": "Tier 1 (Unequal-Mass)",
+      "m3": "97/80",
+      "returns_K": 8,
+      "T_approx": 13.42107,
+      "h_exact_me": {
+        "m": "-76776146151647554409543750589452501058702460423",
+        "e": -155
+      },
+      "h_str": "[-1.681035870298147374581882 +/- 4.94e-25]",
+      "whittaker_arb": {
+        "prec_wide": 256,
+        "order_wide": 26,
+        "R": "1e-36",
+        "max_wide_rad_jet": 2.4115036048525485e-15,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 0.00031371918775256866,
+          "contraction_norm_upper": 1.6317184315096926e-18
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 2.511817037184284e-14,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          3,
+          2
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.09306350552149839,
+        "closest_resonance_k": [
+          -2,
+          -1
+        ],
+        "min_nonstructural_divisor": 0.09306350552152783,
+        "det_re": {
+          "mid": [
+            "-576753541404325365482002097665253",
+            -91
+          ],
+          "rad": [
+            "960098127",
+            -35
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "548096771",
+            -34
+          ]
+        },
+        "runtime_sec": 2021.57
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-232948.90194492205157",
+          "-232948.89851499783137"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 26,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 3.59097410638563e-16,
+          "contraction_norm_upper": 6.037862480513876e-23
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 1.5893501200501045e-19,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 2.406066395146749e-13,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 2.2816825599042412e-10,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          3,
+          2
+        ],
+        "cosines": [
+          "[[0.69712448448220577951 +/- 3.44e-21], [0.69712448448220577953 +/- 2.30e-21]]",
+          "[[0.065012657024893444636 +/- 2.25e-22], [0.065012657024893444662 +/- 4.87e-22]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[207.820767973624355 +/- 1.80e-16], [207.820767973643742 +/- 4.68e-16]]",
+            "[[472.198596740229235 +/- 3.77e-16], [472.198596740255100 +/- 4.95e-16]]"
+          ],
+          [
+            "[[472.198596740232589 +/- 2.41e-16], [472.198596740251746 +/- 3.59e-16]]",
+            "[[-48.0095688404538431 +/- 4.30e-17], [-48.0095688404531486 +/- 1.91e-17]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.09306350552159337,
+        "closest_resonance_k": [
+          -2,
+          -1
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.09306350552159337,
+        "det_re": {
+          "mid": [
+            "-16785737284352230827121",
+            -56
+          ],
+          "rad": [
+            "804707209",
+            -56
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "504470289",
+            -55
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 687.32
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-232948.900229971105545618",
+        "hi_outward_dec18": "-232948.900229948770433829",
+        "width_exact_sci": "2.233511e-08",
+        "whittaker_width_sci": "5.588507e-02",
+        "check2_width_sci": "3.429924e-03",
+        "darboux_width_sci": "2.233511e-08"
+      }
+    },
+    {
+      "item_num": 45,
+      "slug": "masses-1-1-31-16",
+      "tier": "Tier 1 (Unequal-Mass)",
+      "m3": "31/16",
+      "returns_K": 7,
+      "T_approx": 12.62047,
+      "h_exact_me": {
+        "m": "-5381994477986877319102179054045822150988677420299296926315844126188162021193858746993558012892771226832998210648105",
+        "e": -380
+      },
+      "h_str": "[-2.185470232621551017884395 +/- 3.48e-25]",
+      "whittaker_arb": {
+        "prec_wide": 320,
+        "order_wide": 32,
+        "R": "1e-44",
+        "max_wide_rad_jet": 2.6094368882001386e-14,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 7.582834340375727e-10,
+          "contraction_norm_upper": 2.9496359224504668e-21
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 8.040965209628596e-20,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          1,
+          1
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.21253884075044754,
+        "closest_resonance_k": [
+          -1,
+          1
+        ],
+        "min_nonstructural_divisor": 0.21253884075044754,
+        "det_re": {
+          "mid": [
+            "-195674188443281199244182660737618036951",
+            -112
+          ],
+          "rad": [
+            "692979367",
+            -46
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "346454153",
+            -45
+          ]
+        },
+        "runtime_sec": 5388.78
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-37685.477886886111625",
+          "-37685.477886431102116"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 26,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 9.79181464148009e-18,
+          "contraction_norm_upper": 1.3994419875889097e-19
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 2.6430059762621708e-17,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 1.5053600227465935e-08,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 2.0015387548255603e-05,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          2
+        ],
+        "cosines": [
+          "[[-0.70492669421802560519 +/- 4.88e-21], [-0.70492669421802554862 +/- 4.10e-22]]",
+          "[[-0.83890089822947761322 +/- 3.02e-21], [-0.83890089822947755664 +/- 2.53e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[-731.271801761337505 +/- 1.2e-18], [-731.271800013132273 +/- 1.34e-16]]",
+            "[[-315.158545977320035 +/- 1.64e-16], [-315.158543487423994 +/- 3.79e-16]]"
+          ],
+          [
+            "[[-315.158545740702209 +/- 5.93e-17], [-315.158543724041827 +/- 2.61e-16]]",
+            "[[-84.2907257483865822 +/- 3.88e-17], [-84.2907246955721616 +/- 2.89e-17]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.2125388407504474,
+        "closest_resonance_k": [
+          1,
+          -1
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.21253884075044724,
+        "det_re": {
+          "mid": [
+            "-5179452641834557",
+            -37
+          ],
+          "rad": [
+            "321267783",
+            -38
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "320608521",
+            -38
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 1230.94
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-37685.477886886111625000",
+        "hi_outward_dec18": "-37685.477886431102116000",
+        "width_exact_sci": "4.550095e-07",
+        "whittaker_width_sci": "1.969566e-05",
+        "check2_width_sci": "4.550095e-07",
+        "darboux_width_sci": "2.337531e-03"
+      }
+    },
+    {
+      "item_num": 5,
+      "slug": "moth-I",
+      "tier": "Tier 2 (Equal-Mass Non-Eight)",
+      "m3": "1",
+      "returns_K": 8,
+      "T_approx": 14.894305,
+      "h_exact_me": {
+        "m": "-596259741869110782514992403809603289754207066624711162788584517750945",
+        "e": -228
+      },
+      "h_str": "[-1.382281438717624942217271 +/- 2.55e-25]",
+      "whittaker_arb": {
+        "prec_wide": 256,
+        "order_wide": 26,
+        "R": "1e-36",
+        "max_wide_rad_jet": 1.8624343656732618e-15,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 1.4146779974234353e-10,
+          "contraction_norm_upper": 1.641664733596781e-18
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 1.5415260815540024e-14,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          3
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.0932243156148962,
+        "closest_resonance_k": [
+          -3,
+          1
+        ],
+        "min_nonstructural_divisor": 0.09322431561488144,
+        "det_re": {
+          "mid": [
+            "-12474580347365249059749039818576875",
+            -103
+          ],
+          "rad": [
+            "1024356761",
+            -46
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "978444905",
+            -46
+          ]
+        },
+        "runtime_sec": 2593.53
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-1230.088598464481429",
+          "-1230.0885878042171606"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 28,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 3.3887726146914014e-17,
+          "contraction_norm_upper": 4.867169277264945e-22
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 6.075679549556824e-19,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 8.15741678239913e-14,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 1.397624370565436e-11,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          3
+        ],
+        "cosines": [
+          "[[0.54105288362131125986 +/- 4.87e-21], [0.54105288362131125994 +/- 2.67e-21]]",
+          "[[-0.99869920763982230974 +/- 4.30e-21], [-0.99869920763982230967 +/- 1.83e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[-43.6301904410096423 +/- 4.98e-17], [-43.6301904410082358 +/- 3.03e-17]]",
+            "[[-40.7885778712569365 +/- 4.11e-17], [-40.7885778712547735 +/- 1.14e-17]]"
+          ],
+          [
+            "[[-40.7885778712563578 +/- 1.69e-17], [-40.7885778712553523 +/- 3.09e-17]]",
+            "[[-9.93851934273467460 +/- 7.17e-19], [-9.93851934273415572 +/- 1.46e-18]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.09322431561500481,
+        "closest_resonance_k": [
+          -3,
+          1
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.09322431561500481,
+        "det_re": {
+          "mid": [
+            "-5672782366384694417959",
+            -62
+          ],
+          "rad": [
+            "382442175",
+            -62
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "745983329",
+            -63
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 2225.14
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-1230.088593134432222437",
+        "hi_outward_dec18": "-1230.088593134266364581",
+        "width_exact_sci": "1.658579e-10",
+        "whittaker_width_sci": "2.911397e-05",
+        "check2_width_sci": "1.066026e-05",
+        "darboux_width_sci": "1.658579e-10"
+      }
+    },
+    {
+      "item_num": 6,
+      "slug": "moth-II",
+      "tier": "Tier 2 (Equal-Mass Non-Eight)",
+      "m3": "1",
+      "returns_K": 14,
+      "T_approx": 28.669271,
+      "h_exact_me": {
+        "m": "-70411876790410499724905712552163990031329991190209427096784282100165",
+        "e": -225
+      },
+      "h_str": "[-1.305860832362177582597149 +/- 1.47e-25]",
+      "whittaker_arb": {
+        "prec_wide": 320,
+        "order_wide": 32,
+        "R": "1e-44",
+        "max_wide_rad_jet": 3.448109729300045e-21,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 5.206591956783995e-10,
+          "contraction_norm_upper": 2.3213425203740572e-23
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 1.526573684304548e-16,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          1,
+          0
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.12444963651068291,
+        "closest_resonance_k": [
+          -1,
+          1
+        ],
+        "min_nonstructural_divisor": 0.12444963651068162,
+        "det_re": {
+          "mid": [
+            "-427023534112137595029861993527185",
+            -92
+          ],
+          "rad": [
+            "770326969",
+            -37
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "764462821",
+            -37
+          ]
+        },
+        "runtime_sec": 7011.0
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-86237.080861366839147",
+          "-86236.351034271866294"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 26,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 1.9443945372771452e-16,
+          "contraction_norm_upper": 8.60350871677869e-20
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 2.1933056190570974e-13,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 2.6296770073486186e-05,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 0.03260724333813414,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          3
+        ],
+        "cosines": [
+          "[[0.84890553845982599305 +/- 3.26e-21], [0.84890553846012382065 +/- 4.09e-21]]",
+          "[[0.77668201948593862502 +/- 4.37e-21], [0.77668201948623645262 +/- 3.54e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[-139.238457918167114 +/- 2.58e-16], [-139.232217311859131 +/- 1.41e-16]]",
+            "[[-290.924474239349365 +/- 2.35e-16], [-290.919556617736816 +/- 4.07e-16]]"
+          ],
+          [
+            "[[-290.923244476318359 +/- 3.75e-16], [-290.920786380767822 +/- 2.66e-16]]",
+            "[[11.4990941137075424 +/- 1.95e-17], [11.4993345439434052 +/- 4.87e-17]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.12444963650996875,
+        "closest_resonance_k": [
+          -1,
+          1
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.12444963650906132,
+        "det_re": {
+          "mid": [
+            "-706451177",
+            -13
+          ],
+          "rad": [
+            "4609",
+            -12
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "149604609",
+            -27
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 1365.48
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-86236.721552482753599754",
+        "hi_outward_dec18": "-86236.710342750002586973",
+        "width_exact_sci": "1.120973e-02",
+        "whittaker_width_sci": "1.120973e-02",
+        "check2_width_sci": "7.298271e-01",
+        "darboux_width_sci": "2.250488e+00"
+      }
+    },
+    {
+      "item_num": 7,
+      "slug": "butterfly-III",
+      "tier": "Tier 2 (Equal-Mass Non-Eight)",
+      "m3": "1",
+      "returns_K": 12,
+      "T_approx": 13.867123,
+      "h_exact_me": {
+        "m": "-796622193909253512857299127114763780138806085697681628283491964603745",
+        "e": -228
+      },
+      "h_str": "[-1.846772463388944252650720 +/- 9.89e-26]",
+      "whittaker_arb": {
+        "prec_wide": 320,
+        "order_wide": 32,
+        "R": "1e-44",
+        "max_wide_rad_jet": 2.884901641882177e-13,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 7.944005669186116e-12,
+          "contraction_norm_upper": 5.768521750929744e-16
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 1.662900401208722e-18,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          1
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.010909681741504433,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "min_nonstructural_divisor": 0.01090968174150441,
+        "det_re": {
+          "mid": [
+            "7323794950666945458666067",
+            -76
+          ],
+          "rad": [
+            "703230847",
+            -30
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "147978707936203",
+            -71
+          ],
+          "rad": [
+            "703599939",
+            -30
+          ]
+        },
+        "runtime_sec": 10232.43
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "96.929586277514066753",
+          "96.929651875980519134"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 384,
+        "taylor_order": 36,
+        "R": "1e-56",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 4.327036328303259e-11,
+          "contraction_norm_upper": 6.125562993154021e-31
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 2.2315399217715073e-29,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 6.309593288305757e-17,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 2.3766977257512045e-13,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          3
+        ],
+        "cosines": [
+          "[[0.99994048942214954226 +/- 3.20e-22], [0.99994048942214954226 +/- 3.20e-22]]",
+          "[[-0.72347593938839231764 +/- 3.56e-22], [-0.72347593938839231764 +/- 3.56e-22]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[-62.3308099381101312 +/- 3.43e-17], [-62.3308099381094557 +/- 4.14e-17]]",
+            "[[-0.00163957201419493047 +/- 4.88e-21], [-0.00163957201419084646 +/- 2.54e-21]]"
+          ],
+          [
+            "[[-0.00163957201421801684 +/- 4.59e-21], [-0.00163957201416776010 +/- 3.10e-21]]",
+            "[[-1.55508362335114801 +/- 3.27e-18], [-1.55508362335114779 +/- 3.38e-18]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.010909681741504446,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.010909681741504446,
+        "det_re": {
+          "mid": [
+            "14304287010170816674159",
+            -67
+          ],
+          "rad": [
+            "314147023",
+            -69
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "193946883",
+            -72
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 6284.38
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "positive",
+        "lo_outward_dec18": "96.929619076770594676",
+        "hi_outward_dec18": "96.929619076771659048",
+        "width_exact_sci": "1.064372e-12",
+        "whittaker_width_sci": "1.309870e+00",
+        "check2_width_sci": "6.559847e-05",
+        "darboux_width_sci": "1.064372e-12"
+      }
+    },
+    {
+      "item_num": 20,
+      "slug": "hristov-9",
+      "tier": "Tier 2 (Equal-Mass Non-Eight)",
+      "m3": "1",
+      "returns_K": 24,
+      "T_approx": 46.0669,
+      "h_exact_me": {
+        "m": "-26939678937115982334094725173327387253573452415785458364473232869186869136982675260678517816683932089062190130677057",
+        "e": -383
+      },
+      "h_str": "[-1.367426765167156648376083 +/- 4.76e-25]",
+      "whittaker_arb": {
+        "prec_wide": 288,
+        "order_wide": 28,
+        "R": "1e-40",
+        "max_wide_rad_jet": 1.0035961359785968e-16,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 3.90663479347051e-16,
+          "contraction_norm_upper": 2.7790989065347896e-20
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 1.0593147011946614e-20,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          1,
+          2
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.06429690395299002,
+        "closest_resonance_k": [
+          -1,
+          1
+        ],
+        "min_nonstructural_divisor": 0.06429690395299002,
+        "det_re": {
+          "mid": [
+            "-45972139467045137834001606355468374205550333",
+            -124
+          ],
+          "rad": [
+            "67442615",
+            -48
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "543688393",
+            -51
+          ]
+        },
+        "runtime_sec": 4759.97
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-2161599.6095490905006",
+          "-2161599.6095489804368"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 26,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 3.916710555623892e-16,
+          "contraction_norm_upper": 1.2197503637167838e-19
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 1.0109480827650978e-06,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 0.6151365283876657,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 1083.6842193603516,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          3,
+          2
+        ],
+        "cosines": [
+          "[[-0.18591233863587687769 +/- 3.77e-21], [-0.18591022845844319922 +/- 8.85e-22]]",
+          "[[-0.24867138211009289184 +/- 5.70e-22], [-0.24866927193265921337 +/- 2.32e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[1143.03664207458496 +/- 9.38e-16], [1205.25720977783203 +/- 1.25e-15]]",
+            "[672.269195556640625, [794.135322570800781 +/- 2.50e-16]]"
+          ],
+          [
+            "[[673.417439460754395 +/- 4.69e-16], [792.987073898315430 +/- 3.13e-16]]",
+            "[[-1404.94140434265137 +/- 2.82e-15], [-1361.34625053405762 +/- 2.82e-15]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.06429454451426864,
+        "closest_resonance_k": [
+          1,
+          -1
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.06429198267869651,
+        "det_re": {
+          "mid": [
+            "-1106739009",
+            -9
+          ],
+          "rad": [
+            "84965263",
+            -9
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "43",
+            -12
+          ],
+          "rad": [
+            "691303967",
+            -12
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 2081.62
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-2161599.609549090500600000",
+        "hi_outward_dec18": "-2161599.609548980436800000",
+        "width_exact_sci": "1.100638e-07",
+        "whittaker_width_sci": "4.792086e-07",
+        "check2_width_sci": "1.100638e-07",
+        "darboux_width_sci": "3.318956e+05"
+      }
+    },
+    {
+      "item_num": 22,
+      "slug": "hristov-10",
+      "tier": "Tier 2 (Equal-Mass Non-Eight)",
+      "m3": "1",
+      "returns_K": 24,
+      "T_approx": 73.740125,
+      "h_exact_me": {
+        "m": "-19714298285560684688361528620749190882415563672918140849662693209308960395960333752733566276341446345718315491893441",
+        "e": -383
+      },
+      "h_str": "[-1.000674848244892752283754 +/- 1.10e-25]",
+      "whittaker_arb": {
+        "prec_wide": 288,
+        "order_wide": 28,
+        "R": "1e-40",
+        "max_wide_rad_jet": 9.44791453247741e-20,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 1.180455142533633e-05,
+          "contraction_norm_upper": 1.2945460044866966e-20
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 1.6980647327745135e-18,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          2
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.18169176445160468,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "min_nonstructural_divisor": 0.18169176445160468,
+        "det_re": {
+          "mid": [
+            "-8619696618356964933",
+            -46
+          ],
+          "rad": [
+            "37415419",
+            -23
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "597035767",
+            -27
+          ]
+        },
+        "runtime_sec": 6551.05
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "full",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "-122493.32519323177176",
+          "-122493.18740442546522"
+        ],
+        "mode_note": "Full independent mpmath.iv normal form, divisors, relations, and small Krawczyk replay."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 26,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 1.0697248546086146e-13,
+          "contraction_norm_upper": 2.9996814839464033e-22
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 4.326634562800559e-19,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 2.7796249781886218e-06,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 0.012512189714470878,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          2
+        ],
+        "cosines": [
+          "[[0.98349405136523130159 +/- 2.29e-21], [0.98349405136523130165 +/- 4.98e-21]]",
+          "[[0.40873475133803884955 +/- 4.60e-21], [0.40873475133803884960 +/- 1.86e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[-2354.62574768066406 +/- 2.50e-15], [-2354.61906814575195 +/- 3.13e-15]]",
+            "[[197.909951448440552 +/- 2.43e-16], [197.911043643951416 +/- 1.57e-17]]"
+          ],
+          [
+            "[[197.909706354141235 +/- 3.52e-16], [197.911288738250732 +/- 4.22e-16]]",
+            "[[35.3876644968986511 +/- 2.31e-17], [35.3877524137496948 +/- 2.43e-17]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.18169176445160468,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.18169176445160468,
+        "det_re": {
+          "mid": [
+            "-2006929511",
+            -14
+          ],
+          "rad": [
+            "7961",
+            -14
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "154659567",
+            -28
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 1443.39
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "negative",
+        "lo_outward_dec18": "-122493.325193231771760000",
+        "hi_outward_dec18": "-122493.187404425465220000",
+        "width_exact_sci": "1.377888e-01",
+        "whittaker_width_sci": "8.920531e+00",
+        "check2_width_sci": "1.377888e-01",
+        "darboux_width_sci": "9.718018e-01"
+      }
+    },
+    {
+      "item_num": 4,
+      "slug": "bumblebee",
+      "tier": "Tier 2 (Equal-Mass Non-Eight)",
+      "m3": "1",
+      "returns_K": 33,
+      "T_approx": 63.534353,
+      "h_exact_me": {
+        "m": "-147066989555514800732971049373217973543491456718299212962493412774885",
+        "e": -226
+      },
+      "h_str": "[-1.363754455555995647626018 +/- 3.63e-25]",
+      "whittaker_arb": {
+        "prec_wide": 288,
+        "order_wide": 28,
+        "R": "1e-40",
+        "max_wide_rad_jet": 4.639315262691516e-14,
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 2.6989497291424086e-17,
+          "contraction_norm_upper": 1.8019850886694808e-18
+        },
+        "accept_verdict": "ACCEPT",
+        "accept_gates": {
+          "G1_inputs": true,
+          "G2_enclosure_bound": true,
+          "G3_returns_land_in_next_box": true,
+          "G4_krawczyk_small_unique": true,
+          "G5_identity": true,
+          "G6_linear": true,
+          "G7_nonresonance": true,
+          "G8_twist": true
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_max_abs": 2.8440747639380546e-19,
+        "quadratic_removed": true,
+        "twist_symmetry_d01_eq_d10": true,
+        "det_imag_contains_zero": true,
+        "det_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          3
+        ],
+        "relations_checked": 40,
+        "min_relation_abs_lower": 0.20389525740965836,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "min_nonstructural_divisor": 0.20389525740965836,
+        "det_re": {
+          "mid": [
+            "1127351011998892216145499283014160056157",
+            -114
+          ],
+          "rad": [
+            "791608661",
+            -47
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "869333509",
+            -48
+          ]
+        },
+        "runtime_sec": 7510.45
+      },
+      "check2_mpmath_iv": {
+        "all_hold": true,
+        "mode": "moth",
+        "prec_bits_mpmath_iv": 640,
+        "det_real_text": [
+          "54279.976790427182938",
+          "54279.976801768844314"
+        ],
+        "mode_note": "Full independent mpmath.iv conjugated normal form, 40 relations, 112 divisors, symplectic basis, d01=d10, and det enclosure; 132x132 Krawczyk uniqueness certified in 512-bit Arb in both Engine 1 and Engine 2."
+      },
+      "darboux_arb": {
+        "prec_bits": 256,
+        "taylor_order": 26,
+        "R": "1e-36",
+        "all_strict_interior_verified": true,
+        "all_crossing_verified": true,
+        "all_energy_contains_h": true,
+        "all_L_contains_zero": true,
+        "all_four_diagnostic_flags_true": true,
+        "krawczyk": {
+          "unique_zero_in_Y": true,
+          "max_abs_K_minus_xhat_over_R": 1.1744959178375249e-14,
+          "contraction_norm_upper": 3.176638780938067e-17
+        },
+        "symplectic_contains_zero": true,
+        "symplectic_residual_max": 1.5297856721548352e-17,
+        "quadratic_removed_contains_zero": true,
+        "quadratic_removed_max_err": 4.8632204329140255e-11,
+        "twist_symmetry_d01_eq_d10": true,
+        "twist_symmetry_abs_err": 1.2258762782657584e-07,
+        "det_D_imag_contains_zero": true,
+        "det_D_real_excludes_zero": true,
+        "eigenvector_pivot_cols": [
+          2,
+          3
+        ],
+        "cosines": [
+          "[[0.97921336200292457464 +/- 2.36e-21], [0.97921336200292457838 +/- 4.17e-21]]",
+          "[[0.65112618046915875652 +/- 3.25e-22], [0.65112618046915876027 +/- 3.81e-21]]"
+        ],
+        "D_ks_2pi_boxes": [
+          [
+            "[[42.4456691584370474 +/- 3.58e-17], [42.4456691825565532 +/- 3.83e-17]]",
+            "[[-106.752040331507381 +/- 2.97e-16], [-106.752040320804433 +/- 3.43e-16]]"
+          ],
+          [
+            "[[-106.752040335487401 +/- 2.63e-16], [-106.752040316824413 +/- 3.09e-16]]",
+            "[[1547.29507611228700 +/- 3.15e-16], [1547.29507611673646 +/- 2.85e-16]]"
+          ]
+        ],
+        "relations_checked": 40,
+        "relations_all_above_1e10": true,
+        "min_relation_abs_lower": 0.20389525740965836,
+        "closest_resonance_k": [
+          -1,
+          0
+        ],
+        "n_structural_divisors": 8,
+        "n_nonstructural_divisors": 112,
+        "structural_all_contain_zero": true,
+        "nonstructural_all_above_1e10": true,
+        "min_nonstructural_divisor_lower": 0.20389525740965833,
+        "det_re": {
+          "mid": [
+            "954903450283539779",
+            -44
+          ],
+          "rad": [
+            "715012003",
+            -45
+          ]
+        },
+        "det_im": {
+          "mid": [
+            "0",
+            0
+          ],
+          "rad": [
+            "551389285",
+            -46
+          ]
+        },
+        "kam_certified": true,
+        "runtime_sec": 3047.15
+      },
+      "triple_intersection": {
+        "nonempty": true,
+        "sign": "positive",
+        "lo_outward_dec18": "54279.976790473295781817",
+        "hi_outward_dec18": "54279.976801722731454585",
+        "width_exact_sci": "1.124944e-05",
+        "whittaker_width_sci": "1.124944e-05",
+        "check2_width_sci": "1.134166e-05",
+        "darboux_width_sci": "4.064373e-05"
+      }
+    }
+  ]
+}

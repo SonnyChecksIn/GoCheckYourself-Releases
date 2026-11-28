@@ -1,0 +1,131 @@
+{
+  "schema": "horizon-entropy-detector/1",
+  "exact_nn_threshold": {
+    "tanh_eta_star_exact_formula": "2/pi",
+    "tanh_eta_star": 0.6366197723675814,
+    "eta_star": 0.7524692671419272,
+    "directions_2d_exact": [
+      "(1,0)",
+      "(1,1)"
+    ],
+    "directions_3d_exact": [
+      "(1,0,0)",
+      "(1,1,0)",
+      "(1,1,1)"
+    ],
+    "directions_3d_higher_thresholds": {
+      "(2,1,0)": 0.671,
+      "(2,1,1)": 0.675
+    }
+  },
+  "detector_2d": {
+    "max_below_threshold_dev_nn": 6.7e-16,
+    "max_below_threshold_dev_ctrl": 4.4e-16,
+    "required_compensation_T_diag_over_axis": 0.9160025648071816,
+    "ctrl_thresholds_rapidity": {
+      "axis": 0.7525,
+      "diagonal": 0.5761
+    },
+    "windowed_T_diag_over_axis_nn": {
+      "A_0.1": [
+        1.001,
+        1.005,
+        1.004
+      ],
+      "A_0.4": [
+        0.988,
+        0.996,
+        0.997
+      ],
+      "A_sigma_values": [
+        1,
+        2,
+        4
+      ]
+    },
+    "windowed_T_diag_over_axis_ctrl": {
+      "A_0.1": [
+        1.002,
+        0.97,
+        0.97
+      ],
+      "A_0.4": [
+        1.01,
+        0.98,
+        0.968
+      ],
+      "A_sigma_values": [
+        1,
+        2,
+        4
+      ]
+    },
+    "windowed_excess_F_lat_over_F_cont_A0_1_EoverA_0_25": [
+      1.21,
+      1.66,
+      1.84
+    ],
+    "planted_wrong_acceleration_1_05A_beta_ratio": 0.9523809523809523
+  },
+  "detector_3d": {
+    "max_below_threshold_dev_nn": 7e-16,
+    "below_threshold_scan_points": 159,
+    "required_compensation_T_over_100": {
+      "(1,1,0)": 0.8647526807333102,
+      "(1,1,1)": 0.7889546351084812
+    },
+    "mass_thresholds_rapidity": {
+      "m_0.0": {
+        "100": 0.7525,
+        "110": 0.7525,
+        "111": 0.7525
+      },
+      "m_0.1": {
+        "100": 0.7538,
+        "110": 0.7531,
+        "111": 0.7529
+      },
+      "m_0.5": {
+        "100": 0.7861,
+        "110": 0.7693,
+        "111": 0.7636
+      }
+    },
+    "ctrl_thresholds_rapidity": {
+      "100": 0.7525,
+      "110": 0.4849,
+      "111": 0.3856
+    },
+    "supra_threshold_nonthermal_samples": [
+      {
+        "A": 0.4,
+        "rapidity": 0.9,
+        "T_110_over_100": 0.842,
+        "T_111_over_100": 0.771,
+        "T_eff_over_T_th": [
+          1.7,
+          1.4,
+          1.3
+        ]
+      },
+      {
+        "A": 0.4,
+        "rapidity": 0.94,
+        "T_110_over_100": 0.84,
+        "T_111_over_100": 0.791
+      },
+      {
+        "A": 0.4,
+        "rapidity": 1.15,
+        "T_110_over_100": 1.044,
+        "T_111_over_100": 1.034
+      },
+      {
+        "A": 0.2,
+        "rapidity": 0.86,
+        "T_110_over_100": 0.775,
+        "T_111_over_100": 0.648
+      }
+    ]
+  }
+}

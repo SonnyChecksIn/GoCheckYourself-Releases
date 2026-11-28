@@ -1,0 +1,510 @@
+{
+  "schema": "gcy-p71-hub-benchmarks/1",
+  "description": "Exact benchmark suite for the totalized strength-3 hub-row reduction from Positive NAE-3SAT to binary covering-array one-column extension, plus exact cubic and strength-raising row bounds.",
+  "padding_four_tightness_control": {
+    "m": 4,
+    "k": 18,
+    "owned_pair_slots": 8,
+    "selected_slots": 4,
+    "four_slots_count": 70,
+    "injected_selections_lower_bound": 1120,
+    "unchanged_cubic_padding_ub": 988,
+    "injected_row_lower_bound_n0": 2258,
+    "unchanged_cubic_row_ub_n0": 1994
+  },
+  "benchmarks": [
+    {
+      "name": "no clauses",
+      "branch": "empty_cube",
+      "clauses": [],
+      "well_formed": true,
+      "active_variables": 0,
+      "unique_clauses": 0,
+      "columns": 3,
+      "padding_sets": 0,
+      "padding_cubic_ub": null,
+      "rows": 8,
+      "rows_cubic_ub": null,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "malformed clause",
+      "branch": "malformed_odd_parity",
+      "clauses": [
+        [
+          "a",
+          "a",
+          "b"
+        ]
+      ],
+      "well_formed": false,
+      "active_variables": null,
+      "unique_clauses": null,
+      "columns": 4,
+      "padding_sets": null,
+      "padding_cubic_ub": null,
+      "rows": 8,
+      "rows_cubic_ub": null,
+      "strength_three": true,
+      "extends": false,
+      "source_satisfiable": null
+    },
+    {
+      "name": "one clause",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 3,
+      "unique_clauses": 1,
+      "columns": 6,
+      "designated_pairs": 7,
+      "padding_sets": 15,
+      "padding_cubic_ub": 42,
+      "rows": 39,
+      "rows_cubic_ub": 93,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "one clause written twice",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "b",
+          "a"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 3,
+      "unique_clauses": 1,
+      "columns": 6,
+      "designated_pairs": 7,
+      "padding_sets": 15,
+      "padding_cubic_ub": 42,
+      "rows": 39,
+      "rows_cubic_ub": 93,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "two clauses sharing two variables",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 4,
+      "unique_clauses": 2,
+      "columns": 10,
+      "designated_pairs": 13,
+      "padding_sets": 83,
+      "padding_cubic_ub": 176,
+      "rows": 180,
+      "rows_cubic_ub": 366,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "every triple of four points",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ],
+        [
+          "a",
+          "c",
+          "d"
+        ],
+        [
+          "b",
+          "c",
+          "d"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 4,
+      "unique_clauses": 4,
+      "columns": 18,
+      "designated_pairs": 25,
+      "padding_sets": 643,
+      "padding_cubic_ub": 988,
+      "rows": 1308,
+      "rows_cubic_ub": 1998,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "five clauses abc abd abe abf def",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ],
+        [
+          "a",
+          "b",
+          "e"
+        ],
+        [
+          "a",
+          "b",
+          "f"
+        ],
+        [
+          "d",
+          "e",
+          "f"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 6,
+      "unique_clauses": 5,
+      "columns": 22,
+      "designated_pairs": 31,
+      "padding_sets": 1263,
+      "padding_cubic_ub": 1794,
+      "rows": 2554,
+      "rows_cubic_ub": 3616,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "Fano plane minus one line",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "b",
+          "c",
+          "e"
+        ],
+        [
+          "c",
+          "d",
+          "f"
+        ],
+        [
+          "d",
+          "e",
+          "g"
+        ],
+        [
+          "e",
+          "f",
+          "a"
+        ],
+        [
+          "f",
+          "g",
+          "b"
+        ],
+        [
+          "g",
+          "a",
+          "c"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 7,
+      "unique_clauses": 6,
+      "columns": 26,
+      "designated_pairs": 37,
+      "padding_sets": 2195,
+      "padding_cubic_ub": 2952,
+      "rows": 4423,
+      "rows_cubic_ub": 5937,
+      "strength_three": true,
+      "extends": true,
+      "source_satisfiable": true
+    },
+    {
+      "name": "Fano plane plus the clause abc",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "d"
+        ],
+        [
+          "b",
+          "c",
+          "e"
+        ],
+        [
+          "c",
+          "d",
+          "f"
+        ],
+        [
+          "d",
+          "e",
+          "g"
+        ],
+        [
+          "e",
+          "f",
+          "a"
+        ],
+        [
+          "f",
+          "g",
+          "b"
+        ],
+        [
+          "g",
+          "a",
+          "c"
+        ],
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 7,
+      "unique_clauses": 8,
+      "columns": 34,
+      "designated_pairs": 49,
+      "padding_sets": 5251,
+      "padding_cubic_ub": 6580,
+      "rows": 10543,
+      "rows_cubic_ub": 13201,
+      "strength_three": true,
+      "extends": false,
+      "source_satisfiable": false
+    },
+    {
+      "name": "Fano plane",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "d"
+        ],
+        [
+          "b",
+          "c",
+          "e"
+        ],
+        [
+          "c",
+          "d",
+          "f"
+        ],
+        [
+          "d",
+          "e",
+          "g"
+        ],
+        [
+          "e",
+          "f",
+          "a"
+        ],
+        [
+          "f",
+          "g",
+          "b"
+        ],
+        [
+          "g",
+          "a",
+          "c"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 7,
+      "unique_clauses": 7,
+      "columns": 30,
+      "designated_pairs": 43,
+      "padding_sets": 3503,
+      "padding_cubic_ub": 4526,
+      "rows": 7043,
+      "rows_cubic_ub": 9089,
+      "strength_three": true,
+      "extends": false,
+      "source_satisfiable": false
+    },
+    {
+      "name": "every triple of five points",
+      "branch": "hub_array",
+      "clauses": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ],
+        [
+          "a",
+          "b",
+          "e"
+        ],
+        [
+          "a",
+          "c",
+          "d"
+        ],
+        [
+          "a",
+          "c",
+          "e"
+        ],
+        [
+          "a",
+          "d",
+          "e"
+        ],
+        [
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "b",
+          "c",
+          "e"
+        ],
+        [
+          "b",
+          "d",
+          "e"
+        ],
+        [
+          "c",
+          "d",
+          "e"
+        ]
+      ],
+      "well_formed": true,
+      "active_variables": 5,
+      "unique_clauses": 10,
+      "columns": 42,
+      "designated_pairs": 61,
+      "padding_sets": 10323,
+      "padding_cubic_ub": 12384,
+      "rows": 20693,
+      "rows_cubic_ub": 24815,
+      "strength_three": true,
+      "extends": false,
+      "source_satisfiable": false
+    }
+  ],
+  "small_m_table": [
+    {
+      "m": 1,
+      "k": 6,
+      "designated_pairs": 7,
+      "padding_exact": 15,
+      "padding_cubic_ub": 42,
+      "rows_cubic_ub_offset": 90,
+      "raising_t3_to_t4_padding_sets": 57,
+      "raising_t3_to_t4_extra_rows": 114,
+      "raising_t3_to_t4_poly_ub_extra_rows": 4802
+    },
+    {
+      "m": 2,
+      "k": 10,
+      "designated_pairs": 13,
+      "padding_exact": 83,
+      "padding_cubic_ub": 176,
+      "rows_cubic_ub_offset": 362,
+      "raising_t3_to_t4_padding_sets": 386,
+      "raising_t3_to_t4_extra_rows": 772,
+      "raising_t3_to_t4_poly_ub_extra_rows": 29282
+    },
+    {
+      "m": 3,
+      "k": 14,
+      "designated_pairs": 19,
+      "padding_exact": 271,
+      "padding_cubic_ub": 470,
+      "rows_cubic_ub_offset": 954,
+      "raising_t3_to_t4_padding_sets": 1471,
+      "raising_t3_to_t4_extra_rows": 2942,
+      "raising_t3_to_t4_poly_ub_extra_rows": 101250
+    },
+    {
+      "m": 4,
+      "k": 18,
+      "designated_pairs": 25,
+      "padding_exact": 643,
+      "padding_cubic_ub": 988,
+      "rows_cubic_ub_offset": 1994,
+      "raising_t3_to_t4_padding_sets": 4048,
+      "raising_t3_to_t4_extra_rows": 8096,
+      "raising_t3_to_t4_poly_ub_extra_rows": 260642
+    },
+    {
+      "m": 5,
+      "k": 22,
+      "designated_pairs": 31,
+      "padding_exact": 1263,
+      "padding_cubic_ub": 1794,
+      "rows_cubic_ub_offset": 3610,
+      "raising_t3_to_t4_padding_sets": 9109,
+      "raising_t3_to_t4_extra_rows": 18218,
+      "raising_t3_to_t4_poly_ub_extra_rows": 559682
+    },
+    {
+      "m": 6,
+      "k": 26,
+      "designated_pairs": 37,
+      "padding_exact": 2195,
+      "padding_cubic_ub": 2952,
+      "rows_cubic_ub_offset": 5930,
+      "raising_t3_to_t4_padding_sets": 17902,
+      "raising_t3_to_t4_extra_rows": 35804,
+      "raising_t3_to_t4_poly_ub_extra_rows": 1062882
+    }
+  ]
+}

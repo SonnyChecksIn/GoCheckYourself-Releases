@@ -1,0 +1,320 @@
+{
+  "schema": "gcy-p71-small-witnesses/1",
+  "description": "Exact small-parameter covering-array extension, non-extendibility, strength-4 parity, and strength-2 monotone hypergraph duality witnesses.",
+  "ca12_t3_k6_nonextendible": {
+    "source_citation": "Colbourn, Keri, Rivas Soriano, and Schlage-Puchta (2010), Discrete Applied Mathematics 158, 1158-1180, representative 7",
+    "raw_array_txt_sha256": "4ae1cb38635dadc1f89c6f46f46026c46e18bbc96adce9459ad634692d8531a3",
+    "rows_count": 12,
+    "cols_count": 6,
+    "strength": 3,
+    "extends": false,
+    "total_candidate_columns_checked": 4096,
+    "rows": [
+      "000000",
+      "001110",
+      "010111",
+      "011010",
+      "100110",
+      "101101",
+      "110011",
+      "111100",
+      "000101",
+      "011001",
+      "101011",
+      "110000"
+    ]
+  },
+  "fixed_hub_outputs": {
+    "cube_8x3": {
+      "strength": 3,
+      "extends": true,
+      "rows": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "odd_parity_8x4": {
+      "strength": 3,
+      "extends": false,
+      "rows": [
+        "0001",
+        "0010",
+        "0100",
+        "0111",
+        "1000",
+        "1011",
+        "1101",
+        "1110"
+      ]
+    }
+  },
+  "strength_four_controls": {
+    "even_parity_16x5": {
+      "strength": 4,
+      "has_strength_4": true,
+      "extends_at_4": false,
+      "rows": [
+        "00000",
+        "00011",
+        "00101",
+        "00110",
+        "01001",
+        "01010",
+        "01100",
+        "01111",
+        "10001",
+        "10010",
+        "10100",
+        "10111",
+        "11000",
+        "11011",
+        "11101",
+        "11110"
+      ]
+    },
+    "tiny_identity_4x4": {
+      "strength": 4,
+      "has_strength_4": false,
+      "rows": [
+        "1000",
+        "0100",
+        "0010",
+        "0001"
+      ]
+    }
+  },
+  "strength_two_duality_cases": [
+    {
+      "name": "self_dual_triangle_4x3_nonextendible",
+      "mode": "forward_array",
+      "rows": [
+        "000",
+        "011",
+        "101",
+        "110"
+      ],
+      "expected_strength_2": true,
+      "expected_extends_2": false,
+      "expected_nondual": false
+    },
+    {
+      "name": "fixed_yes_4x2_extendible",
+      "mode": "forward_array",
+      "rows": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "expected_strength_2": true,
+      "expected_extends_2": true,
+      "expected_nondual": true
+    },
+    {
+      "name": "five_row_3col_extendible",
+      "mode": "forward_array",
+      "rows": [
+        "000",
+        "011",
+        "101",
+        "110",
+        "111"
+      ],
+      "expected_strength_2": true,
+      "expected_extends_2": true,
+      "expected_nondual": true
+    },
+    {
+      "name": "k22_dual_clutters_exact",
+      "mode": "reverse_clutters",
+      "n": 4,
+      "G": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "H": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected_local_pair": true,
+      "expected_nondual": false,
+      "expected_extends_2": false
+    },
+    {
+      "name": "k22_missing_transversal_nondual",
+      "mode": "reverse_clutters",
+      "n": 4,
+      "G": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "H": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected_local_pair": true,
+      "expected_nondual": true,
+      "expected_extends_2": true
+    },
+    {
+      "name": "k22_broken_local_pair_fallback",
+      "mode": "reverse_clutters",
+      "n": 4,
+      "G": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "H": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected_local_pair": false,
+      "expected_nondual": true,
+      "expected_extends_2": true
+    },
+    {
+      "name": "k3_self_dual_clutter_exact",
+      "mode": "reverse_clutters",
+      "n": 3,
+      "G": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "H": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected_local_pair": true,
+      "expected_nondual": false,
+      "expected_extends_2": false
+    },
+    {
+      "name": "local_pair_nondual_3matching_6v",
+      "mode": "reverse_clutters",
+      "n": 6,
+      "G": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "H": [
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "expected_local_pair": true,
+      "expected_nondual": true,
+      "expected_extends_2": true
+    }
+  ]
+}

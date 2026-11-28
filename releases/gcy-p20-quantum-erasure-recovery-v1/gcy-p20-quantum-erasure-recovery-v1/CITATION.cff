@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle or manuscript, please cite it as below."
+type: software
+title: "Machine-Checked Single-Erasure Recovery, Arbitrary Finite-Reference Entanglement Preservation, and Exact Two-Erasure Obstructions for Four-Carrier Quantum Codes"
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org"
+keywords:
+  - "Go Check Yourself"
+  - "GCY-2"
+  - "Lean 4"
+  - "formal verification"
+  - "quantum error correction"
+  - "quantum erasure channel"
+  - "Knill-Laflamme conditions"
+  - "reproducible mathematics"

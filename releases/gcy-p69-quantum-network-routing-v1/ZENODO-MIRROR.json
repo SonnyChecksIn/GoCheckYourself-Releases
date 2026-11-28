@@ -1,0 +1,160 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p69-quantum-network-routing-v1",
+  "version": "1.0.0",
+  "title": "Exact Eventual Multi-Port Routing in Open Quantum Networks: Algebraic Observability Criteria, Multi-Port Dissipativity, and a 21.5-Million-Configuration Static-Ladder Zero-Capacity Census",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-28",
+  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24632528",
+    "version_doi": "10.5281/zenodo.24632528",
+    "concept_doi": "10.5281/zenodo.24632527",
+    "record_url": "https://zenodo.org/records/24632528",
+    "doi_url": "https://doi.org/10.5281/zenodo.24632528",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632528.svg"
+  },
+  "archive": {
+    "filename": "gcy-p69-quantum-network-routing-v1.zip",
+    "size_bytes": 461989,
+    "sha256": "bfaecc68bb91b8b30945e144056bec6fa200acc4c55f19344b8f27d66d3be5d0",
+    "md5": "26b7a25b91f856d078e05bf5a27e8e25",
+    "download_url": "https://zenodo.org/records/24632528/files/gcy-p69-quantum-network-routing-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p69-quantum-network-routing-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/QuantumRoutingCertified.lean"
+    ],
+    "target_declarations": 27,
+    "constants_replayed": 619,
+    "zero_axiom_declarations": 8,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 4,
+    "planted_python_controls_rejected": 7
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p69-quantum-network-routing-v1/gcy-p69-quantum-network-routing-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p69-quantum-network-routing-v1/gcy-p69-quantum-network-routing-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~40-75s (full Python + Lean 4.34.1) / ~15-30s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p69-quantum-network-routing-v1/gcy-p69-quantum-network-routing-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier replaying all 80,843 pair certificates covering 21,518,402 static-ladder configurations, 27 pinned Lean targets + 206 pinned helpers, and 4/4 Lean + 7/7 Python controls."
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 632,
+      "sha256": "3e0c0367ff697b9a94c9aff591f42bd9a0c402ffc3b956903c16d78ff5e1e85a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 657,
+      "sha256": "40f687d9c5dd42892c0bd6aa289a6146d6d7fa626eb71c26ab2ce7833e5223e3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 37590,
+      "sha256": "be23d26642656ad45621a3d5fbd2f0d979f114bf316fa6fd8fcb8a35039d06dd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5567,
+      "sha256": "a3f64744183a0964d2a88ff1b8e045138d06073d588d62aaf93159054f8afd96",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1211,
+      "sha256": "11c55cd385df3f88a688d0ff5fe6ba39f7ba34e31afe5fb52ef1dc3f9af3caac",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/census_summary.json",
+      "size_bytes": 8358,
+      "sha256": "511c5ff645ec368e25c45626a930d36e954f841b237c69c23b444942d42a5b57",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/pair_certificates.jsonl",
+      "size_bytes": 18041202,
+      "sha256": "cf13bd4e1cce3c8f3210da368a9eccbc6f4399e527b28f66c14172ea70a14847",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 44941,
+      "sha256": "2cd0cbd369342bb492d26ace83fa7c45a422531f741fd47295f3be305dbfb3c5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PolyClosure_planted_fail.lean",
+      "size_bytes": 492,
+      "sha256": "c9d7a212cada0833a7d5584bb40d1f87410b1bb10a22caf65120998800a53634",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/QuantumRoutingCertified.lean",
+      "size_bytes": 78147,
+      "sha256": "867310aa797507c6c63da8a0873fb73a763b1c2440dd6cfd950172c6a447a3cb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/QuantumRoutingCertified_planted_fail.lean",
+      "size_bytes": 282,
+      "sha256": "5073325bc8663307626c14768b4a0343782d7698734c1da366831159327a1b61",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/RankOverclaim_planted_fail.lean",
+      "size_bytes": 313,
+      "sha256": "0ea212c966c7f21adbab051ebd3df38029cca074c40636cf3a2127b1dfb459dd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/SplitterAndPrime_planted_fail.lean",
+      "size_bytes": 256,
+      "sha256": "4609964ec8d2742f26c343147f8e7cd51acda04775ed7290c3af05df732623cc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 86239,
+      "sha256": "b250f335f4b8b5a0022b5f0481e1de2cc7d503f7eec9b7d895c1c5c90549d26d",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

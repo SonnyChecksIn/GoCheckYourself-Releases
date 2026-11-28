@@ -1,0 +1,169 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p74-hodge-fermat-delsarte-cm-v1",
+  "version": "1.0.0",
+  "title": "Exact Unimodular Reductions, Parametric Obstructions, Delsarte Domination, and Abelian CM Degeneracy for the Hodge Conjecture on Fermat and Related Varieties",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-28",
+  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24633821",
+    "version_doi": "10.5281/zenodo.24633821",
+    "concept_doi": "10.5281/zenodo.24633820",
+    "record_url": "https://zenodo.org/records/24633821",
+    "doi_url": "https://doi.org/10.5281/zenodo.24633821",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24633821.svg"
+  },
+  "archive": {
+    "filename": "gcy-p74-hodge-fermat-delsarte-cm-v1.zip",
+    "size_bytes": 207629,
+    "sha256": "a270d841e53db0d30a415867fbaad02b0d57f2ef21690c0b78d6aa1b060ded79",
+    "md5": "d517946ab4f9ddece0b63a29e98491b6",
+    "download_url": "https://zenodo.org/records/24633821/files/gcy-p74-hodge-fermat-delsarte-cm-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p74-hodge-fermat-delsarte-cm-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 15,
+    "sha256sums_entries": 14,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 4,
+    "module_files": [
+      "lean/HodgeAllFermatLane.lean",
+      "lean/HodgeFermatPhase01.lean",
+      "lean/HodgeTurn2ACM.lean",
+      "lean/HodgeTurn2BDelsarte.lean"
+    ],
+    "target_declarations": 126,
+    "constants_replayed": 945,
+    "zero_axiom_declarations": 12,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 13,
+    "planted_python_controls_rejected": 13
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p74-hodge-fermat-delsarte-cm-v1/gcy-p74-hodge-fermat-delsarte-cm-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p74-hodge-fermat-delsarte-cm-v1/gcy-p74-hodge-fermat-delsarte-cm-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~45-90s (full Python + Lean 4.34.1) / ~5-15s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 14,
+    "total_inner_files": 15,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p74-hodge-fermat-delsarte-cm-v1/gcy-p74-hodge-fermat-delsarte-cm-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + 4-module zero-Mathlib Lean 4.34.1 verifier (945 constants, 126 pinned targets + 360 pinned helpers = 486 B3+ pins, 12 zero-axiom targets, 13/13 Lean + 13/13 Python controls)."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 55855,
+      "sha256": "ac51b6c14f5bfedb3786966aef188df84d6fa8c1d618d38d0883b733f3cdd24c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 11056,
+      "sha256": "70a273bd9e1b17ab6bfb0e332adca497377bede8b738638afb001142a84c5309",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1318,
+      "sha256": "5077f775d3aeb92ccd73d41c657f4c3c4ebea0367c0e6f50f924fe34a4491326",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cm_abelian_and_jacobians_certs.json",
+      "size_bytes": 41629,
+      "sha256": "2a16aa8c0a50c2e4929f6bb421c1ff823e836b43ad68a8f5e5c34d0af478c122",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/delsarte_domination_certs.json",
+      "size_bytes": 7018,
+      "sha256": "03d98a0724bf4770b8eecb295111f4ae87c638bc89b6ffe99726bc9b20f63c62",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/exceptions_44_51_52_obstructions.json",
+      "size_bytes": 8051,
+      "sha256": "83ef6f5d0a9e91299c37e8d331350c1cef865d7325735e9f81bffc11736e3638",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/fermat_unimodular_certs.json",
+      "size_bytes": 231376,
+      "sha256": "7b009aaab8787a12900c386d4dc6c57a9a2e19d9957cd39a561fe11c7991c8b8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 10649,
+      "sha256": "a24f38ca591bd1e92244e0babdd21fa0ea5532ffe2538c26df2dfc51619ec470",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HodgeAllFermatLane.lean",
+      "size_bytes": 26380,
+      "sha256": "1a8dd27e830db2034252ae08e83115a7076a17d51e95f19f454a6edc754afeff",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HodgeCorpus_planted_fail.lean",
+      "size_bytes": 3648,
+      "sha256": "bd5f1d566ea41bb1121a10298009ba092dc17a9d31d88ffe13786c1d8ca1ea0c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HodgeFermatPhase01.lean",
+      "size_bytes": 170582,
+      "sha256": "b5102425598df88a8a707cb4d4cadbf00353d4adb323a4980faea1717f69045f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HodgeTurn2ACM.lean",
+      "size_bytes": 63858,
+      "sha256": "ff75bdb84fc9359d8f36ac5d46308bc5903e780adafc48bb4117535940086881",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HodgeTurn2BDelsarte.lean",
+      "size_bytes": 277317,
+      "sha256": "fa922a4145c723202ac4f4f288cd1dac4bbcdc767be6a187beb3dbaab45a9443",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 128368,
+      "sha256": "76873dcbb8de6be51d6343c426499ad8ab9223512f38726e078b41570218085b",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

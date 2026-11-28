@@ -58,6 +58,17 @@ jobs:
           - gcy-ens-count3-v1
           - gcy-3body-orbits-v1
           - gcy-ns-type1-418-v1
+          - gcy-p20-quantum-erasure-recovery-v1
+          - gcy-p68-horizon-entropy-jacobson-v1
+          - gcy-erdos128-0253-v1
+          - gcy-p69-quantum-network-routing-v1
+          - gcy-p70-erdos1186-delta4-v1
+          - gcy-p71-covering-array-extension-v1
+          - gcy-p72-ens-foundations-f2-v1
+          - gcy-p67-ym-c21-and-obstructions-v1
+          - gcy-p73-ym-uv-interface-v1
+          - gcy-p74-hodge-fermat-delsarte-cm-v1
+          - gcy-p75-3body-dual-kam-v1
     steps:
       - name: Checkout repository (preserving exact mirror bytes)
         uses: actions/checkout@v4

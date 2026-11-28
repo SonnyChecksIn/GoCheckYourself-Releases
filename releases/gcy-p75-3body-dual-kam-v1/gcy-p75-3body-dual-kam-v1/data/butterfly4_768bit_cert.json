@@ -1,0 +1,112 @@
+{
+  "schema": "gcy-p75-butterfly4-768bit/1",
+  "item_num": 10,
+  "slug": "butterfly-IV",
+  "m3": "1",
+  "masses": [
+    1,
+    1,
+    1
+  ],
+  "phase_512bit_reference": {
+    "prec_bits": 512,
+    "taylor_order": 48,
+    "r_switch": 0.05,
+    "segments_total": 164,
+    "segments_lc": 49,
+    "segments_cart": 115,
+    "krawczyk_dim": 1307,
+    "krawczyk_theta": 1.84e-20,
+    "krawczyk_box_radius": 1.75e-50,
+    "verdict": "UNDETERMINED",
+    "one_minus_c1_bracket_approx": [
+      -6.17e-22,
+      6.93e-22
+    ]
+  },
+  "closure_768bit": {
+    "prec_bits": 768,
+    "taylor_order": 66,
+    "r_switch": 0.05,
+    "segments_total": 148,
+    "segments_lc": 49,
+    "segments_cart": 99,
+    "krawczyk_dim": 1179,
+    "validated_steps_cart": 33178,
+    "validated_steps_lc": 1635,
+    "polish_residual": 4.49579984196166e-158,
+    "krawczyk_box_radius": 4.687586614352917e-89,
+    "krawczyk_CG_inf": 4.687586614352917e-93,
+    "krawczyk_theta": 2.123381112027097e-58,
+    "krawczyk_ratio": 0.0001,
+    "krawczyk_certified": true,
+    "inside_published_box": true,
+    "collision_clearance_lower": 2.775737435438306e-05,
+    "collision_free": true,
+    "lc_gamma_all_contain_zero": true,
+    "vx_certified": "[[0.350112585692179187138018339812 +/- 2.80e-31], [0.350112585692179187138018339812 +/- 2.80e-31]]",
+    "vy_certified": "[[0.0793401819510243471186698675096 +/- 1.44e-33], [0.0793401819510243471186698675096 +/- 1.44e-33]]",
+    "tau_certified": "[[39.7374769497485463662707774276 +/- 9.05e-30], [39.7374769497485463662707774276 +/- 9.05e-30]]",
+    "T_certified": "[[79.4749538994970927325415548552 +/- 1.82e-29], [79.4749538994970927325415548552 +/- 1.82e-29]]",
+    "H_certified": "[[-2.113378938603744507881967 +/- 3.02e-25], [-2.113378938603744507881967 +/- 3.02e-25]]",
+    "Q_certified": "[[59620.09922104853427245454 +/- 9.45e-22], [59620.09922104853427245454 +/- 9.45e-22]]",
+    "runtime_sec": 3576.93,
+    "stability": {
+      "symplectic_residual_max": 5.942668072683218e-59,
+      "symplectic_contains_zero": true,
+      "symplectic_mid_residual_max": 6.562764958938467e-71,
+      "det_err_upper": 2.0295160809827654e-58,
+      "det_mid_err_upper": 1.2334161565234636e-72,
+      "det_contains_one": true,
+      "verdict": "stable",
+      "one_minus_c1_sign": "strictly_positive",
+      "c1_ball_pair": [
+        "1809251394333065553493228486290674909168985907551313555909508053709223674523",
+        -250,
+        "118966681",
+        -223
+      ],
+      "c2_ball_pair": [
+        "1245476516611731689441713263478015520964106037167072137392171214724469146267",
+        -250,
+        "118966681",
+        -223
+      ],
+      "one_minus_c1_ball_pair": [
+        "68154470073651038357602849320257207016696414418976101",
+        -250,
+        "118966681",
+        -223
+      ],
+      "one_minus_c1_lo_str": "[3.76699834457081891136985519134516478105015362e-23 +/- 4.27e-68]",
+      "one_minus_c1_hi_str": "[3.76699834457081891136985519134516478281524140e-23 +/- 3.84e-68]",
+      "one_minus_c1_interval_width_exact_sci": "1.765088e-59",
+      "separation_from_zero_widths_exact_sci": "2.134171e+36",
+      "c2_mid": 0.6883932882477313,
+      "midpoint_M_minus_I_nontrivial_pivot": "[1.23984479878e-23 +/- 1.01e-35]",
+      "midpoint_M_minus_I_sym_pivots": [
+        "[2.33839446491e-74 +/- 4.42e-86]",
+        "[3.23263908371e-75 +/- 3.83e-87]"
+      ],
+      "common_radius_note": "c1_arb = (S + sqrt(D_stab)) / 4 and c2_arb = (S - sqrt(D_stab)) / 4 are formed from the exact same two 768-bit Arb balls S = tr(M) - 4 and sqrt(D_stab), so their sum and difference share the identical propagated radius bound (rad(S) + rad(sqrt(D_stab)))/4 (~2^-196), while 1 - c1_arb subtracts from exact 1 (rad = 0); because 768-bit midpoint rounding (~2^-768) is ~545 bits smaller, FLINT's 30-bit mag_t radius upper bound rounds identically to 118966681 * 2^-223 for all three balls."
+    },
+    "morse": {
+      "plus": 60,
+      "minus": 61,
+      "total": 121,
+      "plus_rump_residual": 6.715968710261639e-58,
+      "minus_rump_residual": 1.0790421243015867e-36,
+      "matrix_dim": 2003,
+      "num_broken_geodesic_segments": 501,
+      "max_wirtinger_ratio": 0.8199750921113048,
+      "morse_prec_bits": 256,
+      "morse_certified": true,
+      "morse_runtime_sec": 157.07,
+      "lc_step_product_identity_ok": true
+    }
+  },
+  "source_sha256_reference": {
+    "phase2_butterfly4_results_json": "dde496944c9788c7b7dd85eacc0f5b7158e5eed44ea6f583c6ce450fdb3228df",
+    "phase2_predictions_md": "fef2d9a2c452550decb017cd7b9bdff446973de22a5800d1e0c5d8b1d8c65e34"
+  }
+}

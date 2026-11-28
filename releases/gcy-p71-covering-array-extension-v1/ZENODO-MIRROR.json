@@ -1,0 +1,136 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p71-covering-array-extension-v1",
+  "version": "1.0.0",
+  "title": "One-Column Covering-Array Extension: Monotone Hypergraph Duality, Strength-3 Hub-Row Hardness, Cubic Padding Bounds, and Standalone Zero-Mathlib Lean 4 Core",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-28",
+  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24632948",
+    "version_doi": "10.5281/zenodo.24632948",
+    "concept_doi": "10.5281/zenodo.24632947",
+    "record_url": "https://zenodo.org/records/24632948",
+    "doi_url": "https://doi.org/10.5281/zenodo.24632948",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632948.svg"
+  },
+  "archive": {
+    "filename": "gcy-p71-covering-array-extension-v1.zip",
+    "size_bytes": 113153,
+    "sha256": "7a0cda868875c6ee160729e84e7b16c9550d4dd241f99f189d8cbdbbae8180fa",
+    "md5": "b10a7d175718ef187ae611552f8a8c07",
+    "download_url": "https://zenodo.org/records/24632948/files/gcy-p71-covering-array-extension-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p71-covering-array-extension-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 10,
+    "sha256sums_entries": 9,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/CoveringArrayExtensionCertified.lean"
+    ],
+    "target_declarations": 12,
+    "constants_replayed": 948,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 6,
+    "planted_python_controls_rejected": 9
+  },
+  "verification": {
+    "gcy_tier": 3,
+    "command": "cd releases/gcy-p71-covering-array-extension-v1/gcy-p71-covering-array-extension-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p71-covering-array-extension-v1/gcy-p71-covering-array-extension-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~25-55s (full Python + Lean 4.34.1) / ~5-15s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 9,
+    "total_inner_files": 10,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p71-covering-array-extension-v1/gcy-p71-covering-array-extension-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (948 constants, 12 targets [propext, Quot.sound], 188 pinned helpers, 0 Classical.choice, 6/6 Lean + 9/9 Python controls rejected)."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 55385,
+      "sha256": "ec670f4773378da94fe34b50530b07d42c64028b4adf30b24f87acccef8ce49d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 8144,
+      "sha256": "6d646771b00fc031319f7497a7311130b4640e90f867750bca6fc468bfbf734c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 845,
+      "sha256": "af1e85d4da01d912382213c29c6a23de79fa6908b005e4c6493e31855d87e76a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/hub_row_benchmarks.json",
+      "size_bytes": 10182,
+      "sha256": "3986b8b3dbc7bfe50e00037dc5855ec635e76feb72e729a8efcb6b5935f5ebe3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/small_exact_witnesses.json",
+      "size_bytes": 5488,
+      "sha256": "026e55f44a42e67de572ebdcce0a93f6b17e7a17506f561a8762caf13dfe79da",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 38583,
+      "sha256": "c3ff76899105e3484badbeb36fb6cbed6e4790ba8dd8c7ecdd224be5023e11bc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CoveringArrayExtensionCertified.lean",
+      "size_bytes": 202388,
+      "sha256": "32394d02e18abbfff7dbc032ff7082cd5ee53c8db1dfab278809940ac0247ee7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CoveringArrayExtensionCertified_planted_fail.lean",
+      "size_bytes": 1778,
+      "sha256": "87f8b170f7e61e7de7f8dcefc48e03d7b7a90332cf71bf0385e88da2486d866d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 79326,
+      "sha256": "12cd843957e4842b8a86ce20c244ffb6127d1e236f885365a4b88dad086cc979",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

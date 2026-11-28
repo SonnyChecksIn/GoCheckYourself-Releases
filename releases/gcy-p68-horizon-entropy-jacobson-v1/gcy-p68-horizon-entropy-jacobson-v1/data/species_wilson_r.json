@@ -1,0 +1,1104 @@
+{
+  "schema": "horizon-entropy-species-wilson-r/1",
+  "species_r1_small_mass_extrapolation": {
+    "working_allowance_dirac_ratio": 0.0005,
+    "rows": [
+      {
+        "label": "2+1D (1,1)/(1,0)",
+        "scalar_ratio": 1.09165,
+        "dirac_ratio": 1.11833,
+        "residual_percent": 2.444
+      },
+      {
+        "label": "3+1D (1,1,0)/(1,0,0)",
+        "scalar_ratio": 1.15644,
+        "dirac_ratio": 1.16136,
+        "residual_percent": 0.425
+      },
+      {
+        "label": "3+1D (1,1,1)/(1,0,0)",
+        "scalar_ratio": 1.26746,
+        "dirac_ratio": 1.26178,
+        "residual_percent": -0.448
+      }
+    ],
+    "controls": {
+      "1d_critical_wilson_ring_8192_log_coeff": 0.333333989702,
+      "1d_exact_c_over_3": 0.3333333333333333,
+      "clifford_halving_max_diff": 1.2e-12,
+      "2d_right_angle_corner_computed": 0.023368,
+      "2d_right_angle_corner_ref": 0.02329
+    },
+    "replay_status": "ACCEPTED WITH FIXES (matched 64^2 grid ratios 1.16373, 1.26633 vs scalar 1.15838, 1.27085 at m=0.1; spin-only claim kept OPEN)"
+  },
+  "random_network_t2_plateau": {
+    "m_ell": 0.7,
+    "archived_largest_boxes_n": 120,
+    "pooled_alpha": 0.03153271,
+    "pooled_alpha_se": 5.753e-05,
+    "proper_time_reference_alpha_PT": 0.0022036518,
+    "network_over_proper_time_ratio": 14.3093,
+    "fresh_L16_status": "OPEN",
+    "rows": [
+      {
+        "m_ell": 0.4,
+        "ensemble": "conditional",
+        "L": 14,
+        "n": 36,
+        "alpha": 0.03579302,
+        "se": 0.0001228
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "conditional",
+        "L": 8,
+        "n": 200,
+        "alpha": 0.03144999,
+        "se": 7.746e-05
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "conditional",
+        "L": 10,
+        "n": 80,
+        "alpha": 0.03148386,
+        "se": 9.694e-05
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "conditional",
+        "L": 12,
+        "n": 60,
+        "alpha": 0.0314907,
+        "se": 8.385e-05
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "conditional",
+        "L": 16,
+        "n": 60,
+        "alpha": 0.03157473,
+        "se": 7.912e-05
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "poisson_count",
+        "L": 6,
+        "n": 8,
+        "alpha": 0.0314493,
+        "se": 0.00044515
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "poisson_count",
+        "L": 8,
+        "n": 8,
+        "alpha": 0.03192736,
+        "se": 0.00046029
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "poisson_count",
+        "L": 10,
+        "n": 8,
+        "alpha": 0.0322181,
+        "se": 0.00039415
+      },
+      {
+        "m_ell": 0.7,
+        "ensemble": "poisson_count",
+        "L": 12,
+        "n": 8,
+        "alpha": 0.0317771,
+        "se": 0.00040604
+      }
+    ]
+  },
+  "wilson_r_regulator_scan_m0_1": {
+    "allowance_method": "Sum of separate observed transverse, band and Fourier eta changes plus a 1e-10 eta floor; propagate extremal ratios.",
+    "allowance_caution": "Working numerical allowance; not a rigorous enclosure or statistical confidence interval.",
+    "dimensions": [
+      {
+        "dim": 2,
+        "m": 0.1,
+        "refinement_tuples": [
+          [
+            256,
+            60,
+            1024
+          ],
+          [
+            512,
+            60,
+            1024
+          ],
+          [
+            512,
+            90,
+            1024
+          ],
+          [
+            512,
+            90,
+            2048
+          ]
+        ],
+        "scalar": {
+          "cuts": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "eta": [
+            0.06950068169671993,
+            0.07654805241653888
+          ],
+          "ratios": [
+            1.0,
+            1.1014000229605165
+          ],
+          "eta_error_components": {
+            "transverse": [
+              1.0512424264419451e-13,
+              5.168487859918969e-10
+            ],
+            "band": [
+              1.6090670185153755e-09,
+              7.546733922503268e-08
+            ],
+            "Fourier": [
+              9.020562075079397e-16,
+              1.8041124150158794e-16
+            ]
+          },
+          "eta_allowance": [
+            1.7091730448142273e-09,
+            7.608418819143581e-08
+          ],
+          "ratio_allowance": [
+            0.0,
+            1.1218116344746676e-06
+          ],
+          "observed_ratio_changes": {
+            "transverse": [
+              0.0,
+              7.434934667926996e-09
+            ],
+            "band": [
+              0.0,
+              1.0603509590367821e-06
+            ],
+            "Fourier": [
+              0.0,
+              1.176836406102666e-14
+            ]
+          }
+        },
+        "dirac": {
+          "0.5": {
+            "cuts": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.31510085236590524,
+              0.353527727315258
+            ],
+            "ratios": [
+              1.0,
+              1.1219510345999644
+            ],
+            "eta_error_components": {
+              "transverse": [
+                3.214095656289828e-14,
+                3.3420327616440204e-09
+              ],
+              "band": [
+                4.344379189724634e-09,
+                1.8472047180750906e-07
+              ],
+              "Fourier": [
+                6.495914917081791e-13,
+                4.1033842990145786e-13
+              ]
+            },
+            "eta_allowance": [
+              4.445060922172905e-09,
+              1.8816291490758299e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              6.129785332653626e-07
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                1.0606346689812085e-08
+              ],
+              "band": [
+                0.0,
+                5.707578769609256e-07
+              ],
+              "Fourier": [
+                0.0,
+                1.0107470416187425e-12
+              ]
+            }
+          },
+          "0.75": {
+            "cuts": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.25141980261571445,
+              0.2830284742719674
+            ],
+            "ratios": [
+              1.0,
+              1.1257206923535996
+            ],
+            "eta_error_components": {
+              "transverse": [
+                3.9190872769268026e-14,
+                2.582614455626242e-09
+              ],
+              "band": [
+                4.9605280993958445e-09,
+                2.029496903310779e-07
+              ],
+              "Fourier": [
+                6.228906279659441e-13,
+                3.819722316222851e-13
+              ]
+            },
+            "eta_allowance": [
+              5.06119018089658e-09,
+              2.0563268675893578e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              8.405470663941372e-07
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                1.0272295902780115e-08
+              ],
+              "band": [
+                0.0,
+                7.850038981072061e-07
+              ],
+              "Fourier": [
+                0.0,
+                1.269651050961329e-12
+              ]
+            }
+          },
+          "1.0": {
+            "cuts": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.20892789741990245,
+              0.23488839641694778
+            ],
+            "ratios": [
+              1.0,
+              1.1242557806670979
+            ],
+            "eta_error_components": {
+              "transverse": [
+                4.374278717023117e-14,
+                1.891022755051708e-09
+              ],
+              "band": [
+                5.632849964243292e-09,
+                2.2210845607162355e-07
+              ],
+              "Fourier": [
+                7.043809979734306e-13,
+                3.706202011954929e-13
+              ]
+            },
+            "eta_allowance": [
+              5.733598088028435e-09,
+              2.2409984944687646e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              1.1034710512003443e-06
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                9.050843186031443e-09
+              ],
+              "band": [
+                0.0,
+                1.0327759021322436e-06
+              ],
+              "Fourier": [
+                0.0,
+                2.0163870573242093e-12
+              ]
+            }
+          },
+          "1.5": {
+            "cuts": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.15585515537995268,
+              0.17402709970013383
+            ],
+            "ratios": [
+              1.0,
+              1.1165950800657223
+            ],
+            "eta_error_components": {
+              "transverse": [
+                4.746203430272544e-14,
+                9.472531925514005e-10
+              ],
+              "band": [
+                7.155254444501935e-09,
+                2.6322497898023656e-07
+              ],
+              "Fourier": [
+                7.097933352184782e-13,
+                4.3748338285354293e-13
+              ]
+            },
+            "eta_allowance": [
+              7.256011699871456e-09,
+              2.642726696561708e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              1.7476143707728653e-06
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                6.078119341168531e-09
+              ],
+              "band": [
+                0.0,
+                1.6376453393363022e-06
+              ],
+              "Fourier": [
+                0.0,
+                2.2781776465308212e-12
+              ]
+            }
+          },
+          "2.0": {
+            "cuts": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.12390766301779949,
+              0.13732779702298006
+            ],
+            "ratios": [
+              1.0,
+              1.1083075386810641
+            ],
+            "eta_error_components": {
+              "transverse": [
+                2.3148150063434514e-14,
+                5.130185165569401e-11
+              ],
+              "band": [
+                8.930082270874884e-09,
+                3.0808466996989914e-07
+              ],
+              "Fourier": [
+                6.993711165748095e-13,
+                4.210520820890906e-13
+              ]
+            },
+            "eta_allowance": [
+              9.030804790141521e-09,
+              3.0823639287363693e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              2.5684071296439015e-06
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                4.142399756545956e-10
+              ],
+              "band": [
+                0.0,
+                2.4065292387742687e-06
+              ],
+              "Fourier": [
+                0.0,
+                2.857492020780228e-12
+              ]
+            }
+          }
+        },
+        "comparisons": [
+          {
+            "r": 0.5,
+            "cut": [
+              1,
+              1
+            ],
+            "dirac_ratio": 1.1219510345999644,
+            "scalar_ratio": 1.1014000229605165,
+            "dirac_ratio_allowance": 6.129785332653626e-07,
+            "scalar_ratio_allowance": 1.1218116344746676e-06,
+            "gap": 0.020551011639447836,
+            "gap_allowance": 1.7347901677400301e-06,
+            "residual_percent": 1.8658989659549485,
+            "residual_percent_allowance": 0.00015940837034822408
+          },
+          {
+            "r": 0.75,
+            "cut": [
+              1,
+              1
+            ],
+            "dirac_ratio": 1.1257206923535996,
+            "scalar_ratio": 1.1014000229605165,
+            "dirac_ratio_allowance": 8.405470663941372e-07,
+            "scalar_ratio_allowance": 1.1218116344746676e-06,
+            "gap": 0.024320669393083083,
+            "gap_allowance": 1.962358700868805e-06,
+            "residual_percent": 2.208159513898522,
+            "residual_percent_allowance": 0.00018041874647600764
+          },
+          {
+            "r": 1.0,
+            "cut": [
+              1,
+              1
+            ],
+            "dirac_ratio": 1.1242557806670979,
+            "scalar_ratio": 1.1014000229605165,
+            "dirac_ratio_allowance": 1.1034710512003443e-06,
+            "scalar_ratio_allowance": 1.1218116344746676e-06,
+            "gap": 0.022855757706581326,
+            "gap_allowance": 2.225282685675012e-06,
+            "residual_percent": 2.0751550054580514,
+            "residual_percent_allowance": 0.0002041550989151375
+          },
+          {
+            "r": 1.5,
+            "cut": [
+              1,
+              1
+            ],
+            "dirac_ratio": 1.1165950800657223,
+            "scalar_ratio": 1.1014000229605165,
+            "dirac_ratio_allowance": 1.7476143707728653e-06,
+            "scalar_ratio_allowance": 1.1218116344746676e-06,
+            "gap": 0.015195057105205745,
+            "gap_allowance": 2.869426005247533e-06,
+            "residual_percent": 1.379612927949836,
+            "residual_percent_allowance": 0.0002619307737150578
+          },
+          {
+            "r": 2.0,
+            "cut": [
+              1,
+              1
+            ],
+            "dirac_ratio": 1.1083075386810641,
+            "scalar_ratio": 1.1014000229605165,
+            "dirac_ratio_allowance": 2.5684071296439015e-06,
+            "scalar_ratio_allowance": 1.1218116344746676e-06,
+            "gap": 0.006907515720547597,
+            "gap_allowance": 3.690218764118569e-06,
+            "residual_percent": 0.6271577607180889,
+            "residual_percent_allowance": 0.0003356871237869541
+          }
+        ],
+        "variations": [
+          {
+            "r": 0.5,
+            "cut": [
+              1,
+              1
+            ],
+            "gap_change_from_r1": -0.0023047460671334896,
+            "conservative_allowance": 3.960072853415042e-06,
+            "allowance_multiple": 581.995875441016,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0005,
+            "beyond_preregistered_threshold": true
+          },
+          {
+            "r": 0.75,
+            "cut": [
+              1,
+              1
+            ],
+            "gap_change_from_r1": 0.0014649116865017575,
+            "conservative_allowance": 4.187641386543817e-06,
+            "allowance_multiple": 349.81784524552904,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0005,
+            "beyond_preregistered_threshold": true
+          },
+          {
+            "r": 1.5,
+            "cut": [
+              1,
+              1
+            ],
+            "gap_change_from_r1": -0.007660700601375581,
+            "conservative_allowance": 5.094708690922545e-06,
+            "allowance_multiple": 1503.6582199537672,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0005,
+            "beyond_preregistered_threshold": true
+          },
+          {
+            "r": 2.0,
+            "cut": [
+              1,
+              1
+            ],
+            "gap_change_from_r1": -0.01594824198603373,
+            "conservative_allowance": 5.915501449793581e-06,
+            "allowance_multiple": 2696.0084654514344,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0005,
+            "beyond_preregistered_threshold": true
+          }
+        ]
+      },
+      {
+        "dim": 3,
+        "m": 0.1,
+        "refinement_tuples": [
+          [
+            48,
+            60,
+            1024
+          ],
+          [
+            64,
+            60,
+            1024
+          ],
+          [
+            64,
+            90,
+            1024
+          ],
+          [
+            64,
+            90,
+            2048
+          ]
+        ],
+        "scalar": {
+          "cuts": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "eta": [
+            0.023867151006683365,
+            0.027647305627626614,
+            0.03033155516487587
+          ],
+          "ratios": [
+            1.0,
+            1.1583831526387343,
+            1.270849426325845
+          ],
+          "eta_error_components": {
+            "transverse": [
+              8.908088843725959e-07,
+              4.868715577782678e-07,
+              4.063081377944644e-08
+            ],
+            "band": [
+              9.090107139231307e-12,
+              8.879933559302611e-10,
+              6.8644081079038965e-09
+            ],
+            "Fourier": [
+              2.0816681711721685e-16,
+              1.5612511283791264e-16,
+              1.6653345369377348e-16
+            ]
+          },
+          "eta_allowance": [
+            8.909179746879019e-07,
+            4.878595512903232e-07,
+            4.759522205388379e-08
+          ],
+          "ratio_allowance": [
+            0.0,
+            6.368337217077524e-05,
+            4.943454964068117e-05
+          ],
+          "observed_ratio_changes": {
+            "transverse": [
+              0.0,
+              2.2836691171645995e-05,
+              4.5732045217405926e-05
+            ],
+            "band": [
+              0.0,
+              3.6764485678020264e-08,
+              2.871250093239297e-07
+            ],
+            "Fourier": [
+              0.0,
+              1.6653345369377348e-14,
+              1.7985612998927536e-14
+            ]
+          }
+        },
+        "dirac": {
+          "0.5": {
+            "cuts": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.37258892551071987,
+              0.4290444624810329,
+              0.465585536449359
+            ],
+            "ratios": [
+              1.0,
+              1.1515223161636583,
+              1.2495957463340213
+            ],
+            "eta_error_components": {
+              "transverse": [
+                1.8460695059285825e-06,
+                4.671534811762079e-07,
+                6.707552530071936e-08
+              ],
+              "band": [
+                4.995287516962321e-11,
+                4.2575989955828675e-09,
+                3.1855297732974464e-08
+              ],
+              "Fourier": [
+                1.1803891197814664e-12,
+                6.685763054292693e-13,
+                6.626366122475247e-13
+              ]
+            },
+            "eta_allowance": [
+              1.846220639192872e-06,
+              4.715117487480962e-07,
+              9.903148567030607e-08
+            ],
+            "ratio_allowance": [
+              0.0,
+              6.971460256410822e-06,
+              6.457714389229707e-06
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                4.451675388095211e-06,
+                6.011386446624911e-06
+              ],
+              "band": [
+                0.0,
+                1.127268389744529e-08,
+                8.532963446938879e-08
+              ],
+              "Fourier": [
+                0.0,
+                1.8536283619141614e-12,
+                2.1804780203638074e-12
+              ]
+            }
+          },
+          "1.0": {
+            "cuts": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.20618049962708898,
+              0.23993934039427336,
+              0.26109348868108223
+            ],
+            "ratios": [
+              1.0,
+              1.1637344017899014,
+              1.2663345425649484
+            ],
+            "eta_error_components": {
+              "transverse": [
+                1.8722362112311153e-06,
+                1.3119931957794595e-06,
+                8.615169111436671e-08
+              ],
+              "band": [
+                6.157704901532668e-11,
+                5.0102383630790115e-09,
+                3.6612661347135145e-08
+              ],
+              "Fourier": [
+                1.2872480859016378e-12,
+                7.622791287076325e-13,
+                6.813993813636898e-13
+              ]
+            },
+            "eta_allowance": [
+              1.8723990755282165e-06,
+              1.3171041964216672e-06,
+              1.2286503386088323e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              1.695655588318523e-05,
+              1.209605813268233e-05
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                4.204084864900537e-06,
+                1.1081290979708669e-05
+              ],
+              "band": [
+                0.0,
+                2.395269693700186e-08,
+                1.771975735032072e-07
+              ],
+              "Fourier": [
+                0.0,
+                3.568478845750178e-12,
+                4.601208303256499e-12
+              ]
+            }
+          },
+          "2.0": {
+            "cuts": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "eta": [
+              0.09639347110633543,
+              0.11196719564707736,
+              0.12140690957089313
+            ],
+            "ratios": [
+              1.0,
+              1.1615641014064317,
+              1.2594930774612774
+            ],
+            "eta_error_components": {
+              "transverse": [
+                1.9022738017848706e-06,
+                1.0785520834083462e-06,
+                1.0014195610252852e-07
+              ],
+              "band": [
+                8.903920656333497e-11,
+                6.675370325948116e-09,
+                4.684734092319509e-08
+              ],
+              "Fourier": [
+                1.298516849601583e-12,
+                8.218287161909643e-13,
+                6.760425552698734e-13
+              ]
+            },
+            "eta_allowance": [
+              1.9024641395082835e-06,
+              1.0853282755630105e-06,
+              1.4708997306827889e-07
+            ],
+            "ratio_allowance": [
+              0.0,
+              3.418517169739843e-05,
+              2.6384365590326198e-05
+            ],
+            "observed_ratio_changes": {
+              "transverse": [
+                0.0,
+                1.1734021562403996e-05,
+                2.381699806597304e-05
+              ],
+              "band": [
+                0.0,
+                6.817832698402526e-08,
+                4.848377817001648e-07
+              ],
+              "Fourier": [
+                0.0,
+                7.121636613760529e-12,
+                9.953371460369453e-12
+              ]
+            }
+          }
+        },
+        "comparisons": [
+          {
+            "r": 0.5,
+            "cut": [
+              1,
+              1,
+              0
+            ],
+            "dirac_ratio": 1.1515223161636583,
+            "scalar_ratio": 1.1583831526387343,
+            "dirac_ratio_allowance": 6.971460256410822e-06,
+            "scalar_ratio_allowance": 6.368337217077524e-05,
+            "gap": -0.00686083647507596,
+            "gap_allowance": 7.065483242718607e-05,
+            "residual_percent": -0.5922769559836394,
+            "residual_percent_allowance": 0.006067207912296979
+          },
+          {
+            "r": 0.5,
+            "cut": [
+              1,
+              1,
+              1
+            ],
+            "dirac_ratio": 1.2495957463340213,
+            "scalar_ratio": 1.270849426325845,
+            "dirac_ratio_allowance": 6.457714389229707e-06,
+            "scalar_ratio_allowance": 4.943454964068117e-05,
+            "gap": -0.021253679991823704,
+            "gap_allowance": 5.5892264029910876e-05,
+            "residual_percent": -1.6723995425067972,
+            "residual_percent_allowance": 0.0043331382754363545
+          },
+          {
+            "r": 1.0,
+            "cut": [
+              1,
+              1,
+              0
+            ],
+            "dirac_ratio": 1.1637344017899014,
+            "scalar_ratio": 1.1583831526387343,
+            "dirac_ratio_allowance": 1.695655588318523e-05,
+            "scalar_ratio_allowance": 6.368337217077524e-05,
+            "gap": 0.005351249151167137,
+            "gap_allowance": 8.063992805396047e-05,
+            "residual_percent": 0.4619584753954076,
+            "residual_percent_allowance": 0.006987201798502873
+          },
+          {
+            "r": 1.0,
+            "cut": [
+              1,
+              1,
+              1
+            ],
+            "dirac_ratio": 1.2663345425649484,
+            "scalar_ratio": 1.270849426325845,
+            "dirac_ratio_allowance": 1.209605813268233e-05,
+            "scalar_ratio_allowance": 4.943454964068117e-05,
+            "gap": -0.004514883760896593,
+            "gap_allowance": 6.15306077733635e-05,
+            "residual_percent": -0.3552650429995974,
+            "residual_percent_allowance": 0.004828059843908772
+          },
+          {
+            "r": 2.0,
+            "cut": [
+              1,
+              1,
+              0
+            ],
+            "dirac_ratio": 1.1615641014064317,
+            "scalar_ratio": 1.1583831526387343,
+            "dirac_ratio_allowance": 3.418517169739843e-05,
+            "scalar_ratio_allowance": 6.368337217077524e-05,
+            "gap": 0.003180948767697478,
+            "gap_allowance": 9.786854386817367e-05,
+            "residual_percent": 0.27460247159598605,
+            "residual_percent_allowance": 0.00846428145113709
+          },
+          {
+            "r": 2.0,
+            "cut": [
+              1,
+              1,
+              1
+            ],
+            "dirac_ratio": 1.2594930774612774,
+            "scalar_ratio": 1.270849426325845,
+            "dirac_ratio_allowance": 2.6384365590326198e-05,
+            "scalar_ratio_allowance": 4.943454964068117e-05,
+            "gap": -0.0113563488645676,
+            "gap_allowance": 7.581891523100737e-05,
+            "residual_percent": -0.8936030208865908,
+            "residual_percent_allowance": 0.005931473645726104
+          }
+        ],
+        "variations": [
+          {
+            "r": 0.5,
+            "cut": [
+              1,
+              1,
+              0
+            ],
+            "gap_change_from_r1": -0.012212085626243097,
+            "conservative_allowance": 0.00015129476048114654,
+            "allowance_multiple": 80.71717478785324,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0001,
+            "beyond_preregistered_threshold": true
+          },
+          {
+            "r": 0.5,
+            "cut": [
+              1,
+              1,
+              1
+            ],
+            "gap_change_from_r1": -0.01673879623092711,
+            "conservative_allowance": 0.00011742287180327438,
+            "allowance_multiple": 142.55141246222138,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0001,
+            "beyond_preregistered_threshold": true
+          },
+          {
+            "r": 2.0,
+            "cut": [
+              1,
+              1,
+              0
+            ],
+            "gap_change_from_r1": -0.002170300383469659,
+            "conservative_allowance": 0.00017850847192213415,
+            "allowance_multiple": 12.157968527210011,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0001,
+            "beyond_preregistered_threshold": true
+          },
+          {
+            "r": 2.0,
+            "cut": [
+              1,
+              1,
+              1
+            ],
+            "gap_change_from_r1": -0.006841465103671007,
+            "conservative_allowance": 0.00013734952300437087,
+            "allowance_multiple": 49.81062150068983,
+            "beyond_allowance": true,
+            "practical_threshold": 0.0001,
+            "beyond_preregistered_threshold": true
+          }
+        ]
+      }
+    ],
+    "regulator_sensitivity_headline": {
+      "2d_dirac_axis_eta_r0_5_over_r2_0": 2.543029580992425,
+      "3d_dirac_axis_eta_r0_5_over_r2_0": 3.8652921326974763,
+      "3d_110_gap_sign_reversal": {
+        "r_0.5": -0.006860836475076007,
+        "r_1.0": 0.005351249151167115,
+        "r_2.0": 0.0031809487676973894
+      },
+      "spin_only_claim_status": "OPEN"
+    }
+  }
+}

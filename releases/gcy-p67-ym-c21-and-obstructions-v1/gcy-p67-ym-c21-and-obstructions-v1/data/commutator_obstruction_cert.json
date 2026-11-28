@@ -1,0 +1,97 @@
+{
+  "schema": "gcy-commutator-obstruction-cert/1",
+  "description": "Exact zero-MC 2D Weyl 6-staple witness, deterministic 2-holonomy Haar-SU(3) full-Hessian + 4-pt central FD witness, and 2000-draw general-E probe establishing the Non-Abelian 6-Staple Commutator Obstruction and Exact Adjoint-Isometry Equivalence (||H_adj||_op == ||H_opp||_op identically), retracting the v2 RC1 0.7240/0.7255/0.7265 and SC_Lip 0.7230 claims and confirming live Version 1.0.0 (10.5281/zenodo.24592592) SU(3) 0.7230 / SC_Lip 0.7200 / SU(2) 0.5325 remain completely unaffected.",
+  "exact_weyl_6staple_witness": {
+    "staples": "W0=I, W1=exp(2pi*i/3)*I, W2=exp(4pi*i/3)*I, W3=W4=W5=W_rot90 => M_u = 3*gamma_W*W_rot90 (exact class function on SU(3))",
+    "runs": {
+      "0.7230": {
+        "beta_W": 0.723,
+        "gamma_W": 0.241,
+        "c_iso_3gam": 0.723,
+        "e0_exact_weyl": 0.14088296482844506,
+        "D_adj_op": 0.03395279452365525,
+        "D_opp_op": 0.03395279452365526,
+        "D_sym_op": 0.022635196349103513,
+        "C_op": 0.03395279452365525,
+        "C_B0_B3_exact": 0.03395279452365525,
+        "D_sym_su2_01_max": 6.408179619189927e-19,
+        "ratio_D_adj_over_D_sym": 1.4999999999999993,
+        "adjoint_isometry_max_err": 6.938893903907228e-18
+      },
+      "0.7265": {
+        "beta_W": 0.7265,
+        "gamma_W": 0.24216666666666667,
+        "c_iso_3gam": 0.7265,
+        "e0_exact_weyl": 0.14164973310780202,
+        "D_adj_op": 0.03430284370093938,
+        "D_opp_op": 0.034302843700939396,
+        "D_sym_op": 0.02286856246729292,
+        "C_op": 0.03430284370093938,
+        "C_B0_B3_exact": 0.03430284370093938,
+        "D_sym_su2_01_max": 6.474247170773154e-19,
+        "ratio_D_adj_over_D_sym": 1.5,
+        "adjoint_isometry_max_err": 6.938893903907228e-18
+      }
+    }
+  },
+  "full_hessian_2holonomy_mc_fd_witness": {
+    "staples": "W0 = U_s1 U_s2 U_s3, W1..W5 = W0 * W_rot90 => M_u = gamma_W*(W0 + 5*W0*W_rot90)",
+    "runs": {
+      "0.7230": {
+        "beta_W": 0.723,
+        "n_samples": 250000,
+        "seed": 20261128,
+        "H_adj_op": 0.06288800185817536,
+        "H_opp_op": 0.06288800185817535,
+        "H_self_sym_op": 0.041719061994389406,
+        "C_op": 0.06288021935314121,
+        "ratio_H_adj_over_H_self": 1.5074164866562163,
+        "adjoint_isometry_max_err": 3.8163916471489756e-17,
+        "fd_err_vs_true_H_adj": 4.7431493489791254e-09,
+        "fd_err_vs_sym_H_self": 0.02872984029193247,
+        "v1_HS_same_ub": 0.085998,
+        "strictly_below_v1_HS_same_ub": true
+      },
+      "0.7265": {
+        "beta_W": 0.7265,
+        "n_samples": 250000,
+        "seed": 20261128,
+        "H_adj_op": 0.06353309130922695,
+        "H_opp_op": 0.06353309130922696,
+        "H_self_sym_op": 0.04214586171485012,
+        "C_op": 0.06352521383208745,
+        "ratio_H_adj_over_H_self": 1.5074574044559403,
+        "adjoint_isometry_max_err": 3.469446951953614e-17,
+        "fd_err_vs_true_H_adj": 4.69646543529989e-09,
+        "fd_err_vs_sym_H_self": 0.029022712527066938,
+        "v1_HS_same_ub": 0.086811,
+        "strictly_below_v1_HS_same_ub": true
+      }
+    }
+  },
+  "general_E_2000draw_probe": {
+    "beta_W": 0.7265,
+    "n_draws": 2000,
+    "seed": 20261128,
+    "max_unsym_dir_op": 0.07317240090038032,
+    "max_ratio_unsym_over_sym": 5.387022462578042
+  },
+  "retracted_v2_rc1_claims": {
+    "retracted_slug": "gcy-p67-ym-su3-07265-v2",
+    "retracted_claims": [
+      "SU(3) 0.7240 PASS",
+      "SU(3) 0.7255 PASS",
+      "SU(3) 0.7265 PASS",
+      "SC_Lip 0.7230 PASS"
+    ],
+    "certified_thresholds_reverted_to_v1": {
+      "v1_doi": "10.5281/zenodo.24592592",
+      "su3_H2_and_unr_L2": 0.723,
+      "su3_saturation_wall": 0.724,
+      "su3_SC_Lip": 0.72,
+      "su2_H2_and_unr_L2": 0.5325,
+      "su2_SC_Lip": 0.5305,
+      "v1_unaffected_reason": "Version 1.0.0 used uniform HS_same_ub (Lemma 2.4(3), Cauchy-Schwarz with zero symmetry assumption) for all same-plaquette pairs; HS_self was used solely for single-link diagonal curvature K_l where [X, X] = 0."
+    }
+  }
+}

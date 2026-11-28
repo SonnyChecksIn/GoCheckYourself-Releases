@@ -1,0 +1,113 @@
+{
+  "beta_W": 0.727,
+  "n_samples": 2500000,
+  "eu_weyl_exact_all_I": 0.30699683312008735,
+  "v1_arb_reference_07270": {
+    "EU_ub": 0.307068545863,
+    "V_su3_ub": 0.264980379396,
+    "HS_self_ub": 0.077886357429,
+    "HS_same_ub": 0.086927462332,
+    "G_staple_ub": 0.475617843635
+  },
+  "max_V": 0.22744181283272588,
+  "max_Hself_neg": 0.06478823912428609,
+  "max_Hopp_and_true_Hadj": 0.06478825815354738,
+  "max_Gstaple": 0.21575721589483304,
+  "fd_max_err": {
+    "all_pi3": 9.692352170853624e-09,
+    "anti_1_5I": 1.166835425503443e-08
+  },
+  "note_cov_sign_fix": "Documents the Cov_LL/Cov_LR sign-bug correction to Version 1.0.0's MC script at all_pi3 (verified by 4-point central finite differences <= 1.17e-8) and clarifies that the true unsymmetrized adjacent cross-Hessian H_adj has identical operator norm to H_opp on every configuration.",
+  "configs": [
+    {
+      "config": "all_I",
+      "EU_op": 0.3081921819205491,
+      "V_op": 0.21209947294860973,
+      "H_self_neg": 0.0,
+      "H_self_sym_op": 0.06225787552792243,
+      "H_opp_and_true_Hadj_op": 0.06225802153572148,
+      "G_staple": 0.0010942202343329475
+    },
+    {
+      "config": "all_pi3",
+      "EU_op": 0.30695384042336266,
+      "V_op": 0.21262423140309797,
+      "H_self_neg": 0.0,
+      "H_self_sym_op": 0.06200341535200683,
+      "H_opp_and_true_Hadj_op": 0.062003795168956786,
+      "G_staple": 0.0017005012290141866
+    },
+    {
+      "config": "anti_1_5I",
+      "EU_op": 0.2686521674178269,
+      "V_op": 0.22024151395430977,
+      "H_self_neg": 0.06478823912428609,
+      "H_self_sym_op": 0.0647882391242861,
+      "H_opp_and_true_Hadj_op": 0.06478825815354738,
+      "G_staple": 0.0006617227695263446
+    },
+    {
+      "config": "anti_2_4I",
+      "EU_op": 0.24201351747171646,
+      "V_op": 0.22624951270698468,
+      "H_self_neg": 0.03996019407953258,
+      "H_self_sym_op": 0.03996019407953257,
+      "H_opp_and_true_Hadj_op": 0.039960233937537504,
+      "G_staple": 0.0006670726496344637
+    },
+    {
+      "config": "anti_1_5pi3",
+      "EU_op": 0.22314825009221062,
+      "V_op": 0.14103950868404164,
+      "H_self_neg": 0.031709135072808425,
+      "H_self_sym_op": 0.031709135072808425,
+      "H_opp_and_true_Hadj_op": 0.031709212995123026,
+      "G_staple": 0.0007185192721865451
+    },
+    {
+      "config": "z3_1_5I",
+      "EU_op": 0.22397999665869647,
+      "V_op": 0.1408841401132159,
+      "H_self_neg": 0.031722198798877006,
+      "H_self_sym_op": 0.03172219879887701,
+      "H_opp_and_true_Hadj_op": 0.03172231167042182,
+      "G_staple": 0.0006108953444001011
+    },
+    {
+      "config": "z3_2_4I",
+      "EU_op": 0.14326260109685185,
+      "V_op": 0.16003167484971856,
+      "H_self_neg": 0.016289446556881484,
+      "H_self_sym_op": 0.016289446556881467,
+      "H_opp_and_true_Hadj_op": 0.01628956145680481,
+      "G_staple": 0.0005143837018146085
+    },
+    {
+      "config": "q90_1_5I",
+      "EU_op": 0.24425411252805357,
+      "V_op": 0.18164786305916952,
+      "H_self_neg": 0.0426977462916386,
+      "H_self_sym_op": 0.042697746291638645,
+      "H_opp_and_true_Hadj_op": 0.045287380969645345,
+      "G_staple": 0.21575721589483304
+    },
+    {
+      "config": "q8_noncomm",
+      "EU_op": 0.23715050352915368,
+      "V_op": 0.22744181283272588,
+      "H_self_neg": 0.013340668086169757,
+      "H_self_sym_op": 0.029876930322198594,
+      "H_opp_and_true_Hadj_op": 0.029876985638750905,
+      "G_staple": 0.11013934457980805
+    },
+    {
+      "config": "haar_rand",
+      "EU_op": 0.15798653487743058,
+      "V_op": 0.19875818236788376,
+      "H_self_neg": 0.008836955750975721,
+      "H_self_sym_op": 0.01226274474658404,
+      "H_opp_and_true_Hadj_op": 0.02357155883511798,
+      "G_staple": 0.12344668082055707
+    }
+  ]
+}

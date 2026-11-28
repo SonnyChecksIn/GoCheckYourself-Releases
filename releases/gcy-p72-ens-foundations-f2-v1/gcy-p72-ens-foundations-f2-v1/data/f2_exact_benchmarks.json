@@ -1,0 +1,1204 @@
+{
+  "schema": "gcy-p72-f2-exact-benchmarks/1",
+  "php_exact_degrees": [
+    {
+      "n": 2,
+      "n_vars": 6,
+      "d_NS": 2,
+      "floor_half_plus_1": 2,
+      "budgets": [
+        {
+          "D": 1,
+          "admitted_rows": 3,
+          "dim_R_D": 3,
+          "refutable": false
+        },
+        {
+          "D": 2,
+          "admitted_rows": 30,
+          "dim_R_D": 21,
+          "refutable": true
+        },
+        {
+          "D": 3,
+          "admitted_rows": 129,
+          "dim_R_D": 42,
+          "refutable": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "n_vars": 12,
+      "d_NS": 3,
+      "floor_half_plus_1": 2,
+      "budgets": [
+        {
+          "D": 1,
+          "admitted_rows": 4,
+          "dim_R_D": 4,
+          "refutable": false
+        },
+        {
+          "D": 2,
+          "admitted_rows": 82,
+          "dim_R_D": 64,
+          "refutable": false
+        },
+        {
+          "D": 3,
+          "admitted_rows": 706,
+          "dim_R_D": 298,
+          "refutable": true
+        },
+        {
+          "D": 4,
+          "admitted_rows": 3566,
+          "dim_R_D": 794,
+          "refutable": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "n_vars": 20,
+      "d_NS": 4,
+      "floor_half_plus_1": 3,
+      "budgets": [
+        {
+          "D": 1,
+          "admitted_rows": 5,
+          "dim_R_D": 5,
+          "refutable": false
+        },
+        {
+          "D": 2,
+          "admitted_rows": 175,
+          "dim_R_D": 145,
+          "refutable": false
+        },
+        {
+          "D": 3,
+          "admitted_rows": 2525,
+          "dim_R_D": 1295,
+          "refutable": false
+        },
+        {
+          "D": 4,
+          "admitted_rows": 21525,
+          "dim_R_D": 6195,
+          "refutable": true
+        }
+      ]
+    }
+  ],
+  "parity_obstruction_g6": [
+    {
+      "n": 2,
+      "D": 1,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 2,
+      "D": 2,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 2,
+      "D": 3,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 3,
+      "D": 1,
+      "symmetric_design_exists": true
+    },
+    {
+      "n": 3,
+      "D": 2,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 3,
+      "D": 3,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 4,
+      "D": 1,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 4,
+      "D": 2,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 4,
+      "D": 3,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 5,
+      "D": 1,
+      "symmetric_design_exists": true
+    },
+    {
+      "n": 5,
+      "D": 2,
+      "symmetric_design_exists": false
+    },
+    {
+      "n": 5,
+      "D": 3,
+      "symmetric_design_exists": false
+    }
+  ],
+  "min_completion_degrees": [
+    {
+      "name": "two_var_xy",
+      "n_vars": 2,
+      "args_desc": [
+        "x",
+        "y"
+      ],
+      "args_masks": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "expected_min_e": 1
+    },
+    {
+      "name": "complement_pair",
+      "n_vars": 1,
+      "args_desc": [
+        "1+x",
+        "x"
+      ],
+      "args_masks": [
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "expected_min_e": 0
+    },
+    {
+      "name": "three_var_xyz",
+      "n_vars": 3,
+      "args_desc": [
+        "x",
+        "y",
+        "z"
+      ],
+      "args_masks": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "expected_min_e": 2
+    },
+    {
+      "name": "four_var_xyzw",
+      "n_vars": 4,
+      "args_desc": [
+        "x",
+        "y",
+        "z",
+        "w"
+      ],
+      "args_masks": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "expected_min_e": 3
+    },
+    {
+      "name": "arity2_four_var_xy_zw",
+      "n_vars": 4,
+      "args_desc": [
+        "xy",
+        "zw"
+      ],
+      "args_masks": [
+        [
+          3
+        ],
+        [
+          12
+        ]
+      ],
+      "expected_min_e": 2
+    },
+    {
+      "name": "arity2_affine_four_var",
+      "n_vars": 4,
+      "args_desc": [
+        "x+y",
+        "z+w"
+      ],
+      "args_masks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "expected_min_e": 1
+    }
+  ],
+  "rref_preservation_checks": [
+    {
+      "name": "thmA_smallBase_3var_D1",
+      "theorem": "Theorem A",
+      "n_old": 6,
+      "D": 1,
+      "base": [
+        {
+          "poly": [
+            0,
+            1
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            3,
+            11
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            6,
+            22
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            24,
+            56
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            32
+          ],
+          "charge": 1
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 4,
+      "expected_dim_C": 4,
+      "expected_ref_R": false,
+      "expected_ref_C": false
+    },
+    {
+      "name": "thmA_smallBase_3var_D2",
+      "theorem": "Theorem A",
+      "n_old": 6,
+      "D": 2,
+      "base": [
+        {
+          "poly": [
+            0,
+            1
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            3,
+            11
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            6,
+            22
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            24,
+            56
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            32
+          ],
+          "charge": 1
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 18,
+      "expected_dim_C": 18,
+      "expected_ref_R": false,
+      "expected_ref_C": false
+    },
+    {
+      "name": "thmA_smallBase_3var_D3",
+      "theorem": "Theorem A",
+      "n_old": 6,
+      "D": 3,
+      "base": [
+        {
+          "poly": [
+            0,
+            1
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            3,
+            11
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            6,
+            22
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            24,
+            56
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            32
+          ],
+          "charge": 1
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 41,
+      "expected_dim_C": 41,
+      "expected_ref_R": false,
+      "expected_ref_C": false
+    },
+    {
+      "name": "thmA_smallBase_3var_D4",
+      "theorem": "Theorem A",
+      "n_old": 6,
+      "D": 4,
+      "base": [
+        {
+          "poly": [
+            0,
+            1
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            3,
+            11
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            6,
+            22
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            24,
+            56
+          ],
+          "charge": 3
+        },
+        {
+          "poly": [
+            32
+          ],
+          "charge": 1
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 57,
+      "expected_dim_C": 57,
+      "expected_ref_R": true,
+      "expected_ref_C": true
+    },
+    {
+      "name": "thmC2_php2_2level_2bit_D1",
+      "theorem": "Theorem C2",
+      "n_old": 6,
+      "D": 1,
+      "base": [
+        {
+          "poly": [
+            0,
+            1,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4,
+            8
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            16,
+            32
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            5
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            17
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            20
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            10
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            34
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            40
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            3
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            12
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            48
+          ],
+          "charge": 2
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "args": [
+            [
+              64
+            ],
+            [
+              4
+            ],
+            [
+              68
+            ]
+          ],
+          "sel": [
+            [
+              9,
+              10,
+              11
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 3,
+      "expected_dim_C": 3,
+      "expected_ref_R": false,
+      "expected_ref_C": false
+    },
+    {
+      "name": "thmC2_php2_2level_2bit_D2",
+      "theorem": "Theorem C2",
+      "n_old": 6,
+      "D": 2,
+      "base": [
+        {
+          "poly": [
+            0,
+            1,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4,
+            8
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            16,
+            32
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            5
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            17
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            20
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            10
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            34
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            40
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            3
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            12
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            48
+          ],
+          "charge": 2
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "args": [
+            [
+              64
+            ],
+            [
+              4
+            ],
+            [
+              68
+            ]
+          ],
+          "sel": [
+            [
+              9,
+              10,
+              11
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 21,
+      "expected_dim_C": 21,
+      "expected_ref_R": true,
+      "expected_ref_C": true
+    },
+    {
+      "name": "thmC2_php2_2level_2bit_D3",
+      "theorem": "Theorem C2",
+      "n_old": 6,
+      "D": 3,
+      "base": [
+        {
+          "poly": [
+            0,
+            1,
+            2
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            4,
+            8
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            0,
+            16,
+            32
+          ],
+          "charge": 1
+        },
+        {
+          "poly": [
+            5
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            17
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            20
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            10
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            34
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            40
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            3
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            12
+          ],
+          "charge": 2
+        },
+        {
+          "poly": [
+            48
+          ],
+          "charge": 2
+        }
+      ],
+      "blocks": [
+        {
+          "args": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "sel": [
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "args": [
+            [
+              64
+            ],
+            [
+              4
+            ],
+            [
+              68
+            ]
+          ],
+          "sel": [
+            [
+              9,
+              10,
+              11
+            ]
+          ]
+        }
+      ],
+      "expected_dim_R": 42,
+      "expected_dim_C": 42,
+      "expected_ref_R": true,
+      "expected_ref_C": true
+    }
+  ],
+  "sharpness_d5_3var_gap": {
+    "name": "sharpness_3var_D5_gap_4vars",
+    "n_old": 4,
+    "base": [
+      {
+        "poly": [
+          0,
+          11
+        ],
+        "charge": 3
+      }
+    ],
+    "blocks": [
+      {
+        "args": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "sel": [
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    ],
+    "extra_poly_q": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      11
+    ],
+    "cert_13_rows": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        9
+      ],
+      [
+        0,
+        0,
+        17
+      ],
+      [
+        0,
+        0,
+        34
+      ],
+      [
+        0,
+        0,
+        68
+      ]
+    ],
+    "D4_dim_R": 5,
+    "D4_dim_C": 5,
+    "D5_dim_R": 11,
+    "D5_dim_C": 12,
+    "D5_gap": 1
+  },
+  "pair_survival_exact_counts": [
+    {
+      "p": 2,
+      "n": 4,
+      "m": 3,
+      "rank": 2,
+      "zero_pairs": 80,
+      "total_pairs": 128,
+      "bound_num": 5,
+      "bound_den": 8
+    },
+    {
+      "p": 2,
+      "n": 4,
+      "m": 3,
+      "rank": 3,
+      "zero_pairs": 72,
+      "total_pairs": 128,
+      "bound_num": 5,
+      "bound_den": 8
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "m": 4,
+      "rank": 2,
+      "zero_pairs": 320,
+      "total_pairs": 512,
+      "bound_num": 5,
+      "bound_den": 8
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "m": 2,
+      "rank": 1,
+      "zero_pairs": 135,
+      "total_pairs": 243,
+      "bound_num": 5,
+      "bound_den": 9
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "m": 2,
+      "rank": 2,
+      "zero_pairs": 99,
+      "total_pairs": 243,
+      "bound_num": 5,
+      "bound_den": 9
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "m": 2,
+      "rank": 1,
+      "zero_pairs": 225,
+      "total_pairs": 625,
+      "bound_num": 9,
+      "bound_den": 25
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "m": 2,
+      "rank": 1,
+      "zero_pairs": 637,
+      "total_pairs": 2401,
+      "bound_num": 13,
+      "bound_den": 49
+    }
+  ],
+  "archival_references_not_bundled": {
+    "not_bundled": true,
+    "tier2_library_slug": "gcy-lean-proof-complexity-v1",
+    "tier2_library_zip_sha256": "cdf58be5321c6f9324cddbe16b8b0db66119819f4bf8fa2d78c181e9102b1cf8",
+    "tier2_library_files": 128,
+    "tier2_library_unique_structural_theorems": 1578,
+    "pvnp_nanoda_checked_declarations": 26311,
+    "pvnp_nanoda_export_sha256": "967a62d7ed3fdcbe459ef28f015dde8074a713ab437732bb7209947dd0e090fd"
+  }
+}

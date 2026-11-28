@@ -1,0 +1,314 @@
+{
+  "schema": "gcy-p69-census-summary/1",
+  "primary_prime": 1000033,
+  "primary_i_image": 350504,
+  "secondary_prime": 1000081,
+  "secondary_i_image": 111009,
+  "pair_representatives": 80843,
+  "full_rank_representatives": 61388,
+  "rational_kernel_representatives": 19453,
+  "polynomial_exception_representatives": 2,
+  "total_2_catcher_configurations": 2209690,
+  "total_3_catcher_configurations": 19308712,
+  "total_labelled_configurations": 21518402,
+  "exceptional_polynomial_closure": {
+    "n": 3,
+    "closure": "untwisted",
+    "key": [
+      1,
+      2,
+      3
+    ],
+    "scale": 5,
+    "coefficients_low_to_high": [
+      -5,
+      14,
+      3,
+      -2
+    ],
+    "identity": "5 * H_C = -5 * I + 14 * H_0 + 3 * H_0^2 - 2 * H_0^3",
+    "representatives_closed": 2
+  },
+  "families": [
+    {
+      "n": 3,
+      "closure": "twisted",
+      "key_orbits": 3,
+      "pair_orbits": 19,
+      "labelled_ordered_pairs": 210,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 105,
+      "requested_3_catcher_configurations": 140
+    },
+    {
+      "n": 3,
+      "closure": "untwisted",
+      "key_orbits": 3,
+      "pair_orbits": 19,
+      "labelled_ordered_pairs": 210,
+      "unresolved": 2,
+      "requested_2_catcher_configurations": 105,
+      "requested_3_catcher_configurations": 140
+    },
+    {
+      "n": 4,
+      "closure": "twisted",
+      "key_orbits": 4,
+      "pair_orbits": 52,
+      "labelled_ordered_pairs": 784,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 392,
+      "requested_3_catcher_configurations": 784
+    },
+    {
+      "n": 4,
+      "closure": "untwisted",
+      "key_orbits": 4,
+      "pair_orbits": 58,
+      "labelled_ordered_pairs": 784,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 392,
+      "requested_3_catcher_configurations": 784
+    },
+    {
+      "n": 5,
+      "closure": "twisted",
+      "key_orbits": 5,
+      "pair_orbits": 115,
+      "labelled_ordered_pairs": 2250,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 1125,
+      "requested_3_catcher_configurations": 3000
+    },
+    {
+      "n": 5,
+      "closure": "untwisted",
+      "key_orbits": 5,
+      "pair_orbits": 115,
+      "labelled_ordered_pairs": 2250,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 1125,
+      "requested_3_catcher_configurations": 3000
+    },
+    {
+      "n": 6,
+      "closure": "twisted",
+      "key_orbits": 7,
+      "pair_orbits": 230,
+      "labelled_ordered_pairs": 5412,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 2706,
+      "requested_3_catcher_configurations": 9020
+    },
+    {
+      "n": 6,
+      "closure": "untwisted",
+      "key_orbits": 7,
+      "pair_orbits": 239,
+      "labelled_ordered_pairs": 5412,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 2706,
+      "requested_3_catcher_configurations": 9020
+    },
+    {
+      "n": 7,
+      "closure": "twisted",
+      "key_orbits": 8,
+      "pair_orbits": 413,
+      "labelled_ordered_pairs": 11466,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 5733,
+      "requested_3_catcher_configurations": 22932
+    },
+    {
+      "n": 7,
+      "closure": "untwisted",
+      "key_orbits": 8,
+      "pair_orbits": 413,
+      "labelled_ordered_pairs": 11466,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 5733,
+      "requested_3_catcher_configurations": 22932
+    },
+    {
+      "n": 8,
+      "closure": "twisted",
+      "key_orbits": 10,
+      "pair_orbits": 696,
+      "labelled_ordered_pairs": 22080,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 11040,
+      "requested_3_catcher_configurations": 51520
+    },
+    {
+      "n": 8,
+      "closure": "untwisted",
+      "key_orbits": 10,
+      "pair_orbits": 708,
+      "labelled_ordered_pairs": 22080,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 11040,
+      "requested_3_catcher_configurations": 51520
+    },
+    {
+      "n": 9,
+      "closure": "twisted",
+      "key_orbits": 12,
+      "pair_orbits": 1101,
+      "labelled_ordered_pairs": 39474,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 19737,
+      "requested_3_catcher_configurations": 105264
+    },
+    {
+      "n": 9,
+      "closure": "untwisted",
+      "key_orbits": 12,
+      "pair_orbits": 1101,
+      "labelled_ordered_pairs": 39474,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 19737,
+      "requested_3_catcher_configurations": 105264
+    },
+    {
+      "n": 10,
+      "closure": "twisted",
+      "key_orbits": 14,
+      "pair_orbits": 1670,
+      "labelled_ordered_pairs": 66500,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 33250,
+      "requested_3_catcher_configurations": 199500
+    },
+    {
+      "n": 10,
+      "closure": "untwisted",
+      "key_orbits": 14,
+      "pair_orbits": 1685,
+      "labelled_ordered_pairs": 66500,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 33250,
+      "requested_3_catcher_configurations": 199500
+    },
+    {
+      "n": 11,
+      "closure": "twisted",
+      "key_orbits": 16,
+      "pair_orbits": 2431,
+      "labelled_ordered_pairs": 106722,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 53361,
+      "requested_3_catcher_configurations": 355740
+    },
+    {
+      "n": 11,
+      "closure": "untwisted",
+      "key_orbits": 16,
+      "pair_orbits": 2431,
+      "labelled_ordered_pairs": 106722,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 53361,
+      "requested_3_catcher_configurations": 355740
+    },
+    {
+      "n": 12,
+      "closure": "twisted",
+      "key_orbits": 19,
+      "pair_orbits": 3436,
+      "labelled_ordered_pairs": 164496,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 82248,
+      "requested_3_catcher_configurations": 603152
+    },
+    {
+      "n": 12,
+      "closure": "untwisted",
+      "key_orbits": 19,
+      "pair_orbits": 3454,
+      "labelled_ordered_pairs": 164496,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 82248,
+      "requested_3_catcher_configurations": 603152
+    },
+    {
+      "n": 13,
+      "closure": "twisted",
+      "key_orbits": 21,
+      "pair_orbits": 4719,
+      "labelled_ordered_pairs": 245050,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 122525,
+      "requested_3_catcher_configurations": 980200
+    },
+    {
+      "n": 13,
+      "closure": "untwisted",
+      "key_orbits": 21,
+      "pair_orbits": 4719,
+      "labelled_ordered_pairs": 245050,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 122525,
+      "requested_3_catcher_configurations": 980200
+    },
+    {
+      "n": 14,
+      "closure": "twisted",
+      "key_orbits": 24,
+      "pair_orbits": 6342,
+      "labelled_ordered_pairs": 354564,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 177282,
+      "requested_3_catcher_configurations": 1536444
+    },
+    {
+      "n": 14,
+      "closure": "untwisted",
+      "key_orbits": 24,
+      "pair_orbits": 6363,
+      "labelled_ordered_pairs": 354564,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 177282,
+      "requested_3_catcher_configurations": 1536444
+    },
+    {
+      "n": 15,
+      "closure": "twisted",
+      "key_orbits": 27,
+      "pair_orbits": 8345,
+      "labelled_ordered_pairs": 500250,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 250125,
+      "requested_3_catcher_configurations": 2334500
+    },
+    {
+      "n": 15,
+      "closure": "untwisted",
+      "key_orbits": 27,
+      "pair_orbits": 8345,
+      "labelled_ordered_pairs": 500250,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 250125,
+      "requested_3_catcher_configurations": 2334500
+    },
+    {
+      "n": 16,
+      "closure": "twisted",
+      "key_orbits": 30,
+      "pair_orbits": 10800,
+      "labelled_ordered_pairs": 690432,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 345216,
+      "requested_3_catcher_configurations": 3452160
+    },
+    {
+      "n": 16,
+      "closure": "untwisted",
+      "key_orbits": 30,
+      "pair_orbits": 10824,
+      "labelled_ordered_pairs": 690432,
+      "unresolved": 0,
+      "requested_2_catcher_configurations": 345216,
+      "requested_3_catcher_configurations": 3452160
+    }
+  ]
+}

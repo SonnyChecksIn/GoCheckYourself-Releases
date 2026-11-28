@@ -141,7 +141,7 @@ PII_RE = re.compile(
     r"(?:"
     + "|".join(
         [
-            r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}",
+            r"(?<![A-Za-z0-9._%+-])(?!hello@gocheckyourself\.org(?![A-Za-z0-9.-]))[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}",
             r"\b" + _join(("jo", "shua")) + r"\b",
             r"\b" + _join(("ba", "uer")) + r"\b",
             r"\b" + _join(("sonny", "just", "checkin")) + r"\b",
@@ -152,7 +152,7 @@ PII_RE = re.compile(
 )
 
 LOCAL_PATH_RE = re.compile(
-    r"(?:(?<![A-Za-z0-9_])[A-Za-z]:\\(?![ntr\"'])|"
+    r"(?:(?<![A-Za-z0-9_])[A-Za-z]:\\(?!(?:[ntr\"']|(?:mathbb|mathbf|mathrm|mathcal|mathfrak|operatorname|text|left|right)\b))|"
     + _join(("fi", "le:///"))
     + r"|"
     + _join(("/", "Us", "ers/"))

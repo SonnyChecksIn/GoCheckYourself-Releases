@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle or manuscript, please cite it as below."
+type: software
+title: "Exact Eventual Multi-Port Routing in Open Quantum Networks: Algebraic Observability Criteria, Multi-Port Dissipativity, and a 21.5-Million-Configuration Static-Ladder Zero-Capacity Census"
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org"
+keywords:
+  - "Go Check Yourself"
+  - "GCY-2"
+  - "Lean 4"
+  - "formal verification"
+  - "open quantum networks"
+  - "quantum routing"
+  - "observability"
+  - "reproducible mathematics"
