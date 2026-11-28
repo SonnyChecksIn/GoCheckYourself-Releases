@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-28T23:14:14Z",
+  "generated_utc": "2026-11-28T23:34:05Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -3311,6 +3311,131 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Certifies C_82a >= 999,329/4,000,000 = 0.24983225 (improving merged Flammang 0.24874 and open PR #440 0.2498304*) and an independent PR-#330-free upper bound C_82a <= 0.2533827595... < 253,383/1,000,000 (improving merged [Pin26] 0.2534449; open PR #330 at 0.2519694759* remains tighter on the upper side). Crossing 1/4 = 0.25 and exact C_82a remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-p78-autocorrelation-1c-upper-v1",
+      "version": "1.0.0",
+      "title": "Certified Nonlinear Upper Bound Below the 2020 Barnard-Steinerberger Barrier for the Autocorrelation Constant C_1c",
+      "short_title": "Autocorrelation Constant C_1c: Certified Nonlinear Upper Bound 1,643,069/4,000,000 = 0.41076725 (< D_0)",
+      "category": "Discrete Geometry & Extremal Polynomials",
+      "domain": "Harmonic Analysis & Extremal Convolution Inequalities",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-28",
+      "zenodo_record_id": "24638365",
+      "version_doi": "10.5281/zenodo.24638365",
+      "concept_doi": "10.5281/zenodo.24638364",
+      "record_url": "https://zenodo.org/records/24638365",
+      "doi_url": "https://doi.org/10.5281/zenodo.24638365",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24638365.svg",
+      "archive_filename": "gcy-p78-autocorrelation-1c-upper-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24638365/files/gcy-p78-autocorrelation-1c-upper-v1.zip?download=1",
+      "archive_size_bytes": 63297,
+      "archive_sha256": "dca7936143822d98585c021277d642903b02e251c92aef0798e1cdc465623671",
+      "archive_md5": "13bc8eb0b8c55c5f5275f34287d704ac",
+      "bundle_root_dir": "gcy-p78-autocorrelation-1c-upper-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible 160-bit pure-Python stdlib, 256-bit FLINT/Arb, and standalone zero-Mathlib Lean 4.34.1 verification deposit establishing the quantitative upper bound C_1c <= 1,643,069/4,000,000 = 0.41076725 strictly below the 2020 Barnard-Steinerberger linear-dual barrier D_0 = 1/(2(1 + theta_0)) = 0.4107674881894053... for every non-negative f in L^1(R) with int f = 1, bypassing the Madrid-Ramos (2020) linear test-function barrier via periodization onto T_{L_0}, flat-top trapezoid mass concentration, and a 7-leaf nonlinear rank-1 spike-bulk decomposition.",
+      "headline_result": "Strict quantitative upper bound `C_1c <= 1,643,069/4,000,000 = 0.41076725` (`D_0 - U >= 2.381894e-7`) below the 2020 Barnard-Steinerberger linear-dual barrier `D_0 = 0.4107674881...` via an 11.61 KiB 7-leaf nonlinear rank-1 spike-bulk certificate, dual-certified in 160-bit pure-Python stdlib AND 256-bit FLINT/Arb + `9/9` Lean 4.34.1 targets.",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/Autocorrelation1cCertified.lean, trustLevel = 0, 262 kernel constants, 9/9 pinned canonical Expr targets [1 empty, 8 Quot.sound+propext], 108/108 pinned local helper definitions, 0 Classical.choice, 7/7 planted Lean controls refuted by kernel decide) certifying 8 exact Int/Nat algebraic lemmas (deficit equivalence, scaled quadratic duality, square decomposition and double-sum identity, Pass-1/Pass-2 monotone convex-combination chains, convex quadratic endpoint negativity, finite center-of-mass linear cancellation and pairwise variance, affine endpoint non-negativity, contiguous interval-cover induction) plus exact finite rational verification of all 7 frozen leaves (175 positive PD modes normalizing to w_0 + 2 sum w_n = 1, 175 dual modes, concentration geometry, and rational bracket [Sag2026]_ub < 1643069/4000000 < D_0_lb with margin > 238/10^9).",
+        "COMPUTED": "100% outward-rounded interval certification of data/cert_1c_upper_nonlinear.json in BOTH zero-install 160-bit pure-Python stdlib (--exact-stdlib) AND independent 256-bit FLINT/Arb (scripts/verify_bundle.py): Machin pi, unique root x* of sin x - x cos x = 0, theta_0, L_0, D_0, D_0 - U >= 2.3818940533767e-7, C_tau <= 7378.66867720 over 2048 subintervals, all 10 geometric domain checks, Pass-1 + Pass-2 pure-rational exclusion over 64 subintervals, adaptive trig certification on [0, pi] across all 7 leaves, all 7 positive contradiction gaps >= +0.002839422618406, verbatim 350/350 Lean-to-JSON mode parity, and 12/12 planted Python/Arb controls rejected (10/10 in --exact-stdlib mode, 0 AST asserts, 0 writes), plus exploratory N = 2500 KKT lower-bound audit.",
+        "CONDITIONAL": "Combines the machine-checked Lean finite core and dual 160-bit stdlib / 256-bit FLINT-Arb interval enclosures with the self-contained written analytic Steps 0-3 in MANUSCRIPT.md Section 2 (unrefereed) and cited formulation [BS2020, MR2020].",
+        "CITED": "Barnard & Steinerberger (2020, J. Number Theory 207), Madrid & Ramos (2020, arXiv:2003.06962), Kravitz (2021), de Dios Pont & Madrid (2021), Georgiev, Gómez-Serrano, Tao & Wagner (2025, arXiv:2511.02864), and teorth/optimizationproblems contributors (rozetyp 2026, Koshta 2026, Julsgaard 2026, Julner 2026, Canli 2026, SeanSagait 2026 [0.4103781957... lower & 0.4106833868... linear-mixture floor], Toledo 2026).",
+        "OPEN": "Determining the exact value of C_1c inside [0.4103781957..., 0.41076725], pushing the upper bound below the linear-mixture floor 0.4106833868..., proving global optimality of [Sag2026] on the lower side, formalizing analytic Steps 0-3 and interval enclosures inside Lean, and external specialist peer review remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/Autocorrelation1cCertified.lean"
+        ],
+        "target_declarations": 9,
+        "constants_replayed": 262,
+        "zero_axiom_declarations": 1,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 7,
+        "planted_python_controls_rejected": 12
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p78-autocorrelation-1c-upper-v1/gcy-p78-autocorrelation-1c-upper-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p78-autocorrelation-1c-upper-v1/gcy-p78-autocorrelation-1c-upper-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~15-25s (full 160-bit stdlib + 256-bit Arb + Lean 4.34.1) / ~2-5s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 9,
+        "total_inner_files": 10,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p78-autocorrelation-1c-upper-v1/gcy-p78-autocorrelation-1c-upper-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert verifier (Stages 0-6): zero-install --exact-stdlib certifies 100% of data/cert_1c_upper_nonlinear.json in 160-bit integer-dyadic interval arithmetic + 10/10 planted stdlib controls; default mode adds independent 256-bit FLINT/Arb (+2 Arb controls = 12/12 Python total) and Lean 4.34.1 replay (262 constants, 9 targets + 108 helpers pinned, 7/7 planted Lean controls refuted)."
+      },
+      "credits": [
+        "R. C. Barnard & S. Steinerberger (2020, J. Number Theory 207) — Autocorrelation constant C_1c & 0.411 bound",
+        "J. Madrid & J. P. G. Ramos (2020, arXiv:2003.06962) — Exact D_0 closed form & Theorem 4.1 linear-dual sharpness",
+        "N. Kravitz (2021) & J. de Dios Pont & J. Madrid (2021)",
+        "B. Georgiev, J. Gómez-Serrano, T. Tao & A. Z. Wagner (2025, arXiv:2511.02864)",
+        "teorth/optimizationproblems contributors: rozetyp (2026), D. Koshta (2026), K. Julsgaard (2026), M. H. Julner (2026), A. Canli (2026), SeanSagait (2026) & C. Toledo (2026)",
+        "F. Johansson & FLINT/Arb contributors"
+      ],
+      "open_boundaries": [
+        "The exact value of C_1c inside [0.4103781957..., 0.41076725] remains strictly OPEN.",
+        "Pushing the upper bound below the two-component linear-mixture floor 0.4106833868... and settling global optimality of [Sag2026] on the lower side remain strictly OPEN.",
+        "Formalizing analytic Steps 0-3 and interval enclosures inside Lean, plus external specialist journal peer review, remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p78-autocorrelation-1c-upper-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p78-autocorrelation-1c-upper-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24638364",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "teorth/optimizationproblems — Constant 1c",
+          "url": "https://github.com/teorth/optimizationproblems/blob/main/constants/1c.md",
+          "relation": "Public Benchmark"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "autocorrelation inequality",
+        "Barnard-Steinerberger constant",
+        "harmonic analysis",
+        "interval arithmetic",
+        "Fourier analysis"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Certifies C_1c <= 1,643,069/4,000,000 = 0.41076725 strictly below the 2020 Barnard-Steinerberger linear-dual barrier D_0 = 0.4107674881... (margin >= 2.381894e-7) for every non-negative f in L^1(R) with int f = 1. Exact C_1c inside [0.4103781957..., 0.41076725] and pushing below 0.4106833868... remain strictly OPEN."
     }
   ]
 }
