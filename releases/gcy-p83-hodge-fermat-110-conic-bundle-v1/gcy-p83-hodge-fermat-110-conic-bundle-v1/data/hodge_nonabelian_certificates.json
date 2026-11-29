@@ -1,0 +1,9693 @@
+{
+  "schema_version": "hodge_nonabelian_v1",
+  "predictions_sha256": "42f9233eed3a0cd63e030e2a54dd430d2988b0ff522b0d9a6b78738e6bec7e47",
+  "even_4_150_partition_updated": {
+    "total_even_levels": 74,
+    "prior_hodge_ds_closed": 72,
+    "newly_closed_degrees": [
+      110
+    ],
+    "closed_count": 73,
+    "open_count": 1,
+    "open_levels": [
+      114
+    ],
+    "closed_levels": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      116,
+      118,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      144,
+      146,
+      148,
+      150
+    ],
+    "bonus_closed_higher_gap": {
+      "m": 220,
+      "orbit": [
+        1,
+        62,
+        111,
+        142,
+        162,
+        182
+      ],
+      "target": [
+        2,
+        62,
+        110,
+        142,
+        162,
+        182
+      ],
+      "link_quad": [
+        1,
+        110,
+        111,
+        218
+      ]
+    },
+    "all_even_dimensions_closed_for_110_55": {
+      "m": 110,
+      "dim_H_110": 34,
+      "Z_idx_len_le_6": 1
+    }
+  },
+  "orbit_normalizers_and_beta40": {
+    "W_110_1": {
+      "m": 110,
+      "alpha": [
+        1,
+        24,
+        62,
+        71,
+        81,
+        91
+      ],
+      "normalizer_order": 1,
+      "normalizer_elements": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cycles": [],
+          "order": 1,
+          "sgn": 1,
+          "u": 1
+        }
+      ],
+      "beta40_analysis": {
+        "h40_count_on_Y": 1,
+        "h40_classes_on_Y": [
+          [
+            11,
+            [
+              11,
+              44,
+              22,
+              11,
+              11,
+              11
+            ]
+          ]
+        ],
+        "h31_count_on_Y": 16,
+        "h22_prim_count_on_Y": 40,
+        "h22_imprim_count_on_Y": 34,
+        "beta40_all_6_distinct": false,
+        "stab_beta40_order": 24,
+        "stab_beta40": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [],
+            "sgn": 1,
+            "order": 1
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              5,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              0,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              0,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              3,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              3,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              5,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              5,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              0,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              4,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              4,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          }
+        ],
+        "all_nontriv_taus_have_distinct_h40_witness": false,
+        "tau_witnesses_count": 23,
+        "tau_witnesses_sample": [
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          }
+        ],
+        "tau_witnesses_without_distinct_h40": [
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              5,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              0,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              0,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              3,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              3,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              5,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              5,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              0,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              3,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              4,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              4,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          }
+        ]
+      }
+    },
+    "W_110_2": {
+      "m": 110,
+      "alpha": [
+        1,
+        31,
+        55,
+        71,
+        81,
+        91
+      ],
+      "normalizer_order": 5,
+      "normalizer_elements": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cycles": [],
+          "order": 1,
+          "sgn": 1,
+          "u": 1
+        },
+        {
+          "perm": [
+            1,
+            4,
+            2,
+            0,
+            5,
+            3
+          ],
+          "cycles": [
+            [
+              0,
+              1,
+              4,
+              5,
+              3
+            ]
+          ],
+          "order": 5,
+          "sgn": 1,
+          "u": 31
+        },
+        {
+          "perm": [
+            3,
+            0,
+            2,
+            5,
+            1,
+            4
+          ],
+          "cycles": [
+            [
+              0,
+              3,
+              5,
+              4,
+              1
+            ]
+          ],
+          "order": 5,
+          "sgn": 1,
+          "u": 71
+        },
+        {
+          "perm": [
+            4,
+            5,
+            2,
+            1,
+            3,
+            0
+          ],
+          "cycles": [
+            [
+              0,
+              4,
+              3,
+              1,
+              5
+            ]
+          ],
+          "order": 5,
+          "sgn": 1,
+          "u": 81
+        },
+        {
+          "perm": [
+            5,
+            3,
+            2,
+            4,
+            0,
+            1
+          ],
+          "cycles": [
+            [
+              0,
+              5,
+              1,
+              3,
+              4
+            ]
+          ],
+          "order": 5,
+          "sgn": 1,
+          "u": 91
+        }
+      ],
+      "beta40_analysis": {
+        "h40_count_on_Y": 1,
+        "h40_classes_on_Y": [
+          [
+            11,
+            [
+              11,
+              11,
+              55,
+              11,
+              11,
+              11
+            ]
+          ]
+        ],
+        "h31_count_on_Y": 6,
+        "h22_prim_count_on_Y": 40,
+        "h22_imprim_count_on_Y": 1,
+        "beta40_all_6_distinct": false,
+        "stab_beta40_order": 120,
+        "stab_beta40": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [],
+            "sgn": 1,
+            "order": 1
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              3,
+              2,
+              4,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              3,
+              2,
+              4,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              0,
+              3,
+              2,
+              5,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              0,
+              3,
+              2,
+              5,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              4,
+              2,
+              1,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              4,
+              2,
+              1,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              0,
+              4,
+              2,
+              3,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              4,
+              2,
+              3,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              4,
+              2,
+              5,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              4,
+              2,
+              5,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              1,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              1,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              3,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              3,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              4,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              4,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              1,
+              3,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              1,
+              3,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              1,
+              3,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              1,
+              3,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              1,
+              3,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              1,
+              3,
+              2,
+              5,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              1,
+              4,
+              2,
+              0,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              1,
+              4,
+              2,
+              0,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              1,
+              4,
+              2,
+              3,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              1,
+              4,
+              2,
+              3,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              1,
+              4,
+              2,
+              5,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              1,
+              4,
+              2,
+              5,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              0,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              0,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              3,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              3,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              4,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              4,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              1,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              1,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              4,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              4,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              5,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              5,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              1,
+              2,
+              5,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              3,
+              4,
+              2,
+              0,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              4,
+              2,
+              0,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              3,
+              4,
+              2,
+              1,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              4,
+              2,
+              1,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              3,
+              4,
+              2,
+              5,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              3,
+              4,
+              2,
+              5,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              3,
+              5,
+              2,
+              0,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              3,
+              5,
+              2,
+              0,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              3,
+              5,
+              2,
+              1,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              3,
+              5,
+              2,
+              1,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              3,
+              5,
+              2,
+              4,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              3,
+              5,
+              2,
+              4,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              0,
+              2,
+              1,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              4,
+              0,
+              2,
+              1,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                3,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              0,
+              2,
+              3,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              4,
+              0,
+              2,
+              3,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              4,
+              0,
+              2,
+              5,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              4,
+              0,
+              2,
+              5,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                5,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              0,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              0,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              3,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              3,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              5,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              5,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              4,
+              3,
+              2,
+              0,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              4,
+              3,
+              2,
+              0,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              3,
+              2,
+              1,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              4,
+              3,
+              2,
+              1,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              4,
+              3,
+              2,
+              5,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              4,
+              3,
+              2,
+              5,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              0,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              0,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              1,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              1,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              3,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              3,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                3,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              5,
+              0,
+              2,
+              1,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              5,
+              0,
+              2,
+              4,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                4,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              5,
+              0,
+              2,
+              4,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              0,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 3
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              4,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              4,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              5,
+              3,
+              2,
+              0,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              5,
+              3,
+              2,
+              0,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              3,
+              2,
+              1,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              5,
+              3,
+              2,
+              1,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          },
+          {
+            "perm": [
+              5,
+              3,
+              2,
+              4,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              5,
+              3,
+              2,
+              4,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              5,
+              4,
+              2,
+              0,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              5,
+              4,
+              2,
+              0,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              5,
+              4,
+              2,
+              1,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 5
+          },
+          {
+            "perm": [
+              5,
+              4,
+              2,
+              1,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "order": 6
+          },
+          {
+            "perm": [
+              5,
+              4,
+              2,
+              3,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "order": 4
+          },
+          {
+            "perm": [
+              5,
+              4,
+              2,
+              3,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "order": 2
+          }
+        ],
+        "all_nontriv_taus_have_distinct_h40_witness": false,
+        "tau_witnesses_count": 119,
+        "tau_witnesses_sample": [
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              4,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              4,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              5,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          }
+        ],
+        "tau_witnesses_without_distinct_h40": [
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              4,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              4,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              5,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              3,
+              2,
+              5,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              4,
+              2,
+              1,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              4,
+              2,
+              1,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              4,
+              2,
+              3,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              4,
+              2,
+              3,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              4,
+              2,
+              5,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              4,
+              2,
+              5,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              5,
+              2,
+              1,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              5,
+              2,
+              1,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              5,
+              2,
+              3,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              5,
+              2,
+              3,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              5,
+              2,
+              4,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                1,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              0,
+              5,
+              2,
+              4,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              0,
+              2,
+              3,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              0,
+              2,
+              4,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              0,
+              2,
+              4,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              0,
+              2,
+              5,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              0,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              3,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              3,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              3,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              3,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              3,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              3,
+              2,
+              5,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              4,
+              2,
+              0,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              4,
+              2,
+              0,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": true,
+            "norm_u": [
+              31
+            ],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              4,
+              2,
+              3,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              4,
+              2,
+              3,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              4,
+              2,
+              5,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              4,
+              2,
+              5,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              5,
+              2,
+              0,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              5,
+              2,
+              0,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              5,
+              2,
+              3,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              5,
+              2,
+              3,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              5,
+              2,
+              4,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              1,
+              5,
+              2,
+              4,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                1,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              0,
+              2,
+              1,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              0,
+              2,
+              1,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              0,
+              2,
+              4,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              0,
+              2,
+              4,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              0,
+              2,
+              5,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": true,
+            "norm_u": [
+              71
+            ],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              0,
+              2,
+              5,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              0,
+              4,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              0,
+              5,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              4,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              5,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              1,
+              2,
+              5,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              4,
+              2,
+              0,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              4,
+              2,
+              0,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              4,
+              2,
+              1,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              4,
+              2,
+              1,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              4,
+              2,
+              5,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5,
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              4,
+              2,
+              5,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                5
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              5,
+              2,
+              0,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              5,
+              2,
+              0,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              5,
+              2,
+              1,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              5,
+              2,
+              1,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              5,
+              2,
+              4,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              3,
+              5,
+              2,
+              4,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                3,
+                4,
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              0,
+              2,
+              1,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              0,
+              2,
+              1,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                3,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              0,
+              2,
+              3,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              0,
+              2,
+              3,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              0,
+              2,
+              5,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              0,
+              2,
+              5,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                5,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              0,
+              3,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              0,
+              5,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              3,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              3,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              5,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              1,
+              2,
+              5,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              3,
+              2,
+              0,
+              1,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              3,
+              2,
+              0,
+              5,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5,
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              3,
+              2,
+              1,
+              0,
+              5
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              3,
+              2,
+              1,
+              5,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              3,
+              2,
+              5,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              3,
+              2,
+              5,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                3,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              5,
+              2,
+              0,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              5,
+              2,
+              0,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              5,
+              2,
+              1,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              5,
+              2,
+              1,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                3,
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": true,
+            "norm_u": [
+              81
+            ],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              5,
+              2,
+              3,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              4,
+              5,
+              2,
+              3,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                4,
+                1,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                3,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              0,
+              2,
+              1,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                1
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              0,
+              2,
+              4,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                4,
+                1
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              0,
+              2,
+              4,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              0,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              3,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              4,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              1,
+              2,
+              4,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              3,
+              2,
+              0,
+              1,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4,
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              3,
+              2,
+              0,
+              4,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              3,
+              2,
+              1,
+              0,
+              4
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              3,
+              2,
+              1,
+              4,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              3,
+              2,
+              4,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": true,
+            "norm_u": [
+              91
+            ],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              3,
+              2,
+              4,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                3,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              4,
+              2,
+              0,
+              1,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              4,
+              2,
+              0,
+              3,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              4,
+              2,
+              1,
+              0,
+              3
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                3,
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              4,
+              2,
+              1,
+              3,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              4,
+              2,
+              3,
+              0,
+              1
+            ],
+            "cycles": [
+              [
+                0,
+                5,
+                1,
+                4
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          },
+          {
+            "tau": [
+              5,
+              4,
+              2,
+              3,
+              1,
+              0
+            ],
+            "cycles": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "sgn": 1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": null
+          }
+        ]
+      }
+    },
+    "W_114_1": {
+      "m": 114,
+      "alpha": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ],
+      "normalizer_order": 1,
+      "normalizer_elements": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cycles": [],
+          "order": 1,
+          "sgn": 1,
+          "u": 1
+        }
+      ],
+      "beta40_analysis": {
+        "h40_count_on_Y": 1,
+        "h40_classes_on_Y": [
+          [
+            3,
+            [
+              3,
+              21,
+              6,
+              9,
+              30,
+              45
+            ]
+          ]
+        ],
+        "h31_count_on_Y": 18,
+        "h22_prim_count_on_Y": 36,
+        "h22_imprim_count_on_Y": 34,
+        "beta40_all_6_distinct": true,
+        "stab_beta40_order": 1,
+        "stab_beta40": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [],
+            "sgn": 1,
+            "order": 1
+          }
+        ],
+        "all_nontriv_taus_have_distinct_h40_witness": true,
+        "tau_witnesses_count": 0,
+        "tau_witnesses_sample": [],
+        "tau_witnesses_without_distinct_h40": []
+      }
+    },
+    "W_114_2": {
+      "m": 114,
+      "alpha": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "normalizer_order": 1,
+      "normalizer_elements": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cycles": [],
+          "order": 1,
+          "sgn": 1,
+          "u": 1
+        }
+      ],
+      "beta40_analysis": {
+        "h40_count_on_Y": 1,
+        "h40_classes_on_Y": [
+          [
+            27,
+            [
+              27,
+              9,
+              21,
+              6,
+              45,
+              6
+            ]
+          ]
+        ],
+        "h31_count_on_Y": 18,
+        "h22_prim_count_on_Y": 36,
+        "h22_imprim_count_on_Y": 34,
+        "beta40_all_6_distinct": false,
+        "stab_beta40_order": 2,
+        "stab_beta40": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [],
+            "sgn": 1,
+            "order": 1
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "order": 2
+          }
+        ],
+        "all_nontriv_taus_have_distinct_h40_witness": true,
+        "tau_witnesses_count": 1,
+        "tau_witnesses_sample": [
+          {
+            "tau": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              3
+            ],
+            "cycles": [
+              [
+                3,
+                5
+              ]
+            ],
+            "sgn": -1,
+            "normalizes_H_alpha": false,
+            "norm_u": [],
+            "distinct_6_h40_witness_in_span": {
+              "c1": 1,
+              "c2": 8,
+              "beta_distinct_40": [
+                9,
+                3,
+                45,
+                40,
+                15,
+                2
+              ]
+            }
+          }
+        ],
+        "tau_witnesses_without_distinct_h40": []
+      }
+    },
+    "W_114_3": {
+      "m": 114,
+      "alpha": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ],
+      "normalizer_order": 1,
+      "normalizer_elements": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cycles": [],
+          "order": 1,
+          "sgn": 1,
+          "u": 1
+        }
+      ],
+      "beta40_analysis": {
+        "h40_count_on_Y": 1,
+        "h40_classes_on_Y": [
+          [
+            9,
+            [
+              9,
+              3,
+              45,
+              36,
+              6,
+              15
+            ]
+          ]
+        ],
+        "h31_count_on_Y": 18,
+        "h22_prim_count_on_Y": 36,
+        "h22_imprim_count_on_Y": 34,
+        "beta40_all_6_distinct": true,
+        "stab_beta40_order": 1,
+        "stab_beta40": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "cycles": [],
+            "sgn": 1,
+            "order": 1
+          }
+        ],
+        "all_nontriv_taus_have_distinct_h40_witness": true,
+        "tau_witnesses_count": 0,
+        "tau_witnesses_sample": [],
+        "tau_witnesses_without_distinct_h40": []
+      }
+    }
+  },
+  "W_110_2_normalizing_extensions": {
+    "summary": {
+      "total_twisted_extensions_tested": 440,
+      "representative_Z_110_2": {
+        "perm": [
+          1,
+          4,
+          2,
+          0,
+          5,
+          3
+        ],
+        "u": 31,
+        "r_alpha_zeta": 2,
+        "group_index_over_H_alpha": 5,
+        "h40_Z": 0,
+        "dim_M_ord_invariant": 8,
+        "hodge_diamond_Z": [
+          0,
+          1,
+          9,
+          1,
+          0
+        ]
+      },
+      "classification_buckets": [
+        {
+          "u": 31,
+          "r_mod_2": 0,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 1,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            1,
+            2,
+            9,
+            2,
+            1
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 0,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 0,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 0,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 0,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 1,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 1,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 1,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 1,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 31,
+          "r_mod_2": 1,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 0,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 1,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            1,
+            2,
+            9,
+            2,
+            1
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 0,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 0,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 0,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 0,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 1,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 1,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 1,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 1,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 71,
+          "r_mod_2": 1,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 0,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 1,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            1,
+            2,
+            9,
+            2,
+            1
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 0,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 0,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 0,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 0,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 1,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 1,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 1,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 1,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 81,
+          "r_mod_2": 1,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 0,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 1,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            1,
+            2,
+            9,
+            2,
+            1
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 0,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 0,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 0,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 0,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 5,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 8,
+          "hodge_diamond_Z": [
+            0,
+            1,
+            9,
+            1,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 1,
+          "r_mod_5": 0,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 1,
+          "r_mod_5": 1,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 1,
+          "r_mod_5": 2,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 1,
+          "r_mod_5": 3,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        },
+        {
+          "u": 91,
+          "r_mod_2": 1,
+          "r_mod_5": 4,
+          "group_index_over_H_alpha": 10,
+          "h40_Z": 0,
+          "dim_M_ord_invariant": 0,
+          "hodge_diamond_Z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count_of_r": 11
+        }
+      ],
+      "any_h40_zero_and_motive_survives": true
+    },
+    "Z_110_2_reid_tai_and_plurigenera": {
+      "fixed_points_of_T_on_P4_count": 5,
+      "T_acts_freely_on_singular_locus_of_Y": true,
+      "fixed_points_detail": [
+        {
+          "j": 0,
+          "on_u2_eq_0": false,
+          "P4_weights_mod5": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "Y_is_smooth_here": true,
+          "Y_weights_mod5": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "sum_weights": 10,
+          "reid_tai_age": "2",
+          "is_terminal_age_gt_1": true,
+          "ages_for_T_powers_1_to_4": [
+            "2",
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "j": 1,
+          "on_u2_eq_0": true,
+          "P4_weights_along_u2_mod5": [
+            1,
+            2,
+            3
+          ],
+          "w_u2_mod5": 4,
+          "w_y2_mod5_if_order5": 2,
+          "Y_is_smooth_here": true,
+          "Y_weights_order5_mod5": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "sum_weights_order5": 8,
+          "reid_tai_age_order5": "8/5",
+          "is_terminal_age_gt_1": true,
+          "ages_for_T_powers_1_to_4": [
+            "8/5",
+            "11/5",
+            "9/5",
+            "12/5"
+          ]
+        },
+        {
+          "j": 2,
+          "on_u2_eq_0": true,
+          "P4_weights_along_u2_mod5": [
+            1,
+            2,
+            4
+          ],
+          "w_u2_mod5": 3,
+          "w_y2_mod5_if_order5": 4,
+          "Y_is_smooth_here": true,
+          "Y_weights_order5_mod5": [
+            1,
+            2,
+            4,
+            4
+          ],
+          "sum_weights_order5": 11,
+          "reid_tai_age_order5": "11/5",
+          "is_terminal_age_gt_1": true,
+          "ages_for_T_powers_1_to_4": [
+            "11/5",
+            "12/5",
+            "8/5",
+            "9/5"
+          ]
+        },
+        {
+          "j": 3,
+          "on_u2_eq_0": true,
+          "P4_weights_along_u2_mod5": [
+            1,
+            3,
+            4
+          ],
+          "w_u2_mod5": 2,
+          "w_y2_mod5_if_order5": 1,
+          "Y_is_smooth_here": true,
+          "Y_weights_order5_mod5": [
+            1,
+            1,
+            3,
+            4
+          ],
+          "sum_weights_order5": 9,
+          "reid_tai_age_order5": "9/5",
+          "is_terminal_age_gt_1": true,
+          "ages_for_T_powers_1_to_4": [
+            "9/5",
+            "8/5",
+            "12/5",
+            "11/5"
+          ]
+        },
+        {
+          "j": 4,
+          "on_u2_eq_0": true,
+          "P4_weights_along_u2_mod5": [
+            2,
+            3,
+            4
+          ],
+          "w_u2_mod5": 1,
+          "w_y2_mod5_if_order5": 3,
+          "Y_is_smooth_here": true,
+          "Y_weights_order5_mod5": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "sum_weights_order5": 12,
+          "reid_tai_age_order5": "12/5",
+          "is_terminal_age_gt_1": true,
+          "ages_for_T_powers_1_to_4": [
+            "12/5",
+            "9/5",
+            "11/5",
+            "8/5"
+          ]
+        }
+      ],
+      "min_reid_tai_age_across_all_powers": "8/5",
+      "all_fixed_points_terminal_age_gt_1": true,
+      "P_r_lower_bound_on_Z110_2": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 1,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1
+      },
+      "P_5_Z110_2_nonzero": true,
+      "kodaira_dim_lower_bound": 0,
+      "is_uniruled_Z110_2": false
+    },
+    "Z_110_2_exact_sheet_action": {
+      "fixed_sheet_check": [
+        {
+          "j": 0,
+          "on_u2_eq_0": false,
+          "fixed_points_on_Y": 0,
+          "reason": "v_0+v_1+v_3+v_4+v_5 == 0 (mod 5) on H_alpha contradicts +2 == 0 (mod 5)"
+        },
+        {
+          "j": 1,
+          "on_u2_eq_0": true,
+          "delta_div_10_mod_55": 1,
+          "fixed_sheets_count_on_Y": 0,
+          "fixed_M_mod_55": [],
+          "diff_y2_log_zeta550": null,
+          "diff_y2_is_multiple_of_110": null,
+          "w_y2_from_T_action": null,
+          "p4_weights_along_u2": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "j": 2,
+          "on_u2_eq_0": true,
+          "delta_div_10_mod_55": 0,
+          "fixed_sheets_count_on_Y": 5,
+          "fixed_M_mod_55": [
+            0,
+            11,
+            22,
+            33,
+            44
+          ],
+          "diff_y2_log_zeta550": 440,
+          "diff_y2_is_multiple_of_110": true,
+          "w_y2_from_T_action": 4,
+          "p4_weights_along_u2": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "j": 3,
+          "on_u2_eq_0": true,
+          "delta_div_10_mod_55": 54,
+          "fixed_sheets_count_on_Y": 0,
+          "fixed_M_mod_55": [],
+          "diff_y2_log_zeta550": null,
+          "diff_y2_is_multiple_of_110": null,
+          "w_y2_from_T_action": null,
+          "p4_weights_along_u2": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "j": 4,
+          "on_u2_eq_0": true,
+          "delta_div_10_mod_55": 53,
+          "fixed_sheets_count_on_Y": 0,
+          "fixed_M_mod_55": [],
+          "diff_y2_log_zeta550": null,
+          "diff_y2_is_multiple_of_110": null,
+          "w_y2_from_T_action": null,
+          "p4_weights_along_u2": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "W_110_2_S5_uniruled_conic_bundle_Z_double_prime": {
+    "hodge_and_group": {
+      "name": "W110_2_S5_01345",
+      "m": 110,
+      "perm_indices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "W_order": 120,
+      "L_W_size": 146410,
+      "H_W_order": 110000,
+      "col_gcds_d_i": [
+        1,
+        1,
+        55,
+        1,
+        1,
+        1
+      ],
+      "hodge_Y_prime": [
+        251,
+        14726,
+        43251,
+        14726,
+        251
+      ],
+      "hodge_Z_prime": [
+        0,
+        27,
+        156,
+        27,
+        0
+      ],
+      "hodge_B_mod10": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prim_alpha_dim_in_Z_prime": 8,
+      "deg_Delta_10": 100,
+      "sum_d_i_minus_1": 54,
+      "hurwitz_degree_surplus_per_r": -50
+    },
+    "p11_in_e": {
+      "(0, 0, 1, 2, 0)": 11,
+      "(0, 0, 2, 0, 1)": 11,
+      "(0, 1, 0, 1, 1)": 22,
+      "(0, 1, 3, 0, 0)": -11,
+      "(0, 2, 1, 1, 0)": -33,
+      "(0, 3, 0, 0, 1)": -11,
+      "(0, 4, 1, 0, 0)": 11,
+      "(1, 0, 0, 0, 2)": 11,
+      "(1, 0, 2, 1, 0)": -33,
+      "(1, 1, 0, 2, 0)": -33,
+      "(1, 1, 1, 0, 1)": -66,
+      "(1, 2, 2, 0, 0)": 66,
+      "(1, 3, 0, 1, 0)": 44,
+      "(1, 5, 0, 0, 0)": -11,
+      "(2, 0, 0, 1, 1)": -33,
+      "(2, 0, 3, 0, 0)": 22,
+      "(2, 1, 1, 1, 0)": 132,
+      "(2, 2, 0, 0, 1)": 66,
+      "(2, 3, 1, 0, 0)": -110,
+      "(3, 0, 0, 2, 0)": 22,
+      "(3, 0, 1, 0, 1)": 44,
+      "(3, 1, 2, 0, 0)": -110,
+      "(3, 2, 0, 1, 0)": -110,
+      "(3, 4, 0, 0, 0)": 55,
+      "(4, 0, 1, 1, 0)": -55,
+      "(4, 1, 0, 0, 1)": -55,
+      "(4, 2, 1, 0, 0)": 165,
+      "(5, 0, 2, 0, 0)": 33,
+      "(5, 1, 0, 1, 0)": 66,
+      "(5, 3, 0, 0, 0)": -77,
+      "(6, 0, 0, 0, 1)": 11,
+      "(6, 1, 1, 0, 0)": -77,
+      "(7, 0, 0, 1, 0)": -11,
+      "(7, 2, 0, 0, 0)": 44,
+      "(8, 0, 1, 0, 0)": 11,
+      "(9, 1, 0, 0, 0)": -11,
+      "(11, 0, 0, 0, 0)": 1
+    },
+    "conic_bundle_structure": {
+      "max_deg_e4_in_Phi11": 2,
+      "C2_terms": {
+        "(0, 0, 1, 0)": -11,
+        "(1, 1, 0, 0)": 33,
+        "(3, 0, 0, 0)": -22
+      },
+      "C1_terms_count": 10,
+      "C0_terms_count": 24,
+      "test_conic_fibers": [
+        {
+          "pt_e1_e2_e3_u": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "C2": -22,
+          "C1": 44,
+          "C0": -23,
+          "discriminant_C1sq_minus_4C2C0": -88
+        },
+        {
+          "pt_e1_e2_e3_u": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "C2": 11,
+          "C1": 22,
+          "C0": -23,
+          "discriminant_C1sq_minus_4C2C0": 1496
+        },
+        {
+          "pt_e1_e2_e3_u": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "C2": 0,
+          "C1": 11,
+          "C0": -12,
+          "discriminant_C1sq_minus_4C2C0": 121
+        },
+        {
+          "pt_e1_e2_e3_u": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "C2": -121,
+          "C1": 649,
+          "C0": -816,
+          "discriminant_C1sq_minus_4C2C0": 26257
+        }
+      ]
+    },
+    "explicit_uniruled_parametrization": {
+      "C0_at_1_0_0_u": {
+        "0": -1,
+        "5": -11,
+        "10": -11
+      },
+      "u_times_C0_at_1_0_0_u": {
+        "1": -1,
+        "6": -11,
+        "11": -11
+      },
+      "explicit_rational_conic_fibers_sample": [
+        {
+          "e1": 1,
+          "e2": -3,
+          "e3": -3,
+          "u": -1,
+          "C2": -88,
+          "C1": 341,
+          "C0": 428,
+          "discriminant": 266937,
+          "e4_0": -1,
+          "q_0": 1
+        },
+        {
+          "e1": 1,
+          "e2": -3,
+          "e3": 0,
+          "u": -1,
+          "C2": -121,
+          "C1": 2288,
+          "C0": -8581,
+          "discriminant": 1081740,
+          "e4_0": 2,
+          "q_0": 67
+        },
+        {
+          "e1": 1,
+          "e2": -3,
+          "e3": 2,
+          "u": -1,
+          "C2": -143,
+          "C1": 3916,
+          "C0": -23497,
+          "discriminant": 1894772,
+          "e4_0": -1,
+          "q_0": 166
+        },
+        {
+          "e1": 1,
+          "e2": -3,
+          "e3": 3,
+          "u": -1,
+          "C2": -154,
+          "C1": 4829,
+          "C0": -34618,
+          "discriminant": 1994553,
+          "e4_0": -1,
+          "q_0": 199
+        },
+        {
+          "e1": 1,
+          "e2": -2,
+          "e3": -2,
+          "u": -1,
+          "C2": -66,
+          "C1": 88,
+          "C0": 153,
+          "discriminant": 48136,
+          "e4_0": -1,
+          "q_0": 1
+        }
+      ]
+    },
+    "G110_descent_and_W110_1_link": {
+      "m_ord_alpha2_dim": 40,
+      "s5_orbit_blocks_count": 8,
+      "all_blocks_zero_leak_into_H_alpha2_perp": true,
+      "orbit_blocks": [
+        {
+          "rep_t": 1,
+          "rep": [
+            1,
+            31,
+            55,
+            71,
+            81,
+            91
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 3,
+          "rep": [
+            3,
+            93,
+            55,
+            103,
+            23,
+            53
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 7,
+          "rep": [
+            7,
+            107,
+            55,
+            57,
+            17,
+            87
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 9,
+          "rep": [
+            9,
+            59,
+            55,
+            89,
+            69,
+            49
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 13,
+          "rep": [
+            13,
+            73,
+            55,
+            43,
+            63,
+            83
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 19,
+          "rep": [
+            19,
+            39,
+            55,
+            29,
+            109,
+            79
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 21,
+          "rep": [
+            21,
+            101,
+            55,
+            61,
+            51,
+            41
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        },
+        {
+          "rep_t": 27,
+          "rep": [
+            27,
+            67,
+            55,
+            47,
+            97,
+            37
+          ],
+          "s5_orbit_size": 120,
+          "intersection_with_M_ord_alpha2_size": 5,
+          "intersection_with_H_alpha2_perp_outside_M_ord_size": 0
+        }
+      ],
+      "link_quad_24_55_62_79_is_hodge": true,
+      "exact_signed_vec_W110_1_minus_W110_2_eq_quad": true
+    },
+    "proper_divisors_m220_and_all_2r": {
+      "proper_divisors_110": {
+        "5": {
+          "prim_indecomp_count": 0,
+          "star_split_count": 0,
+          "quasi_decomp_count": 0,
+          "aoki_5dist_count": 0,
+          "two_pair_closed_count": 0,
+          "remaining_walls_count": 0
+        },
+        "10": {
+          "prim_indecomp_count": 1,
+          "star_split_count": 1,
+          "quasi_decomp_count": 0,
+          "aoki_5dist_count": 0,
+          "two_pair_closed_count": 0,
+          "remaining_walls_count": 0
+        },
+        "11": {
+          "prim_indecomp_count": 0,
+          "star_split_count": 0,
+          "quasi_decomp_count": 0,
+          "aoki_5dist_count": 0,
+          "two_pair_closed_count": 0,
+          "remaining_walls_count": 0
+        },
+        "22": {
+          "prim_indecomp_count": 6,
+          "star_split_count": 3,
+          "quasi_decomp_count": 3,
+          "aoki_5dist_count": 0,
+          "two_pair_closed_count": 0,
+          "remaining_walls_count": 0
+        },
+        "55": {
+          "prim_indecomp_count": 1,
+          "star_split_count": 0,
+          "quasi_decomp_count": 0,
+          "aoki_5dist_count": 1,
+          "two_pair_closed_count": 0,
+          "remaining_walls_count": 0
+        }
+      },
+      "m220_W110_is_hodge": true,
+      "m220_link_quad_1_110_111_218_is_hodge": true,
+      "m220_exact_signed_vec_W220_minus_2W110_2_eq_quad": true,
+      "dim_H_110": 34,
+      "rank_len_le_6": 34,
+      "Z_idx_len_le_6_in_H_110": 1
+    }
+  },
+  "other_110_intermediate_quotients": {
+    "W110_1_S4_0345": {
+      "name": "W110_1_S4_0345",
+      "m": 110,
+      "perm_indices": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "W_order": 24,
+      "L_W_size": 146410,
+      "H_W_order": 110000,
+      "col_gcds_d_i": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "hodge_Y_prime": [
+        411,
+        27742,
+        83222,
+        27742,
+        411
+      ],
+      "hodge_Z_prime": [
+        0,
+        505,
+        2120,
+        505,
+        0
+      ],
+      "hodge_B_mod10": [
+        0,
+        26,
+        138,
+        26,
+        0
+      ],
+      "prim_alpha_dim_in_Z_prime": 40,
+      "deg_Delta_10": 60,
+      "sum_d_i_minus_1": 2,
+      "hurwitz_degree_surplus_per_r": 42
+    },
+    "W110_2_S4_0134": {
+      "name": "W110_2_S4_0134",
+      "m": 110,
+      "perm_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "W_order": 24,
+      "L_W_size": 146410,
+      "H_W_order": 110000,
+      "col_gcds_d_i": [
+        1,
+        1,
+        55,
+        1,
+        1,
+        1
+      ],
+      "hodge_Y_prime": [
+        251,
+        14726,
+        43251,
+        14726,
+        251
+      ],
+      "hodge_Z_prime": [
+        0,
+        272,
+        1106,
+        272,
+        0
+      ],
+      "hodge_B_mod10": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prim_alpha_dim_in_Z_prime": 40,
+      "deg_Delta_10": 60,
+      "sum_d_i_minus_1": 54,
+      "hurwitz_degree_surplus_per_r": -10
+    }
+  },
+  "W_114_complete_nonabelian_obstruction": {
+    "W114_1_witness_3x": [
+      3,
+      21,
+      6,
+      9,
+      30,
+      45
+    ],
+    "W114_2_witness_tau_span": {
+      "m": 114,
+      "alpha2": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "tau_3_5_alpha2": [
+        1,
+        13,
+        43,
+        110,
+        103,
+        72
+      ],
+      "distinct_6_h40_witnesses_count_sample": 5,
+      "first_witness": {
+        "c1": 1,
+        "c2": 8,
+        "beta_distinct": [
+          9,
+          3,
+          45,
+          40,
+          15,
+          2
+        ]
+      }
+    },
+    "W114_3_witness_9x": [
+      9,
+      3,
+      45,
+      36,
+      6,
+      15
+    ],
+    "product_splits_overview": {
+      "W_114_1": {
+        "m": 114,
+        "splits_33_count": 10,
+        "min_pg_sym_33": 2,
+        "all_33_pg_sym_ge_2": true,
+        "splits_24_count": 15,
+        "min_dim_curve_factor_24": 18,
+        "all_24_h30_threefold_zero": false
+      },
+      "W_114_2": {
+        "m": 114,
+        "splits_33_count": 10,
+        "min_pg_sym_33": 2,
+        "all_33_pg_sym_ge_2": true,
+        "splits_24_count": 15,
+        "min_dim_curve_factor_24": 18,
+        "all_24_h30_threefold_zero": false
+      },
+      "W_114_3": {
+        "m": 114,
+        "splits_33_count": 10,
+        "min_pg_sym_33": 2,
+        "all_33_pg_sym_ge_2": true,
+        "splits_24_count": 15,
+        "min_dim_curve_factor_24": 18,
+        "all_24_h30_threefold_zero": false
+      }
+    },
+    "threefold_2_4_nonabelian_audit": {
+      "checked_splits": 45,
+      "candidate_W_surviving_free_orbit_filter": [
+        {
+          "label": "W_114_1",
+          "pair": [
+            0,
+            2
+          ],
+          "f5": [
+            7,
+            79,
+            79,
+            86,
+            91
+          ],
+          "W_order": 2,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              2,
+              1,
+              3,
+              4
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 7,
+          "odd_h30_ks": [
+            3,
+            19,
+            39,
+            52,
+            68,
+            84,
+            104
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=3 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              18,
+              24,
+              24,
+              42,
+              6
+            ],
+            [
+              19,
+              19,
+              19,
+              38,
+              19
+            ],
+            [
+              20,
+              14,
+              14,
+              34,
+              32
+            ],
+            [
+              21,
+              9,
+              9,
+              30,
+              45
+            ],
+            [
+              22,
+              4,
+              4,
+              26,
+              58
+            ],
+            [
+              44,
+              8,
+              8,
+              52,
+              2
+            ],
+            [
+              45,
+              3,
+              3,
+              48,
+              15
+            ]
+          ]
+        },
+        {
+          "label": "W_114_1",
+          "pair": [
+            0,
+            2
+          ],
+          "f5": [
+            7,
+            79,
+            79,
+            86,
+            91
+          ],
+          "W_order": 4,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            [
+              4,
+              1,
+              2,
+              3,
+              0
+            ],
+            [
+              4,
+              2,
+              1,
+              3,
+              0
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 171,
+          "odd_h30_ks": [
+            3,
+            19,
+            39,
+            52,
+            68,
+            84,
+            104
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=3 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              1,
+              1,
+              1,
+              92,
+              19
+            ],
+            [
+              1,
+              7,
+              7,
+              74,
+              25
+            ],
+            [
+              1,
+              13,
+              13,
+              56,
+              31
+            ],
+            [
+              1,
+              19,
+              19,
+              38,
+              37
+            ],
+            [
+              1,
+              25,
+              25,
+              20,
+              43
+            ],
+            [
+              1,
+              31,
+              31,
+              2,
+              49
+            ],
+            [
+              2,
+              2,
+              2,
+              70,
+              38
+            ],
+            [
+              2,
+              8,
+              8,
+              52,
+              44
+            ],
+            [
+              2,
+              14,
+              14,
+              34,
+              50
+            ],
+            [
+              2,
+              20,
+              20,
+              16,
+              56
+            ]
+          ]
+        },
+        {
+          "label": "W_114_1",
+          "pair": [
+            1,
+            3
+          ],
+          "f5": [
+            1,
+            78,
+            86,
+            86,
+            91
+          ],
+          "W_order": 2,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              2,
+              4
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 8,
+          "odd_h30_ks": [
+            3,
+            4,
+            8,
+            12,
+            24,
+            28,
+            44,
+            69
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=3 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              3,
+              6,
+              30,
+              30,
+              45
+            ],
+            [
+              4,
+              84,
+              2,
+              2,
+              22
+            ],
+            [
+              8,
+              54,
+              4,
+              4,
+              44
+            ],
+            [
+              12,
+              24,
+              6,
+              6,
+              66
+            ],
+            [
+              24,
+              48,
+              12,
+              12,
+              18
+            ],
+            [
+              28,
+              18,
+              14,
+              14,
+              40
+            ],
+            [
+              44,
+              12,
+              22,
+              22,
+              14
+            ],
+            [
+              69,
+              24,
+              6,
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "label": "W_114_2",
+          "pair": [
+            2,
+            3
+          ],
+          "f5": [
+            1,
+            1,
+            13,
+            103,
+            110
+          ],
+          "W_order": 2,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 7,
+          "odd_h30_ks": [
+            9,
+            10,
+            18,
+            19,
+            20,
+            27,
+            28
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=9 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              9,
+              9,
+              3,
+              15,
+              78
+            ],
+            [
+              10,
+              10,
+              16,
+              4,
+              74
+            ],
+            [
+              18,
+              18,
+              6,
+              30,
+              42
+            ],
+            [
+              19,
+              19,
+              19,
+              19,
+              38
+            ],
+            [
+              20,
+              20,
+              32,
+              8,
+              34
+            ],
+            [
+              27,
+              27,
+              9,
+              45,
+              6
+            ],
+            [
+              28,
+              28,
+              22,
+              34,
+              2
+            ]
+          ]
+        },
+        {
+          "label": "W_114_2",
+          "pair": [
+            2,
+            3
+          ],
+          "f5": [
+            1,
+            1,
+            13,
+            103,
+            110
+          ],
+          "W_order": 4,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              2,
+              4
+            ],
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              0,
+              3,
+              2,
+              4
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 132,
+          "odd_h30_ks": [
+            9,
+            10,
+            18,
+            19,
+            20,
+            27,
+            28
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=9 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              1,
+              1,
+              1,
+              1,
+              110
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              106
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              102
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              98
+            ],
+            [
+              5,
+              5,
+              5,
+              5,
+              94
+            ],
+            [
+              6,
+              6,
+              6,
+              6,
+              90
+            ],
+            [
+              7,
+              7,
+              7,
+              7,
+              86
+            ],
+            [
+              7,
+              7,
+              13,
+              1,
+              86
+            ],
+            [
+              7,
+              7,
+              1,
+              13,
+              86
+            ],
+            [
+              8,
+              8,
+              8,
+              8,
+              82
+            ]
+          ]
+        },
+        {
+          "label": "W_114_3",
+          "pair": [
+            0,
+            4
+          ],
+          "f5": [
+            13,
+            43,
+            80,
+            103,
+            103
+          ],
+          "W_order": 2,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              3
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 10,
+          "odd_h30_ks": [
+            9,
+            10,
+            19,
+            20,
+            30,
+            40,
+            62,
+            72,
+            80,
+            93
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=9 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              3,
+              45,
+              36,
+              15,
+              15
+            ],
+            [
+              8,
+              44,
+              58,
+              2,
+              2
+            ],
+            [
+              14,
+              20,
+              16,
+              32,
+              32
+            ],
+            [
+              16,
+              88,
+              2,
+              4,
+              4
+            ],
+            [
+              19,
+              19,
+              38,
+              19,
+              19
+            ],
+            [
+              24,
+              18,
+              60,
+              6,
+              6
+            ],
+            [
+              32,
+              62,
+              4,
+              8,
+              8
+            ],
+            [
+              48,
+              36,
+              6,
+              12,
+              12
+            ],
+            [
+              64,
+              10,
+              8,
+              16,
+              16
+            ],
+            [
+              69,
+              9,
+              30,
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "label": "W_114_3",
+          "pair": [
+            0,
+            4
+          ],
+          "f5": [
+            13,
+            43,
+            80,
+            103,
+            103
+          ],
+          "W_order": 4,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              3
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 187,
+          "odd_h30_ks": [
+            9,
+            10,
+            19,
+            20,
+            30,
+            40,
+            62,
+            72,
+            80,
+            93
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=9 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              1,
+              7,
+              44,
+              31,
+              31
+            ],
+            [
+              1,
+              25,
+              86,
+              1,
+              1
+            ],
+            [
+              1,
+              37,
+              38,
+              19,
+              19
+            ],
+            [
+              1,
+              67,
+              32,
+              7,
+              7
+            ],
+            [
+              2,
+              2,
+              22,
+              44,
+              44
+            ],
+            [
+              2,
+              20,
+              64,
+              14,
+              14
+            ],
+            [
+              2,
+              32,
+              16,
+              32,
+              32
+            ],
+            [
+              2,
+              50,
+              58,
+              2,
+              2
+            ],
+            [
+              2,
+              62,
+              10,
+              20,
+              20
+            ],
+            [
+              2,
+              92,
+              4,
+              8,
+              8
+            ]
+          ]
+        },
+        {
+          "label": "W_114_3",
+          "pair": [
+            1,
+            4
+          ],
+          "f5": [
+            1,
+            1,
+            43,
+            80,
+            103
+          ],
+          "W_order": 2,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 10,
+          "odd_h30_ks": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            16,
+            19,
+            20,
+            30,
+            40
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=3 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              3,
+              3,
+              15,
+              12,
+              81
+            ],
+            [
+              6,
+              6,
+              30,
+              24,
+              48
+            ],
+            [
+              8,
+              8,
+              2,
+              70,
+              26
+            ],
+            [
+              9,
+              9,
+              45,
+              36,
+              15
+            ],
+            [
+              10,
+              10,
+              88,
+              2,
+              4
+            ],
+            [
+              16,
+              16,
+              4,
+              26,
+              52
+            ],
+            [
+              19,
+              19,
+              19,
+              38,
+              19
+            ],
+            [
+              20,
+              20,
+              62,
+              4,
+              8
+            ],
+            [
+              30,
+              30,
+              36,
+              6,
+              12
+            ],
+            [
+              40,
+              40,
+              10,
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "label": "W_114_3",
+          "pair": [
+            1,
+            4
+          ],
+          "f5": [
+            1,
+            1,
+            43,
+            80,
+            103
+          ],
+          "W_order": 4,
+          "W": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              4,
+              3,
+              2
+            ],
+            [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              0,
+              4,
+              3,
+              2
+            ]
+          ],
+          "stab_f5_in_W_order": 2,
+          "h30_L_count": 176,
+          "odd_h30_ks": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            16,
+            19,
+            20,
+            30,
+            40
+          ],
+          "blocked_by_odd_k_parity": true,
+          "reason": "odd k=3 in h30(Y3) has Stab_W == Stab_W(f5) -> forced +1 if f5 survives",
+          "h30_L_sample": [
+            [
+              1,
+              1,
+              1,
+              80,
+              31
+            ],
+            [
+              1,
+              1,
+              7,
+              80,
+              25
+            ],
+            [
+              1,
+              1,
+              13,
+              80,
+              19
+            ],
+            [
+              1,
+              1,
+              19,
+              80,
+              13
+            ],
+            [
+              1,
+              1,
+              25,
+              80,
+              7
+            ],
+            [
+              1,
+              1,
+              31,
+              80,
+              1
+            ],
+            [
+              2,
+              2,
+              2,
+              46,
+              62
+            ],
+            [
+              2,
+              2,
+              8,
+              46,
+              56
+            ],
+            [
+              2,
+              2,
+              14,
+              46,
+              50
+            ],
+            [
+              2,
+              2,
+              20,
+              46,
+              44
+            ]
+          ]
+        }
+      ]
+    },
+    "surface_3_3_nonabelian_audit": {
+      "checked_surface_factors": 60,
+      "twisted_normalizer_pg0_hits": [],
+      "intermediate_W_candidates_after_free_filter": [
+        {
+          "label": "W_114_1",
+          "c": 28,
+          "side": 2,
+          "q": [
+            79,
+            86,
+            86,
+            91
+          ],
+          "W_order": 2,
+          "stab_q_in_W_order": 2,
+          "h20_L_count": 28,
+          "untwisted_pg": 0,
+          "blocked_by_odd_k_parity": true
+        },
+        {
+          "label": "W_114_1",
+          "c": 28,
+          "side": 2,
+          "q": [
+            79,
+            86,
+            86,
+            91
+          ],
+          "W_order": 4,
+          "stab_q_in_W_order": 2,
+          "h20_L_count": 514,
+          "untwisted_pg": 0,
+          "blocked_by_odd_k_parity": true
+        }
+      ]
+    }
+  }
+}

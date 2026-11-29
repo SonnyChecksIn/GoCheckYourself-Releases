@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle, certificate data, or formal core, please cite it as below."
+title: "Non-Abelian Conic-Bundle Closure of Fermat Fourfold X_110^4 (73/74 Without Kang 2016) and All-Subgroup Automorphism Obstruction on X_114^4"
+type: software
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org/reports/gcy-p83-hodge-fermat-110-conic-bundle-v1/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY-2"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Hodge conjecture"
+  - "Fermat fourfolds"
+  - "conic bundle"
+  - "uniruledness"
+  - "non-abelian quotients"
+references:
+  - type: article
+    title: "Exact Unimodular Reductions, Parametric Obstructions, Delsarte Domination, and Abelian CM Degeneracy for the Hodge Conjecture on Fermat and Related Varieties"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24626067"
+  - type: article
+    title: "Even-Degree Fermat Fourfold Closures, All-r Parametric Two-Pair Reductions, and Exhaustive Shioda-Katsura CM Routing Obstructions for the Hodge Conjecture"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24641541"
+  - type: article
+    title: "Twisted-Cubic Uniruledness Closure of Fermat Fourfolds X_70^4 and X_140^4 (72/74 Without Kang 2016) and Four-Mechanism Obstructions on X_110^4 and X_114^4"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24653022"
