@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-29T17:21:09Z",
+  "generated_utc": "2026-11-29T21:45:31Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -4215,6 +4215,144 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p41-erdos36-v2 (DOI 10.5281/zenodo.24592093). Tightens the Erdős #36 continuum lower bound to c* >= 0.38063177492070689062 (17-leaf n = 240 zero-float Cholesky-Gershgorin), establishes three SDP obstruction results (91-atom purely-even ceiling < 0.3806434808813632, n = 20 odd-partitioning transition, Fourier degree-4 frequency-escape & M <= 32 truncation barriers; discrete-only Rayleigh caveat explicitly separated from continuum SD-2), and certifies zero-float DG-1(18,816) cubic-Bernstein <= 0.380855635430006903288049384773 and Step(75,264) <= 0.380855635430006887066760609530 upper witnesses. Crossing 0.3806434808813632 in the continuum, surpassing open PR #429 (0.3808556354299993), and exact c* remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-p85-hodge-sixfold-44-obstruction-v1",
+      "version": "1.0.0",
+      "title": "Certified Unrestricted-Integer Length Lower Bounds Within Linear-Plus-Standard Relations for Fermat Sixfold Hodge Characters xi_44, xi_51, xi_52, and xi_68",
+      "short_title": "Fermat Sixfold Hodge Obstruction Bounds (xi_44, xi_51, xi_52, xi_68) Within D_d + tilde{S}_d Through d = 1320 & M_11(k) Parity Laws",
+      "category": "Analytic Number Theory",
+      "domain": "Algebraic Geometry & Number Theory",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-29",
+      "zenodo_record_id": "24663693",
+      "version_doi": "10.5281/zenodo.24663693",
+      "concept_doi": "10.5281/zenodo.24663692",
+      "record_url": "https://zenodo.org/records/24663693",
+      "doi_url": "https://doi.org/10.5281/zenodo.24663693",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24663693.svg",
+      "archive_filename": "gcy-p85-hodge-sixfold-44-obstruction-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24663693/files/gcy-p85-hodge-sixfold-44-obstruction-v1.zip?download=1",
+      "archive_size_bytes": 237499,
+      "archive_sha256": "df9ed5eb9e5bc673462f9f6e46d76c3972fc5cdce4f01fbfa41dae809816fb18",
+      "archive_md5": "a0227066faab9f82f5953d79b6793ab4",
+      "bundle_root_dir": "gcy-p85-hodge-sixfold-44-obstruction-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained pure Python 3 stdlib and standalone zero-Mathlib Lean 4.34.1 deposit testing the four exceptional Fermat sixfold Hodge characters xi_44, xi_51, xi_52, and xi_68 highlighted by Miranda, Movasati, Rufino, and Villaflor (arXiv:2609.27301v2, Remark 4.15 & Remark 4.12) against unrestricted integer relations z in Z^r inside D_d + tilde{S}_d: (1) PROVED in standalone Lean 4.34.1 across 15 base and lifted targets (exact Farkas branch-and-bound optima 7 for q=44 at d in {44, 88, 132, 176, 220}; 10, 7, 10, 7 for q=51; 7, 7, 7 for q=52; 10, 10, 8 for q=68), all-Z base modular/parity laws, and all-k M_{11}(k) parity-annihilation generator-family laws; (2) COMPUTED via pure Python stdlib (-sum tau_d 16/16 calibration, 23/23 Table 1/3 matches, exact HNF witnesses up to d=1320, exhaustive T_{<=6}(d) span checks on 18 pairs with minimal mod-2 cocycles, L_{44k} check on k=1..14, P1c falsification at q=68 d=68 opt 10, and 15/15 planted Python controls); and (3) SOLVER-REPORTED (not replayed) lower bounds on the 29 non-Lean levels through d=1320 (SciPy 1.18.1 / HiGHS 1.12.0). Unknown algebraic cycles outside D_d + tilde{S}_d and the general Hodge Conjecture remain strictly OPEN.",
+      "headline_result": "Unrestricted-integer length lower bounds within D_d + tilde{S}_d for Fermat sixfold Hodge characters xi_44, xi_51, xi_52, xi_68: 15 Lean 4.34.1 Farkas targets (q = 44 -> 7 across 44..220; q = 51 -> 10, 7, 10, 7; q = 52 -> 7 across 52..156; q = 68 -> 10, 10, 8), 29 higher-k/deep-44 levels through d = 1320 (replayed witnesses + solver-reported LBs), 18 exhaustive T_{<=6}(d) span checks, and all-k M_{11}(k) parity theorems (55/55 targets, 256 helpers, 1,241 consts, 2 zero-ax, 11 Lean + 15 Python controls).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 (lean/HodgeSixfold44Certified.lean, 1,241 kernel constants, 55/55 pinned DECL_TYPE targets [53 propext+Quot.sound, 2 empty axiom set: shioda_in_B_base_all_verified & xi44_lift_consistency_verified], 256/256 pinned individual LOCAL_DECL helpers, trustLevel = 0, 0 Classical.choice, 0 sorry, 0 native_decide, -DwarningAsError=true, 11/11 planted Lean controls refuted individually by kernel decide) covering integer Farkas B&B trees, U/C basis equivalence, achieved witnesses, 2*xi_d in L_d across all 15 targets, 10 MMRV LLL calibration witnesses, all-Z base modular bounds, and all-k M_{11}(k) parity-annihilation theorems.",
+        "COMPUTED": "100% pure Python 3 stdlib replay (scripts/verify_bundle.py, 0 third-party imports, 0 AST asserts, zero_write = True): from-scratch -sum tau_d calibration (16/16 q <= 69 in Q, eq. 24, 23/23 Table 1/3 matches, 17/17 reps, 4/4 composites, d=6 matrix), exact HNF replay of best_rep_tuple & 2*xi_d in L_d across all 30 higher-k and deep-44 rows up to d=1320, exhaustive enumeration of 100% of T_{<=6}(d) across 18 (q, d) pairs (rank_L == rank_{T_{<=6}+L} and xi not in Span_Z, with minimal mod-2 cocycles), full L_{44k} M_{11} check on k=1..14 (k=11 fails on s_{11} at d=484 as predicted), P1c falsification log (data/study_predictions_archive.json, external_timestamp_authority: false), 51-anchor Lean-JSON parity, 1-to-1 [1]-[17] citations, and 15/15 isolated planted Python negative controls rejected. Lower bounds on the 29 non-Lean levels up to d=1320 are explicitly labeled SOLVER-REPORTED (SciPy 1.18.1 / HiGHS 1.12.0, not Farkas-replayed).",
+        "CONDITIONAL": "Lower bounds apply strictly within linear-plus-standard Fermat relations D_d + tilde{S}_d (and Span_Z(T_{<=6}(d) U L_d) on the 18 tested pairs), linking Proposition 4.3, Definition 4.8, and Theorem 4.4 of Miranda, Movasati, Rufino, and Villaflor (arXiv:2609.27301v2, 2026) together with cited theorems of Lefschetz (1924), Deligne, Shioda, Kubert (1979), Aoki, and Kang (2016).",
+        "CITED": "17 verified references: Hodge (1950), Lefschetz (1924), Deligne (1971, 1974, 1982, 2000), Shioda & Katsura (1979), Shioda (1979, 1981, 1982), Kubert (1979), Aoki (1983, 1987, 1991), Ran (1980, 1981), Kang (2016), da Silva (2021), Lenstra–Lenstra–Lovasz (1982), Markman (2025), Floccari & Fu (2026), Jumagulov (arXiv:2608.18134, 2026), Miranda–Movasati–Rufino–Villaflor (arXiv:2609.27301v2, 2026), plus predecessor GCY deposits gcy-p83 (10.5281/zenodo.24655137), gcy-p82 (10.5281/zenodo.24653022), gcy-p80 (10.5281/zenodo.24641541), and gcy-p74 (10.5281/zenodo.24633821).",
+        "OPEN": "Algebraic cycles outside D_d + tilde{S}_d, all-k proper-divisor lifts in L_{44k}, integer Farkas replay on the 29 non-Lean levels above d=204 (including d=484 and d=1320), Hodge closure of X_44^6, X_51^6, X_52^6, X_68^6, and the general Clay Hodge Conjecture remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/HodgeSixfold44Certified.lean"
+        ],
+        "target_declarations": 55,
+        "constants_replayed": 1241,
+        "zero_axiom_declarations": 2,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 11,
+        "planted_python_controls_rejected": 15
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p85-hodge-sixfold-44-obstruction-v1/gcy-p85-hodge-sixfold-44-obstruction-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p85-hodge-sixfold-44-obstruction-v1/gcy-p85-hodge-sixfold-44-obstruction-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~28s (--exact-stdlib --skip-lean) / ~183s (full Lean 4.34.1 replay)",
+        "sha256sums_entries": 29,
+        "total_inner_files": 30,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p85-hodge-sixfold-44-obstruction-v1/gcy-p85-hodge-sixfold-44-obstruction-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert offline verifier: 100% pure Python 3 stdlib only, plus standalone zero-Mathlib Lean 4.34.1 B3+/B4+ kernel replay (1,241 constants, 55/55 targets + 256/256 helpers pinned, 2 empty / 53 Quot.sound+propext, 0 Classical.choice, 11/11 planted Lean controls refuted, 15/15 isolated planted Python controls rejected)."
+      },
+      "credits": [
+        "W. V. D. Hodge (1950), S. Lefschetz (1924), P. Deligne (1971, 1974, 1982, 2000) & Z. Ran (1980, 1981)",
+        "T. Shioda & T. Katsura (1979), T. Shioda (1979, 1981, 1982), D. S. Kubert (1979) & N. Aoki (1983, 1987, 1991)",
+        "S.-J. Kang (2016), G. da Silva Jr (2021), A. K. Lenstra, H. W. Lenstra Jr. & L. Lovasz (1982), E. Markman (2025), S. Floccari & L. Fu (2026) & R. Jumagulov (2026)",
+        "M. Miranda, H. Movasati, L. Rufino & R. Villaflor (arXiv:2609.27301v2, 26 Sep 2026)",
+        "Predecessor deposits gcy-p83 (10.5281/zenodo.24655137), gcy-p82 (10.5281/zenodo.24653022), gcy-p80 (10.5281/zenodo.24641541) & gcy-p74 (10.5281/zenodo.24633821)"
+      ],
+      "open_boundaries": [
+        "All length lower bounds apply strictly within linear-plus-standard relations D_d + tilde{S}_d (and Span_Z(T_{<=6}(d) U L_d) on 18 pairs); unknown algebraic cycles outside D_d + tilde{S}_d remain strictly OPEN.",
+        "On the 29 non-Lean higher-k and deep-44 levels through d = 1320 (including k = 11, d = 484), upper witnesses and 2*xi_d in L_d are COMPUTED, while lower bounds are SciPy/HiGHS SOLVER-REPORTED (not Farkas-replayed).",
+        "Proper-divisor lifts across all k in L_{44k}, geometric Hodge closure of X_44^6, X_51^6, X_52^6, X_68^6, and the general Clay Hodge Conjecture remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p85-hodge-sixfold-44-obstruction-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p85-hodge-sixfold-44-obstruction-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Continues gcy-p83-hodge-fermat-110-conic-bundle-v1 (10.5281/zenodo.24655137)",
+          "url": "https://doi.org/10.5281/zenodo.24655137",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p82-hodge-fermat-70-140-uniruled-v1 (10.5281/zenodo.24653022)",
+          "url": "https://doi.org/10.5281/zenodo.24653022",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p80-hodge-even-fermat-v1 (10.5281/zenodo.24641541)",
+          "url": "https://doi.org/10.5281/zenodo.24641541",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p74-hodge-fermat-delsarte-cm-v1 (10.5281/zenodo.24633821)",
+          "url": "https://doi.org/10.5281/zenodo.24633821",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24663692",
+          "relation": "Concept Record"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Hodge Conjecture",
+        "Fermat sixfolds",
+        "Farkas certificates",
+        "lower bound",
+        "length reduction"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Continues gcy-p83 (10.5281/zenodo.24655137), gcy-p82 (10.5281/zenodo.24653022), gcy-p80 (10.5281/zenodo.24641541), and gcy-p74 (10.5281/zenodo.24633821). Proves exact unrestricted-integer length lower bounds within D_d + tilde{S}_d across 15 Lean 4.34.1 targets (q=44 -> 7; q=51 -> 10,7,10,7; q=52 -> 7; q=68 -> 10,10,8), checks 29 higher-k/deep-44 rows up to d=1320 (replayed witnesses + HiGHS solver-reported LBs) and 18 exhaustive T_{<=6}(d) pairs, and proves all-k M_{11}(k) parity theorems. Unknown algebraic cycles outside D_d + tilde{S}_d and the general Hodge Conjecture remain strictly OPEN."
     }
   ]
 }

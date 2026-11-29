@@ -1,0 +1,60 @@
+{
+  "schema": "gcy_p85_study_predictions_archive_v1",
+  "bundle_id": "gcy-p85-hodge-sixfold-44-obstruction-v1",
+  "author": "Sonny",
+  "external_timestamp_authority": false,
+  "local_workspace_logged_utc": "2026-11-29T16:45:29Z",
+  "notice": "Sanitized archival record of the offline workspace study hypotheses and PASS/KILL criteria logged locally on 2026-11-29T16:45:29Z prior to Phase 1 search execution. This local log carries NO external third-party timestamping authority (external_timestamp_authority: false) and is archived in sanitized form alongside outcomes so readers can inspect both confirmed and falsified predictions (in particular P1c, which was refuted by opt_ell = 10 at q = 68, d = 68).",
+  "sanitized_predictions_markdown": "# Study Predictions — Track HODGE-SIXFOLD-44 (Logged Offline Prior to Phase 1 Search; No External Timestamp Authority)\n\n- **Author:** Sonny\n- **Local Logged Timestamp (UTC):** `2026-11-29T16:45:29Z` (no external timestamp authority)\n- **Prerequisite Completed:** Phase 0 Calibration (`data/phase0_calibration.json`) passed `100%` (`CALIBRATION_PASS = True`, `16/16` xi_q in B_q/D_q and 2*xi_q in D_q + tilde_S_q, `23/23` exact Table 1/3 matches, `17/17` Table 2/4 representatives, `4/4` composite controls `{24, 36, 40, 60}`, and `d=6` generator matrix).\n- **Local Pre-Search Commitment:** Written locally prior to writing or executing any Phase 1 unrestricted-coefficient MILP, LLL/BKZ/CVP, or higher-level lift search (`88, 176, 220, 102, 153, 204, 104, 136`).\n\n## Predictions\n\n### P1 — Unrestricted-Coefficient Base-Level Bounds (d = q for q in {44, 51, 52, 68})\nEven when relation coefficients x in Z^k are completely unrestricted in sign and magnitude (lifting MMRV's x in {-1, 0, 1}^k and Ax <= v_fixed constraints):\n- **P1a (q = 44, d = 44 and q = 52, d = 52):** Both retain exact minimum length `ell_{2, 44}(xi_44) = 7` and `ell_{2, 52}(xi_52) = 7` (no length <= 6 representative exists inside D_q + S_q at base level d = q).\n- **P1b (q = 51, d = 51):** Retains exact minimum length `ell_{2, 51}(xi_51) = 10`.\n- **P1c (q = 68, d = 68):** `chi_4(xi_68 + r) == 8 (mod 16)` enforces `ell_{2, 68}(xi_68) >= 8`; quantitative prediction: removing MMRV's `{-1, 0, 1}` restriction strictly tightens Table 1 bound `10` at `d = 68` down to `8` or `9`.\n\n### P2 — Higher-Level Lift Strike (d = k * q) and Dual Lower-Bound Certification\n- **P2a (q = 44, d in {44, 88, 132, 176, 220}):** Predict `ell_{2, 88}(xi_44) >= 7` and `ell_{2, 220}(xi_44) >= 7`; test Branch `44-Close` (`<= 6`) vs Branch `44-LowerBound` (exact MILP/Farkas certification `>= 7` across all `d in {44, 88, 132, 176, 220}`).\n- **P2b (q = 51, 52, 68 lifts):** Test `q = 51` at `{51, 102, 153, 204}`, `q = 52` at `{52, 104, 156}`, `q = 68` at `{68, 136}` and record `<= 6` vs certified `>= 7` (`68 -> 136` predicted `>= 8`).\n\n### P3 — Integer Multiples N*xi_q vs Q-Relaxation\n- Because `2*xi_q in D_q + tilde_S_q`, every Q-LP relaxation gives lower bound `0`, requiring exact integer dual functionals or B&B cuts.\n\n### P4 — Independent Lean 4.34.1 B3+ and Pure-Stdlib Python Verification\n- Standalone zero-Mathlib Lean 4.34.1 core compiles with `-DwarningAsError=true`, `trustLevel = 0`, `classicalChoice = 0`, `0 sorry`, `0 native_decide`, pinning target theorems + local helpers, rejecting `>= 10` planted Lean controls and `>= 12` isolated planted Python controls.",
+  "prediction_outcomes": [
+    {
+      "id": "P1a",
+      "target": "q=44, d=44 and q=52, d=52",
+      "predicted": "Exact ell_{2,q}(xi_q) = 7 via chi_4 mod 12 + Shioda t = 1 parity",
+      "observed": "Exact optimum 7 certified in target_q44_d44_certified and target_q52_d52_certified; all-Z algebraic proof in base_algebraic_q44_lb7 and base_algebraic_q52_lb7",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "P1b",
+      "target": "q=51, d=51",
+      "predicted": "Exact ell_{2,51}(xi_51) = 10 via chi_3 mod 18 + parity",
+      "observed": "Exact optimum 10 certified in target_q51_d51_certified; all-Z algebraic proof in base_algebraic_q51_lb10",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "P1c",
+      "target": "q=68, d=68",
+      "predicted": "Unrestricted Z lowers ell_{2,68}(xi_68) from MMRV 10 down to 8 or 9 (despite >= 8 chi_4 mod 16 floor)",
+      "observed": "Exact unrestricted-Z global minimum is 10 (18-leaf Farkas B&B tree in target_q68_d68_certified); chi_4 mod 16 bound >= 8 holds (base_algebraic_q68_lb8), while optimal length remains 10",
+      "status": "FALSIFIED"
+    },
+    {
+      "id": "P2a",
+      "target": "q=44 lifts d in {44, 88, 132, 176, 220} (+ deep sweep)",
+      "predicted": "Branch 44-Close (<= 6) OR Branch 44-LowerBound (exact >= 7 Farkas across 44..220)",
+      "observed": "Branch 44-LowerBound: exact ell_{2,d}(xi_44) = 7 Lean/Farkas-certified for d in {44, 88, 132, 176, 220}; on the 17 additional d = 44k levels up to d = 1320, length-7 upper representatives and 2*xi_d in L_d are replayed while SciPy/HiGHS MILP reports lower bound 7 (SOLVER-REPORTED, not replayed)",
+      "status": "CONFIRMED (44-LowerBound)"
+    },
+    {
+      "id": "P2b",
+      "target": "Lifts of q in {51, 52, 68}",
+      "predicted": "Exact optima >= 7 across tested lifts, with 68 -> 136 keeping >= 8",
+      "observed": "All Lean-certified through d=204: q=51 gives 10, 7, 10, 7 (51..204); q=52 gives 7, 7, 7 (52..156); q=68 gives 10, 10, 8 (68..204)",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "P3",
+      "target": "Integer 2*xi_q relation vs Q-LP",
+      "predicted": "2*xi_d in L_d for all 15 targets + 10 calibs; integer duals mandatory",
+      "observed": "Exact 2*xi_d in L_d proven for all 15 targets and 10 calibrations in Lean 4.34.1; integer Farkas B&B closes all 15",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "P4",
+      "target": "Standalone Lean 4.34.1 B3+ and pure-stdlib Python verifier",
+      "predicted": "Pure-stdlib 0-assert verifier + trustLevel=0 B3+ Lean replay + >=12 Python & >=10 Lean planted controls",
+      "observed": "Executed and checked in Stage 0-Stage 6 verification harness",
+      "status": "CONFIRMED"
+    }
+  ]
+}

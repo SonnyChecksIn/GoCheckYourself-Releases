@@ -1,0 +1,152 @@
+{
+  "schema": "gcy2-manifest/1",
+  "bundle_id": "gcy-p85-hodge-sixfold-44-obstruction-v1",
+  "version": "1.0.0",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "title": "Certified Unrestricted-Integer Length Lower Bounds Within Linear-Plus-Standard Relations for Fermat Sixfold Hodge Characters xi_44, xi_51, xi_52, and xi_68",
+  "file_count_excluding_manifest_and_checksums": 28,
+  "total_archive_member_count": 30,
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 1827,
+      "sha256": "84d643bc732a3ba5c3e0b838a93437afa19d55c663e40dd37e3e45475ddf9039"
+    },
+    {
+      "path": "EXPLAINER_EVERYONE.md",
+      "bytes": 8086,
+      "sha256": "88558b0fcbab5cd6fd03bc35ba976b2c2f066813e51c981d37553678544434a4"
+    },
+    {
+      "path": "EXPLAINER_KIDS.md",
+      "bytes": 4681,
+      "sha256": "40040121787c7ef4ecfaa6399fff91f43c9e29e86ad58b8a68fe21e7afadeead"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "bytes": 49935,
+      "sha256": "29a21a3c85c6b3bad98d722291b83a2ef763a4e57b2b27bff2e02938acbb9232"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 9387,
+      "sha256": "6c60fe1e4c75dd59dbda9b18135a9df392e61316e2c7b7f22f5a973a13660c4e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9153,
+      "sha256": "18cbc1ea63ef8e29c9978bf0098d4d1089564f3c1b97afa539488b932791e809"
+    },
+    {
+      "path": "data/phase0_calibration.json",
+      "bytes": 12737,
+      "sha256": "daf861f6d25de7715730d197e2ea69ea0a2e99df51740a4ee5309b36bb764fc9"
+    },
+    {
+      "path": "data/phase1_certificates.json",
+      "bytes": 932611,
+      "sha256": "ef5ea09dd425df4162bf6696be9f4606c1a9110d8552350be9ef76d172c07266"
+    },
+    {
+      "path": "data/phase1_deep_and_min_cocycles.json",
+      "bytes": 38986,
+      "sha256": "43e081e7738fc332f5a3ff04f8b9182d86420ca55c80ba68e4748c9430583a11"
+    },
+    {
+      "path": "data/phase1_higher_k_and_span_results.json",
+      "bytes": 49676,
+      "sha256": "e25e6d1001aad8eb4e575ad29e166063262a39c6c543f9db2e86876734e0f204"
+    },
+    {
+      "path": "data/study_predictions_archive.json",
+      "bytes": 6129,
+      "sha256": "1f82defd858a01291f940ad5f881c61ca66a9444c5f783eacafb0335ea62ecf9"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "bytes": 9708,
+      "sha256": "8df35688f5db1c03ab65022d465999189482110189ff2974c4318738e48535e0"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified.lean",
+      "bytes": 605269,
+      "sha256": "8b0ebdbf83caee84417a5d49531c30178b5ce863cf6ac48969c22e6da052b24e"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail.lean",
+      "bytes": 277,
+      "sha256": "9cab071f4ba1959e59dfc9e59a59ce6b74bd3143652a8f4664fb9261f483f3e3"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_1.lean",
+      "bytes": 258,
+      "sha256": "13012c3d8ae3388078a4487c165a0d053450a63eb2893e723c85ccf42464e69c"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_10.lean",
+      "bytes": 275,
+      "sha256": "b41e1f0d775c560cc07d7ba52dbb2f7384cdc651aa8f3254536f58cc29ca5a0f"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_2.lean",
+      "bytes": 309,
+      "sha256": "d37a98d34befe09f903cfd74b69cde303e9b665778345377acf26bfae5e05134"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_3.lean",
+      "bytes": 262,
+      "sha256": "607834b7504004d8ba74fc1c47bb3c7847f10a5c284119c214502a6ed169f985"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_4.lean",
+      "bytes": 281,
+      "sha256": "fdbedcd82e563c99bcabbcb3b643629e5c339b2fdb9f1008a654873948d2896a"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_5.lean",
+      "bytes": 275,
+      "sha256": "9181a9cc785220870a4bde8b32f5c496c8e25e402f81992d7234dd02adf41555"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_6.lean",
+      "bytes": 281,
+      "sha256": "298c4870f1a8c8e84d87319b6242b9ec71297400ed11f7ed0b569a56e2ff815b"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_7.lean",
+      "bytes": 303,
+      "sha256": "b59f2c65d49a1136a069542fb5974921239f93697660911a269f8bd31932120e"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_8.lean",
+      "bytes": 235,
+      "sha256": "de42b23acb391a64b502dd11ba7a7d7ca6564ef9187e9df336996f856d77e2dd"
+    },
+    {
+      "path": "lean/HodgeSixfold44Certified_planted_fail_9.lean",
+      "bytes": 302,
+      "sha256": "4ca5bc5bd9d13572d89a6cd90000ab0911ac8fb42992e4ff3eb65bb9f984b012"
+    },
+    {
+      "path": "lean/b3_expr_pins.json",
+      "bytes": 41283,
+      "sha256": "f85286d9cac184ab4a710b56ea32c831136744d5dd48c8d303b166be26058b81"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "bytes": 114780,
+      "sha256": "1eebd8c41d0f72453f009c3565c218a87faaaf2785a37367bd46cf1d28f0a2aa"
+    }
+  ]
+}
