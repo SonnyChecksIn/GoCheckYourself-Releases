@@ -1,0 +1,146 @@
+{
+  "schema": "gcy-p79-arb-receipt/1",
+  "bundle_id": "gcy-p79-zhang-zagier-limit-v1",
+  "precision_bits": 256,
+  "rounding_convention": "strictly outward (lower bounds floored downward, upper bounds ceiled upward)",
+  "source_certificate_sha256": {
+    "data/primal_5poly_arc_cert.json": "ccdfef6b173f1d1fe3a037ce61026f69ae9eaa8f7872736ae1a1601bcd70fc2e",
+    "data/primal_0poly_cert.json": "2fccaed3621683eab376bf7e07e9bd0b46b243d371d0ca90540f255e28f44d81",
+    "data/prong_c_lightning_certificates.json": "86ed1f211e3f64dde00b1a5286f8215b172fc7ad609aeda0be7bb2fa19c9a990"
+  },
+  "prong_a_unconditional_constants": {
+    "I_nu0_lo": "0.16153297360953",
+    "I_nu0_hi": "0.16153297360987",
+    "H00_lo": "0.32306594721907",
+    "H00_hi": "0.32306594721973",
+    "I_nu0_simpson_and_dirichlet_L_overlap": true,
+    "delta0_lo": "0.116521409983",
+    "B_max_hi": "0.883478590017",
+    "cap_E0_lo": "0.64951905283832",
+    "cap_E0_hi": "0.64951905283833",
+    "cap_w_E0_exact": "27/64",
+    "cap_circles_lo": "1.29903810567665",
+    "cap_circles_hi": "1.29903810567666",
+    "cap_w_circles_exact": "27/16"
+  },
+  "prong_b_primal_V0": {
+    "n_bins": 96,
+    "target_exact": "2000/10000",
+    "int_g_hi": "0.199852567249",
+    "I_mu_lo": "0.000290827480"
+  },
+  "prong_b_primal_V5": {
+    "n_bins": 150,
+    "lower_record_exact": "999329/4000000",
+    "target_exact": "249835/1000000",
+    "int_g_hi": "0.249834913651",
+    "I_mu_lo": "0.000001179433",
+    "int_log_Q_lowers": [
+      "0.000001463126",
+      "0.000001454425",
+      "0.000001248877",
+      "0.000001310536",
+      "0.000001172195"
+    ],
+    "effective_obstruction": {
+      "eps0_exact": "15/100",
+      "t_min_lo": "0.4461061568",
+      "M_t_hi": "2.0676874385",
+      "M_w_hi": "0.7977286494",
+      "min_branch_sep_lo": "0.5502481013",
+      "kappa_max_hi": "2.1854813159",
+      "chord_arc_factor_hi": "2.0376744739",
+      "C_tau_tilde_hi": "1.6255113059",
+      "d_min_valid": 4,
+      "global_schur_check": {
+        "inner_arc_length_hi": "0.4260802895",
+        "pi_over_kappa_max_lo": "1.4374831899",
+        "outer_far_pairs_checked": 5653,
+        "outer_min_far_sep_lo": "1.0042715985"
+      },
+      "degree_bounds": {
+        "8": {
+          "eps_star_hi": "0.0576741606",
+          "per_deg_lo": "-0.2564329475",
+          "total_lo": "-2.0514635797"
+        },
+        "20": {
+          "eps_star_hi": "0.0230696643",
+          "per_deg_lo": "-0.1254797397",
+          "total_lo": "-2.5095947924"
+        },
+        "40": {
+          "eps_star_hi": "0.0115348322",
+          "per_deg_lo": "-0.0714036199",
+          "total_lo": "-2.8561447940"
+        },
+        "80": {
+          "eps_star_hi": "0.0057674161",
+          "per_deg_lo": "-0.0400333901",
+          "total_lo": "-3.2026712070"
+        },
+        "120": {
+          "eps_star_hi": "0.0038449441",
+          "per_deg_lo": "-0.0283779716",
+          "total_lo": "-3.4053565837"
+        },
+        "160": {
+          "eps_star_hi": "0.0028837081",
+          "per_deg_lo": "-0.0221821903",
+          "total_lo": "-3.5491504426"
+        },
+        "1000": {
+          "eps_star_hi": "0.0004613933",
+          "per_deg_lo": "-0.0044644505",
+          "total_lo": "-4.4644504502"
+        }
+      }
+    }
+  },
+  "prong_c_lightning_capacity": {
+    "H_lo": {
+      "H_exact": "3263959853/10000000000",
+      "n_poles_interior": 54,
+      "logcap_lo": "-0.00000000935397",
+      "logcap_hi": "-0.00000000001542",
+      "cap_z_hi": "0.99999999998458",
+      "panels_arc1": 477,
+      "panels_arc2": 530,
+      "max_depth": 11
+    },
+    "H_hi": {
+      "H_exact": "3263959937/10000000000",
+      "n_poles_interior": 54,
+      "logcap_lo": "0.00000000001605",
+      "logcap_hi": "0.00000001023667",
+      "cap_z_lo": "1.00000000001605",
+      "panels_arc1": 465,
+      "panels_arc2": 515,
+      "max_depth": 11
+    },
+    "H_quarter": {
+      "H_exact": "1/4",
+      "n_poles_interior": 52,
+      "cap_z_lo": "0.913564978364",
+      "cap_z_hi": "0.913565868288",
+      "cap_w_lo": "0.834600969693",
+      "cap_w_hi": "0.834602595701",
+      "panels_arc1": 173,
+      "panels_arc2": 246,
+      "max_depth": 10
+    },
+    "H_pr330": {
+      "H_exact": "251969476/1000000000",
+      "n_poles_interior": 52,
+      "cap_z_lo": "0.915758972215",
+      "cap_z_hi": "0.915759876327",
+      "cap_w_lo": "0.838614495193",
+      "cap_w_hi": "0.838616151090",
+      "panels_arc1": 179,
+      "panels_arc2": 242,
+      "max_depth": 10
+    },
+    "H_cap_bracket_width_exact": "84/10000000000"
+  },
+  "arb_replay_elapsed_seconds_reference": 57.604
+}

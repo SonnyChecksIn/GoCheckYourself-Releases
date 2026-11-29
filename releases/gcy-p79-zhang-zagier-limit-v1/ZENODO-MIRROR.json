@@ -1,0 +1,161 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p79-zhang-zagier-limit-v1",
+  "version": "1.0.0",
+  "title": "Unconditional Off-Circle Support Reduction, Certified Five-Polynomial Ceiling Below 1/4, and Sublevel Capacity Threshold for the Zhang-Zagier Height Essential Minimum",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-29",
+  "mirrored_utc": "2026-11-29T02:34:43Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24640795",
+    "version_doi": "10.5281/zenodo.24640795",
+    "concept_doi": "10.5281/zenodo.24640794",
+    "record_url": "https://zenodo.org/records/24640795",
+    "doi_url": "https://doi.org/10.5281/zenodo.24640795",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24640795.svg"
+  },
+  "archive": {
+    "filename": "gcy-p79-zhang-zagier-limit-v1.zip",
+    "size_bytes": 103398,
+    "sha256": "22f9a5e015da381bcbfb90611a2575bb08a4db58be466dc4f2fbfcab7293735e",
+    "md5": "0512f680b4860c384e43d8b9d655a92f",
+    "download_url": "https://zenodo.org/records/24640795/files/gcy-p79-zhang-zagier-limit-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p79-zhang-zagier-limit-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/ZhangZagierLimitCertified.lean"
+    ],
+    "target_declarations": 15,
+    "constants_replayed": 117,
+    "zero_axiom_declarations": 6,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 10,
+    "planted_python_controls_rejected": 16
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p79-zhang-zagier-limit-v1/gcy-p79-zhang-zagier-limit-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p79-zhang-zagier-limit-v1/gcy-p79-zhang-zagier-limit-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~25-60s (full 256-bit Arb + Lean 4.34.1) / ~15-40s (--skip-lean) / ~2-5s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p79-zhang-zagier-limit-v1/gcy-p79-zhang-zagier-limit-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert verifier (Stages 0-6): zero-install --exact-stdlib checks 160-bit I(nu_0) & B_max, all 150+96 primal bins, 212/212 Lightning interior poles, Lean-JSON parity, and 10/10 stdlib controls; default mode adds full 256-bit FLINT/Arb (V_0, V_5, C_tau_tilde, 5,653-pair Schur, 8.08-digit H_cap, +6 Arb controls = 16/16 Python total) and Lean 4.34.1 replay (117 constants, 15 targets + 73 helpers pinned, 10/10 planted Lean controls refuted)."
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 98627,
+      "sha256": "6202545bb5cdfdc8a6548b47b2cb5cf15305d8a88b76d8e47b6bd8f794379912",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10835,
+      "sha256": "d113e3f693f384bd0523b775b34589c4cfb4e382c64ba61bf8c8fa45f5b2dc26",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1234,
+      "sha256": "ce7ba82c4de20769ff2985a626bbc073b0709dcc8dfef32b26aea04aae99d609",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/arb_certification_receipt.json",
+      "size_bytes": 4568,
+      "sha256": "bb053c9981fc587c461e0532e5d34195af8c50c035d24ffa5f505577e26d27a7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/primal_0poly_cert.json",
+      "size_bytes": 5099,
+      "sha256": "2fccaed3621683eab376bf7e07e9bd0b46b243d371d0ca90540f255e28f44d81",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/primal_5poly_arc_cert.json",
+      "size_bytes": 8184,
+      "sha256": "ccdfef6b173f1d1fe3a037ce61026f69ae9eaa8f7872736ae1a1601bcd70fc2e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/prong_b_anatomy.json",
+      "size_bytes": 15796,
+      "sha256": "052494c9505c552add754043bbd75f0ba82acf5216a5f5890caa8ad772e48867",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/prong_c_lightning_certificates.json",
+      "size_bytes": 53180,
+      "sha256": "86ed1f211e3f64dde00b1a5286f8215b172fc7ad609aeda0be7bb2fa19c9a990",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/prong_d_cut_hunt_results.json",
+      "size_bytes": 8413,
+      "sha256": "b85aa642990c8851397e1a3953244e078fa293af14803b3c3487515a14030024",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 7072,
+      "sha256": "9f4b14789acca71d0a4d666a0e40e7efb7ba6886e32b70b2f77f49b031476352",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/ZhangZagierLimitCertified.lean",
+      "size_bytes": 23396,
+      "sha256": "8782b950fde77b1a49eadd9007db41591e99dd323ae0a293b094a863dc0c945a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/ZhangZagierLimitCertified_planted_fail.lean",
+      "size_bytes": 2008,
+      "sha256": "f701c1b4c0996e2ddcaee3ed5e0ba459c94d5b2f7f648dae0abffd5ca2fdbc39",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 99512,
+      "sha256": "2f6918279ed3db3e71ac6b8134d5def83ae3479029f3f8fe5a3d393785406333",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}
