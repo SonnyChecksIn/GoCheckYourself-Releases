@@ -156,7 +156,7 @@ LOCAL_PATH_RE = re.compile(
     + _join(("fi", "le:///"))
     + r"|"
     + _join(("/", "Us", "ers/"))
-    + r"|(?<![A-Za-z0-9_])[CDS]:/)",
+    + r"(?=[A-Za-z0-9._-])|(?<![A-Za-z0-9_])[CDS]:/)",
     re.I,
 )
 

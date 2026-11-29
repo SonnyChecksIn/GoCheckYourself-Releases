@@ -1,0 +1,26 @@
+{
+  "module": "ZhangZagierLLLCertified",
+  "lean_version": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "kernel_replay_ok": "KERNEL_REPLAY_OK module=ZhangZagierLLLCertified constants=183 targets=16 localDefs=123 classicalChoice=0 trustLevel=0",
+  "target_decl_type_sha256": {
+    "ZhangZagierLLL.T_sym_one_minus": "369655a895f2659c040ce7365fdfa8c6ad446a6f04a37993fadd28a6e3957a15",
+    "ZhangZagierLLL.T_sym_conj": "f50c2eecb85f1daf076e03fefc87e39965bcc5751bb0dc89c3c6b1cf8fbe8f01",
+    "ZhangZagierLLL.norm_swap_one_minus": "c88ddd91b281df6a52fbdbe456fc0c9c9fe5029208bfe1fb1bb8e659918a2883",
+    "ZhangZagierLLL.norm_conj_invariant": "fe458ff639c406e8fc233efda9d8225dbbc7fcb7cb9f835ab0ed6c83af0c2456",
+    "ZhangZagierLLL.fundamental_domain_valid": "91b9e1e0615260bbeca517d4ef5800ec2892966bdcf4183f761f87066525ee35",
+    "ZhangZagierLLL.nonzero_int_resultant_ge_one": "8575b0ecd615c7f69d147d46124c9f15b1bfb6d5e143836034965097b25eb5bf",
+    "ZhangZagierLLL.doche_degree_margin": "e244c236642cec6ddc4734a9ff74cf9db50e3fa098eb8d64f3d16bf9a846a51e",
+    "ZhangZagierLLL.qLt_trans": "c5cf372099c59517057f5892bbd85de861fcdf190d05b02b4877fc7df018b816",
+    "ZhangZagierLLL.bezout_Q1_Q2_exact": "4fcc5b3e509e57e3e0227f0b8df21cd1857a6a2d99b27bde96b2ce60d640e34f",
+    "ZhangZagierLLL.bezout_Q12_Q4_exact": "115ed6c0ac520936975094f012efd183ddd9fda0c9648903e3aa09b7b6c21344",
+    "ZhangZagierLLL.bezout_M6_Q5_exact": "64995d7ced1155e70ba3a1cc9c2b7fa88582f4e2b90bfea9df4c26464a4d0f5c",
+    "ZhangZagierLLL.active_and_runnerup_monic_distinct": "ee1779c206e50c80190c3de95f8bde464c1a79e257d730cd6ca08c64f927d605",
+    "ZhangZagierLLL.upper_zz_lll_structural_valid": "0a2a26465b09caf93653f35389c50bc05b3c04412a543caabad5c0b93288d185",
+    "ZhangZagierLLL.upper_zz_lll_degrees_exact": "9f878e4e4a5895c35f3e730c5c78fd707e3a9680e83cd45c463653216efe9190",
+    "ZhangZagierLLL.upper_zz_lll_beats_pr330_gcy_p77_pin26": "09f9bbfae5d5ebf8abf43fbca35b34745f284cd6e3ab04bd07cfdb85d4413024",
+    "ZhangZagierLLL.upper_zz_lll_margin_and_bracket_width": "021739f9bea0cb2c08cae28b4a200fd0a6cfec0d4bdd588faaed21c2b8b2617f"
+  },
+  "local_decl_count": 123,
+  "local_decl_bundle_sha256": "bfc34ce3922546ebde8ad0ca285144157c09addaf5c5cb1d10561f9a93177745",
+  "planted_lean_controls_refuted": 8
+}

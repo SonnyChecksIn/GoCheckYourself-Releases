@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-29T03:42:45Z",
+  "generated_utc": "2026-11-29T12:34:39Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -3690,6 +3690,141 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p74-hodge-fermat-delsarte-cm-v1 (DOI 10.5281/zenodo.24633821). Closes 70/74 even-degree Fermat fourfolds in [4, 150] without Kang (2016), proves the infinite all-r parametric 4r two-pair family (r >= 5), reconciles the 89-level odd census (78,299 orbits exact), and routes all 840 Shioda-Katsura trees across all 8 gap classes (0/840 in Buckets 0-3; each tree contains a simple factor of dimension >= 12; global d_min = 29) plus sparse dual obstructions annihilating 4,147 Hodge quadruples. General Hodge Conjecture and {70, 110, 114, 140} remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-p81-zhang-zagier-82a-upper-v1",
+      "version": "1.0.0",
+      "title": "PR-#330-Free Certified Upper Bound Below 0.2518731 and Multi-Lattice Sixth-Polynomial Exclusion Evidence for the Zhang-Zagier Height Essential Minimum",
+      "short_title": "Zhang-Zagier 82a Upper Bound C_82a <= 0.2518731 (PR-#330-Free) & 125,911-Vector Multi-Lattice Search",
+      "category": "Analytic Number Theory",
+      "domain": "Number Theory & Mahler Measure",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-29",
+      "zenodo_record_id": "24651446",
+      "version_doi": "10.5281/zenodo.24651446",
+      "concept_doi": "10.5281/zenodo.24651445",
+      "record_url": "https://zenodo.org/records/24651446",
+      "doi_url": "https://doi.org/10.5281/zenodo.24651446",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24651446.svg",
+      "archive_filename": "gcy-p81-zhang-zagier-82a-upper-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24651446/files/gcy-p81-zhang-zagier-82a-upper-v1.zip?download=1",
+      "archive_size_bytes": 87857,
+      "archive_sha256": "5120f26eed6d60118265100b1a578021e8ca79b2e92558a7adc422ac1cffb505",
+      "archive_md5": "d28b20fd31a96b659759bc023b882c8f",
+      "bundle_root_dir": "gcy-p81-zhang-zagier-82a-upper-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible 384-bit FLINT/Arb, exact pure-Python 3 stdlib, and standalone zero-Mathlib Lean 4.34.1 deposit continuing gcy-p77-zhang-zagier-82a-v1 (DOI 10.5281/zenodo.24638084) and gcy-p79-zhang-zagier-limit-v1 (DOI 10.5281/zenodo.24640795): constructs 5 independent monic irreducible degree-112 denominators with unit resultants against Q_1, Q_2, Q_4, Q_5 and 19 coprime numerators (95/95 exact gcd = 1, 0 shared polynomials beyond {Q_1..Q_5} with open PR #330, 0 shared denominators with [Pin26]) certifying C_82a <= 0.25187302438384557 < 2,518,731/10,000,000 = 0.2518731 across 3,302 gap-free dyadic Arb panels (0 singularity panels), narrowing the certified bracket to [0.24983225, 0.2518731] (width 0.00204085), paired with a 125,911-vector multi-lattice sixth-polynomial search (4/4 blind positive controls, 0 new violators).",
+      "headline_result": "PR-#330-free certified upper bound `C_82a <= 0.251873024384 < 2,518,731/10,000,000 = 0.2518731` (384-bit FLINT/Arb + `16/16` zero-Mathlib Lean 4.34.1 `B3+/B4+` targets [`7` zero-axiom]; strictly improves open PR `#330` `0.2519694759*` by `> 96/10^6`, `gcy-p77` by `1.5099e-3`, `[Pin26]` by `1.5718e-3`; combined bracket `0.24983225 <= C_82a <= 0.2518731`, width `0.00204085`) plus `125,911`-vector multi-lattice `1/4`-barrier exclusion search (`4/4` blind positive controls).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/ZhangZagierLLLCertified.lean, trustLevel = 0, 183 kernel constants, 16/16 pinned DECL_TYPE targets [7 empty, 4 propext, 5 Quot.sound+propext], 123/123 pinned individual LOCAL_DECL helpers, 0 Classical.choice, 0 sorry, 0 native_decide, 8/8 planted Lean controls refuted by kernel decide) covering scaled-complex symmetries of T(z) = z(1-z), fundamental-domain reduction, nonzero integer resultant lower bound, Doche degree margin, rational ordering transitivity, 3 exact integral Bezout identities in Z[w], monicity/primitivity/distinctness of Q_1..Q_5 and P1_0_d16, certificate structural validity and exact degree slack (D = 999,999,952 > deg A), and rational ordering of the input rational literal 2,518,731/10,000,000 against 1/4, open PR #330, gcy-p77, [Pin26], and bracket width 81,634/40,000,000.",
+        "COMPUTED": "Zero-install pure-Python 3 stdlib (exact 95/95 Q[w] coprimality gcd(S_i, R_j) = 1, 20/20 unit resultants |Res(R_j, Q_k)| = 1 + 5/5 Q_3 resultants, outward receipt audit, verbatim Lean-JSON parity, 9/9 stdlib planted controls) + live 384-bit outward-rounded FLINT/Arb (5/5 deg-112 irreducibility in Z[w], 1,120 lifted z-roots with best h_Z in [0.25184730019599940, 0.25184730019599944], Mahler <= 0.25186696286224464, 3,302-panel dyadic integral over [0, pi] <= 6.061521600962026e-6 with 0 singularity panels, total <= 0.25187302438384557 < 2,518,731/10,000,000, 4/4 Arb planted controls = 13/13 Python/Arb total) + Phase 1 multi-lattice sweep (4/4 blind positive controls rediscovering Q_4 & Q_5, 125,911 factored vectors up to deg 56, 0 violators).",
+        "CONDITIONAL": "Combines the standalone Lean 4.34.1 core and 384-bit FLINT/Arb interval certification with the self-contained written Doche prime-sequence limit-point derivation and dyadic Taylor-panel / interval-supremum quadrature error bounds in MANUSCRIPT.md Sections 2-3 (unrefereed) and cited literature (Zhang 1992/1995, Zagier 1993, Doche 2001, Smith 2024, [BMQS] 2026).",
+        "CITED": "Zhang (1992, 1995), Zagier (1993), Smyth (1980/81, 1984), Rhin & Smyth (1995), Doche (2001), Pritsker (2005), Aguirre & Peral (2008, appendix by J.-P. Serre), Flammang (2018), Smith (2024, Ann. of Math. 200), Burgos Gil, Menares, Qu & Sombra (2026, arXiv:2601.18978), Dresden (2003), Pinho ([Pin26] and open PR #330 as of 20 Nov 2026, with Patankar PR #280), Grinsztajn, Epi, Toledo, Giraudin, Tomar, willk30 (PR #440), gcy-p77 (DOI 10.5281/zenodo.24638084), and gcy-p79 (DOI 10.5281/zenodo.24640795).",
+        "OPEN": "Crossing 1/4 = 0.25 from below for C_82a, proving existence or non-existence of a sixth violating auxiliary polynomial, determining the exact value of C_82a inside [0.24983225, 0.2518731], Lean mechanization of the analytic FLINT/Arb and Doche proofs, and external specialist peer review remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/ZhangZagierLLLCertified.lean"
+        ],
+        "target_declarations": 16,
+        "constants_replayed": 183,
+        "zero_axiom_declarations": 7,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 8,
+        "planted_python_controls_rejected": 13
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p81-zhang-zagier-82a-upper-v1/gcy-p81-zhang-zagier-82a-upper-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p81-zhang-zagier-82a-upper-v1/gcy-p81-zhang-zagier-82a-upper-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~25-60s (full 384-bit Arb + Lean 4.34.1) / ~15-35s (--skip-lean) / ~2-5s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 18,
+        "total_inner_files": 19,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p81-zhang-zagier-82a-upper-v1/gcy-p81-zhang-zagier-82a-upper-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert 7-stage verifier: zero-install --exact-stdlib checks 95/95 Q[w] coprimality, 20/20 unit resultants + 5/5 Q_3 resultants, receipt audit, Lean-JSON parity, and 9/9 stdlib controls; default mode adds full 384-bit FLINT/Arb (5/5 deg-112 irreducibility, 1,120 z-roots, 3,302-panel dyadic integral <= 0.251873024384, +4 Arb controls = 13/13 Python total) and Lean 4.34.1 B3+/B4+ replay (183 constants, 16 targets + 123 helpers pinned, 8/8 planted Lean controls refuted)."
+      },
+      "credits": [
+        "S. Zhang (1992, 1995), D. Zagier (1993), C. J. Smyth (1980/81, 1984) & G. Rhin and C. J. Smyth (1995)",
+        "Ch. Doche (2001), I. E. Pritsker (2005), J. Aguirre & J. C. Peral (2008, appendix by J.-P. Serre) & V. Flammang (2018)",
+        "A. Smith (2024, Ann. of Math. (2) 200, no. 1, 71-122; arXiv:2111.12660) & J. I. Burgos Gil, R. Menares, B. Qu & M. Sombra (2026, arXiv:2601.18978)",
+        "G. Dresden (2003) & F. Johansson (FLINT/Arb)",
+        "R. Pinho ([Pin26] & open PR #330 as of 20 Nov 2026), Patankar (PR #280), Grinsztajn, Epi, Toledo, Giraudin, Tomar & willk30 (PR #440) on teorth/optimizationproblems",
+        "Companion deposits gcy-p77 (DOI 10.5281/zenodo.24638084) & gcy-p79 (DOI 10.5281/zenodo.24640795)"
+      ],
+      "open_boundaries": [
+        "Breaking 1/4 = 0.25 from below for C_82a and proving existence or non-existence of a sixth violating auxiliary polynomial outside {Q_1, ..., Q_5} remain strictly OPEN.",
+        "Determining the exact value of C_82a inside the narrowed certified bracket [0.24983225, 0.2518731] (width 0.00204085) remains strictly OPEN.",
+        "Lean mechanization of the analytic 384-bit FLINT/Arb enclosures and Doche prime-sequence proof, plus independent external specialist peer review, remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p81-zhang-zagier-82a-upper-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p81-zhang-zagier-82a-upper-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Continues gcy-p77-zhang-zagier-82a-v1 (10.5281/zenodo.24638084)",
+          "url": "https://doi.org/10.5281/zenodo.24638084",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p79-zhang-zagier-limit-v1 (10.5281/zenodo.24640795)",
+          "url": "https://doi.org/10.5281/zenodo.24640795",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24651445",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "teorth/optimizationproblems — Constant 82a",
+          "url": "https://github.com/teorth/optimizationproblems/blob/main/constants/82a.md",
+          "relation": "Public Benchmark"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Zhang-Zagier height",
+        "essential minimum",
+        "Mahler measure",
+        "Doche construction",
+        "interval arithmetic"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Continues gcy-p77 (DOI 10.5281/zenodo.24638084) and gcy-p79 (DOI 10.5281/zenodo.24640795). PR-#330-free certified upper bound C_82a <= 0.251873024384 < 2,518,731/10,000,000 = 0.2518731 (384-bit FLINT/Arb + 16/16 Lean 4.34.1 targets; narrows certified bracket to [0.24983225, 0.2518731], width 0.00204085), paired with a 125,911-vector multi-lattice sixth-polynomial search (4/4 positive controls, 0 violators). Crossing 1/4 remains strictly OPEN."
     }
   ]
 }

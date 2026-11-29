@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle, certificate data, or formal core, please cite it as below."
+title: "PR-#330-Free Certified Upper Bound Below 0.2518731 and Multi-Lattice Sixth-Polynomial Exclusion Evidence for the Zhang-Zagier Height Essential Minimum"
+type: software
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org/reports/gcy-p81-zhang-zagier-82a-upper-v1/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY-2"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Zhang-Zagier height"
+  - "essential minimum"
+  - "Mahler measure"
+  - "Doche construction"
+  - "interval arithmetic"
+references:
+  - type: article
+    title: "Certified Lower and Upper Bounds and Potential-Theoretic Obstructions for the Essential Minimum of the Zhang-Zagier Height"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24638084"
+  - type: article
+    title: "Unconditional Off-Circle Support Reduction, Certified Five-Polynomial Ceiling Below 1/4, and Sublevel Capacity Threshold for the Zhang-Zagier Height Essential Minimum"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24640795"

@@ -728,7 +728,7 @@ def build_index_page(registry: dict[str, Any], mirrors: dict[str, dict[str, Any]
       </aside>
 
       <dl class="metrics-bar">
-        <div><dt>Live Zenodo Deposits</dt><dd>{total_releases} <span class="metric-sub">({total_concepts} Concept records &middot; GCY-1 &amp; GCY-2)</span></dd></div>
+        <div><dt>Tier-1 Mirrored Releases</dt><dd>{total_releases} <span class="metric-sub">({total_concepts} Tier-1 Concepts &middot; {total_releases + 1}/{total_releases + 1} CI jobs; full Zenodo community = {total_concepts + 5} Concepts incl. 5 Tier-2 Lean libraries)</span></dd></div>
         <div><dt>Lean 4.34.1 Targets</dt><dd>{total_targets} <span class="metric-sub">({total_lean_modules} modules, 0 Classical.choice)</span></dd></div>
         <div><dt>Planted Controls Rejected</dt><dd>{total_planted}</dd></div>
         <div><dt>Bit-Identical Mirrored Files</dt><dd>{total_files}</dd></div>
@@ -2496,7 +2496,8 @@ Canonical, bit-identical GitHub mirror and static verification showcase for all 
 - **Zenodo Community:** [{registry['community_url']}]({registry['community_url']})
 - **Static Showcase (GitHub Pages):** `https://sonnychecksin.github.io/GoCheckYourself-Releases/` *(built deterministically in `docs/`)*
 - **Own Collection Table:** [`collections/can4k2-table.md`](collections/can4k2-table.md) &middot; [`collections/can4k2-table.json`](collections/can4k2-table.json) &middot; [HTML Showcase](docs/collections/can4k2/index.html) (`CAN(4, k, 2)` 15 arrays / 77 widths; arrays + checkers + Zenodo [`10.5281/zenodo.24574179`](https://doi.org/10.5281/zenodo.24574179) links only)
-- **Current Mirror Totals:** `{total_releases}` live Zenodo Version DOIs across `{total_concepts}` Concept records &middot; `{total_modules}` Lean 4.34.1 modules (`{total_targets}` kernel-replayed targets, `0 Classical.choice`) &middot; `{total_planted}` planted negative controls rejected &middot; `{total_files}` bit-identical mirrored files
+- **Current Mirror Totals (Tier-1 Papers):** `{total_releases}` mirrored Zenodo Version DOIs across `{total_concepts}` Tier-1 Concept records (`{total_releases + 1}/{total_releases + 1}` GitHub Actions CI jobs = `{total_releases}` release replay jobs + `1` Hygiene/Schema/SHA256SUMS job) &middot; `{total_modules}` Lean 4.34.1 modules (`{total_targets}` kernel-replayed targets, `0 Classical.choice`) &middot; `{total_planted}` planted negative controls rejected &middot; `{total_files}` bit-identical mirrored files
+- **Full Zenodo Community Scope (`{total_concepts + 5}` Live Concepts / `{total_releases + 5}` Version DOIs):** `{total_concepts}` Tier-1 self-contained paper archives mirrored bit-identically in this repository + `5` standalone Tier-2 Lean 4 formal libraries (`5,396` unique `0`-`sorry` structural theorems across `659` `.lean` files) archived directly on Zenodo and indexed at [`gocheckyourself.org/theorems/libraries/`](https://gocheckyourself.org/theorems/libraries/).
 
 ---
 

@@ -1,0 +1,191 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p81-zhang-zagier-82a-upper-v1",
+  "version": "1.0.0",
+  "title": "PR-#330-Free Certified Upper Bound Below 0.2518731 and Multi-Lattice Sixth-Polynomial Exclusion Evidence for the Zhang-Zagier Height Essential Minimum",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-29",
+  "mirrored_utc": "2026-11-29T12:34:39Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24651446",
+    "version_doi": "10.5281/zenodo.24651446",
+    "concept_doi": "10.5281/zenodo.24651445",
+    "record_url": "https://zenodo.org/records/24651446",
+    "doi_url": "https://doi.org/10.5281/zenodo.24651446",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24651446.svg"
+  },
+  "archive": {
+    "filename": "gcy-p81-zhang-zagier-82a-upper-v1.zip",
+    "size_bytes": 87857,
+    "sha256": "5120f26eed6d60118265100b1a578021e8ca79b2e92558a7adc422ac1cffb505",
+    "md5": "d28b20fd31a96b659759bc023b882c8f",
+    "download_url": "https://zenodo.org/records/24651446/files/gcy-p81-zhang-zagier-82a-upper-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p81-zhang-zagier-82a-upper-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 19,
+    "sha256sums_entries": 18,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/ZhangZagierLLLCertified.lean"
+    ],
+    "target_declarations": 16,
+    "constants_replayed": 183,
+    "zero_axiom_declarations": 7,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 8,
+    "planted_python_controls_rejected": 13
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p81-zhang-zagier-82a-upper-v1/gcy-p81-zhang-zagier-82a-upper-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p81-zhang-zagier-82a-upper-v1/gcy-p81-zhang-zagier-82a-upper-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~25-60s (full 384-bit Arb + Lean 4.34.1) / ~15-35s (--skip-lean) / ~2-5s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 18,
+    "total_inner_files": 19,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p81-zhang-zagier-82a-upper-v1/gcy-p81-zhang-zagier-82a-upper-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert 7-stage verifier: zero-install --exact-stdlib checks 95/95 Q[w] coprimality, 20/20 unit resultants + 5/5 Q_3 resultants, receipt audit, Lean-JSON parity, and 9/9 stdlib controls; default mode adds full 384-bit FLINT/Arb (5/5 deg-112 irreducibility, 1,120 z-roots, 3,302-panel dyadic integral <= 0.251873024384, +4 Arb controls = 13/13 Python total) and Lean 4.34.1 B3+/B4+ replay (183 constants, 16 targets + 123 helpers pinned, 8/8 planted Lean controls refuted)."
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 1274,
+      "sha256": "ac8cb993caffe21e1119ff7c04a2ac9bea6255a4c3a192a9af1cae0c042a41f1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_EVERYONE.md",
+      "size_bytes": 6325,
+      "sha256": "7d5dbaa54cfef149a73580b196af915d4f2ff433b7014f71f0175230f91064f3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_KIDS.md",
+      "size_bytes": 3994,
+      "sha256": "52a5d6bfa843fad47fe10cd1e2140b326b4cb0b28ab6779e07a5af771e1ec5be",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANIFEST.json",
+      "size_bytes": 3134,
+      "sha256": "ae26abbf8c0e89e637b25b5f68fc7c52571e5b1cf18d9f1888f2f9d99403d282",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 47620,
+      "sha256": "b0eb72eccf2f510f3de791abc13cad04a5cdea4cf12867596b94210ef47c2054",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "size_bytes": 6124,
+      "sha256": "c3d3f5791c81c6ef2b489f094e9adcd72b525a9ec4318ec9e2b15f7e773386ac",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7894,
+      "sha256": "6fd2c5b1ed2fad2a279fbd7f1ee017ce2ce4611efbc504573f21d97590be82f2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1630,
+      "sha256": "34c773c45c699c4bc9c5dd42b81fadce86e2dc8d66345a2decfe4f2c9112593b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/arb_certification_receipt.json",
+      "size_bytes": 6532,
+      "sha256": "8506500e78fc8204f608a0918616bb31dd2a8931674ea52ae882c632d725b3e1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/phase1_deep_lll_results.json",
+      "size_bytes": 22878,
+      "sha256": "e297c9fc4ab38b5e49cb696ab7c00b97156b7cb6655995aeca6091c9283960c4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/phase1_dirichlet_cvp_results.json",
+      "size_bytes": 7015,
+      "sha256": "0d503099e5cc1281ab7824e416678db644b8ea726ea0f9f77e9baeaf5fa9c854",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/upper_certificate_zz_lll.json",
+      "size_bytes": 24434,
+      "sha256": "a4f80e0e935dd7f3445e97d4f21624f595c5aa2e5247a8e896d86d44882d3b65",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 7072,
+      "sha256": "9f4b14789acca71d0a4d666a0e40e7efb7ba6886e32b70b2f77f49b031476352",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/ZhangZagierLLLCertified.lean",
+      "size_bytes": 14413,
+      "sha256": "17fdccac82306335a08cd925eb28afda13b820d71cc3b6295412f41aec09a86b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/ZhangZagierLLLCertified_planted_fail.lean",
+      "size_bytes": 2119,
+      "sha256": "1b35d1f363e4e2d861c665f9787b19deabd5814acc96324940f88df9f531ac87",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/b3_expr_pins.json",
+      "size_bytes": 2326,
+      "sha256": "032773a10b3f8819b6619d5a99edfea6543ca8fe86761d9082bb4a4fd964064e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 86493,
+      "sha256": "c99e56b4d8eda2b3148270a174baa87b7c7c948609ac8ce1902f90b0308b6525",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

@@ -1,0 +1,226 @@
+{
+  "track": "ZZ-LLL",
+  "utc_certified": "2026-11-29T08:15:09Z",
+  "python_flint_version": "0.9.0",
+  "sha256": {
+    "pre_registration_digest": "c10beca004c1c69e1ca164fd9e0b1638cd4184dd4e6ff5d9cdb1212ec826584e",
+    "data/upper_certificate_zz_lll.json": "a4f80e0e935dd7f3445e97d4f21624f595c5aa2e5247a8e896d86d44882d3b65",
+    "data/phase1_deep_lll_results.json": "e297c9fc4ab38b5e49cb696ab7c00b97156b7cb6655995aeca6091c9283960c4",
+    "data/phase1_dirichlet_cvp_results.json": "0d503099e5cc1281ab7824e416678db644b8ea726ea0f9f77e9baeaf5fa9c854"
+  },
+  "denom_algebra_audit": [
+    {
+      "name": "SP_d112_e85_q55_s101_a52b49_p_d0",
+      "deg": 112,
+      "multiplicity": 3268926,
+      "lc": 1,
+      "irreducible_Z_w": true,
+      "abs_Res_Q1": 1,
+      "abs_Res_Q2": 1,
+      "abs_Res_Q3": 143,
+      "abs_Res_Q4": 1,
+      "abs_Res_Q5": 1
+    },
+    {
+      "name": "SW_d112_e85_q7_s100_a48b52_m_d0",
+      "deg": 112,
+      "multiplicity": 3048074,
+      "lc": 1,
+      "irreducible_Z_w": true,
+      "abs_Res_Q1": 1,
+      "abs_Res_Q2": 1,
+      "abs_Res_Q3": 73,
+      "abs_Res_Q4": 1,
+      "abs_Res_Q5": 1
+    },
+    {
+      "name": "SP_d112_e85_q25_s101_a52b49_p_d0",
+      "deg": 112,
+      "multiplicity": 602466,
+      "lc": 1,
+      "irreducible_Z_w": true,
+      "abs_Res_Q1": 1,
+      "abs_Res_Q2": 1,
+      "abs_Res_Q3": 151,
+      "abs_Res_Q4": 1,
+      "abs_Res_Q5": 1
+    },
+    {
+      "name": "SP_d112_e85_q25_s101_a52b49_p_d1",
+      "deg": 112,
+      "multiplicity": 1771985,
+      "lc": 1,
+      "irreducible_Z_w": true,
+      "abs_Res_Q1": 1,
+      "abs_Res_Q2": 1,
+      "abs_Res_Q3": 47,
+      "abs_Res_Q4": 1,
+      "abs_Res_Q5": 1
+    },
+    {
+      "name": "SP_d112_e90_q40_s98_a49b49_m_d0",
+      "deg": 112,
+      "multiplicity": 237120,
+      "lc": 1,
+      "irreducible_Z_w": true,
+      "abs_Res_Q1": 1,
+      "abs_Res_Q2": 1,
+      "abs_Res_Q3": 227,
+      "abs_Res_Q4": 1,
+      "abs_Res_Q5": 1
+    }
+  ],
+  "provenance_independence": {
+    "pr330": {
+      "reference_label": "pr330-certificate.json (teorth/optimizationproblems open PR #330, as of 20 Nov 2026)",
+      "denom_overlap_count": 0,
+      "non_Q1toQ5_num_overlap_count": 0,
+      "completely_disjoint_beyond_Q1toQ5": true
+    },
+    "pin26": {
+      "reference_label": "pin26-certificate.json (rpinho/c82-height-certificate, October 2026)",
+      "denom_overlap_count": 0,
+      "non_Q1toQ5_num_overlap_count": 1,
+      "shared_polynomial_note": "P1_0_d16 (deg 16, independently rediscovered by Phase 1 LLL and used here as a numerator; coincides mathematically with [Pin26] denominator P9)",
+      "completely_disjoint_beyond_Q1toQ5": false
+    }
+  },
+  "arb_certification_zz_lll": {
+    "certified": true,
+    "prec_bits": 384,
+    "D_exact": 999999952,
+    "deg_A_exact": "239025036396327/262144",
+    "deg_A_ratio": 0.9118081965237781,
+    "coprime_pairs_verified": 95,
+    "mahler_upper": 0.25186696286224464,
+    "integral_upper": 6.061521600962026e-06,
+    "total_upper": 0.25187302438384557,
+    "total_upper_str": "[0.2518730243838455598847668971844528127132394324775552194313214579677379131844700741799288448094148091656064331326122 +/- 1.77e-116]",
+    "target_exact": "2518731/10000000",
+    "target_float": 0.2518731,
+    "margin_below_target": 7.56161544326467e-08,
+    "denom_hz_report": [
+      {
+        "name": "SP_d112_e85_q55_s101_a52b49_p_d0",
+        "deg": 112,
+        "multiplicity": 3268926,
+        "h_Z_upper": 0.25184730019599944,
+        "h_Z_lower": 0.2518473001959994
+      },
+      {
+        "name": "SW_d112_e85_q7_s100_a48b52_m_d0",
+        "deg": 112,
+        "multiplicity": 3048074,
+        "h_Z_upper": 0.2518556409402116,
+        "h_Z_lower": 0.25185564094021157
+      },
+      {
+        "name": "SP_d112_e85_q25_s101_a52b49_p_d0",
+        "deg": 112,
+        "multiplicity": 602466,
+        "h_Z_upper": 0.25190225520857773,
+        "h_Z_lower": 0.2519022552085777
+      },
+      {
+        "name": "SP_d112_e85_q25_s101_a52b49_p_d1",
+        "deg": 112,
+        "multiplicity": 1771985,
+        "h_Z_upper": 0.25190346018752335,
+        "h_Z_lower": 0.2519034601875233
+      },
+      {
+        "name": "SP_d112_e90_q40_s98_a49b49_m_d0",
+        "deg": 112,
+        "multiplicity": 237120,
+        "h_Z_upper": 0.2519211578075762,
+        "h_Z_lower": 0.2519211578075761
+      }
+    ],
+    "stdlib_crosscheck": {
+      "stdlib_ok": true,
+      "D_exact": 999999952,
+      "n_denoms": 5,
+      "n_active_nums": 19,
+      "deg_A_num": 239025036396327,
+      "deg_A_den": 262144,
+      "deg_A_lt_D": true,
+      "den_summaries": [
+        {
+          "name": "SP_d112_e85_q55_s101_a52b49_p_d0",
+          "deg": 112,
+          "mult": 3268926,
+          "R0": 1,
+          "R1": 1
+        },
+        {
+          "name": "SW_d112_e85_q7_s100_a48b52_m_d0",
+          "deg": 112,
+          "mult": 3048074,
+          "R0": 1,
+          "R1": 1
+        },
+        {
+          "name": "SP_d112_e85_q25_s101_a52b49_p_d0",
+          "deg": 112,
+          "mult": 602466,
+          "R0": 1,
+          "R1": 1
+        },
+        {
+          "name": "SP_d112_e85_q25_s101_a52b49_p_d1",
+          "deg": 112,
+          "mult": 1771985,
+          "R0": 1,
+          "R1": 1
+        },
+        {
+          "name": "SP_d112_e90_q40_s98_a49b49_m_d0",
+          "deg": 112,
+          "mult": 237120,
+          "R0": 1,
+          "R1": 1
+        }
+      ]
+    },
+    "stats": {
+      "panels": 3302,
+      "zero_panels": 2023,
+      "pos_panels": 1198,
+      "mix_panels": 81,
+      "sing_panels": 0,
+      "max_depth": 13
+    },
+    "elapsed_sec": 52.53
+  },
+  "sharp_target_check": {
+    "num": 251874,
+    "den": 1000000,
+    "decimal": 0.251874,
+    "strictly_below": true,
+    "margin": 9.756161544326466e-07
+  },
+  "calibrations": {
+    "pin26": {
+      "total_upper": 0.2534446969746188,
+      "mahler_upper": 0.2534229072110061,
+      "integral_upper": 2.17897636127246e-05,
+      "target_exact": "2534449/10000000",
+      "elapsed_sec": 58.06
+    },
+    "gcy_p77": {
+      "total_upper": 0.25338278784028123,
+      "mahler_upper": 0.2533653995689,
+      "integral_upper": 1.738827138123921e-05,
+      "target_exact": "253383/1000000",
+      "elapsed_sec": 60.77
+    }
+  },
+  "comparison_margins": {
+    "vs_pr330_0.2519694759": 9.645151615443265e-05,
+    "vs_gcy_p77_0.253383": 0.0015099756161544326,
+    "vs_pin26_0.2534449": 0.0015718756161544325,
+    "best_denom_hz_vs_pr330_C82r10": 0.00011688980400056492
+  },
+  "total_elapsed_sec": 172.27,
+  "bundle_id": "gcy-p81-zhang-zagier-82a-upper-v1"
+}
