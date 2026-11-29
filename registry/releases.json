@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-29T15:40:00Z",
+  "generated_utc": "2026-11-29T17:21:09Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -4087,6 +4087,134 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p82 (DOI 10.5281/zenodo.24653022), gcy-p80 (DOI 10.5281/zenodo.24641541), and gcy-p74 (DOI 10.5281/zenodo.24633821). Closes X_110^4 via non-abelian conic-bundle uniruledness on Z'' = X_110^4 / G'' (72/74 -> 73/74 even degrees in [4, 150] without Kang 2016; plus m = 220 W_110 gap and Kang-free all-even-dim X_110^{2r}, X_55^{2r} via arXiv:2609.27301), and proves an all-subgroup Aut(X_{114k}^4) h^{4,0} >= 1 obstruction on lone remaining degree m = 114. Degree m = 114 and general Hodge Conjecture remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-p84-erdos36-lower-and-sdp-walls-v1",
+      "version": "1.0.0",
+      "title": "Tightened Continuum Lower Bound (c* >= 0.38063177492070689062), Three Semidefinite-Programming Obstruction Theorems, and Exact Cubic-Bernstein Upper Witness for Erdős Problem #36",
+      "short_title": "Erdős #36 Tightened Lower Bound (c* >= 0.38063177492070689062), 3 SDP Walls & Exact Cubic-Bernstein Upper Witness",
+      "category": "Extremal & Additive Combinatorics",
+      "domain": "Additive Combinatorics & Optimization",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-29",
+      "zenodo_record_id": "24658044",
+      "version_doi": "10.5281/zenodo.24658044",
+      "concept_doi": "10.5281/zenodo.24658043",
+      "record_url": "https://zenodo.org/records/24658044",
+      "doi_url": "https://doi.org/10.5281/zenodo.24658044",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24658044.svg",
+      "archive_filename": "gcy-p84-erdos36-lower-and-sdp-walls-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24658044/files/gcy-p84-erdos36-lower-and-sdp-walls-v1.zip?download=1",
+      "archive_size_bytes": 823096,
+      "archive_sha256": "855be8052427ef93bd91cd9e396ab43602139368b317aed78d6142d09d42c825",
+      "archive_md5": "638ba61de6a30c26e11eb1bf63074c78",
+      "bundle_root_dir": "gcy-p84-erdos36-lower-and-sdp-walls-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible 100% pure-Python 3 stdlib and standalone zero-Mathlib Lean 4.34.1 deposit for Erdős's Minimum Overlap Problem (#36), continuing gcy-p41-erdos36-v2 (DOI 10.5281/zenodo.24592093) and gcy-p41 v1 (DOI 10.5281/zenodo.24565495): upgrades Leaf 0 [0, 0.0015] to n = 240 with Round-4 interior MET, wrapped-boundary triangles, and boundary-u RLT cuts to raise the unconditional continuum lower bound to c* >= 0.38063177492070689062 (+8.3722e-6 over gcy-p41-erdos36-v2, +2.5445e-6 over open PR #443 0.380629230443, and strictly above the discrete Clarabel EvenDisc(256) primal UB diagnostic 0.3806309530); establishes three SDP obstruction mechanisms including the explicit 91-atom 192-bin purely-even ceiling D*_inf(z_odd === 0) < 0.3806434808813632 (discrete-only Self-Weighted Rayleigh diagnostics are strictly distinguished from continuum SD-2 lower bounds), n = 20 odd-partitioning transition, and Fourier degree-4 frequency-escape & M <= 32 truncation barriers; and certifies zero-float 6-prime NTT + CRT + integer cubic Bernstein upper witnesses DG-1(18,816) <= 0.380855635430006903288049384773 and Step(75,264) <= 0.380855635430006887066760609530.",
+      "headline_result": "Tightened continuum lower bound `c* >= 0.38063177492070689062` (`17`-leaf `n = 240` zero-float Cholesky–Gershgorin), three SDP obstruction results (incl. `91`-atom purely-even ceiling `< 0.3806434808813632`, `n = 20` odd-partitioning transition, and Fourier degree-`4` frequency escape), exact zero-float `DG-1(18,816)` cubic-Bernstein (`<= 0.380855635430006903288049384773`) and `Step(75,264)` (`<= 0.380855635430006887066760609530`) upper witnesses, and `19/19` zero-Mathlib Lean 4.34.1 targets (`311` constants, `3` zero-axiom).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/Erdos36LowerAndWallsCertified.lean, trustLevel = 0, 311 kernel constants, 19/19 pinned DECL_TYPE targets [3 empty, 1 propext, 15 Quot.sound+propext], 54/54 pinned individual LOCAL_DECL helpers, 0 Classical.choice, 0 sorry, 0 native_decide, 15/15 planted Lean controls refuted individually by kernel decide) covering constructive Int algebraic/symmetry/cut-polytope/concave/cover laws, conditional Odd-Functional Origin-Leaf Impossibility Lemma, Diagonal Rank-1 & algebraic Frequency-Escape Var === 0 cancellation laws, M <= 32 worst-case a-priori truncation error bound comparison, discontinuous DG-1 diamond admissibility & cubic Bernstein/de Casteljau soundness, plus concrete cover and exact rational orderings.",
+        "COMPUTED": "100% pure Python 3 stdlib replay (0 third-party imports, 0 AST asserts, 0 writes): zero-float integer Cholesky-Gershgorin across all 17 leaves of data/cert_global_e36_sandwich_n240.json (diag_shift = 0, Leaf 0 rel_margin >= 0.9999991 at eps = 5e-10, global min per-leaf rel_margin >= 0.9988658 on Leaf 2 at eps = 5e-13, Machin pi < 1e-50), exact Fraction replay of 91/86/85-atom purely-even n = 192 mixtures and discrete/same-offset Self-Weighted Rayleigh mixture diagnostics (not continuum SD-2 lower bounds), 91-atom Frequency-Escape replay (< 0.3806434807923163, min_eig_M_esc = -9.023e-18), Clarabel discrete EvenDisc(n) & n = 20 odd-partition diagnostics, 6-prime NTT + CRT + integer cubic Bernstein replay on discontinuous PL DG-1(18,816) (0/37,632 splits, 3,402/18,815 continuous joins) and Step(75,264), verbatim Lean-JSON parity, gap-share parity, 1-to-1 [1]-[28] citations, and 22/22 isolated planted Python negative controls rejected.",
+        "CONDITIONAL": "Combines the standalone Lean 4.34.1 and zero-float pure-Python exact certificates with the written unrefereed analytic arguments in MANUSCRIPT.md Sections 2-4 (Theorem 2.1 Continuum-to-Grid Random-Offset Feasibility & Cut-Polytope Soundness Lemma, B-spline Fourier decay, and DG-1 piecewise-cubic derivations) and cited literature (Erdős 1955; Scherk comm. 1955; Swinnerton-Dyer 1959; Haugland 1996/2016; White 2022; Shor 1987; Putinar 1993; Lasserre 2001; Anstreicher 2009; Bernstein 1912; de Casteljau 1959).",
+        "CITED": "28 verified references including P. Erdős (1955), P. Scherk (personal communication, 1955), Motzkin–Ralston–Selfridge (1956), Moser (1959), Swinnerton-Dyer (1959), Haugland (1996, 2016), White (2022), Shor (1987), Putinar (1993), Lasserre (2001), Anstreicher (2009), Georgiev–Gómez-Serrano–Tao–Wagner (2025), Yuksekgonul et al. (2026), Bicker (2026), Kim & Pilanci (2026), Ye et al. (2026), Together AI (2026), Atris Labs & Toledo (2026), Price (2026), Kirschenman (2026, open PR #420), Samar (2026, open PR #429 & open PR #443), Bernstein (1912), de Casteljau (1959), and gcy-p41-erdos36-v2 (DOI 10.5281/zenodo.24592093 / Concept DOI 10.5281/zenodo.24565494).",
+        "OPEN": "Whether discrete EvenDisc(256) embeds feasibly into continuum Level-1 Shor, crossing 0.3806434808813632 unconditionally in the continuum, surpassing external open PR #429 N = 75,264 (0.3808556354299993, which sits 7.6e-15 below Step(75,264)), exact determination of c*, Lean mechanization of continuous analysis steps, and external specialist peer review remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/Erdos36LowerAndWallsCertified.lean"
+        ],
+        "target_declarations": 19,
+        "constants_replayed": 311,
+        "zero_axiom_declarations": 3,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 15,
+        "planted_python_controls_rejected": 22
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p84-erdos36-lower-and-sdp-walls-v1/gcy-p84-erdos36-lower-and-sdp-walls-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p84-erdos36-lower-and-sdp-walls-v1/gcy-p84-erdos36-lower-and-sdp-walls-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~35-75s (full 100% pure stdlib + Lean 4.34.1) / ~15-30s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 26,
+        "total_inner_files": 27,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p84-erdos36-lower-and-sdp-walls-v1/gcy-p84-erdos36-lower-and-sdp-walls-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert offline verifier: 100% pure Python 3 stdlib only (0 third-party packages), plus standalone zero-Mathlib Lean 4.34.1 B3+/B4+ kernel replay (311 constants, 19/19 targets + 54/54 helpers pinned, 3 empty / 1 propext / 15 Quot.sound+propext, 0 Classical.choice, 15/15 planted Lean controls refuted, 22/22 isolated planted Python controls rejected)."
+      },
+      "credits": [
+        "P. Erdős (1955), P. Scherk (personal communication, 1955), T. S. Motzkin, K. E. Ralston & J. L. Selfridge (1956), L. Moser (1959) & H. P. F. Swinnerton-Dyer (1959)",
+        "J. K. Haugland (1996, 2016) & E. P. White (2022)",
+        "N. Z. Shor (1987), M. Putinar (1993), J. B. Lasserre (2001), K. M. Anstreicher (2009), S. Bernstein (1912) & P. de Casteljau (1959)",
+        "Georgiev–Gómez-Serrano–Tao–Wagner (2025), Yuksekgonul et al. (2026), Bicker (2026), Kim & Pilanci (2026), Ye et al. (2026), Together AI (2026), Atris Labs & Toledo (2026), Price (2026), Kirschenman (2026, PR #420) & J. P. Samar (2026, PR #429 & PR #443)",
+        "Predecessor deposits gcy-p41-erdos36-v2 (DOI 10.5281/zenodo.24592093 / Concept 10.5281/zenodo.24565494) & gcy-p41 v1 (DOI 10.5281/zenodo.24565495)"
+      ],
+      "open_boundaries": [
+        "Whether discrete EvenDisc(256) embeds feasibly into continuum Level-1 Shor and crossing the 91-atom purely-even ceiling 0.3806434808813632 unconditionally in the continuum remain strictly OPEN.",
+        "Surpassing external open PR #429 N = 75,264 (0.3808556354299993, sitting 7.6e-15 below Step(75,264)) and exact determination of c* remain strictly OPEN.",
+        "Lean mechanization of continuous analysis steps (Theorem 2.1 and B-spline/DG-1 derivations) and external specialist peer review remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p84-erdos36-lower-and-sdp-walls-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p84-erdos36-lower-and-sdp-walls-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Continues gcy-p41-erdos36-v2 (10.5281/zenodo.24592093)",
+          "url": "https://doi.org/10.5281/zenodo.24592093",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p41 v1 (10.5281/zenodo.24565495)",
+          "url": "https://doi.org/10.5281/zenodo.24565495",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24658043",
+          "relation": "Concept Record"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Erdos minimum overlap",
+        "semidefinite programming",
+        "lower bound",
+        "Bernstein polynomials",
+        "obstruction theorem"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Continues gcy-p41-erdos36-v2 (DOI 10.5281/zenodo.24592093). Tightens the Erdős #36 continuum lower bound to c* >= 0.38063177492070689062 (17-leaf n = 240 zero-float Cholesky-Gershgorin), establishes three SDP obstruction results (91-atom purely-even ceiling < 0.3806434808813632, n = 20 odd-partitioning transition, Fourier degree-4 frequency-escape & M <= 32 truncation barriers; discrete-only Rayleigh caveat explicitly separated from continuum SD-2), and certifies zero-float DG-1(18,816) cubic-Bernstein <= 0.380855635430006903288049384773 and Step(75,264) <= 0.380855635430006887066760609530 upper witnesses. Crossing 0.3806434808813632 in the continuum, surpassing open PR #429 (0.3808556354299993), and exact c* remain strictly OPEN."
     }
   ]
 }

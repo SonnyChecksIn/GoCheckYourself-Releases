@@ -1,0 +1,238 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p84-erdos36-lower-and-sdp-walls-v1",
+  "version": "1.0.0",
+  "title": "Tightened Continuum Lower Bound (c* >= 0.38063177492070689062), Three Semidefinite-Programming Obstruction Theorems, and Exact Cubic-Bernstein Upper Witness for Erdős Problem #36",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-29",
+  "mirrored_utc": "2026-11-29T17:21:09Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24658044",
+    "version_doi": "10.5281/zenodo.24658044",
+    "concept_doi": "10.5281/zenodo.24658043",
+    "record_url": "https://zenodo.org/records/24658044",
+    "doi_url": "https://doi.org/10.5281/zenodo.24658044",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24658044.svg"
+  },
+  "archive": {
+    "filename": "gcy-p84-erdos36-lower-and-sdp-walls-v1.zip",
+    "size_bytes": 823096,
+    "sha256": "855be8052427ef93bd91cd9e396ab43602139368b317aed78d6142d09d42c825",
+    "md5": "638ba61de6a30c26e11eb1bf63074c78",
+    "download_url": "https://zenodo.org/records/24658044/files/gcy-p84-erdos36-lower-and-sdp-walls-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p84-erdos36-lower-and-sdp-walls-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 27,
+    "sha256sums_entries": 26,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/Erdos36LowerAndWallsCertified.lean"
+    ],
+    "target_declarations": 19,
+    "constants_replayed": 311,
+    "zero_axiom_declarations": 3,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 15,
+    "planted_python_controls_rejected": 22
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p84-erdos36-lower-and-sdp-walls-v1/gcy-p84-erdos36-lower-and-sdp-walls-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p84-erdos36-lower-and-sdp-walls-v1/gcy-p84-erdos36-lower-and-sdp-walls-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~35-75s (full 100% pure stdlib + Lean 4.34.1) / ~15-30s (--exact-stdlib --skip-lean)",
+    "sha256sums_entries": 26,
+    "total_inner_files": 27,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p84-erdos36-lower-and-sdp-walls-v1/gcy-p84-erdos36-lower-and-sdp-walls-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "GCY-2 zero-write, zero-assert offline verifier: 100% pure Python 3 stdlib only (0 third-party packages), plus standalone zero-Mathlib Lean 4.34.1 B3+/B4+ kernel replay (311 constants, 19/19 targets + 54/54 helpers pinned, 3 empty / 1 propext / 15 Quot.sound+propext, 0 Classical.choice, 15/15 planted Lean controls refuted, 22/22 isolated planted Python controls rejected)."
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 1302,
+      "sha256": "0c43b2ad66741cec6fcf15da8f13d895b6b0a2bbee960ac1b556092ff08319f4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_EVERYONE.md",
+      "size_bytes": 6791,
+      "sha256": "b612673a3c6a6ad7734e091e7f0c25ce16b27e097ed4fca97eecb1ebf7b24bfd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_KIDS.md",
+      "size_bytes": 4285,
+      "sha256": "2e50be086f0c06bd1ce6d81c3ddc36fc9cbde81c35edb997b864c807d5bdb75b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "72710d6d0d4b1b821906ae5e21b0927eaee0eb7c0da050da623fc52e9d9ef75b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANIFEST.json",
+      "size_bytes": 4614,
+      "sha256": "ce6b5cb6764af3bb4b624d9cd89a1d70cd781375e23ab02ef314e22a99169830",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 44466,
+      "sha256": "956d898effe5e583ea962bb2733464221dd4099a3230ebe86c4fe15bc92b31a3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "size_bytes": 7832,
+      "sha256": "c5b948de45bf1ada4b06f1113e4b339d26ac4b17c3eaa60b4237c8d43af8af27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10222,
+      "sha256": "2306dc9bb886ffe087a827911899712e620fac5ea5d96c3da5106c55cad9c5e9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 2514,
+      "sha256": "a528ffc6994c59f82d4a098a70e2f8312d179bc5cf4324fec9bc17d1538630be",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_deepest_even_minimax_ceiling.json",
+      "size_bytes": 73807,
+      "sha256": "e2cc74e9e847157a435cf7ea04889a245e425eddd5952b542739e26062e0629d",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/cert_even_3d_champion_n192.json",
+      "size_bytes": 96217,
+      "sha256": "1a266c9d188613a5d409ce56e5062384584a3578b84cf2ee1762d1097f02651c",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/cert_even_4d_champion_n192.json",
+      "size_bytes": 94542,
+      "sha256": "c73d2608c944a18fd8d7755001c0c466fcab47280e053af36b2beaf1c3cadc19",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/cert_frequency_escape_obstruction.json",
+      "size_bytes": 27224,
+      "sha256": "5db851e0137f19c80f48ab7189bf7100110b389c1a3d23bd236908451785adff",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_global_e36_sandwich_n240.json",
+      "size_bytes": 319004,
+      "sha256": "583ee03f0a2cd86f5203484b713eb1b8ffbf40d737861278e9b7530ce7a7f288",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/cert_upper_dg1_18816_D1e20.json",
+      "size_bytes": 636032,
+      "sha256": "77c1108e8dabefd992d42d83c8a0c0ae95ad9bbf9325cbff834aa247aecd28a3",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/cert_upper_step_75264_D1e22.json",
+      "size_bytes": 1442879,
+      "sha256": "142218e60933ca4f047318e46aa2ac1f545000bdab7cdfc1b2bb4a0406ec38e2",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/phase1a_exact_clarabel_shor_ladder.json",
+      "size_bytes": 3970,
+      "sha256": "b94b3a813d50e46099eeb6bfa6f8fea8ab9f38b2e32972a6ade8dea0dbd5eab7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/phase1d_smoothing_truncation_tradeoff.json",
+      "size_bytes": 6613,
+      "sha256": "38edccbb1fd33e1f0788c1c7a8af69f91d9cd2223c9a90ff8db0d9111d734afd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/phase2b_poincare_f4_audit.json",
+      "size_bytes": 4558,
+      "sha256": "c5565df9729fc305e4d969958579d029c4df88314c8cf55825987e34a1f5e924",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/phase3a_odd_functional_partition_diag.json",
+      "size_bytes": 37866,
+      "sha256": "c18e8a579ee68eddc8f22ffc76fbc045e17a7fbf332815b2968a79edb5ccb10d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/study_forecasts_archive.json",
+      "size_bytes": 25570,
+      "sha256": "1e79f7c6aab05d73ee9187e62f0d5202c76a1a6d08739fb6ae0add17df9ad441",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 9476,
+      "sha256": "d5921500a72af1e925f69d778441ff63ac1a3206210bd4877c4b3ad53fc7e0bd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36LowerAndWallsCertified.lean",
+      "size_bytes": 91938,
+      "sha256": "633eece10cd1abb913d774ee9bd394d95e5cdb87a8b02100c407fe4f192d6319",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36LowerAndWallsCertified_planted_fail.lean",
+      "size_bytes": 3456,
+      "sha256": "8675d0eea005bff1baef90a07138772d7aef102b1f3c967e45f6f98e12027329",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/b3_expr_pins.json",
+      "size_bytes": 11500,
+      "sha256": "ce043f98bd3739e0a9427fb0905100e77c5027e64b2d3987b01dc9cb34b31d40",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 108234,
+      "sha256": "f8bd7832b5153f4c32c0273586e40312d2227edcf3019b7d9f14a4e59bc3ec08",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

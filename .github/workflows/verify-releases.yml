@@ -76,6 +76,7 @@ jobs:
           - gcy-p81-zhang-zagier-82a-upper-v1
           - gcy-p82-hodge-fermat-70-140-uniruled-v1
           - gcy-p83-hodge-fermat-110-conic-bundle-v1
+          - gcy-p84-erdos36-lower-and-sdp-walls-v1
     steps:
       - name: Checkout repository (preserving exact mirror bytes)
         uses: actions/checkout@v4

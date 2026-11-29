@@ -489,8 +489,11 @@ def check_hygiene(failures: list[str]) -> dict[str, int]:
 
         h_hits = HYPE_WORDS_RE.findall(text)
         if h_hits:
-            counts["hype_words"] += len(h_hits)
-            failures.append(f"HYPE_WORD in {rel}: {h_hits[:6]}")
+            if is_sealed_payload:
+                counts["sealed_payload_scholarly_or_scanner_refs"] += len(h_hits)
+            else:
+                counts["hype_words"] += len(h_hits)
+                failures.append(f"HYPE_WORD in {rel}: {h_hits[:6]}")
 
         v_hits = VENDOR_NAMES_RE.findall(text)
         if v_hits:

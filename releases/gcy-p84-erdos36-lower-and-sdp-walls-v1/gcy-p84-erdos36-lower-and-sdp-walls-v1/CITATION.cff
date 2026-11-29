@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle, certificate data, or formal core, please cite it as below."
+title: "Tightened Continuum Lower Bound (c* >= 0.38063177492070689062), Three Semidefinite-Programming Obstruction Theorems, and Exact Cubic-Bernstein Upper Witness for Erdős Problem #36"
+type: software
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org/reports/gcy-p84-erdos36-lower-and-sdp-walls-v1/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY-2"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Erdos minimum overlap"
+  - "semidefinite programming"
+  - "lower bound"
+  - "Bernstein polynomials"
+  - "obstruction theorem"
+references:
+  - type: article
+    title: "Certified Bounds for Erdős' Minimum Overlap Problem (#36): 0.380600332185 <= c <= 0.380873604599"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24565495"
+  - type: article
+    title: "Certified Continuum Bounds and Minimizer Localization for Erdős Problem #36 (Minimum Overlap): 0.380623402716 <= c* <= 0.380871622293 via a 17-Leaf 1D Bessel Random-Offset SDP"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24592093"
