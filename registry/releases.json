@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-29T12:34:39Z",
+  "generated_utc": "2026-11-29T13:52:08Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -3825,6 +3825,135 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p77 (DOI 10.5281/zenodo.24638084) and gcy-p79 (DOI 10.5281/zenodo.24640795). PR-#330-free certified upper bound C_82a <= 0.251873024384 < 2,518,731/10,000,000 = 0.2518731 (384-bit FLINT/Arb + 16/16 Lean 4.34.1 targets; narrows certified bracket to [0.24983225, 0.2518731], width 0.00204085), paired with a 125,911-vector multi-lattice sixth-polynomial search (4/4 positive controls, 0 violators). Crossing 1/4 remains strictly OPEN."
+    },
+    {
+      "slug": "gcy-p82-hodge-fermat-70-140-uniruled-v1",
+      "version": "1.0.0",
+      "title": "Twisted-Cubic Uniruledness Closure of Fermat Fourfolds X_70^4 and X_140^4 (72/74 Without Kang 2016) and Four-Mechanism Obstructions on X_110^4 and X_114^4",
+      "short_title": "Twisted-Cubic Uniruledness Closure of X_70^4 & X_140^4 (72/74 Without Kang 2016) and M1–M4 Obstructions on X_110^4 & X_114^4",
+      "category": "Analytic Number Theory",
+      "domain": "Algebraic & Arithmetic Geometry",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-29",
+      "zenodo_record_id": "24653022",
+      "version_doi": "10.5281/zenodo.24653022",
+      "concept_doi": "10.5281/zenodo.24653021",
+      "record_url": "https://zenodo.org/records/24653022",
+      "doi_url": "https://doi.org/10.5281/zenodo.24653022",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24653022.svg",
+      "archive_filename": "gcy-p82-hodge-fermat-70-140-uniruled-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24653022/files/gcy-p82-hodge-fermat-70-140-uniruled-v1.zip?download=1",
+      "archive_size_bytes": 93057,
+      "archive_sha256": "2de7b77ae96085dbcc04450e0ef5dc05b03f28ecbdc5feba1c337aaad855ecc6",
+      "archive_md5": "350f911c9a70feee336e33ecef449bbc",
+      "bundle_root_dir": "gcy-p82-hodge-fermat-70-140-uniruled-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible 100% pure-Python 3 stdlib and standalone zero-Mathlib Lean 4.34.1 deposit continuing gcy-p80-hodge-even-fermat-v1 (DOI 10.5281/zenodo.24641541) and gcy-p74-hodge-fermat-delsarte-cm-v1 (DOI 10.5281/zenodo.24633821): closes X_70^4 and X_140^4 via twisted-cubic uniruledness on twisted cyclic quotient Y_{W_70} (Hodge [0, 4, 40, 4, 0], K_{Ytilde} . C_pm = -2 < 0 after star-subdivision at v_A, v_B + KKMSD regular refinement), lifting even-degree Fermat fourfold closure in [4, 150] without Kang (2016) from 70/74 to 72/74 (plus closing the m = 210 W_70 gap and all-even-dim X_70^{2r}, X_35^{2r} via gcy-p74), and establishes four-mechanism obstructions M1–M4 on the final two open degrees X_110^4 and X_114^4 (every maximal quotient has h^{4,0} = 1 >= 1, with K_Y = psi^* O(5/11) ample on W_110_2).",
+      "headline_result": "Twisted-cubic uniruledness closes Fermat fourfolds `X_70^4` and `X_140^4` (`70/74 -> 72/74` even degrees in `[4, 150]` without Kang 2016; plus `m = 210` `W_70` gap & all-even-dim `X_70^{2r}, X_35^{2r}` via `gcy-p74`), paired with four-mechanism obstructions on `X_110^4` & `X_114^4` (`h^{4,0} = 1 >= 1`, `K_Y = psi^* O(5/11)` ample on `W_110_2`) and `22/22` zero-Mathlib Lean 4.34.1 targets (`11` zero-axiom).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/HodgeDSCovered.lean, trustLevel = 0, 115 kernel constants, 22/22 pinned DECL_TYPE targets [11 empty, 8 propext, 3 Quot.sound+propext], 65/65 pinned individual LOCAL_DECL helpers, 0 Classical.choice, 0 sorry, 0 native_decide, 12/12 planted Lean controls refuted by kernel decide) covering four all-quantified algebraic/combinatorial theorems (mod-2 integral-span parity wall, mod-2 non-membership, length-6 partitions with parts >= 2, cleared canonical negativity), 17 concrete modular, Hodge-diamond, Stratum A Hirzebruch-Jung 1/35(1, 3) (det = 35), Stratum B covolume-140 lattice L_024 smooth unimodular 3D cone (det = 140, M_dual * M^T = 70 * I_3), five Z[t] Bezout identities, cleared intersection -4 with gcd = 2, m = 210 two-pair identity, W_110/W_114 h^{4,0} = 1 witnesses and W_110_2 ample K_Y = psi^* O(5/11) check, 0 linear Delsarte columns, four 2*v(W_m) decompositions, K3 trivial-stabilizer + rank 24 > 23 + min p_g >= 2 checks, plus list-subtraction bookkeeping cert_bookkeeping_even_4_150_excluding_110_114.",
+        "COMPUTED": "100% pure Python 3 stdlib replay (0 third-party imports, 0 AST asserts, 0 writes): live Phase 0 orbit enumeration and two-pair BFS across {35, 70, 110, 114, 140} (1, 33, 41, 87, 92 primitive orbits), exhaustive d in {2, 3, 4} Delsarte exclusion (+ d = 3 at 210, 330), all 6,806 live Hodge (1,1) quadruples and prime p-distributions annihilated mod 2, four newly tested level-lifts (350, 420, 440, 456; 0/11 combined with gcy-p80), all 70 X_m^2 x X_m^2 splits + m in {210, 220}, all 105 X_m^1 x X_m^3 splits, 7 * 105 Shioda-Katsura Weil tree bounds, explicit M4 projective cycle exclusions, verbatim Lean-to-JSON parity, 1-to-1 [1]-[33] citation parity, and 14/14 isolated planted Python negative controls rejected.",
+        "CONDITIONAL": "Combines the standalone Lean 4.34.1 and pure-Python exact certificates with the written unrefereed geometric arguments in MANUSCRIPT.md Sections 4-5 (Theorem 4.1 global covering twisted-cubic family on Zariski-open U, initial star-subdivision at v_A, v_B + KKMSD regular refinement, 35-fold splitting, K . C_pm = -2 < 0 on Y_{W_70}, pi^* o rho_* quotient descent, and Proposition 5.3 explicit cycle-family partition deduction) and cited published algebraic-geometry theorems (Miyaoka-Mori 1986, Conte-Murre 1978, Deligne 1974, KKMSD 1973, Lefschetz 1924, Shioda-Katsura 1979, Aoki 1983/1987/1991).",
+        "CITED": "33 verified references including Hodge (1950), Lefschetz (1924), Hironaka (1964), Grothendieck (1969), Deligne (1971, 1974, 1982, 2000), KKMSD (1973), Conte & Murre (1978), Miyaoka & Mori (1986), Reid (1980, 1987), Shioda & Katsura (1979), Shioda (1979, 1982, 1986), Ran (1980), Aoki (1983, 1987, 1991), Yanai (1985), Mukai (1987), Buskin (2019), Huybrechts (2019), Markman (2025), Floccari & Fu (2026), Kang (2016), Andre (1996), Moonen & Zarhin (1999), Ramon Mari (2008), gcy-p74 (DOI 10.5281/zenodo.24633821), and gcy-p80 (DOI 10.5281/zenodo.24641541).",
+        "OPEN": "Closing the final 2/74 even degrees m = 110 and m = 114 without Kang (2016), the general Clay Hodge Conjecture for arbitrary smooth projective complex varieties, Lean mechanization of the written geometric proofs and base theorems, and external specialist peer review remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/HodgeDSCovered.lean"
+        ],
+        "target_declarations": 22,
+        "constants_replayed": 115,
+        "zero_axiom_declarations": 11,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 12,
+        "planted_python_controls_rejected": 14
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p82-hodge-fermat-70-140-uniruled-v1/gcy-p82-hodge-fermat-70-140-uniruled-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p82-hodge-fermat-70-140-uniruled-v1/gcy-p82-hodge-fermat-70-140-uniruled-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~15-35s (full 100% pure stdlib + Lean 4.34.1) / ~5-10s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 15,
+        "total_inner_files": 16,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p82-hodge-fermat-70-140-uniruled-v1/gcy-p82-hodge-fermat-70-140-uniruled-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert 7-stage verifier: 100% pure Python 3 stdlib only (0 third-party packages), plus standalone zero-Mathlib Lean 4.34.1 B3+/B4+ kernel replay (115 constants, 22/22 targets + 65/65 helpers pinned, 11 empty / 8 propext / 3 Quot.sound+propext, 0 Classical.choice, 12/12 planted Lean controls refuted, 14/14 isolated planted Python controls rejected)."
+      },
+      "credits": [
+        "W. V. D. Hodge (1950), S. Lefschetz (1924), H. Hironaka (1964), A. Grothendieck (1969) & P. Deligne (1971, 1974, 1982, 2000)",
+        "G. Kempf, F. Knudsen, D. Mumford & B. Saint-Donat (1973), A. Conte & J. P. Murre (1978), Y. Miyaoka & S. Mori (1986) & M. Reid (1980, 1987)",
+        "T. Shioda & T. Katsura (1979), T. Shioda (1979, 1982, 1986), Z. Ran (1980), N. Aoki (1983, 1987, 1991) & H. Yanai (1985)",
+        "S. Mukai (1987), Y. Andre (1996), B. Moonen & Yu. G. Zarhin (1999), J. J. Ramon Mari (2008) & P. Kang (2016)",
+        "N. Buskin (2019), D. Huybrechts (2019), E. Markman (2025) & S. Floccari and L. Fu (2026)",
+        "Companion deposits gcy-p74 (DOI 10.5281/zenodo.24633821) & gcy-p80 (DOI 10.5281/zenodo.24641541)"
+      ],
+      "open_boundaries": [
+        "Closing the final 2/74 even-degree Fermat fourfolds m = 110 and m = 114 without Kang (2016) (every maximal quotient has h^{4,0} = 1 >= 1, with K_Y = psi^* O(5/11) ample on W_110_2) remains strictly OPEN.",
+        "The general Clay Hodge Conjecture for arbitrary smooth projective complex varieties remains strictly OPEN.",
+        "Lean mechanization of the written geometric proofs (Theorem 4.1 and Proposition 5.3) and cited base theorems, plus external specialist peer review, remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p82-hodge-fermat-70-140-uniruled-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p82-hodge-fermat-70-140-uniruled-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Continues gcy-p80-hodge-even-fermat-v1 (10.5281/zenodo.24641541)",
+          "url": "https://doi.org/10.5281/zenodo.24641541",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p74-hodge-fermat-delsarte-cm-v1 (10.5281/zenodo.24633821)",
+          "url": "https://doi.org/10.5281/zenodo.24633821",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24653021",
+          "relation": "Concept Record"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Hodge Conjecture",
+        "Fermat fourfolds",
+        "uniruledness",
+        "toroidal resolution",
+        "algebraic cycles"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Continues gcy-p80 (DOI 10.5281/zenodo.24641541) and gcy-p74 (DOI 10.5281/zenodo.24633821). Closes X_70^4 and X_140^4 via twisted-cubic uniruledness on Y_{W_70} (70/74 -> 72/74 even degrees in [4, 150] without Kang 2016; plus m = 210 W_70 gap and all-even-dim X_70^{2r}, X_35^{2r} via gcy-p74), and establishes four-mechanism obstructions M1–M4 on the final two open degrees X_110^4 and X_114^4 (h^{4,0} = 1 >= 1, K_Y = psi^* O(5/11) ample on W_110_2). Final 2/74 degrees and general Hodge Conjecture remain strictly OPEN."
     }
   ]
 }

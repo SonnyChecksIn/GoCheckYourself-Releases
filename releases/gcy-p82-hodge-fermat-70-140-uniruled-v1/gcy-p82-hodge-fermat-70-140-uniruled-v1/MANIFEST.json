@@ -1,0 +1,82 @@
+{
+  "schema": "gcy2-manifest/1",
+  "bundle_id": "gcy-p82-hodge-fermat-70-140-uniruled-v1",
+  "version": "1.0.0",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "title": "Twisted-Cubic Uniruledness Closure of Fermat Fourfolds X_70^4 and X_140^4 (72/74 Without Kang 2016) and Four-Mechanism Obstructions on X_110^4 and X_114^4",
+  "file_count_excluding_manifest_and_checksums": 14,
+  "total_archive_member_count": 16,
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 1302,
+      "sha256": "dea21667d52ca78646f1c1aa206034a83b5cdb6db90dba94706e07d95e4f9674"
+    },
+    {
+      "path": "EXPLAINER_EVERYONE.md",
+      "bytes": 7240,
+      "sha256": "3e695bf4142bb46bcd22045528f95f6ff236b6cf64dc1bd74afad246632e9fa1"
+    },
+    {
+      "path": "EXPLAINER_KIDS.md",
+      "bytes": 4029,
+      "sha256": "867de90fadd85df97fc01db91ead582f58774b144f34c0e8cf52984fdf76652d"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "bytes": 57537,
+      "sha256": "5093a38524fa587b8e2c7e854fa72f0b38e6fb19582fb691e8f7308c5cbe9df1"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 5928,
+      "sha256": "d570d44a8951b9aed66ecc66a3f543ddb6a0e8d0ce8a8fa5b562ae4949babb8e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9375,
+      "sha256": "a10710d99fcec7d3b592ebdd185c2618ffc7735c2eaf23c7cba1f45b47da07fc"
+    },
+    {
+      "path": "data/hodge_ds_certificates.json",
+      "bytes": 210248,
+      "sha256": "7c3f9bc3379e6f1b54fe5f383c8322ffcc4bb1571975cfab34e873e7e4e5d661"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "bytes": 9144,
+      "sha256": "7cfd3061383cf4839ec8239b5a4307c2a720c65ad9a1568b212fa3363f25f231"
+    },
+    {
+      "path": "lean/HodgeDSCovered.lean",
+      "bytes": 31399,
+      "sha256": "3f6366eb65536f13ca87928be92299a1432fc93d6c44d0fac449ffa3d6040678"
+    },
+    {
+      "path": "lean/HodgeDSCovered_planted_fail.lean",
+      "bytes": 1951,
+      "sha256": "86d04c6153e6e773c4bfb954185747ea660b8dd9398e0e3833e65b3053c0f969"
+    },
+    {
+      "path": "lean/b3_expr_pins.json",
+      "bytes": 13088,
+      "sha256": "4036c1414460291d82a0e9da77311f577d0e513a50c01e5c124cd0c0183ebc8d"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "bytes": 75054,
+      "sha256": "de64fb2bc1ad76ffc1e2429ff7b63c49c5a2c220f02a835dc5722f5ad0cb51e8"
+    }
+  ]
+}
