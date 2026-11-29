@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-29T02:34:43Z",
+  "generated_utc": "2026-11-29T03:42:45Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -3566,6 +3566,130 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p77-zhang-zagier-82a-v1 (DOI 10.5281/zenodo.24638084). Closes all four conditional hypotheses of gcy-p77 Proposition 4.1 unconditionally, certifies V_5 <= 0.249834913651 < 249,835/1,000,000 < 1/4, sharpens the w-plane obstruction (C_tau_tilde <= 1.6255113059), and encloses H_cap in [0.3263959853, 0.3263959937]. Companion gcy-p77 upper bound 0.253383 is not claimed best known (open PR #330 0.2519694759*, as of 20 Nov 2026, remains tighter). Crossing 1/4 remains strictly OPEN."
+    },
+    {
+      "slug": "gcy-p80-hodge-even-fermat-v1",
+      "version": "1.0.0",
+      "title": "Even-Degree Fermat Fourfold Closures, All-r Parametric Two-Pair Reductions, and Exhaustive Shioda-Katsura CM Routing Obstructions for the Hodge Conjecture",
+      "short_title": "Even-Degree Fermat Fourfolds (70/74 Closed), All-r 4r Family & 840-Tree Shioda-Katsura Obstructions",
+      "category": "Analytic Number Theory",
+      "domain": "Algebraic & Arithmetic Geometry",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-29",
+      "zenodo_record_id": "24641541",
+      "version_doi": "10.5281/zenodo.24641541",
+      "concept_doi": "10.5281/zenodo.24641540",
+      "record_url": "https://zenodo.org/records/24641541",
+      "doi_url": "https://doi.org/10.5281/zenodo.24641541",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24641541.svg",
+      "archive_filename": "gcy-p80-hodge-even-fermat-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24641541/files/gcy-p80-hodge-even-fermat-v1.zip?download=1",
+      "archive_size_bytes": 73753,
+      "archive_sha256": "0e48a9c424517d0f2b95645e84301cb2bfb41006d1e37eac6f5d431e18b4d394",
+      "archive_md5": "6d621f53ea4ef9fdb41ae64eb14abe1e",
+      "bundle_root_dir": "gcy-p80-hodge-even-fermat-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible 100% pure-Python 3 stdlib and standalone zero-Mathlib Lean 4.34.1 deposit continuing gcy-p74-hodge-fermat-delsarte-cm-v1 (DOI 10.5281/zenodo.24633821) on odd- and even-degree Fermat fourfolds, infinite all-r parametric 4r two-pair reductions, isogeny-sharpened sixfolds, and exhaustive 840-tree Shioda-Katsura CM routing obstructions (where each tree contains a simple factor of dimension >= 12, leaving all 8 gap classes in Bucket 4 OPEN) plus sparse dual obstructions phi_70, phi_110, phi_114 annihilating all 4,147 live Hodge (1,1) quadruples.",
+      "headline_result": "70/74 even-degree Fermat fourfolds in `[4, 150]` closed without Kang (2016) (all 15/15 target degrees closed; 4 open: `{70, 110, 114, 140}`), infinite all-`r` parametric `4r` two-pair family (`r >= 5`), 89-level odd census exact match (`78,299` orbits), exhaustive `840`-tree Shioda-Katsura routing across all 8 gap classes (`0/840` in Buckets `0–3`, each tree contains a simple factor of dimension `>= 12`), sparse dual obstructions annihilating `4,147` Hodge quadruples, and `30/30` Lean 4.34.1 targets (`8` zero-axiom).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/HodgeEvenFermatCertified.lean, trustLevel = 0, 140 kernel constants, 30/30 pinned DECL_TYPE targets [8 empty, 17 propext, 5 propext+Quot.sound], 50/50 pinned transitive LOCAL_DECL helpers, 0 Classical.choice, 0 sorry, 0 native_decide, 10/10 planted Lean controls refuted by kernel decide) certifying the Zero-Repetition Lemma (zero_repetition_of_nondivisorial_four_signs), two-pair exchange invariance and reachability obstruction (two_pair_step_preserves_weight, obstruction_blocks_reach), the all-r 2-distribution and parametric 4r identities (mod4r_shift2r_pair_sum, parametric_4r_gamma4_hodge_sum, parametric_4r_two_pair_weight_identity), and 21 concrete modular/Hodge/dual-basis/SK-dimension/isogeny certificates.",
+        "COMPUTED": "100% pure Python 3 stdlib replay (0 third-party imports in both default and --exact-stdlib modes, 0 AST asserts, 0 writes): exact 89-level odd census (73,818 primitive + 4,481 imprimitive = 78,299 orbits matching Jumagulov 2026), live orbit enumeration on {33, 39, 45, 51}, all 15 closed target even degrees (798 orbits = 708 quasi + 1 Aoki 5-dist + 89 two-pair [83 direct + 6 chained], 0 walls) and {70, 110, 114}, 74-level even [4, 150] partition (70 closed, 4 open: {70, 110, 114, 140}), parametric 4r replay (5 <= r <= 50) + non-triviality classification (5 <= r <= 200; 189/196 needing two-pair exchange), exhaustive 840-tree Shioda-Katsura routing across all 8 gap classes (0/840 in Buckets 0-3; each tree contains a simple factor of dimension >= 12; global min d_min = 29), live enumeration of all 4,147 Hodge (1,1) quadruples annihilated by phi_70/phi_110/phi_114 with exact Q-ranks (17, 27, 37; single wall reps 21, 33, 38; full wall unit orbits 22, 34, 38), 0/7 tested level-lifts closing, isogeny-sharpened sixfolds X_44^6 (31 -> 21) and X_52^6 (38 -> 18), verbatim Lean-JSON parity, and 12/12 isolated planted Python controls rejected.",
+        "CONDITIONAL": "Combines the standalone Lean 4.34.1 and pure-Python exact certificates with the written unrefereed derivations in MANUSCRIPT.md (Theorem 3.1(4) 4-line specialization of mod4r_shift2r_pair_sum for all r >= 5; Theorem 4.1(2) distinct-eigencharacter pullback-and-eigenprojector reduction along mu) and cited published algebraic-geometry theorems (Lefschetz 1924, Shioda-Katsura 1979, Ran 1980/1981, Aoki 1983/1987/1991, Moonen-Zarhin 1999, Ramon Mari 2008, Markman 2025, Floccari-Fu 2026); zero reliance on Kang (2016) for all 70/74 closed even fourfolds.",
+        "CITED": "27 verified references including Deligne (2000), Lefschetz (1924), Pohlmann (1968), Koblitz & Rohrlich (1978), Shioda & Katsura (1979), Shioda (1979, 1986), Ran (1980/1981), Ribet (1983), Aoki (1983, 1987, 1991), Dodson (1984), Hazama (1989, 1990), Abdulali (1994), Moonen & Zarhin (1999), Ramon Mari (2008), Kang (2016), Markman (2025), Floccari & Fu (2026, JMPA 210:103876), Jumagulov (2026, arXiv:2608.18134), Favero & Kelly (2026, arXiv:2609.12759), Miranda-Movasati-Rufino-Villaflor (2026, arXiv:2609.27301), Ningyi Li (2026, arXiv:2609.27916, withdrawn Oct 2026), and companion gcy-p74 (DOI 10.5281/zenodo.24633821).",
+        "OPEN": "The general Hodge Conjecture (Deligne 2000), closing the four remaining even degrees {70, 110, 114, 140} and all 8 Bucket-4 gap classes without Kang (2016), closing sixfolds X_44^6, X_52^6 and eightfold X_51^8, Lean mechanization of the written links and cited geometric base theorems, and external specialist peer review remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/HodgeEvenFermatCertified.lean"
+        ],
+        "target_declarations": 30,
+        "constants_replayed": 140,
+        "zero_axiom_declarations": 8,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 10,
+        "planted_python_controls_rejected": 12
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p80-hodge-even-fermat-v1/gcy-p80-hodge-even-fermat-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p80-hodge-even-fermat-v1/gcy-p80-hodge-even-fermat-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~15-30s (full 100% pure stdlib + Lean 4.34.1) / ~5-10s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 8,
+        "total_inner_files": 9,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p80-hodge-even-fermat-v1/gcy-p80-hodge-even-fermat-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "GCY-2 zero-write, zero-assert verifier (Stages 0-6): 100% pure Python 3 stdlib in both default and --exact-stdlib modes (0 third-party packages), plus standalone zero-Mathlib Lean 4.34.1 kernel replay (140 constants, 30/30 targets + 50/50 helpers pinned, 8 empty / 17 propext / 5 propext+Quot.sound, 0 Classical.choice, 10/10 planted Lean controls refuted, 12/12 isolated planted Python controls rejected)."
+      },
+      "credits": [
+        "P. Deligne (2000), S. Lefschetz (1924), H. Pohlmann (1968) & N. Koblitz and D. Rohrlich (1978)",
+        "T. Shioda & T. Katsura (1979), T. Shioda (1979, 1986), Z. Ran (1980/1981) & K. Ribet (1983)",
+        "N. Aoki (1983, 1987, 1991), B. Dodson (1984), F. Hazama (1989, 1990) & S. Abdulali (1994)",
+        "B. Moonen & Yu. G. Zarhin (1999), J. J. Ramon Mari (2008) & P. Kang (2016)",
+        "E. Markman (2025, arXiv:2502.03415 & arXiv:2509.23403) & S. Floccari and L. Fu (2026, JMPA 210:103876)",
+        "A. Jumagulov (2026), D. Favero & T. Kelly (2026), Miranda-Movasati-Rufino-Villaflor (2026) & companion gcy-p74 (DOI 10.5281/zenodo.24633821)"
+      ],
+      "open_boundaries": [
+        "The general Hodge Conjecture (Deligne 2000) and closing the four remaining even-degree Fermat fourfolds {70, 110, 114, 140} plus all 8 certified Bucket-4 gap classes without Kang (2016) remain strictly OPEN.",
+        "Closing sixfolds X_44^6 (min isogeny dim 21) and X_52^6 (min isogeny dim 18) and eightfold X_51^8 remains strictly OPEN.",
+        "Lean mechanization of the two unrefereed written reductions (Theorem 3.1(4) all-r specialization and Theorem 4.1(2) CM eigenprojector pullback) and cited geometric base theorems, plus external specialist peer review, remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p80-hodge-even-fermat-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p80-hodge-even-fermat-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Continues gcy-p74-hodge-fermat-delsarte-cm-v1 (10.5281/zenodo.24633821)",
+          "url": "https://doi.org/10.5281/zenodo.24633821",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24641540",
+          "relation": "Concept Record"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "Hodge conjecture",
+        "Fermat fourfolds",
+        "Shioda-Katsura decomposition",
+        "CM abelian varieties",
+        "algebraic cycles"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Continues gcy-p74-hodge-fermat-delsarte-cm-v1 (DOI 10.5281/zenodo.24633821). Closes 70/74 even-degree Fermat fourfolds in [4, 150] without Kang (2016), proves the infinite all-r parametric 4r two-pair family (r >= 5), reconciles the 89-level odd census (78,299 orbits exact), and routes all 840 Shioda-Katsura trees across all 8 gap classes (0/840 in Buckets 0-3; each tree contains a simple factor of dimension >= 12; global d_min = 29) plus sparse dual obstructions annihilating 4,147 Hodge quadruples. General Hodge Conjecture and {70, 110, 114, 140} remain strictly OPEN."
     }
   ]
 }

@@ -72,6 +72,7 @@ jobs:
           - gcy-p77-zhang-zagier-82a-v1
           - gcy-p78-autocorrelation-1c-upper-v1
           - gcy-p79-zhang-zagier-limit-v1
+          - gcy-p80-hodge-even-fermat-v1
     steps:
       - name: Checkout repository (preserving exact mirror bytes)
         uses: actions/checkout@v4
