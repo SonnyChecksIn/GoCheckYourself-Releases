@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle, certificate data, or formal core, please cite it as below."
+title: "Exact Zero-Float Upper Record (C_1b <= 0.38085563542521737674) for Erdős Problem #36 via Staggered Sub-Cell Relaxation and Integer Cubic Bernstein Certification"
+type: software
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org/reports/gcy-p87-erdos36-upper-record-v1/"
+keywords:
+  - "Go Check Yourself"
+  - "The GCY Standard"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Erdős Problem 36"
+  - "minimum overlap problem"
+  - "additive combinatorics"
+  - "cubic Bernstein certification"
+  - "number theoretic transform"
+references:
+  - type: article
+    title: "Certified Continuum Bounds and Minimizer Localization for Erdős Problem #36 (Minimum Overlap): 0.380623402716 <= c* <= 0.380871622293 via a 17-Leaf 1D Bessel Random-Offset SDP (v2.0.0)"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24592093"
+  - type: article
+    title: "Tightened Continuum Lower Bound (c* >= 0.38063177492070689062), Three Semidefinite-Programming Obstruction Theorems, and Exact Cubic-Bernstein Upper Witness for Erdős Problem #36"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24658044"

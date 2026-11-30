@@ -1,0 +1,59 @@
+{
+  "schema": "gcy-study-predictions-archive/1",
+  "bundle_id": "gcy-p87-erdos36-upper-record-v1",
+  "external_timestamp_authority": false,
+  "provenance_note": "Recorded locally in the E36-UPPER-STRIKE research workspace before optimization execution (2026-11-30T00:11:37Z UTC); no third-party external timestamp authority was used. Archived here sanitized alongside verified outcomes for the three shipped upper-bound certificates and supporting off-grid/cold-start basin diagnostics (H0 confirmed).",
+  "tracks": [
+    {
+      "track_id": "E36-UPPER-STRIKE",
+      "recorded_utc": "2026-11-30T00:11:37Z",
+      "shipped_certificates": [
+        "data/cert_upper_step_75264_D1e22.json",
+        "data/cert_upper_step_37632_D1e22.json",
+        "data/cert_upper_dg1_18816_D1e20.json"
+      ],
+      "predictions": [
+        {
+          "id": "P1_step_subcell_unlock",
+          "hypothesis": "High-penalty waterfill ALM from 2x/4x upsampled Step(18,816) starves all odd shifts (o = 0) because even shifts sit ~2e-16..5.5e-16 above odd shifts. Coupling smooth LSE/low-rho continuation and staggered block-mean-fixed updates preserving per-block simplex sums will unlock odd shifts (o > 0) and sub-cell splits (||d||_2 >= 1e-6), beating 0.380855635430006887 and targeting < 0.3808556354299993 (J. P. Samar PR #429 / PR #467).",
+          "outcome": "Staggered block-mean-fixed BB (B = 16, 8, 4, 2; offsets 0 and B/2) + 31-digit Double-Double LSE/ALM unlocked ||d||_2 = 3.856735e-05 (Step(75,264), D = 10^22) and ||d||_2 = 1.400528e-04 (Step(37,632), D = 10^22), with both shipped certificates strictly beating 0.3808556354299993: Step(75,264) <= 0.380855635425217376737542882933 (margin +4.781923e-12, ~630.3x larger than the prior +7.587e-15 gap) and Step(37,632) <= 0.380855635427321462566869479018 (margin +2.677837e-12).",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "P2_dg1_bernstein_unlock",
+          "hypothesis": "Decoupled slope estimation + smooth LSE/low-rho continuation giving dual weight to interior cubic maxima will break the ||s||_2 = 2.336e-9 lock on DG-1(18,816) to ||s||_2 >= 1e-5 and certify < 0.3808556354299993 using exact zero-float integer cubic Bernstein + de Casteljau bisection (max_depth <= 36).",
+          "outcome": "Unlocked ||s||_2 = 4.471295e-04 on discontinuous piecewise-linear DG-1(18,816, D = 10^20, 32/18,815 continuous joins), certified globally at <= 0.380855635428805365847588608097 via 1,288 / 37,632 dyadic de Casteljau splits (49,364 nodes, max_depth = 36), strictly beating PR #429/PR #467 by +1.193934e-12 on one-quarter of the N = 75,264 grid.",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "P3_offgrid_and_cold_start_H0",
+          "hypothesis": "Predict null hypothesis H0 (single main-basin fine-discretization tail) across non-9,408-multiple resolutions (N = 8,192..65,536) and core/gap perturbations rather than H1 (a 1e-7..1e-6 deeper alternative basin below 0.3808556350).",
+          "outcome": "H0 confirmed (COMPUTED empirical diagnostics, unshipped solver probes): smooth off-grid resamplings converged monotonically from above (0.38087161 -> 0.38085759 -> 0.38085605 -> 0.3808557926 at N = 50,000), core/gap perturbations worsened to 0.380931..0.380981, and cold coarse-to-fine ladders settled higher at 0.382147 (256 -> 16,384) and 0.381866 (250 -> 16,000).",
+          "verdict": "CONFIRMED_H0_NO_DEEPER_BASIN"
+        },
+        {
+          "id": "P4_verifier_and_lean_b3plus",
+          "hypothesis": "Zero-assert, zero-write pure Python 3 stdlib verifier (6-prime NTT+CRT, exact integer cubic Bernstein, >= 14 negative controls) paired with standalone zero-Mathlib Lean 4.34.1 B3+/B4+ kernel replay (trustLevel = 0, 0 Classical.choice, >= 10 planted Lean controls refuted).",
+          "outcome": "Verified cleanly in the lean curated 3-witness release archive gcy-p87-erdos36-upper-record-v1 via scripts/verify_bundle.py (--exact-stdlib, 0 AST asserts, zero_write = True) and lean/Erdos36UpperRecordCertified.lean.",
+          "verdict": "CONFIRMED"
+        }
+      ],
+      "offgrid_diagnostics_computed": {
+        "evidence_tier": "COMPUTED",
+        "smooth_resamples_fp64": [
+          {"N": 8192, "max_M_fp64": 0.380871612640898},
+          {"N": 10000, "max_M_fp64": 0.3808679532066626},
+          {"N": 12288, "max_M_fp64": 0.3808575905390951},
+          {"N": 20000, "max_M_fp64": 0.3808560483882238},
+          {"N": 65536, "max_M_fp64": 0.3808558281913853},
+          {"N": 50000, "tag": "stag_off50k", "max_M_fp64": 0.3808557926038864}
+        ],
+        "core_gap_perturbed_range_fp64": [0.38093094, 0.3809815],
+        "cold_ladders_fp64": [
+          {"ladder": "256->16384", "max_M_fp64": 0.3821469575898632},
+          {"ladder": "250->16000", "max_M_fp64": 0.3818657710907157}
+        ]
+      }
+    }
+  ]
+}

@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-30T00:47:09Z",
+  "generated_utc": "2026-11-30T03:17:12Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -4506,6 +4506,135 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p73, gcy-p67-ym-c21, gcy-p67, gcy-p66, and gcy-p54-v2. Certifies unconditional 4D SU(3) multi-link 2B3 mass gaps and unrestricted L^2 Langevin spectral gaps past 0.8320 to beta_W = 0.8322 (4.4384x SZZ) alongside dual-litmus separation and three-part Tomboulis/Branch-A/SU(2)-cap obstruction theorems. Crossover windows (0.8322, ~106) SU(3), (0.5325, ~55) SU(2), and the Clay continuum 4D Yang-Mills Mass Gap remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-p87-erdos36-upper-record-v1",
+      "version": "1.0.0",
+      "title": "Exact Zero-Float Upper Record (C_1b <= 0.38085563542521737674) for Erdős Problem #36 via Staggered Sub-Cell Relaxation and Integer Cubic Bernstein Certification",
+      "short_title": "Erdős #36 Exact Upper Record (C_1b <= 0.38085563542521737674) via Staggered Sub-Cell Relaxation & Cubic Bernstein",
+      "category": "Extremal & Additive Combinatorics",
+      "domain": "Additive Combinatorics & Optimization",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-30",
+      "zenodo_record_id": "24669133",
+      "version_doi": "10.5281/zenodo.24669133",
+      "concept_doi": "10.5281/zenodo.24669132",
+      "record_url": "https://zenodo.org/records/24669133",
+      "doi_url": "https://doi.org/10.5281/zenodo.24669133",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24669133.svg",
+      "archive_filename": "gcy-p87-erdos36-upper-record-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24669133/files/gcy-p87-erdos36-upper-record-v1.zip?download=1",
+      "archive_size_bytes": 1213252,
+      "archive_sha256": "2ec6cf1d21d8b70cf3f2faec7cf3282fc56c8f368197970bbad9bf5ffbfab310",
+      "archive_md5": "4e8d07e4d6b05d73eb8b8d0b3a8462cb",
+      "bundle_root_dir": "gcy-p87-erdos36-upper-record-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained, zero-float pure Python 3 stdlib and standalone zero-Mathlib Lean 4.34.1 verification deposit (The GCY Standard) for Erdős Problem #36 (Minimum Overlap constant C_1b = c*), continuing gcy-p84 (10.5281/zenodo.24658044) and gcy-p41-v2 (10.5281/zenodo.24592093). Explains and resolves sub-cell even-shift blindness (theorem2) and ~10^4x step conditioning disparity (theorem3) via staggered block-mean-fixed updates, certifying three exact integer upper witnesses below cited PR #429 / merged PR #467 (0.3808556354299993* as of 2026-11-29) and gcy-p84 (0.3808556354300069): Step(75,264) at D = 10^22 <= 0.380855635425217376737542882933 (20d ceiling 0.38085563542521737674, argmax_k = -17,800), half-grid Step(37,632) at D = 10^22 <= 0.380855635427321462566869479018 (argmax_k = 11,642), and quarter-grid discontinuous PL cubic-Bernstein DG-1(18,816) at D = 10^20 <= 0.380855635428805365847588608097 (1,288 / 37,632 dyadic de Casteljau splits, 49,364 nodes, max_depth = 36). Paired with gcy-p84's continuum floor 0.38063177492070689062, tightens the bracket on c* to [0.38063177492070689062, 0.380855635425217376737542882933] (width 0.00022386050451048612). Exact c* and external peer review remain strictly OPEN.",
+      "headline_result": "Exact zero-float Erdős #36 upper record `Step(75,264)` (`D = 10^22`): `C_1b <= 0.380855635425217376737542882933` (`20d` ceiling `0.38085563542521737674`, `+4.781923e-12` below `PR #467`), plus half-grid `Step(37,632)` (`<= 0.380855635427321462566869479018`), quarter-grid discontinuous PL cubic-Bernstein `DG-1(18,816)` (`<= 0.380855635428805365847588608097`), tightened sandwich `[0.38063177492070689062, 0.38085563542521737674]`, and `11/11` Lean `4.34.1` targets (`126` constants, `27` helpers, `1` zero-axiom).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 core (lean/Erdos36UpperRecordCertified.lean, trustLevel = 0, 126 kernel constants, 11/11 pinned targets [10 propext+Quot.sound, 1 zero-axiom [] on theorem9_concrete_upper_record_chain], 27/27 transitive helper pins = 38 SHA-256 kernel pins, 0 Classical.choice, 0 sorry, 0 native_decide, 12/12 planted Lean controls individually refuted under -DwarningAsError=true) plus pure-stdlib zero-float certification (6-prime NTT + CRT + big-integer checks + exact integer cubic Bernstein bisection) of Step(75,264), Step(37,632), and DG-1(18,816), with 17/17 isolated planted Python negative controls rejected (incl. resealed README headline-digit tamper rejection).",
+        "COMPUTED": "Staggered block-mean-fixed BB optimization diagnostics (B = 16, 8, 4, 2) and unshipped off-grid / cold-start H0 probes archived in data/study_predictions_archive.json (external_timestamp_authority: false), plus written unrefereed continuum reductions in MANUSCRIPT.md Section 2 (Proposition 2.1 Step(N) endpoint equivalence and Proposition 2.2 DG-1(N) piecewise-cubic closed-leaf Bernstein cover identity).",
+        "CONDITIONAL": "Combines the exact zero-float JSON/Lean certificates with the written unrefereed continuum reductions in MANUSCRIPT.md Section 2 and companion continuum floor gcy-p84 (10.5281/zenodo.24658044) to form the tightened sandwich [0.38063177492070689062, 0.380855635425217376737542882933].",
+        "CITED": "21 verified references: Erdős (1955), Motzkin–Ralston–Selfridge (1956), Świerczkowski (1958), Moser (1959), Swinnerton-Dyer (1959), Haugland (1996, 2016), White (2022), Georgiev–Gómez-Serrano–Tao–Wagner (2025), Yuksekgonul et al. (2026), Ye et al. (2026), Together AI & EinsteinArena (2026), Atris Labs & Toledo (2026), Kim & Pilanci (2026), Price (2026), Kirschenman (2026, PR #419), Samar & Kirschenman (2026, PR #429 / PR #443 / merged PR #467), Tao et al. (2026), Sonny (2026, gcy-p41-v2 & gcy-p84), Bernstein (1912), de Casteljau (1959), and de Moura–Ullrich–Lean 4 Team (2026).",
+        "OPEN": "The exact value of c* = C_1b, closing the remaining 0.00022386050451048612 sandwich gap, Lean mechanization of the written continuum integral reductions, and independent third-party specialist peer review remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/Erdos36UpperRecordCertified.lean"
+        ],
+        "target_declarations": 11,
+        "constants_replayed": 126,
+        "zero_axiom_declarations": 1,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 12,
+        "planted_python_controls_rejected": 17
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p87-erdos36-upper-record-v1/gcy-p87-erdos36-upper-record-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p87-erdos36-upper-record-v1/gcy-p87-erdos36-upper-record-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~54s (--exact-stdlib --skip-lean) / ~71s (full Python 3 stdlib + Lean 4.34.1)",
+        "sha256sums_entries": 18,
+        "total_inner_files": 19,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p87-erdos36-upper-record-v1/gcy-p87-erdos36-upper-record-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "The GCY Standard zero-write, zero-assert offline verifier: 100% pure Python 3 stdlib only (0 third-party packages; zero floats in certification stages), replaying 6-prime NTT + CRT + big-integer checks + integer cubic Bernstein bisection across 37,632 DG-1 intervals, cross-document headline parity, plus standalone zero-Mathlib Lean 4.34.1 kernel replay (126 constants, 11/11 targets [1 zero-axiom], 27/27 helpers, 0 Classical.choice, 12/12 planted Lean + 17/17 planted Python controls rejected)."
+      },
+      "credits": [
+        "P. Erdős (1955), T. S. Motzkin, K. E. Ralston & J. L. Selfridge (1956), S. Świerczkowski (1958), L. Moser (1959) & H. P. F. Swinnerton-Dyer (1959)",
+        "J. K. Haugland (1996, 2016) & E. P. White (2022)",
+        "S. N. Bernstein (1912), P. de Casteljau (1959) & L. de Moura, S. Ullrich & the Lean 4 Team (2026)",
+        "B. Georgiev et al. (2025), M. Yuksekgonul et al. (2026), H. Ye et al. (2026), Together AI & EinsteinArena (2026) & Atris Labs & C. Toledo (2026)",
+        "S. Kim & M. Pilanci (2026), L. Price (2026), W. Kirschenman (2026, PR #419), J. P. Samar (2026, PR #429 / PR #467) & T. Tao et al. (2026)",
+        "Companion Go Check Yourself deposits gcy-p84 (10.5281/zenodo.24658044) & gcy-p41-v2 (10.5281/zenodo.24592093)"
+      ],
+      "open_boundaries": [
+        "Exact determination of c* = C_1b and closing the 0.00022386050451048612 bracket [0.38063177492070689062, 0.380855635425217376737542882933] remain strictly OPEN.",
+        "Lean mechanization of the written Section 2 continuum integral reductions (Propositions 2.1 and 2.2) remains OPEN.",
+        "Independent third-party specialist peer review and upstream external repository replay remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p87-erdos36-upper-record-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p87-erdos36-upper-record-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Continues gcy-p84-erdos36-lower-and-sdp-walls-v1 (10.5281/zenodo.24658044)",
+          "url": "https://doi.org/10.5281/zenodo.24658044",
+          "relation": "Continues"
+        },
+        {
+          "label": "Continues gcy-p41-erdos36-v2 (10.5281/zenodo.24592093)",
+          "url": "https://doi.org/10.5281/zenodo.24592093",
+          "relation": "Continues"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24669132",
+          "relation": "Concept Record"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "The GCY Standard",
+        "Lean 4",
+        "Erdős Problem 36",
+        "minimum overlap problem",
+        "additive combinatorics",
+        "cubic Bernstein certification",
+        "number theoretic transform"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Continues gcy-p84 (10.5281/zenodo.24658044) and gcy-p41-v2 (10.5281/zenodo.24592093). Certifies three exact zero-float Erdős #36 upper witnesses (Step(75,264) <= 0.380855635425217376737542882933 [20d ceiling 0.38085563542521737674], half-grid Step(37,632) <= 0.380855635427321462566869479018, and quarter-grid discontinuous PL DG-1(18,816) <= 0.380855635428805365847588608097) paired with gcy-p84's continuum floor 0.38063177492070689062. Exact c* and external peer review remain strictly OPEN."
     }
   ]
 }

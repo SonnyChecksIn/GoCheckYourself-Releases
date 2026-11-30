@@ -79,6 +79,7 @@ jobs:
           - gcy-p84-erdos36-lower-and-sdp-walls-v1
           - gcy-p85-hodge-sixfold-44-obstruction-v1
           - gcy-p86-ym-su3-08322-and-obstructions-v1
+          - gcy-p87-erdos36-upper-record-v1
     steps:
       - name: Checkout repository (preserving exact mirror bytes)
         uses: actions/checkout@v4

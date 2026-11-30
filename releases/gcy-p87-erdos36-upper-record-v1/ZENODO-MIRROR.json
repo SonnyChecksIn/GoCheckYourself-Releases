@@ -1,0 +1,190 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p87-erdos36-upper-record-v1",
+  "version": "1.0.0",
+  "title": "Exact Zero-Float Upper Record (C_1b <= 0.38085563542521737674) for Erdős Problem #36 via Staggered Sub-Cell Relaxation and Integer Cubic Bernstein Certification",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-30",
+  "mirrored_utc": "2026-11-30T03:17:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24669133",
+    "version_doi": "10.5281/zenodo.24669133",
+    "concept_doi": "10.5281/zenodo.24669132",
+    "record_url": "https://zenodo.org/records/24669133",
+    "doi_url": "https://doi.org/10.5281/zenodo.24669133",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24669133.svg"
+  },
+  "archive": {
+    "filename": "gcy-p87-erdos36-upper-record-v1.zip",
+    "size_bytes": 1213252,
+    "sha256": "2ec6cf1d21d8b70cf3f2faec7cf3282fc56c8f368197970bbad9bf5ffbfab310",
+    "md5": "4e8d07e4d6b05d73eb8b8d0b3a8462cb",
+    "download_url": "https://zenodo.org/records/24669133/files/gcy-p87-erdos36-upper-record-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p87-erdos36-upper-record-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 19,
+    "sha256sums_entries": 18,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/Erdos36UpperRecordCertified.lean"
+    ],
+    "target_declarations": 11,
+    "constants_replayed": 126,
+    "zero_axiom_declarations": 1,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 12,
+    "planted_python_controls_rejected": 17
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p87-erdos36-upper-record-v1/gcy-p87-erdos36-upper-record-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p87-erdos36-upper-record-v1/gcy-p87-erdos36-upper-record-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~54s (--exact-stdlib --skip-lean) / ~71s (full Python 3 stdlib + Lean 4.34.1)",
+    "sha256sums_entries": 18,
+    "total_inner_files": 19,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p87-erdos36-upper-record-v1/gcy-p87-erdos36-upper-record-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "The GCY Standard zero-write, zero-assert offline verifier: 100% pure Python 3 stdlib only (0 third-party packages; zero floats in certification stages), replaying 6-prime NTT + CRT + big-integer checks + integer cubic Bernstein bisection across 37,632 DG-1 intervals, cross-document headline parity, plus standalone zero-Mathlib Lean 4.34.1 kernel replay (126 constants, 11/11 targets [1 zero-axiom], 27/27 helpers, 0 Classical.choice, 12/12 planted Lean + 17/17 planted Python controls rejected)."
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 1400,
+      "sha256": "f2363a6c89c1534d2c0a8727eec524ceaa47443c01b1e8439837fc8f67d95319",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_EVERYONE.md",
+      "size_bytes": 4739,
+      "sha256": "be1659efe4fe6082049af9408f4421f445a77b5d10e58fae156e0ecf271b03ea",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_KIDS.md",
+      "size_bytes": 2871,
+      "sha256": "6a2be5a698da41928079b1327aeeb83089e0bda78570aa0e2ba6f61f3e520547",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANIFEST.json",
+      "size_bytes": 3209,
+      "sha256": "572da266c6f99f2c7b85f84a24728bcff2ae509eff2adc885fd96f83935c32fa",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 36738,
+      "sha256": "9764adbd4c8f470b7f7332b12eed0667d9a0c17476954f37b7c2bcb0279f12f0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "size_bytes": 6918,
+      "sha256": "213601028216102f9d50129b168f9260fb7dcb0ce7ada7af5b908ef264ad5ad0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6660,
+      "sha256": "aa49d0e29787c71ade3730dc7f4482cd1836084c7a44b69de521d75c80ca82fd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1643,
+      "sha256": "db87a5f2215e0edaa298879894dea77b0fc290a1eb9833a199ff9c1def786587",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_upper_dg1_18816_D1e20.json",
+      "size_bytes": 631213,
+      "sha256": "23fc4df673397fa840be0c9ef5a54211cb884946a519b1332817493e9dbd9b2c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_upper_step_37632_D1e22.json",
+      "size_bytes": 708707,
+      "sha256": "b0de887cbf5ca0c62ee90dbc8bfcbb0a6411297c4af94f3cc9752b4fe43e84f5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/cert_upper_step_75264_D1e22.json",
+      "size_bytes": 1400426,
+      "sha256": "519e1a909ac5d00e3f398078c185bf660e6f82ae5ab013b8370d8578e907b61e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/study_predictions_archive.json",
+      "size_bytes": 4843,
+      "sha256": "cfbd2d366d71e5b7f0c6ce126a79e1e61124857b41d61e1e1e5112adbd28119c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 15315,
+      "sha256": "62599adfa0271eaad31a8d8d6ae06fc62725f68cc2f62e110afcceeaf81bd1b5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36UpperRecordCertified.lean",
+      "size_bytes": 36755,
+      "sha256": "436aaa6a0122aa97d4eb72eda263ebb41b32ac2f31ee9b151806e17eef4f1106",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos36UpperRecordCertified_planted_fail.lean",
+      "size_bytes": 3618,
+      "sha256": "f440a5b9b3211e2a2d65b1b30fecaa93062c936e1dcf99dd9d8319e57b4723dc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/b3_expr_pins.json",
+      "size_bytes": 4957,
+      "sha256": "d6d93aff03b4d379ad42a5dd110223a9e631184cb3baa5833f2575d9f4322952",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 68095,
+      "sha256": "211234ffc7dee35eb8932c8c539aea46abd78f89032c8965af89437d6d04cc2a",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}
