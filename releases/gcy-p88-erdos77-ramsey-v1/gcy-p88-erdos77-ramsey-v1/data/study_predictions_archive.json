@@ -1,0 +1,59 @@
+{
+  "schema": "gcy-study-predictions-archive/1",
+  "bundle_id": "gcy-p88-erdos77-ramsey-v1",
+  "external_timestamp_authority": false,
+  "provenance_note": "Pre-registered workspace predictions logged locally before optimization execution (2026-11-30T12:59:13Z UTC, sealed at 2026-11-30T12:59:25Z UTC with SHA-256 78e823a9e8aab72d67e3dbacee8021f13aa4caa6ef3fd29da776c5a2c525616d; no third-party external timestamp authority was used). Archived here sanitized alongside verified outcomes.",
+  "tracks": [
+    {
+      "track_id": "E77-SMOOTH-PUSH",
+      "recorded_utc": "2026-11-30T12:59:25Z",
+      "predictions_sha256": "78e823a9e8aab72d67e3dbacee8021f13aa4caa6ef3fd29da776c5a2c525616d",
+      "shipped_certificates": [
+        "data/smooth_stage1_cert.json",
+        "data/smooth_stage2_cert.json",
+        "data/smooth_stage3_cert.json",
+        "data/smooth_stage4_cert.json",
+        "data/smooth_stage5_cert.json"
+      ],
+      "predictions": [
+        {
+          "id": "P1_smooth_stage1_from_thm1",
+          "hypothesis": "Using a globally C^inf exponential-polynomial family F(lambda) with rational coefficients strictly concave on (0, 1] on ONLY the published arXiv:2407.19026v2 Theorem 1 (F_{0.03}) region, Stage 1 will certify limsup_{k->inf} R(k,k)^{1/k} <= 3.7825.",
+          "outcome": "Stage 1 (14,739 cells) certified <= 3.781161076010358014426361974755 in both 256-bit Arb and 160-bit pure stdlib QBall, improving by -0.018042 on GNNW v2 Theorem 1 (3.7992027396).",
+          "verdict": "HIT"
+        },
+        {
+          "id": "P2_multistage_smooth_convergence",
+          "hypothesis": "Iterating the C^inf bootstrap with two-sided Y_{F_reg} support on the (0, lambda_0] tail and [lambda_0, 1] will certify <= 3.7725 with stage-to-stage gains shrinking until gain < 1e-4.",
+          "outcome": "Converged in 5 non-circular stages (Stage 1: 3.781161, Stage 2: 3.772312, Stage 3: 3.771178, Stage 4: 3.770807, Stage 5: 3.770755719127262690495232969344), stopping when Stage 4 -> 5 gain fell to 5.1165e-5 < 1e-4.",
+          "verdict": "HIT"
+        },
+        {
+          "id": "P3_dual_exact_match_and_runtime",
+          "hypothesis": "Both 256-bit flint.arb and pure Python 3 stdlib exact-rational QBall (0 AST asserts, zero_write = True) will match within < 1e-12 across all stages, with pure-stdlib stages + controls completing in < 90s.",
+          "outcome": "Matched to <= 5e-30 across all 5 stages; pure-stdlib stage verification completed in 77.85s (< 90s), while adding all planted Python negative controls brought total pure-stdlib runtime above 90s (~94.4s in initial track; fast-sliced controls in release bundle).",
+          "verdict": "HIT_ACCURACY_PARTIAL_RUNTIME"
+        },
+        {
+          "id": "P4_audit_closures_and_controls",
+          "hypothesis": "Baking in all 4 hostile-audit fixes (tail denominator sign-flip guards, analytic (0, lambda_0] concavity, strict 0 < x, y < 1 domain check, and outward-rounded non-decimal exp/ln) will reject >= 10 isolated planted negative controls.",
+          "outcome": "All 4 audit gaps closed and 17/17 isolated planted Python negative controls (including resealed README headline-digit spoof and resealed Stage 5 data tamper) rejected in scripts/verify_bundle.py.",
+          "verdict": "HIT"
+        },
+        {
+          "id": "P5_lean_b3plus_and_controls",
+          "hypothesis": "Standalone zero-Mathlib Lean 4.34.1 core compiles with -DwarningAsError=true, passes CheckReplay at trustLevel = 0 (0 Classical.choice, 0 sorry, 0 native_decide), passes leanchecker rc=0, matches b3_expr_pins.json, and refutes >= 10 planted Lean controls.",
+          "outcome": "Confirmed: 138 constants, 12/12 pinned target theorems, 53/53 pinned local helper definitions, trustLevel = 0, classicalChoice = 0, leanchecker rc=0, and 12/12 planted Lean controls individually refuted.",
+          "verdict": "HIT"
+        }
+      ],
+      "prior_polynomial_comparison_computed": {
+        "evidence_tier": "COMPUTED",
+        "gnnw_v2_thm1_f03": "3.7992027396",
+        "poly12_stage1": "3.788508263759093155",
+        "poly12_stage2": "3.779277162782840647",
+        "poly12_stage3": "3.779126123854700817"
+      }
+    }
+  ]
+}

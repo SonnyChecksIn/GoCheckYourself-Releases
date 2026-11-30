@@ -1,0 +1,208 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p88-erdos77-ramsey-v1",
+  "version": "1.0.0",
+  "title": "Globally Smooth C-Infinity Bootstrap Upper Bound (<= 3.77075571912726269050) for Erdős Problem #77 via Dual Pure-Stdlib / 256-Bit Arb Certification and Lean 4.34.1 Kernel Replay",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-30",
+  "mirrored_utc": "2026-11-30T17:14:08Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24691384",
+    "version_doi": "10.5281/zenodo.24691384",
+    "concept_doi": "10.5281/zenodo.24691383",
+    "record_url": "https://zenodo.org/records/24691384",
+    "doi_url": "https://doi.org/10.5281/zenodo.24691384",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24691384.svg"
+  },
+  "archive": {
+    "filename": "gcy-p88-erdos77-ramsey-v1.zip",
+    "size_bytes": 958008,
+    "sha256": "3bd7765a096af7ef5c10adf8481ad42cc2950d5566ad497bce5d8a2d4ffafe28",
+    "md5": "0172f6ebc455f9ad45bccafcea2b4108",
+    "download_url": "https://zenodo.org/records/24691384/files/gcy-p88-erdos77-ramsey-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p88-erdos77-ramsey-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 22,
+    "sha256sums_entries": 21,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "lean/Erdos77RamseyCertified.lean"
+    ],
+    "target_declarations": 12,
+    "constants_replayed": 138,
+    "zero_axiom_declarations": 4,
+    "classical_choice_count": 0,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planted_lean_controls_rejected": 12,
+    "planted_python_controls_rejected": 17
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~72s (default stdlib QBall + Lean 4.34.1) / ~88s (--exact-stdlib --skip-lean) / ~158s (--with-arb --skip-lean)",
+    "sha256sums_entries": 21,
+    "total_inner_files": 22,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "The GCY Standard zero-write, zero-assert offline verifier: default and --exact-stdlib modes use 100% pure Python 3 stdlib only (160-bit QBall outward intervals across 69,159 cells + literature refutation sweeps + cross-document parity) plus standalone Lean 4.34.1 replay (138 consts, 12/12 targets [4 empty []], 53/53 helpers, 0 Classical.choice, leanchecker rc=0, 12/12 Lean + 17/17 Python controls rejected). Optional --with-arb cross-checks at 256-bit precision via python-flint (agreement <= 9.49e-31 across all 5 stages)."
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 787,
+      "sha256": "81bb5ee3b317bd715ba9c8a4e6de85606eeba66efe26b5873c1b2abbd1f0c5af",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_EVERYONE.md",
+      "size_bytes": 4126,
+      "sha256": "140eb81a6b9de73f6fa2a2bc0688f061b9b805ec7d7b9386821ef4aeed19be0e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "EXPLAINER_KIDS.md",
+      "size_bytes": 2343,
+      "sha256": "79b2cbf68401cfb5d8129b9921510f9c1ec1fc3135fe41433319a88dd92bbdf7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 657,
+      "sha256": "f93c8ee8353aed6ad25c82c3dcd0004750a10549d167b23a491d71831bf871ab",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANIFEST.json",
+      "size_bytes": 3684,
+      "sha256": "ff3b4d8b3935fa710337c674ad9529ad1342c8c07a7dec880c9b42cda0273266",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 45300,
+      "sha256": "16b726a228a86be7810a6f1895240883c43d3b7fcf0b0d5a855ed98f719d40c0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "size_bytes": 5935,
+      "sha256": "85abfcc7490b546dfd8196c4a53180bd0220dc4e3364fbf043f0be3aa472760b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7245,
+      "sha256": "b8a7e521e7150ace06c3d4062a6e599916a3ba986257ecd634206929b5588bc9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1900,
+      "sha256": "94eba9329fd3c08e1501510234712052bb19f764496399fb9c093c35a0d69bae",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/literature_counterexamples.json",
+      "size_bytes": 2873,
+      "sha256": "60f0b6e2bfbc4dd5d377a1e880ce92816c2a0906e2374ae7251bcdd669bafdf5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/smooth_stage1_cert.json",
+      "size_bytes": 707916,
+      "sha256": "ea8156bd0dcacd121dbd43909fe2f65b07a53019d249c7c7144b6bbc69fcd4ee",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/smooth_stage2_cert.json",
+      "size_bytes": 645372,
+      "sha256": "a521046a6d6693ecc4c45cbab672d1b9e5c26da28e722f5b3e7802ee3c2f9655",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/smooth_stage3_cert.json",
+      "size_bytes": 677100,
+      "sha256": "2a17963a0df8f3614b89b645121c6440f3549c62a240409badd3c0619a4da1f6",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/smooth_stage4_cert.json",
+      "size_bytes": 657996,
+      "sha256": "9285d3fdba70f4e530fce831b1be1db1cda361df169277b6b6de71458de31d7e",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/smooth_stage5_cert.json",
+      "size_bytes": 633468,
+      "sha256": "fe692f3b75ba5579f94ae69134908f0e3a7d38396984db42ef4145e25d79d115",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/study_predictions_archive.json",
+      "size_bytes": 4204,
+      "sha256": "096734096ff4f9c2a34651fc147b943333fda584bf4f329055667917d9f7c720",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 7041,
+      "sha256": "b8a20df28c6e2d99ecc2c4fc20371c7c3568f279f81c347e947dbdf698c53136",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos77RamseyCertified.lean",
+      "size_bytes": 21271,
+      "sha256": "3eda789923d59726fb3ba0cfd94e1416a8099587a69f1e929378078c103e01d4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Erdos77RamseyCertified_planted_fail.lean",
+      "size_bytes": 3728,
+      "sha256": "0ca573d865a159069343a0b25e501b301e22bb1da3e528a6503d9000f9e19790",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/b3_expr_pins.json",
+      "size_bytes": 10013,
+      "sha256": "c64c196727074a9044f88c4e04bd66da74432aed14811031b5aab1f4414cac33",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 110603,
+      "sha256": "167499dcd63ec3660dc36c779f39786d6be118c6dc8e5cbbb6133009114ede94",
+      "line_ending": "LF"
+    }
+  ],
+  "standard": "GCY-2"
+}

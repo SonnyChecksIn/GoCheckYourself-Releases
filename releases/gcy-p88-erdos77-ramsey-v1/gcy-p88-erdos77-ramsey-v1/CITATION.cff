@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle, certificate data, or formal core, please cite it as below."
+title: "Globally Smooth C-Infinity Bootstrap Upper Bound (<= 3.77075571912726269050) for Erdős Problem #77 via Dual Pure-Stdlib / 256-Bit Arb Certification and Lean 4.34.1 Kernel Replay"
+type: software
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org/reports/gcy-p88-erdos77-ramsey-v1/"
+keywords:
+  - "Go Check Yourself"
+  - "The GCY Standard"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Erdős Problem 77"
+  - "diagonal Ramsey numbers"
+  - "extremal combinatorics"
+  - "interval arithmetic"
+  - "bootstrap optimization"

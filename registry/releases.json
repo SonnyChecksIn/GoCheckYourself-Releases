@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-30T03:17:12Z",
+  "generated_utc": "2026-11-30T17:14:08Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -4635,6 +4635,130 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Continues gcy-p84 (10.5281/zenodo.24658044) and gcy-p41-v2 (10.5281/zenodo.24592093). Certifies three exact zero-float Erdős #36 upper witnesses (Step(75,264) <= 0.380855635425217376737542882933 [20d ceiling 0.38085563542521737674], half-grid Step(37,632) <= 0.380855635427321462566869479018, and quarter-grid discontinuous PL DG-1(18,816) <= 0.380855635428805365847588608097) paired with gcy-p84's continuum floor 0.38063177492070689062. Exact c* and external peer review remain strictly OPEN."
+    },
+    {
+      "slug": "gcy-p88-erdos77-ramsey-v1",
+      "version": "1.0.0",
+      "title": "Globally Smooth C-Infinity Bootstrap Upper Bound (<= 3.77075571912726269050) for Erdős Problem #77 via Dual Pure-Stdlib / 256-Bit Arb Certification and Lean 4.34.1 Kernel Replay",
+      "short_title": "Erdős #77 Smooth C-Infinity Bootstrap Upper Bound (<= 3.77075571912726269050)",
+      "category": "Extremal & Additive Combinatorics",
+      "domain": "Extremal Combinatorics & Computer-Assisted Proofs",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-11-30",
+      "zenodo_record_id": "24691384",
+      "version_doi": "10.5281/zenodo.24691384",
+      "concept_doi": "10.5281/zenodo.24691383",
+      "record_url": "https://zenodo.org/records/24691384",
+      "doi_url": "https://doi.org/10.5281/zenodo.24691384",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24691384.svg",
+      "archive_filename": "gcy-p88-erdos77-ramsey-v1.zip",
+      "archive_download_url": "https://zenodo.org/records/24691384/files/gcy-p88-erdos77-ramsey-v1.zip?download=1",
+      "archive_size_bytes": 958008,
+      "archive_sha256": "3bd7765a096af7ef5c10adf8481ad42cc2950d5566ad497bce5d8a2d4ffafe28",
+      "archive_md5": "0172f6ebc455f9ad45bccafcea2b4108",
+      "bundle_root_dir": "gcy-p88-erdos77-ramsey-v1",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Self-contained pure Python 3 standard library, 256-bit FLINT/Arb cross-checked, and standalone zero-Mathlib Lean 4.34.1 verification deposit (The GCY Standard) for Erdős Problem #77 (c_Ramsey = limsup_{k->inf} R(k,k)^{1/k}). Starting strictly from Gupta-Ndiaye-Norin-Wei (arXiv:2407.19026v2 Theorem 1 F_{0.03} <= 3.7992027396) in a globally C^inf exponential-polynomial family, five smooth bootstrap stages converge across 69,159 cells (14,739 + 13,436 + 14,097 + 13,699 + 13,188) to Stage 5 <= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050; smallest certified upper bound among cited works [1]-[14] as of 2026-11-30). Dual-checked by 160-bit pure-stdlib QBall and 256-bit flint.arb within <= 9.5e-31, paired with 12/12 Lean 4.34.1 theorems at trustLevel = 0 (4 empty [], 8 [propext, Quot.sound], 0 Classical.choice) and exact counterexample witness checks for arXiv:2603.15617v2 Appendix A.3 (3.6960839126) and Grinsztajn (3.791993699438612, relying on v1 Lemma 14 replaced by Lemma 15 in v2). Exact c_Ramsey, Lean unrolling of all 69,159 cells, and peer review stay OPEN.",
+      "headline_result": "5-stage non-circular smooth C^inf bootstrap for Erdős #77 (`c_Ramsey = limsup R(k,k)^{1/k}`): `Stage 5 <= 3.770755719127262690495232969344` (`20d` ceiling `3.77075571912726269050`; `-0.028447` below GNNW v2 `3.7992027396`, `-0.021238` below Grinsztajn `3.7919937`), dual-verified within `<= 9.5e-31` (`160`-bit pure-stdlib `QBall` + `256`-bit `flint.arb`, `69,159` cells), `12/12` Lean `4.34.1` targets (`138` consts, `53` helpers, `4` zero-axiom `[]`), and exact literature counterexample witnesses (`3.6960839126`, `3.791993699438612`).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CONDITIONAL",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Standalone zero-Mathlib Lean 4.34.1 formal core (lean/Erdos77RamseyCertified.lean, trustLevel = 0, 138 kernel constants, 12/12 target theorems [4 with [] empty axioms, 8 with [propext, Quot.sound]], 53/53 transitive helper SHA-256 pins = 65 kernel pins, 0 Classical.choice, 0 sorry, 0 native_decide, leanchecker rc = 0, 12/12 planted false Lean controls refuted under -DwarningAsError=true), including exact-integer Stage 5 series evaluation stage5_expF1_ub12 <= 3770755719128 (3.770755719128 at 10^{-12} scale), Stage 5 analytic (0, 10^{-4}] tail concavity/positivity (theorem7), and concrete witness arithmetic for 3.696 and v1 Lemma 14 (theorem8).",
+        "COMPUTED": "Full 5-stage non-circular smooth bootstrap verified across (0, 1] and 69,159 cells by scripts/verify_bundle.py (0 AST assert statements, zero_write = True) in pure Python 3 stdlib 160-bit outward-rounded QBall (--exact-stdlib) and 256-bit flint.arb (--with-arb), agreeing within <= 9.49e-31 across Stages 1-5 down to Stage 5 <= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050), plus cross-document headline parity, literature counterexample sweeps, and 17/17 isolated planted Python negative controls rejected (incl. resealed README 1-digit spoof and Stage 5 data tamper).",
+        "CONDITIONAL": "Written unrefereed analytic proofs in MANUSCRIPT.md Sections 2-3 connecting cited GNNW v2 Theorem 14 to two-sided R(F_reg) containment, split remainder tails, global (0, 1] concavity down to 0+, two-sided Y(lam) = gamma_Y * lam tail containment on (0, 10^{-4}], and real exp(F_5(1)) interpretation of Lean theorem9's integer bound.",
+        "CITED": "14 verified references [1]-[14]: Ramsey (1930), Erdős & Szekeres (1935), Erdős (1947), Thomason (1988), Conlon (2009), Sah (2023), Campos-Griffiths-Morris-Sahasrabudhe (2026), Gupta-Ndiaye-Norin-Wei (2024 v1, 2026 v2 Theorem 1/14/Lemma 15) & Ndiaye (2025), Wang et al. (2026, arXiv:2603.15617v2), Grinsztajn (2026), Balister et al. (2026), Bloom (2026, #77), de Moura-Ullrich-Lean 4 Team (2026), Johansson-FLINT/Arb (2026), and Sonny (2026).",
+        "OPEN": "Exact c_Ramsey, improving lower bounds above sqrt(2), Lean mechanization of all 69,159 cell sweeps and continuum reductions, whether tighter true upper bounds exist beyond the refuted 3.696 and 3.7919937 proof certificates, and third-party peer review stay OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/Erdos77RamseyCertified.lean"
+        ],
+        "target_declarations": 12,
+        "constants_replayed": 138,
+        "zero_axiom_declarations": 4,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 12,
+        "planted_python_controls_rejected": 17
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~72s (default stdlib QBall + Lean 4.34.1) / ~88s (--exact-stdlib --skip-lean) / ~158s (--with-arb --skip-lean)",
+        "sha256sums_entries": 21,
+        "total_inner_files": 22,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "The GCY Standard zero-write, zero-assert offline verifier: default and --exact-stdlib modes use 100% pure Python 3 stdlib only (160-bit QBall outward intervals across 69,159 cells + literature refutation sweeps + cross-document parity) plus standalone Lean 4.34.1 replay (138 consts, 12/12 targets [4 empty []], 53/53 helpers, 0 Classical.choice, leanchecker rc=0, 12/12 Lean + 17/17 Python controls rejected). Optional --with-arb cross-checks at 256-bit precision via python-flint (agreement <= 9.49e-31 across all 5 stages)."
+      },
+      "credits": [
+        "F. P. Ramsey (1930), P. Erdős & G. Szekeres (1935), and P. Erdős (1947)",
+        "A. Thomason (1988), D. Conlon (2009), and A. Sah (2023)",
+        "M. Campos, S. Griffiths, R. Morris & J. Sahasrabudhe (2026) and P. Balister et al. (2026)",
+        "P. Gupta, N. Ndiaye, S. Norin & L. Wei (2024, 2026, arXiv:2407.19026 v1/v2) and N. Ndiaye (2025)",
+        "E. Y. Wang et al. (2026, arXiv:2603.15617v2), M. Grinsztajn (2026), and T. F. Bloom & Erdős Problems contributors (2026)",
+        "L. de Moura, S. Ullrich & the Lean 4 Team (2026) and F. Johansson & the FLINT / Arb Team (2026)"
+      ],
+      "open_boundaries": [
+        "Exact limit c_Ramsey = limsup_{k->inf} R(k,k)^{1/k} and improving lower bounds above sqrt(2) remain strictly OPEN.",
+        "Lean-kernel unrolling of all 69,159 cell interval evaluations across Stages 1-5 and formalizing written Section 2-3 analytic tail/concavity reductions inside Lean remain OPEN.",
+        "Whether tighter true upper bounds exist beyond the refuted 3.6960839126 and 3.7919937 proof certificates, and independent third-party specialist peer review, remain strictly OPEN."
+      ],
+      "related_links": [
+        {
+          "label": "Experts Report on Go Check Yourself",
+          "url": "https://gocheckyourself.org/reports/gcy-p88-erdos77-ramsey-v1/",
+          "relation": "Documented By"
+        },
+        {
+          "label": "Plain-English Everyone Edition",
+          "url": "https://gocheckyourself.org/reports/gcy-p88-erdos77-ramsey-v1/everyone/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "The GCY Standard (Gates G1-G11)",
+          "url": "https://gocheckyourself.org/standard/",
+          "relation": "Supplemented By"
+        },
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24691383",
+          "relation": "Concept Record"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "The GCY Standard",
+        "Lean 4",
+        "Erdős Problem 77",
+        "diagonal Ramsey numbers",
+        "extremal combinatorics",
+        "interval arithmetic",
+        "bootstrap optimization"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Standalone 5-stage smooth C^inf bootstrap starting strictly from GNNW v2 Theorem 1 (3.7992027396) across 69,159 cells to Stage 5 <= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050), dual-verified in pure-stdlib QBall and 256-bit Arb (<= 9.5e-31), with 12/12 Lean 4.34.1 kernel targets and exact literature counterexample witnesses for 3.6960839126 and 3.791993699438612. Exact c_Ramsey and peer review stay OPEN."
     }
   ]
 }

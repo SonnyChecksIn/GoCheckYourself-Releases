@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gcy-p88-erdos77-ramsey-v1 — Erdős #77 Smooth C-Infinity Bootstrap Upper Bound (&lt;= 3.77075571912726269050) | Go Check Yourself Mirror</title>
+  <meta name="description" content="Self-contained pure Python 3 standard library, 256-bit FLINT/Arb cross-checked, and standalone zero-Mathlib Lean 4.34.1 verification deposit (The GCY Standard) for Erdős Problem #77 (c_Ramsey = limsup_{k-&gt;inf} R(k,k)^{1/k}). Starting strictly from Gupta-Ndiaye-Norin-Wei (arXiv:2407.19026v2 Theorem 1 F_{0.03} &lt;= 3.7992027396) in a globally C^inf exponential-polynomial family, five smooth bootstrap stages converge across 69,159 cells (14,739 + 13,436 + 14,097 + 13,699 + 13,188) to Stage 5 &lt;= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050; smallest certified upper bound among cited works [1]-[14] as of 2026-11-30). Dual-checked by 160-bit pure-stdlib QBall and 256-bit flint.arb within &lt;= 9.5e-31, paired with 12/12 Lean 4.34.1 theorems at trustLevel = 0 (4 empty [], 8 [propext, Quot.sound], 0 Classical.choice) and exact counterexample witness checks for arXiv:2603.15617v2 Appendix A.3 (3.6960839126) and Grinsztajn (3.791993699438612, relying on v1 Lemma 14 replaced by Lemma 15 in v2). Exact c_Ramsey, Lean unrolling of all 69,159 cells, and peer review stay OPEN.">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Go Check Yourself Zenodo Mirror Home">
+        <span class="brand-mark">GCY</span>
+        <span class="brand-text">
+          <span class="brand-name">GO CHECK YOURSELF</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; The GCY Standard</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../../index.html" class="is-active">Releases</a>
+          <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+          <a href="../../standard/index.html">The GCY Standard</a>
+          <a href="../../index.html#verify">Verify Locally</a>
+          <a href="../../index.html#shoulders">Prior Work</a>
+          <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+          <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">Night</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../index.html">Archive</a> <span>/</span> <span>Extremal &amp; Additive Combinatorics</span> <span>/</span> <span>gcy-p88-erdos77-ramsey-v1</span>
+    </nav>
+
+    <section class="release-hero">
+      <div class="card-meta">
+        <span class="slug-code">gcy-p88-erdos77-ramsey-v1</span>
+        <span class="meta-sep">&middot;</span>
+        <span class="domain-label">Extremal &amp; Additive Combinatorics</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Version 1.0.0</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Published UTC 2026-11-30</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Author: Sonny</span>
+        <span class="meta-sep">&middot;</span>
+        <span>CC-BY-4.0</span>
+      </div>
+      <h1>Globally Smooth C-Infinity Bootstrap Upper Bound (&lt;= 3.77075571912726269050) for Erdős Problem #77 via Dual Pure-Stdlib / 256-Bit Arb Certification and Lean 4.34.1 Kernel Replay</h1>
+      
+      <p class="hero-lead">5-stage non-circular smooth C^inf bootstrap for Erdős #77 (<code>c_Ramsey = limsup R(k,k)^{1/k}</code>): <code>Stage 5 &lt;= 3.770755719127262690495232969344</code> (<code>20d</code> ceiling <code>3.77075571912726269050</code>; <code>-0.028447</code> below GNNW v2 <code>3.7992027396</code>, <code>-0.021238</code> below Grinsztajn <code>3.7919937</code>), dual-verified within <code>&lt;= 9.5e-31</code> (<code>160</code>-bit pure-stdlib <code>QBall</code> + <code>256</code>-bit <code>flint.arb</code>, <code>69,159</code> cells), <code>12/12</code> Lean <code>4.34.1</code> targets (<code>138</code> consts, <code>53</code> helpers, <code>4</code> zero-axiom <code>[]</code>), and exact literature counterexample witnesses (<code>3.6960839126</code>, <code>3.791993699438612</code>).</p>
+      <div class="card-tags"><span class="ev-tag ev-proved">PROVED</span><span class="ev-tag ev-computed">COMPUTED</span><span class="ev-tag ev-conditional">CONDITIONAL</span><span class="ev-tag ev-cited">CITED</span><span class="ev-tag ev-open">OPEN</span></div>
+      <div class="badge-row">
+        <a href="https://doi.org/10.5281/zenodo.24691384" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="225" height="22" role="img" aria-label="DOI: 10.5281/zenodo.24691384"><rect width="46" height="22" rx="2" fill="#232A34"/><rect x="46" width="179" height="22" rx="2" fill="#1B4965"/><rect x="46" width="3" height="22" fill="#1B4965"/><text x="23" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">DOI</text><text x="135" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24691384</text></svg></a>
+        <a href="https://doi.org/10.5281/zenodo.24691383" target="_blank" rel="noopener"><svg class="doi-svg" xmlns="http://www.w3.org/2000/svg" width="267" height="22" role="img" aria-label="CONCEPT DOI: 10.5281/zenodo.24691383"><rect width="88" height="22" rx="2" fill="#232A34"/><rect x="88" width="179" height="22" rx="2" fill="#1B4965"/><rect x="88" width="3" height="22" fill="#1B4965"/><text x="44" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600">CONCEPT DOI</text><text x="177" y="15" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace,Consolas,monospace" font-size="11">10.5281/zenodo.24691383</text></svg></a>
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="https://zenodo.org/records/24691384" target="_blank" rel="noopener">Open Zenodo Record</a>
+        <a class="btn btn-secondary" href="https://zenodo.org/records/24691384/files/gcy-p88-erdos77-ramsey-v1.zip?download=1" target="_blank" rel="noopener">Download Official Zip (935.55 KiB · 958,008 B)</a>
+        <a class="btn btn-secondary" href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/tree/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1" target="_blank" rel="noopener">Browse Unpacked Tree on GitHub</a>
+      </div>
+      <p class="scope-callout"><strong>Scope Note:</strong> Standalone 5-stage smooth C^inf bootstrap starting strictly from GNNW v2 Theorem 1 (3.7992027396) across 69,159 cells to Stage 5 &lt;= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050), dual-verified in pure-stdlib QBall and 256-bit Arb (&lt;= 9.5e-31), with 12/12 Lean 4.34.1 kernel targets and exact literature counterexample witnesses for 3.6960839126 and 3.791993699438612. Exact c_Ramsey and peer review stay OPEN.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Archive Cryptographic Identity</h2>
+      <div class="hash-grid">
+        <div class="hash-line">
+          <span class="hash-label">Archive Filename</span>
+          <code>gcy-p88-erdos77-ramsey-v1.zip</code>
+          <span class="small-note">935.55 KiB · 958,008 B</span>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive SHA-256</span>
+          <code>3bd7765a096af7ef5c10adf8481ad42cc2950d5566ad497bce5d8a2d4ffafe28</code>
+          <button type="button" class="copy-btn" data-copy="3bd7765a096af7ef5c10adf8481ad42cc2950d5566ad497bce5d8a2d4ffafe28">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Archive MD5</span>
+          <code>0172f6ebc455f9ad45bccafcea2b4108</code>
+          <button type="button" class="copy-btn" data-copy="0172f6ebc455f9ad45bccafcea2b4108">Copy</button>
+        </div>
+        <div class="hash-line">
+          <span class="hash-label">Version DOI</span>
+          <code>10.5281/zenodo.24691384</code>
+          <button type="button" class="copy-btn" data-copy="10.5281/zenodo.24691384">Copy</button>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="panel">
+      <h2>Lean 4.34.1 &amp; Offline Verification Receipt</h2>
+      <dl class="receipt-grid">
+        <div><dt>Verification Standard &amp; Tier</dt><dd>The GCY Standard (G1–G11) &middot; Tier 5</dd></div>
+        <div><dt>Lean Toolchain</dt><dd><code>leanprover/lean4:v4.34.1</code> (Zero Mathlib)</dd></div>
+        <div><dt>Kernel Replay</dt><dd><code>trustLevel = 0</code> &middot; 1 module(s) &middot; 12 targets &middot; 138 constants</dd></div>
+        <div><dt>Axiom Footprint</dt><dd><code>propext, Quot.sound</code> &middot; <code>0 Classical.choice</code></dd></div>
+        <div><dt>Planted Negative Controls</dt><dd>12 Lean + 17 Python rejected</dd></div>
+        <div><dt>Payload Integrity</dt><dd>21 entries in <code>SHA256SUMS.txt</code> &middot; 22 total inner files &middot; 0 CRLF-preserved</dd></div>
+        <div><dt>Python Dependencies</dt><dd><code>stdlib</code></dd></div>
+        <div><dt>Expected Runtime</dt><dd>~72s (default stdlib QBall + Lean 4.34.1) / ~88s (--exact-stdlib --skip-lean) / ~158s (--with-arb --skip-lean)</dd></div>
+      </dl>
+
+      <h3>Offline Verification Commands</h3>
+      <div class="cmd-stack">
+        <div class="cmd-line">
+          <span class="hash-label">Via Mirror Runner</span>
+          <code>python -O -I scripts/verify_all.py --release gcy-p88-erdos77-ramsey-v1</code>
+          <button type="button" class="copy-btn" data-copy="python -O -I scripts/verify_all.py --release gcy-p88-erdos77-ramsey-v1">Copy</button>
+        </div>
+        <div class="cmd-line">
+          <span class="hash-label">Direct Bundle Run</span>
+          <code>cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 &amp;&amp; python -O -I scripts/verify_bundle.py</code>
+          <button type="button" class="copy-btn" data-copy="cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 &amp;&amp; python -O -I scripts/verify_bundle.py">Copy</button>
+        </div>
+        <div class="cmd-line"><span class="hash-label">Python-only (--skip-lean)</span><code>cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --skip-lean">Copy</button></div>
+        <div class="cmd-line"><span class="hash-label">Pure Stdlib (--exact-stdlib)</span><code>cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean</code><button type="button" class="copy-btn" data-copy="cd releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1 &amp;&amp; python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean">Copy</button></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Boundaries &amp; Explicit Open Limits</h2>
+      <div class="ev-breakdown">
+        <div class="ev-row"><span class="ev-tag ev-proved">PROVED</span><p>Standalone zero-Mathlib Lean 4.34.1 formal core (lean/Erdos77RamseyCertified.lean, trustLevel = 0, 138 kernel constants, 12/12 target theorems [4 with [] empty axioms, 8 with [propext, Quot.sound]], 53/53 transitive helper SHA-256 pins = 65 kernel pins, 0 Classical.choice, 0 sorry, 0 native_decide, leanchecker rc = 0, 12/12 planted false Lean controls refuted under -DwarningAsError=true), including exact-integer Stage 5 series evaluation stage5_expF1_ub12 &lt;= 3770755719128 (3.770755719128 at 10^{-12} scale), Stage 5 analytic (0, 10^{-4}] tail concavity/positivity (theorem7), and concrete witness arithmetic for 3.696 and v1 Lemma 14 (theorem8).</p></div><div class="ev-row"><span class="ev-tag ev-computed">COMPUTED</span><p>Full 5-stage non-circular smooth bootstrap verified across (0, 1] and 69,159 cells by scripts/verify_bundle.py (0 AST assert statements, zero_write = True) in pure Python 3 stdlib 160-bit outward-rounded QBall (--exact-stdlib) and 256-bit flint.arb (--with-arb), agreeing within &lt;= 9.49e-31 across Stages 1-5 down to Stage 5 &lt;= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050), plus cross-document headline parity, literature counterexample sweeps, and 17/17 isolated planted Python negative controls rejected (incl. resealed README 1-digit spoof and Stage 5 data tamper).</p></div><div class="ev-row"><span class="ev-tag ev-conditional">CONDITIONAL</span><p>Written unrefereed analytic proofs in MANUSCRIPT.md Sections 2-3 connecting cited GNNW v2 Theorem 14 to two-sided R(F_reg) containment, split remainder tails, global (0, 1] concavity down to 0+, two-sided Y(lam) = gamma_Y * lam tail containment on (0, 10^{-4}], and real exp(F_5(1)) interpretation of Lean theorem9&#x27;s integer bound.</p></div><div class="ev-row"><span class="ev-tag ev-cited">CITED</span><p>14 verified references [1]-[14]: Ramsey (1930), Erdős &amp; Szekeres (1935), Erdős (1947), Thomason (1988), Conlon (2009), Sah (2023), Campos-Griffiths-Morris-Sahasrabudhe (2026), Gupta-Ndiaye-Norin-Wei (2024 v1, 2026 v2 Theorem 1/14/Lemma 15) &amp; Ndiaye (2025), Wang et al. (2026, arXiv:2603.15617v2), Grinsztajn (2026), Balister et al. (2026), Bloom (2026, #77), de Moura-Ullrich-Lean 4 Team (2026), Johansson-FLINT/Arb (2026), and Sonny (2026).</p></div><div class="ev-row"><span class="ev-tag ev-open">OPEN</span><p>Exact c_Ramsey, improving lower bounds above sqrt(2), Lean mechanization of all 69,159 cell sweeps and continuum reductions, whether tighter true upper bounds exist beyond the refuted 3.696 and 3.7919937 proof certificates, and third-party peer review stay OPEN.</p></div>
+      </div>
+      <h3>Open Boundaries <span class="ev-tag ev-open">OPEN</span></h3>
+      <ul class="open-list"><li>Exact limit c_Ramsey = limsup_{k-&gt;inf} R(k,k)^{1/k} and improving lower bounds above sqrt(2) remain strictly OPEN.</li><li>Lean-kernel unrolling of all 69,159 cell interval evaluations across Stages 1-5 and formalizing written Section 2-3 analytic tail/concavity reductions inside Lean remain OPEN.</li><li>Whether tighter true upper bounds exist beyond the refuted 3.6960839126 and 3.7919937 proof certificates, and independent third-party specialist peer review, remain strictly OPEN.</li></ul>
+    </section>
+
+    <section class="panel manuscript-overview">
+      <h2>Bundled Manuscript Overview (<code>MANUSCRIPT.md</code>)</h2>
+      <p class="small-note">Excerpt rendered directly from the bit-identical mirrored manuscript. Read the complete file in <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a>.</p>
+      <div class="prose">
+        <ul><li><strong>Author:</strong> Sonny (<code>https://gocheckyourself.org</code>)</li><li><strong>Deposit ID:</strong> <code>gcy-p88-erdos77-ramsey-v1</code> (The GCY Standard, <code>gcy-standard/2026</code>, Gates G1–G11)</li><li><strong>License:</strong> Creative Commons Attribution 4.0 International (<code>CC-BY-4.0</code>, see <code>LICENSE-CC-BY-4.0.txt</code>)</li><li><strong>AMS / MSC Classification:</strong> <code>05C55</code>, <code>05D10</code> (Primary); <code>65G20</code>, <code>68V15</code> (Secondary)</li></ul>
+<h3>Abstract</h3>
+<p>For Erdős Problem #77 — determining the exponential growth constant $c_{\mathrm{Ramsey}} := \limsup_{k \to \infty} R(k, k)^{1/k}$ of diagonal two-color Ramsey numbers [1], [2], [3], [11] — we certify the upper bound $$\limsup_{k \to \infty} R(k, k)^{1/k} \le \mathbf{3.770755719127262690495232969344} \qquad \bigl(\text{20-digit outward ceiling } 3.77075571912726269050;\; \text{COMPUTED (cert)} + \text{PAPER PROOF} + \text{CITED [7]}\bigr),$$ the smallest certified upper bound among the cited works <code>[1]–[14]</code> as of <code>2026-11-30</code>. Starting non-circularly from the published uniform off-diagonal rate theorem (<code>F_{0.03}</code>, <code>e^{F_{0.03}(1)} &lt;= 3.799202739615937197...</code>, commonly quoted as <code>3.7992027396</code>) of Gupta, Ndiaye, Norin, and Wei (<code>arXiv:2407.19026v2</code> Theorem 1 and Theorem 14 [7]), we iterate five bootstrap stages within a compact rational-parameterized $C^\infty$ exponential-polynomial family $F_s(\lambda) = \lambda\ln(1/\lambda) + \sum_{m=1}^{5} p_m\lambda^m + \sum_{j=1}^{7} c_j(1 - e^{-2^{j-1}\lambda})$ on $(0, 1]$. Replacing the restrictive Erdős–Szekeres tail $Y = 1 - X$ on $(0, 10^{-4}]$ by a two-sided region-admissible tail $Y(\lambda) = \gamma_Y\lambda$ lifts the slope ceiling $s_0 \ge -0.3008$ to $s_0 = -0.358235$, allowing the 5-stage chain to descend monotonically (<code>3.781161</code> $\to$ <code>3.772312</code> $\to$ <code>3.771178</code> $\to$ <code>3.770807</code> $\to$ <code>3.770756</code>) until stage-to-stage gain falls below <code>1e-4</code> (<code>5.1165e-5</code>).</p>
+<p>All claims are separated into five explicit evidence tiers. A standalone zero-Mathlib Lean <code>4.34.1</code> core (<code>lean/Erdos77RamseyCertified.lean</code>, <code>138</code> constants, <code>12</code> pinned target theorems, <code>53</code> pinned transitive helper definitions, <code>trustLevel = 0</code>, <code>classicalChoice = 0</code>, <code>leanchecker rc = 0</code>, <code>12/12</code> planted false Lean controls refuted) formally proves (<code>PROVED (theorem)</code>) the concave endpoint cell reduction, convex tangent lower bounds, two-sided region orientation rule, domain positivity guard, tail denominator sign-flip guard, alternating-series monotonicity, Stage 5 analytic tail concavity down to $0^+$, concrete literature counterexample witness arithmetic, exact-integer Stage 5 series evaluation (<code>stage5_expF1_ub12 &lt;= 3770755719128</code>, corresponding to <code>3.770755719128</code> at $10^{-12}$ scale), exact-integer stage improvement ordering, and gap-free cover soundness. Interpreting those exact-integer <code>invE_*</code>/<code>stage5_*</code> series bounds as real $\exp(F_5(1))$ rests on <code>PAPER PROOF (UNREFEREED)</code> and independent dual interval sweeps (<code>COMPUTED (cert)</code>), while linking $\exp(F_5(1))$ to $\limsup_{k\to\infty} R(k, k)^{1/k}$ rests on <code>CITED</code> Theorems 1 and 14 (<code>arXiv:2407.19026v2</code> [7]) combined with those <code>COMPUTED (cert)</code> sweeps and <code>PAPER PROOF</code> Sections 2–3. Independent dual interval sweeps (<code>COMPUTED (cert)</code>) in zero-dependency pure Python 3 stdlib (<code>160</code>-bit fixed-point <code>QBall</code> with proved Taylor/Lagrange remainder bounds, <code>0</code> AST <code>assert</code>s, <code>zero_write = True</code>) and <code>256</code>-bit <code>flint.arb</code> [13] agree within <code>&lt;= 9.5e-31</code> across all five stages and reject <code>17/17</code> isolated planted Python negative controls, while analytic tail/concavity reductions appear as <code>PAPER PROOF (UNREFEREED)</code> in Section 3. Independently, Section 4 presents factual audits of the <code>3.6960839126</code> (<code>arXiv:2603.15617v2</code> Appendix A.3 [8]) and <code>3.791993699438612</code> (<code>maaxgrin/ramsey-3792-bound</code> [9]) certificates, refuting those published proof certificates without taking a position on whether tighter upper bounds exist (<code>OPEN</code>). The exact value of $c_{\mathrm{Ramsey}}$, lower bounds above $\sqrt{2}$ [3], Lean-kernel execution of the full interval sweeps, and external peer review remain strictly <strong><code>OPEN</code></strong>.</p>
+<h3>1. Claim Taxonomy, Cryptographic Anchor &amp; Formal-to-Informal Bridge</h3>
+<h4>1.1 Background and Headline Ledger</h4>
+<p>Ramsey [1] established the finiteness of two-color Ramsey numbers $R(k, \ell)$, and Erdős and Szekeres [2] proved $R(k, \ell) \le \binom{k+\ell-2}{k-1}$, giving $R(k, k) \le 4^{k}$. Following polynomial improvements by Thomason, Conlon, and Sah [4], Campos, Griffiths, Morris, and Sahasrabudhe [5] achieved an exponential reduction below $4^k$ (<code>arXiv:2303.09521</code>, Ann. of Math. 2026; shortened in Balister et al. [10]). Gupta, Ndiaye, Norin, and Wei (<code>arXiv:2407.19026v1</code> [6], <code>arXiv:2407.19026v2</code> [7]) simplified the inductive formulation and optimized the off-diagonal exponent $R(k, \ell) \le \exp(F(\ell/k)k + o(k))$ for $1 \le \ell \le k$, establishing $c_{\mathrm{Ramsey}} \le e^{F_{0.03}(1)} \le 3.799202739615937197\ldots$ (<code>3.7992027396</code>) via Theorem 1 and Theorem 14 [7].</p>
+<h4>1.2 Root Cryptographic Integrity Anchor and Strict Five-Tier Discipline</h4>
+<p>The published archive SHA-256 digest of <code>gcy-p88-erdos77-ramsey-v1.zip</code> is the <strong>root cryptographic integrity anchor</strong> for this verification deposit. A user verifies the downloaded <code>.zip</code> archive directly against that published root SHA-256 digest; inside the unpacked archive, <code>SHA256SUMS.txt</code> seals every archive member except itself 1-to-1 across <code>data/</code>, <code>lean/</code>, and <code>scripts/</code>, <code>MANIFEST.json</code> records exact byte lengths and SHA-256 digests for all payload files, and <code>scripts/verify_bundle.py</code> (<code>0</code> Python AST <code>assert</code> statements, <code>zero_write = True</code>) executes:</p>
+<ul><li><strong>Stage 0 (Archive Integrity):</strong> Verifies every unpacked member against <code>SHA256SUMS.txt</code> and <code>MANIFEST.json</code> (which are in turn anchored by the published archive SHA-256 digest) and verifies a before/after filesystem snapshot for zero writes inside the unpacked bundle.</li><li><strong>Stage 1 (AST, Hygiene &amp; Cross-Document Parity):</strong> Confirms zero <code>assert</code> nodes, zero third-party imports under <code>--exact-stdlib</code>, LF-only UTF-8 formatting, zero disallowed paths/emails/AI-process/hype markers, live certificate-derived headline-bound and coefficient parity across <code>README.md</code>, <code>MANUSCRIPT.md</code>, <code>EXPLAINER_EVERYONE.md</code>, <code>EXPLAINER_KIDS.md</code>, and <code>PROVENANCE.md</code>, presence of all 12 Lean theorem names, <code>[1]</code>–<code>[14]</code> bibliography alignment, and <code>external_timestamp_authority: false</code> in <code>data/study_predictions_archive.json</code>.</li><li><strong>Stage 2 (Dual Smooth Bootstrap &amp; Literature Verification):</strong> Verifies all 5 smooth stages (<code>smooth_stage1_cert.json</code>..<code>smooth_stage5_cert.json</code>) and <code>literature_counterexamples.json</code> in <code>160</code>-bit pure Python 3 stdlib <code>QBall</code> (and optionally in <code>256</code>-bit <code>flint.arb</code> via <code>--with-arb</code>, checking agreement <code>&lt;= 1e-28</code>).</li><li><strong>Stage 3 (<code>17/17</code> Planted Python Negative Controls):</strong> Confirms isolated rejection of <code>17</code> tampered inputs, including resealed <code>README.md</code> 1-digit headline spoof and resealed Stage 5 data tamper.</li><li><strong>Stage 4 (Lean <code>4.34.1</code> <code>B3+/B4+</code> Replay):</strong> Fail-closed <code>--lean</code> and <code>LEAN_BIN</code> resolution with <code>PATH</code> prepending and runtime <code>lean --version</code> verification, <code>-DwarningAsError=true</code> temp compilation, <code>CheckReplay.lean</code> kernel replay (<code>trustLevel = 0</code>, <code>classicalChoice = 0</code>, <code>12</code> target <code>DECL_TYPE</code> and <code>53</code> helper <code>LOCAL_DECL</code> SHA-256 pins verified against <code>lean/b3_expr_pins.json</code>), <code>leanchecker</code> check (<code>rc = 0</code>), and individual compilation rejection of <code>12/12</code> planted false Lean controls.</li></ul>
+<p>Evidence tags throughout strictly separate:</p>
+<ul><li><strong><code>PROVED (theorem)</code></strong>: Mechanized zero-Mathlib Lean <code>4.34.1</code> kernel proofs (<code>Erdos77RamseyCertified.lean</code>).</li><li><strong><code>COMPUTED (cert)</code></strong>: Outward-rounded <code>160</code>-bit <code>QBall</code> and <code>256</code>-bit <code>flint.arb</code> interval verifications and literature refutation sweeps (<code>scripts/verify_bundle.py</code>).</li><li><strong><code>PAPER PROOF (UNREFEREED)</code></strong>: Self-contained written mathematical arguments in Sections 2 and 3.</li><li><strong><code>CITED</code></strong>: Results from <code>[1]–[14]</code>.</li><li><strong><code>OPEN</code></strong>: Unresolved questions and non-goals explicitly outside machine certification.</li></ul>
+<h4>1.3 Formal-to-Informal Bridge &amp; Explicit Non-Goals (<code>OPEN</code>)</h4>
+<p><strong>Explicit Non-Goals (<code>OPEN</code>):</strong></p>
+<ul><li>Lean <code>4.34.1</code> does NOT import Mathlib or formalize real Lebesgue/graph-theoretic Ramsey theory (<code>arXiv:2407.19026v2</code> Theorem 1 and Theorem 14 [7] are <strong><code>CITED</code></strong> mathematical foundations).</li><li>Full <code>69,159</code>-cell interval sweeps across Stages 1–5 are verified by dual independent interval arithmetic (<code>160</code>-bit pure Python <code>QBall</code> and <code>256</code>-bit <code>flint.arb</code>, <strong><code>COMPUTED (cert)</code></strong>), not replayed cell-by-cell inside the Lean kernel.</li><li>Numerical optimization scripts used to discover the 10-decimal coefficients (<code>p_m, c_j, c_M, gamma_Y</code>) and node meshes play zero logical role in certification; validity depends solely on the shipped certificates passing all interval, analytic, and Lean checks.</li><li>Determining the exact Ramsey limit $c_{\mathrm{Ramsey}}$, improving lower bounds above $\sqrt{2}$, and independent third-party specialist peer review remain strictly <strong><code>OPEN</code></strong>.</li></ul>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Bit-Identical Unpacked File Manifest (22 files)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Path inside <code>gcy-p88-erdos77-ramsey-v1/</code></th><th class="num">Size</th><th>Line Ending</th><th>SHA-256</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/CITATION.cff" target="_blank" rel="noopener"><code>CITATION.cff</code></a></td><td class="num">787 B</td><td><span class="le-tag">LF</span></td><td><code title="81bb5ee3b317bd715ba9c8a4e6de85606eeba66efe26b5873c1b2abbd1f0c5af">81bb5ee3b317bd71&hellip;</code> <button type="button" class="copy-btn" data-copy="81bb5ee3b317bd715ba9c8a4e6de85606eeba66efe26b5873c1b2abbd1f0c5af">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/EXPLAINER_EVERYONE.md" target="_blank" rel="noopener"><code>EXPLAINER_EVERYONE.md</code></a></td><td class="num">4,126 B</td><td><span class="le-tag">LF</span></td><td><code title="140eb81a6b9de73f6fa2a2bc0688f061b9b805ec7d7b9386821ef4aeed19be0e">140eb81a6b9de73f&hellip;</code> <button type="button" class="copy-btn" data-copy="140eb81a6b9de73f6fa2a2bc0688f061b9b805ec7d7b9386821ef4aeed19be0e">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/EXPLAINER_KIDS.md" target="_blank" rel="noopener"><code>EXPLAINER_KIDS.md</code></a></td><td class="num">2,343 B</td><td><span class="le-tag">LF</span></td><td><code title="79b2cbf68401cfb5d8129b9921510f9c1ec1fc3135fe41433319a88dd92bbdf7">79b2cbf68401cfb5&hellip;</code> <button type="button" class="copy-btn" data-copy="79b2cbf68401cfb5d8129b9921510f9c1ec1fc3135fe41433319a88dd92bbdf7">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/LICENSE-CC-BY-4.0.txt" target="_blank" rel="noopener"><code>LICENSE-CC-BY-4.0.txt</code></a></td><td class="num">657 B</td><td><span class="le-tag">LF</span></td><td><code title="f93c8ee8353aed6ad25c82c3dcd0004750a10549d167b23a491d71831bf871ab">f93c8ee8353aed6a&hellip;</code> <button type="button" class="copy-btn" data-copy="f93c8ee8353aed6ad25c82c3dcd0004750a10549d167b23a491d71831bf871ab">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/MANIFEST.json" target="_blank" rel="noopener"><code>MANIFEST.json</code></a></td><td class="num">3,684 B</td><td><span class="le-tag">LF</span></td><td><code title="ff3b4d8b3935fa710337c674ad9529ad1342c8c07a7dec880c9b42cda0273266">ff3b4d8b3935fa71&hellip;</code> <button type="button" class="copy-btn" data-copy="ff3b4d8b3935fa710337c674ad9529ad1342c8c07a7dec880c9b42cda0273266">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a></td><td class="num">45,300 B</td><td><span class="le-tag">LF</span></td><td><code title="16b726a228a86be7810a6f1895240883c43d3b7fcf0b0d5a855ed98f719d40c0">16b726a228a86be7&hellip;</code> <button type="button" class="copy-btn" data-copy="16b726a228a86be7810a6f1895240883c43d3b7fcf0b0d5a855ed98f719d40c0">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/PROVENANCE.md" target="_blank" rel="noopener"><code>PROVENANCE.md</code></a></td><td class="num">5,935 B</td><td><span class="le-tag">LF</span></td><td><code title="85abfcc7490b546dfd8196c4a53180bd0220dc4e3364fbf043f0be3aa472760b">85abfcc7490b546d&hellip;</code> <button type="button" class="copy-btn" data-copy="85abfcc7490b546dfd8196c4a53180bd0220dc4e3364fbf043f0be3aa472760b">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/README.md" target="_blank" rel="noopener"><code>README.md</code></a></td><td class="num">7,245 B</td><td><span class="le-tag">LF</span></td><td><code title="b8a7e521e7150ace06c3d4062a6e599916a3ba986257ecd634206929b5588bc9">b8a7e521e7150ace&hellip;</code> <button type="button" class="copy-btn" data-copy="b8a7e521e7150ace06c3d4062a6e599916a3ba986257ecd634206929b5588bc9">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/SHA256SUMS.txt" target="_blank" rel="noopener"><code>SHA256SUMS.txt</code></a></td><td class="num">1,900 B</td><td><span class="le-tag">LF</span></td><td><code title="94eba9329fd3c08e1501510234712052bb19f764496399fb9c093c35a0d69bae">94eba9329fd3c08e&hellip;</code> <button type="button" class="copy-btn" data-copy="94eba9329fd3c08e1501510234712052bb19f764496399fb9c093c35a0d69bae">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/literature_counterexamples.json" target="_blank" rel="noopener"><code>data/literature_counterexamples.json</code></a></td><td class="num">2,873 B</td><td><span class="le-tag">LF</span></td><td><code title="60f0b6e2bfbc4dd5d377a1e880ce92816c2a0906e2374ae7251bcdd669bafdf5">60f0b6e2bfbc4dd5&hellip;</code> <button type="button" class="copy-btn" data-copy="60f0b6e2bfbc4dd5d377a1e880ce92816c2a0906e2374ae7251bcdd669bafdf5">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/smooth_stage1_cert.json" target="_blank" rel="noopener"><code>data/smooth_stage1_cert.json</code></a></td><td class="num">707,916 B</td><td><span class="le-tag">NONE</span></td><td><code title="ea8156bd0dcacd121dbd43909fe2f65b07a53019d249c7c7144b6bbc69fcd4ee">ea8156bd0dcacd12&hellip;</code> <button type="button" class="copy-btn" data-copy="ea8156bd0dcacd121dbd43909fe2f65b07a53019d249c7c7144b6bbc69fcd4ee">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/smooth_stage2_cert.json" target="_blank" rel="noopener"><code>data/smooth_stage2_cert.json</code></a></td><td class="num">645,372 B</td><td><span class="le-tag">NONE</span></td><td><code title="a521046a6d6693ecc4c45cbab672d1b9e5c26da28e722f5b3e7802ee3c2f9655">a521046a6d6693ec&hellip;</code> <button type="button" class="copy-btn" data-copy="a521046a6d6693ecc4c45cbab672d1b9e5c26da28e722f5b3e7802ee3c2f9655">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/smooth_stage3_cert.json" target="_blank" rel="noopener"><code>data/smooth_stage3_cert.json</code></a></td><td class="num">677,100 B</td><td><span class="le-tag">NONE</span></td><td><code title="2a17963a0df8f3614b89b645121c6440f3549c62a240409badd3c0619a4da1f6">2a17963a0df8f361&hellip;</code> <button type="button" class="copy-btn" data-copy="2a17963a0df8f3614b89b645121c6440f3549c62a240409badd3c0619a4da1f6">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/smooth_stage4_cert.json" target="_blank" rel="noopener"><code>data/smooth_stage4_cert.json</code></a></td><td class="num">657,996 B</td><td><span class="le-tag">NONE</span></td><td><code title="9285d3fdba70f4e530fce831b1be1db1cda361df169277b6b6de71458de31d7e">9285d3fdba70f4e5&hellip;</code> <button type="button" class="copy-btn" data-copy="9285d3fdba70f4e530fce831b1be1db1cda361df169277b6b6de71458de31d7e">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/smooth_stage5_cert.json" target="_blank" rel="noopener"><code>data/smooth_stage5_cert.json</code></a></td><td class="num">633,468 B</td><td><span class="le-tag">NONE</span></td><td><code title="fe692f3b75ba5579f94ae69134908f0e3a7d38396984db42ef4145e25d79d115">fe692f3b75ba5579&hellip;</code> <button type="button" class="copy-btn" data-copy="fe692f3b75ba5579f94ae69134908f0e3a7d38396984db42ef4145e25d79d115">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/data/study_predictions_archive.json" target="_blank" rel="noopener"><code>data/study_predictions_archive.json</code></a></td><td class="num">4,204 B</td><td><span class="le-tag">LF</span></td><td><code title="096734096ff4f9c2a34651fc147b943333fda584bf4f329055667917d9f7c720">096734096ff4f9c2&hellip;</code> <button type="button" class="copy-btn" data-copy="096734096ff4f9c2a34651fc147b943333fda584bf4f329055667917d9f7c720">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/lean/CheckReplay.lean" target="_blank" rel="noopener"><code>lean/CheckReplay.lean</code></a></td><td class="num">7,041 B</td><td><span class="le-tag">LF</span></td><td><code title="b8a20df28c6e2d99ecc2c4fc20371c7c3568f279f81c347e947dbdf698c53136">b8a20df28c6e2d99&hellip;</code> <button type="button" class="copy-btn" data-copy="b8a20df28c6e2d99ecc2c4fc20371c7c3568f279f81c347e947dbdf698c53136">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/lean/Erdos77RamseyCertified.lean" target="_blank" rel="noopener"><code>lean/Erdos77RamseyCertified.lean</code></a></td><td class="num">21,271 B</td><td><span class="le-tag">LF</span></td><td><code title="3eda789923d59726fb3ba0cfd94e1416a8099587a69f1e929378078c103e01d4">3eda789923d59726&hellip;</code> <button type="button" class="copy-btn" data-copy="3eda789923d59726fb3ba0cfd94e1416a8099587a69f1e929378078c103e01d4">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/lean/Erdos77RamseyCertified_planted_fail.lean" target="_blank" rel="noopener"><code>lean/Erdos77RamseyCertified_planted_fail.lean</code></a></td><td class="num">3,728 B</td><td><span class="le-tag">LF</span></td><td><code title="0ca573d865a159069343a0b25e501b301e22bb1da3e528a6503d9000f9e19790">0ca573d865a15906&hellip;</code> <button type="button" class="copy-btn" data-copy="0ca573d865a159069343a0b25e501b301e22bb1da3e528a6503d9000f9e19790">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/lean/b3_expr_pins.json" target="_blank" rel="noopener"><code>lean/b3_expr_pins.json</code></a></td><td class="num">10,013 B</td><td><span class="le-tag">LF</span></td><td><code title="c64c196727074a9044f88c4e04bd66da74432aed14811031b5aab1f4414cac33">c64c196727074a90&hellip;</code> <button type="button" class="copy-btn" data-copy="c64c196727074a9044f88c4e04bd66da74432aed14811031b5aab1f4414cac33">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/lean/lean-toolchain" target="_blank" rel="noopener"><code>lean/lean-toolchain</code></a></td><td class="num">25 B</td><td><span class="le-tag">LF</span></td><td><code title="d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b">d5edba4e4b8faad9&hellip;</code> <button type="button" class="copy-btn" data-copy="d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b">Copy</button></td></tr><tr><td><a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-p88-erdos77-ramsey-v1/gcy-p88-erdos77-ramsey-v1/scripts/verify_bundle.py" target="_blank" rel="noopener"><code>scripts/verify_bundle.py</code></a></td><td class="num">110,603 B</td><td><span class="le-tag">LF</span></td><td><code title="167499dcd63ec3660dc36c779f39786d6be118c6dc8e5cbbb6133009114ede94">167499dcd63ec366&hellip;</code> <button type="button" class="copy-btn" data-copy="167499dcd63ec3660dc36c779f39786d6be118c6dc8e5cbbb6133009114ede94">Copy</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Prior Work Credited <span class="ev-tag ev-cited">CITED</span></h2>
+      <ul><li>F. P. Ramsey (1930), P. Erdős &amp; G. Szekeres (1935), and P. Erdős (1947)</li><li>A. Thomason (1988), D. Conlon (2009), and A. Sah (2023)</li><li>M. Campos, S. Griffiths, R. Morris &amp; J. Sahasrabudhe (2026) and P. Balister et al. (2026)</li><li>P. Gupta, N. Ndiaye, S. Norin &amp; L. Wei (2024, 2026, arXiv:2407.19026 v1/v2) and N. Ndiaye (2025)</li><li>E. Y. Wang et al. (2026, arXiv:2603.15617v2), M. Grinsztajn (2026), and T. F. Bloom &amp; Erdős Problems contributors (2026)</li><li>L. de Moura, S. Ullrich &amp; the Lean 4 Team (2026) and F. Johansson &amp; the FLINT / Arb Team (2026)</li></ul>
+      <div class="subpanel"><h3>Related Links</h3><ul><li><strong>Documented By:</strong> <a href="https://gocheckyourself.org/reports/gcy-p88-erdos77-ramsey-v1/" target="_blank" rel="noopener">Experts Report on Go Check Yourself</a></li><li><strong>Supplemented By:</strong> <a href="https://gocheckyourself.org/reports/gcy-p88-erdos77-ramsey-v1/everyone/" target="_blank" rel="noopener">Plain-English Everyone Edition</a></li><li><strong>Supplemented By:</strong> <a href="https://gocheckyourself.org/standard/" target="_blank" rel="noopener">The GCY Standard (Gates G1-G11)</a></li><li><strong>Concept Record:</strong> <a href="https://doi.org/10.5281/zenodo.24691383" target="_blank" rel="noopener">Zenodo Concept DOI (All Versions)</a></li></ul></div>
+      <div class="subpanel">
+        <h3>BibTeX Citation</h3>
+        <div class="bibtex-wrap">
+          <pre class="code-block"><code>@misc{sonny2026_gcy_p88_erdos77_ramsey_v1,
+  author       = {Sonny},
+  title        = {{Globally Smooth C-Infinity Bootstrap Upper Bound (&lt;= 3.77075571912726269050) for Erdős Problem #77 via Dual Pure-Stdlib / 256-Bit Arb Certification and Lean 4.34.1 Kernel Replay}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24691384},
+  url          = {https://doi.org/10.5281/zenodo.24691384}
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy="@misc{sonny2026_gcy_p88_erdos77_ramsey_v1,
+  author       = {Sonny},
+  title        = {{Globally Smooth C-Infinity Bootstrap Upper Bound (&lt;= 3.77075571912726269050) for Erdős Problem #77 via Dual Pure-Stdlib / 256-Bit Arb Certification and Lean 4.34.1 Kernel Replay}},
+  year         = {2026},
+  month        = {11},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24691384},
+  url          = {https://doi.org/10.5281/zenodo.24691384}
+}">Copy BibTeX</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Go Check Yourself</strong> &middot; Author: Sonny (<code>@SonnyChecksIn</code>) &middot; License: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://gocheckyourself.org" target="_blank" rel="noopener">gocheckyourself.org</a>
+        <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
+        <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
+        <a href="../../standard/index.html">The GCY Standard</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

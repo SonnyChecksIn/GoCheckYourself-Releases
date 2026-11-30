@@ -1,0 +1,128 @@
+{
+  "module": "Erdos77RamseyCertified",
+  "lean_version": "4.34.1",
+  "leanchecker_rc": 0,
+  "planted_controls_refuted": 12,
+  "summary": "KERNEL_REPLAY_OK module=Erdos77RamseyCertified constants=138 targets=12 localDefs=53 classicalChoice=0 trustLevel=0",
+  "target_decls": [
+    "Erdos77RamseyCertified.theorem1_concave_endpoint_min",
+    "Erdos77RamseyCertified.theorem2_convex_tangent_lower_bound",
+    "Erdos77RamseyCertified.theorem3_two_sided_region_symmetry_reduction",
+    "Erdos77RamseyCertified.theorem4_es_positivity_and_domain_guard",
+    "Erdos77RamseyCertified.theorem5_tail_denominator_sign_flip_guard",
+    "Erdos77RamseyCertified.theorem6_alt_series_monotonicity",
+    "Erdos77RamseyCertified.theorem6_poly_remainder_envelope",
+    "Erdos77RamseyCertified.theorem7_analytic_tail_concavity_and_positivity",
+    "Erdos77RamseyCertified.theorem8_horizon3696_and_v1_lemma14_counterexamples",
+    "Erdos77RamseyCertified.theorem9_stage5_exact_bound_from_coefficients",
+    "Erdos77RamseyCertified.theorem10_strict_record_improvement_chain",
+    "Erdos77RamseyCertified.theorem11_gap_free_node_mesh_soundness"
+  ],
+  "decl_axioms": {
+    "Erdos77RamseyCertified.theorem1_concave_endpoint_min": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem2_convex_tangent_lower_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem3_two_sided_region_symmetry_reduction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem4_es_positivity_and_domain_guard": [],
+    "Erdos77RamseyCertified.theorem5_tail_denominator_sign_flip_guard": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem6_alt_series_monotonicity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem6_poly_remainder_envelope": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem7_analytic_tail_concavity_and_positivity": [],
+    "Erdos77RamseyCertified.theorem8_horizon3696_and_v1_lemma14_counterexamples": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos77RamseyCertified.theorem9_stage5_exact_bound_from_coefficients": [],
+    "Erdos77RamseyCertified.theorem10_strict_record_improvement_chain": [],
+    "Erdos77RamseyCertified.theorem11_gap_free_node_mesh_soundness": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "decl_type_sha256": {
+    "Erdos77RamseyCertified.theorem1_concave_endpoint_min": "11d86dfbcc9bc0e6d5158395d1d042fd869d20f646ab9cfcb391d0720d0f7248",
+    "Erdos77RamseyCertified.theorem2_convex_tangent_lower_bound": "3b119cf0ca388b09195c399823d1c0c924c71717a20c83fdc7e5f6afe819e575",
+    "Erdos77RamseyCertified.theorem3_two_sided_region_symmetry_reduction": "e5e529ecf574389f85314b6085343a259b5e3c3a2b0445aa6c914416b9860fa3",
+    "Erdos77RamseyCertified.theorem4_es_positivity_and_domain_guard": "c20d0f00eea59ea31b5ca60eab0c379f3b14c82e784315119c64b30a000816ac",
+    "Erdos77RamseyCertified.theorem5_tail_denominator_sign_flip_guard": "cb6c0fe9262f90014613f297995575ec07592f9f93c34e025efbd78969b9c3ae",
+    "Erdos77RamseyCertified.theorem6_alt_series_monotonicity": "bed7041212d1ba516dd169eb17535d6896813f1eb2a9c6890e7fa603f7909b51",
+    "Erdos77RamseyCertified.theorem6_poly_remainder_envelope": "9035ebcc32197fa0e3d4a73bb6fad8e62d82bc175e1c33d7011c30217610ae48",
+    "Erdos77RamseyCertified.theorem7_analytic_tail_concavity_and_positivity": "7d0fc60e0f39c6b583a1a40db0934c4cf6db7c0610c6c291167d8b622693af00",
+    "Erdos77RamseyCertified.theorem8_horizon3696_and_v1_lemma14_counterexamples": "2ae75cea192b720c3aa47e8a3c2c314edb8402e213483fa91eee6d3f59557f54",
+    "Erdos77RamseyCertified.theorem9_stage5_exact_bound_from_coefficients": "36cc4dcd25093565fe08083303fd1bb466307c1ce1756fb274e7be1ce569222a",
+    "Erdos77RamseyCertified.theorem10_strict_record_improvement_chain": "42a69166530bf087d2522a04f417c74fccafd3e04d3925588a2bbf95242f4b98",
+    "Erdos77RamseyCertified.theorem11_gap_free_node_mesh_soundness": "170a16af3811fabe9a19759c7ec519c5d5f32cb33269138ebb3938ad2992827d"
+  },
+  "local_decl_sha256": {
+    "Erdos77RamseyCertified.absInt": "98835f35c2793fce292ae5b8d3b3ed7c80d2e1944d150a00c4e9f080b2956d17",
+    "Erdos77RamseyCertified.altSum": "8c4735323ed9d2fa23f1b007f70ffa7c529a92cf8056b4c2f240159c6f582bb6",
+    "Erdos77RamseyCertified.altSum._f": "1791d3071133ba949467aedf0fc087aa96c9209b05918e2f395807cf5cef6e2d",
+    "Erdos77RamseyCertified.altSum._sunfold": "696c6a24fc42167b8bb8e46875441af37e05f62780ea4ed707fbc883260c4689",
+    "Erdos77RamseyCertified.altSum.match_1": "ff8b110aa322558359c057547400a61fbb0cb0b310c3bb9a2ed1f5d4fc5c47ea",
+    "Erdos77RamseyCertified.expPos_aux": "b46e41a33ff254d2ebb2af20dfa3f5b36ad8b7ec9cd4a8fff8953a99132c7b30",
+    "Erdos77RamseyCertified.expPos_aux._f": "ae0a318947a79a4e1228c240a3b7751c3635f5a94bcf08f36d71d100f19bae79",
+    "Erdos77RamseyCertified.expPos_aux._sunfold": "61b7b370108cbd4328d3548f410f0d28b0313747ea27b1087bec621db73d583d",
+    "Erdos77RamseyCertified.expPos_aux.match_1": "25ab668ae41976c8ba9091ad3f4161594f05bf66c6f5dead8fbe0b3f096d17dc",
+    "Erdos77RamseyCertified.expPos_ub18": "5ab43b0f0c50970f2a917c980b6bb440c74004128be3afe419d1d49ff80bf9f4",
+    "Erdos77RamseyCertified.gnnwThm1Bound12": "004ca056f546f610afc7a7b019d9cbddbd6798e84a86acd2fc7ddadc741a4e5d",
+    "Erdos77RamseyCertified.grinsztajnBound12": "e2319aa35d7189f9ce5e521cd147e4f701c36b780eaeb8e586ff5b482baad0b8",
+    "Erdos77RamseyCertified.invE_lb18": "b26de7ff3af7616c341414276b649e1380dd5727227a174165a74b39d06688f9",
+    "Erdos77RamseyCertified.invE_series_aux": "aeb14e5843f46e0c0c568cc0724ba42f9fbed213bda8f9c4c34aec3cb6a811a7",
+    "Erdos77RamseyCertified.invE_series_aux._f": "ec405ca4d7ed52bd0db56dbf1bfeaf2e6acbfe867df4d1ef57b67cb8d4563edf",
+    "Erdos77RamseyCertified.invE_series_aux._sunfold": "9874864a31e119f1fe67103a66c8b614bf00b6787db4dac723304033ca361e75",
+    "Erdos77RamseyCertified.invE_series_aux.match_1": "81f82962c8419294f1d7313c21c265c39d86bf6a86ea553c46e69357d6639a78",
+    "Erdos77RamseyCertified.invE_series_aux.match_3": "d7f961da13cb793f2dbf2a580b1192656b86287b536efce7810ba329cd050e54",
+    "Erdos77RamseyCertified.invE_ub18": "d130bdf580857666db2bc44413881a164b22063b4028eaf77e959a02b39ae332",
+    "Erdos77RamseyCertified.isGapFreeCells": "1dd4a32394d22744626d42c55e32d06e5d13ac5731d648111e2302a0379838be",
+    "Erdos77RamseyCertified.isGapFreeCells._f": "717d8493338623c9d66584e2c3da7b929582f26708e1603ed39826400d515fec",
+    "Erdos77RamseyCertified.isGapFreeCells._sunfold": "2977a16c17968707933d699d828f7a523d6df08569061f967c0d20d3b6cf8ce4",
+    "Erdos77RamseyCertified.isGapFreeCells.match_1": "38baac31f35a1aa26556711622e40d938cab63cb8c401ff425e766bce3d63247",
+    "Erdos77RamseyCertified.priorStage1Ub12": "2b88757676599beae7f6db199ae8eeaf6f5c147bceabf7e7514a69858f0db068",
+    "Erdos77RamseyCertified.priorStage3Ub12": "ce64531f3347a341731f02da4a3daf311d0bc07e4a3044472e24167c58ef730c",
+    "Erdos77RamseyCertified.s5_c1": "f10c08d9525ef72d572032ffaa7c3acffc9320fc2fce11764405470289a9d2a7",
+    "Erdos77RamseyCertified.s5_c2": "c5ebe59f3f01b1dd88994ad4625693ba901f7c89735600ad338a52bdcb254f4b",
+    "Erdos77RamseyCertified.s5_c3": "351f4060195a5d6de437ad3747556d2d39cc2e0f88e16a0ca7efa0e85a73b723",
+    "Erdos77RamseyCertified.s5_c4": "f35895fef9741974c95b0ddde02d48a755354c43a5a7f16306ba603a5b65c3d5",
+    "Erdos77RamseyCertified.s5_c5": "d21619bd27adbc8d7348f8800693f32a33dbdc259f5988b88d033c2fd1d4f74e",
+    "Erdos77RamseyCertified.s5_c6": "212f5343dcf36f8547c6d65f88ee0e0f6b671d2437980b109a1adf3e60054fc4",
+    "Erdos77RamseyCertified.s5_c7": "3c0571123e72a8b227745aa91f1286b1a1c23fec2eb1a3eea1aa8b974b41a39b",
+    "Erdos77RamseyCertified.s5_cM": "f59a1f0e9f14caf9e7f09eb4b53e685450dee54cc5743146be9ce74c597a601b",
+    "Erdos77RamseyCertified.s5_gammaY": "e17f7d608f1f8d30f9641732e130b679dd411e3807a8136f684991645969ea74",
+    "Erdos77RamseyCertified.s5_l0_inv": "46848fe2fbd920f7f001e2a3c733eb6f5a20e49630aec00c99eb2cdf4309f7b7",
+    "Erdos77RamseyCertified.s5_p1": "3e0eec611d2ccd0a22ddc0e2d9a5eb1884c124f5305500a60879e5c9d6c65a2c",
+    "Erdos77RamseyCertified.s5_p2": "46f412f8c741028b1f5c0254967bb22d0a523a6b16525a2e58b1646705d7383e",
+    "Erdos77RamseyCertified.s5_p3": "0d4146c4a569a8f52faacfc04904b9513faf5b76cfff925a33afbc93665e7b69",
+    "Erdos77RamseyCertified.s5_p4": "7a4d2780fe396538f69b1663c7d9d8cac2ddf60d573633b3a9a4373f24bbe8a1",
+    "Erdos77RamseyCertified.s5_p5": "cd925a11b09fe96893e423ed02999f49dc7038152d93d4957682267cc3381d15",
+    "Erdos77RamseyCertified.scale10": "9c5e65f42850f305e274f56e7bfb3ecff4ba5b205be0e7674afa2d2577c542b3",
+    "Erdos77RamseyCertified.scale12": "c37b1e684458845e2285f00b171a5f26ab685ce78394e29c4e9f1f6d33970611",
+    "Erdos77RamseyCertified.scale18": "9379d62b188279604f92ae704c2ca564b76804d4d082c694574ef197cc2e027e",
+    "Erdos77RamseyCertified.smoothStage1Ub12": "d200439fd26abaca6ceeaac2bbc652f8d1f4f7c7d65ab2f12d38a78c084c9b12",
+    "Erdos77RamseyCertified.smoothStage2Ub12": "1bcbf3725eb493724d915a631209ce2a10d69f88e4d788bde73dd48b578b8560",
+    "Erdos77RamseyCertified.smoothStage3Ub12": "467c5496a15b3fada6171979bdd1f6115ca0259e162f058bb51f6c1af4265684",
+    "Erdos77RamseyCertified.smoothStage4Ub12": "e374dea1eb8c71d7ba396d49812e707c0b05f629bc8ca18c885d9f176c9c676a",
+    "Erdos77RamseyCertified.smoothStage5Ub12": "7ef0c7f822af4d557498d3167dd7d80b124d3e7226b10196fd2bae482e6d0c5f",
+    "Erdos77RamseyCertified.sq18_hi": "4228c293294aa08f5b86f2b3089ed8a7855db72936c8275732a52cae774ef633",
+    "Erdos77RamseyCertified.sq18_lo": "e217f90185df41d8b5b71370721a5f04fdbf552c21b0a55d2ee1097ea02d6b39",
+    "Erdos77RamseyCertified.stage5_F1_iv18": "30f9acbcb43087b61415e00fe36ebc00a8a5cb899bae5bcb6b5c6305562db35e",
+    "Erdos77RamseyCertified.stage5_expF1_ub12": "11ae2da27275f89f133d10fb7bd4a17f3d6a34f4fe73c3196f3725c550ce74c7",
+    "_private.Erdos77RamseyCertified.0.Erdos77RamseyCertified.isGapFreeCells.match_1.splitter": "d0ee8cd0688daed6d8e1fc3096cef38c2faeea7d71a5e6f80ef643d54aaac54e"
+  }
+}

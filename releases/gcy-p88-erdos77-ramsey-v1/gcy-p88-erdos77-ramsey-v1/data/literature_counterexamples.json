@@ -1,0 +1,88 @@
+{
+  "schema": "e77_literature_counterexamples_v1",
+  "bundle_id": "gcy-p88-erdos77-ramsey-v1",
+  "note": "Exact structured witness data for independent checks of cited diagonal Ramsey upper-bound certificates. Refuting a published proof certificate does not refute the existence of tighter upper bounds.",
+  "horizonmath_3696": {
+    "citation_id": "[8]",
+    "arxiv_id": "2603.15617v2",
+    "appendix": "Appendix A.3",
+    "claimed_bound": "3.6960839126",
+    "p_coeffs": ["-0.25", "0.033", "0.08", "0.0", "-0.0778"],
+    "lambda0": "0.001",
+    "alpha_small_expr": "(0.17 - 0.033) / e",
+    "defect": "One-sided admissibility check ((x, y) in R_0 or (y, x) in R_0) instead of symmetric two-sided containment R(k, l) = R(l, k), combined with Y = 0.9988 * min(1, c_hyp / X) accepting (0.25, 0.9988).",
+    "counterexample_pair": {
+      "x": "0.25",
+      "y": "0.9988",
+      "random_coloring_witness": {
+        "nu": "0.01",
+        "p": "0.033"
+      }
+    },
+    "sound_two_sided_f03_fail_lambdas": ["0.525", "0.6", "0.8", "1.0"]
+  },
+  "grinsztajn_37919937": {
+    "citation_id": "[9]",
+    "repo": "maaxgrin/ramsey-3792-bound",
+    "claimed_bound": "3.791993699438612",
+    "alpha_num": 137,
+    "alpha_den": 1000,
+    "coefficients": [
+      "-0.3986786171622953",
+      "0.76710428243825224",
+      "-1.1556607296738644",
+      "0.033186601539053368",
+      "1.9030112217763531",
+      "-0.77611606369952268",
+      "-1.7347857912806384",
+      "0.54783040350368339",
+      "1.2344036890423844",
+      "0.15304709933267679",
+      "-0.77020823636370284",
+      "-0.51442182264481506",
+      "0.76613481141371453",
+      "-0.20000972576316162"
+    ],
+    "defect": "Relies on arXiv:2407.19026v1 Theorem 13 and Lemma 14, which was retracted/replaced by Lemma 15 in arXiv:2407.19026v2 due to an orientation slip for l <= k vs k < l.",
+    "v1_lemma14_claim1_counterexample": {
+      "x": "0.25",
+      "m_ratio": "1/3"
+    },
+    "v1_lemma14_claim2_counterexample": {
+      "x": "0.99999",
+      "random_coloring_witness": {
+        "nu": "0.00002291",
+        "p": "0.000195"
+      }
+    },
+    "sound_two_sided_f03_fail_lambdas": ["0.001", "0.005", "0.01", "0.02", "0.03"]
+  },
+  "legacy_negative_fixtures": {
+    "spoof_tail": {
+      "P1": "-2.86",
+      "a": ["0.0"],
+      "c": "19.99",
+      "nodes": ["0.05", "1.0"],
+      "M": ["0.9995", "0.5"]
+    },
+    "nonconcave_poly12": {
+      "P1": "-0.29",
+      "a": [
+        "-5.3605514870017945",
+        "109.77746001561748",
+        "-1029.0254173533629",
+        "5646.701814301457",
+        "-19695.7617279924",
+        "45381.95509287734",
+        "-69975.81099657764",
+        "71462.89835219047",
+        "-46392.73393683452",
+        "17337.020315876623",
+        "-2839.5250350750525"
+      ],
+      "c": "1.54362065922349867009",
+      "nodes": ["0.0001", "1.0"],
+      "M": [null, "0.5"]
+    }
+  }
+}
