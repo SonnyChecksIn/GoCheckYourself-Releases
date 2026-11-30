@@ -1,0 +1,80 @@
+{
+  "schema": "gcy-study-predictions-archive/1",
+  "bundle_id": "gcy-p86-ym-su3-08322-and-obstructions-v1",
+  "external_timestamp_authority": false,
+  "provenance_note": "Recorded locally in study workspaces before computational execution; no third-party external timestamp authority was used. Archived here verbatim-aligned and sanitized alongside final observed outcomes (including falsified and unreached branches).",
+  "tracks": [
+    {
+      "track_id": "YM-C7",
+      "recorded_utc": "2026-11-29T08:33:22Z",
+      "predictions": [
+        {
+          "id": "C7_P0_1",
+          "hypothesis": "Under D_4 o P_{2^{d-2}} for d in {3,4,5}, HK asymptotic shifts converge to -1/12, -1/4, -7/12 on SU(2), -3/16, -9/16, -21/16 on SU(3), and 0 on U(1), with 5D unstable fixed points in (0.3, 2.5) and strict 5D expansion above beta=1.5 (SU(2)) / 2.5 (SU(3)).",
+          "outcome": "Observed Arb shifts match within < 1.1%; 5D fixed points bracketed at [0.6506886665, 0.6506886667] (SU(2) HK) and [1.4850804806, 1.4850816727] (SU(3) HK); strict expansion certified from 0.75 (SU(2)) and 1.50 (SU(3)).",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "C7_P0_2",
+          "hypothesis": "Scale-L Weyl blocking saturates at -N^2/12 vs 1-loop ln L (growing mismatch from 2.92% at L=2 to 27.4% at L=3 and 39.3% at L=4); axial-tree BCH commutator energy vanishes on U(1) and is strictly positive on SU(2); Tomboulis 2^4->1^4 ratio is strictly below 1.",
+          "outcome": "Exact mismatches 2.9171% (L=2), 27.4044% (L=3), 39.3232% (L=4), 67.7654% (L=16); BCH energy 191.25 (4D) / 683.55 (5D) vs 0.0 (U(1)); Tomboulis ceiling 2^43/(3^4*5^12*7^4) = 0.185256 < 1/5.",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "C7_P1A",
+          "hypothesis": "Test whether 1-step 2x interior conditional-Poincare passes the dual 4D U(1) + 5D SU(2) litmus uniformly up to beta_W >= 3.0; if flat-fiber matches U(1) or 5D is stiffer or 4D coarse Polyakov variance escapes at weak coupling, kill Branch A and pivot to Branch B.",
+          "outcome": "Flat open-cell gap matches 4D U(1) (0.20943058*4 ~= 0.83772233), 5D SU(2) is strictly stiffer on both flat (0.876894 > 0.837722) and frustrated (0.600415 > 0.460834) boundaries, and 4D SU(2) coarse Polyakov leakage reaches 86.37% (2.25), 94.03% (3.00), and 79.07% (5.00).",
+          "verdict": "CONFIRMED_KILL_OF_BRANCH_A"
+        },
+        {
+          "id": "C7_P1B_core",
+          "hypothesis": "2B3 marginalized-star block lift on 4D SU(3) with zero commutator drop surpasses the proved 0.8320 single-link impossibility wall while rejecting 4D U(1) at 1.01 and 5D SU(2) at 2.25.",
+          "outcome": "Certified past 0.8320 at beta_W = 8321/10000 = 0.8321 (alpha_2B3 <= 0.999681) and 4161/5000 = 0.8322 (alpha_2B3 <= 0.999685, 4.4384x SZZ), antisym opnorm 0.058208 > 0.05, |adj-opp| = 0.00e+00, dual litmus passed.",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "C7_P1B_stretch",
+          "hypothesis": "Upper stretch target beta_W* in [0.8350, 0.8800] via Holley-Stroock 2B3 transfer, plus testing whether 4D SU(2) L^2 or W_1 beats 0.5325.",
+          "outcome": "Upper stretch [0.8350, 0.8800] was NOT reached: Holley-Stroock factor exp(2*osc) ~ 1.0343 places a local ceiling near ~0.8322; 4D SU(2) L^2 B_3 Haar cap 0.324213 << 0.5325 killed cleanly.",
+          "verdict": "UNREACHED_AND_SU2_L2_KILLED"
+        },
+        {
+          "id": "C7_P3",
+          "hypothesis": "Zero-Mathlib Lean 4.34.1 B3+ core >= 10 targets (trustLevel=0, classicalChoice=0, >= 10 planted Lean controls) + zero-assert verifier (>= 12 planted Python controls).",
+          "outcome": "15 targets, 109 helpers, 397 constants, trustLevel=0, classicalChoice=0, 16/16 planted Lean controls refuted individually.",
+          "verdict": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "track_id": "YM-C8",
+      "recorded_utc": "2026-11-29T13:11:02Z",
+      "predictions": [
+        {
+          "id": "C8_P0_1",
+          "hypothesis": "Full-character unprojected 2x D_4 o P_4 flow starting from 4D SU(2) Wilson contracts into <= 0.5325 in K = [0, 2, 4, 7, 10, 18, 37, 77] steps (vs 1-step Wilson crossover in [1.55, 1.85]); 4D U(1) never descends below 1.01 and 5D SU(2) expands.",
+          "outcome": "Exact 1-step Wilson crossover bracketed at 1.5891408458; unprojected 1024-bit trajectory matches K = [0, 2, 4, 7, 10, 18, 37, 77] identically; 4D SU(3) HK reaches <= 0.8350 in [0, 0, 1, 3, 4, 7, 16, 34]; 4D U(1) and 5D SU(2) fail contraction strictly.",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "C8_P0_2",
+          "hypothesis": "Simultaneous two-sided Tomboulis interpolating window [alpha_min(beta_W), alpha_max(beta_W)] closes above a finite beta_crit in [0.5, 3.0] due to the 2^4->1^4 bulk denominator deficit (2^43/(3^4*5^12*7^4) = 0.185256, 1.6860 nats) and crossover.",
+          "outcome": "Positive two-sided single-cell ratio bridge KILLED cleanly via three proved obstructions: alpha_max^W < 1 = alpha_min^RP above 1.589141, 2^4->1^4 ratio sign flip at beta ~ 2.75 (toron 72 vs periodic 69 vs 1^4 9/4 slope), and 1.6860 nats deficit >= 1.59x-1768x 1-step HK log-gain.",
+          "verdict": "TOMBOULIS_TWO_SIDED_WINDOW_KILLED"
+        },
+        {
+          "id": "C8_P1_1",
+          "hypothesis": "At beta=5.0 on 2^4, SU(2) toron (Delta S_min = 0) separates from U(1) (Delta S_min >= 4.686*beta) by > 1e5, while 5D SU(2) 2^5 stays comparable to O(1) polynomial factor and separation comes from RG dimension scaling.",
+          "outcome": "At beta=5.0: R_SU2(2^4)/R_U1(2^4) = 1.209e+7x, 4D/5D ratio = 61.9x, (4,4,2,2) suppresses F_v(5.0) to 0.8943 +/- 0.1008 vs 5.0845 on 2^4, and exact 2^4 192x192 Hessian confirms periodic 57/135 vs toron 48/144 mode split.",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "id": "C8_P2_1",
+          "hypothesis": "Standalone Lean 4.34.1 B3+ core >= 10 targets, trustLevel=0, classicalChoice=0, >= 10 planted Lean controls refuted.",
+          "outcome": "12 targets, 55 helpers, 187 constants, trustLevel=0, classicalChoice=0, 12/12 planted Lean controls refuted individually.",
+          "verdict": "CONFIRMED"
+        }
+      ]
+    }
+  ]
+}

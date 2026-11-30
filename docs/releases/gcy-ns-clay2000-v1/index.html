@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>gcy-ns-clay2000-v1 — Clay 2000 Navier–Stokes Wording, Errata &amp; 440,401,920-Reading Map | Go Check Yourself Mirror</title>
-  <meta name="description" content="Offline-reproducible GCY-2 mathematical audit and standalone zero-Mathlib Lean 4.34.1 verification deposit examining Fefferman&#x27;s 2000 Clay Navier–Stokes wording (A)–(D) and official undated Errata: proving all-time slide-through escape from rest for printed (D), unforced (B) equivalence across printed and periodic-pressure wordings, literal-erratum competitor obstructions and exact rational/Gauss–Legendre sign-pattern checks, Tychonoff heat-shear non-uniqueness, and the exact 16-clause 440,401,920-reading decision map.">
+  <meta name="description" content="Offline-reproducible mathematical audit and standalone zero-Mathlib Lean 4.34.1 verification deposit examining Fefferman&#x27;s 2000 Clay Navier–Stokes wording (A)–(D) and official undated Errata: proving all-time slide-through escape from rest for printed (D), unforced (B) equivalence across printed and periodic-pressure wordings, literal-erratum competitor obstructions and exact rational/Gauss–Legendre sign-pattern checks, Tychonoff heat-shear non-uniqueness, and the exact 16-clause 440,401,920-reading decision map.">
   <link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
@@ -15,13 +15,13 @@
         <span class="brand-mark">GCY</span>
         <span class="brand-text">
           <span class="brand-name">GO CHECK YOURSELF</span>
-          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; The GCY Standard</span>
         </span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
           <a href="../../index.html" class="is-active">Releases</a>
           <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
-          <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+          <a href="../../standard/index.html">The GCY Standard</a>
           <a href="../../index.html#verify">Verify Locally</a>
           <a href="../../index.html#shoulders">Prior Work</a>
           <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
@@ -96,7 +96,7 @@
     <section class="panel">
       <h2>Lean 4.34.1 &amp; Offline Verification Receipt</h2>
       <dl class="receipt-grid">
-        <div><dt>Verification Standard &amp; Tier</dt><dd>GCY-2 &middot; Tier 5</dd></div>
+        <div><dt>Verification Standard &amp; Tier</dt><dd>The GCY Standard (G1–G11) &middot; Tier 5</dd></div>
         <div><dt>Lean Toolchain</dt><dd><code>leanprover/lean4:v4.34.1</code> (Zero Mathlib)</dd></div>
         <div><dt>Kernel Replay</dt><dd><code>trustLevel = 0</code> &middot; 1 module(s) &middot; 14 targets &middot; 113 constants</dd></div>
         <div><dt>Axiom Footprint</dt><dd><code>propext</code> &middot; <code>0 Classical.choice</code></dd></div>
@@ -136,7 +136,7 @@
       <h2>Bundled Manuscript Overview (<code>MANUSCRIPT.md</code>)</h2>
       <p class="small-note">Excerpt rendered directly from the bit-identical mirrored manuscript. Read the complete file in <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/releases/gcy-ns-clay2000-v1/gcy-ns-clay2000-v1/MANUSCRIPT.md" target="_blank" rel="noopener"><code>MANUSCRIPT.md</code></a>.</p>
       <div class="prose">
-        <p>This standalone GCY-2 archive audits the literal 2000 wording and official undated Errata page of Charles L. Fefferman&#x27;s Clay Mathematics Institute Navier–Stokes Millennium Prize Problem statement (A)–(D) (audited CMI PDF SHA-256 <code>c1b5f27b1a64705cfaf1afceea513db5deedca8a18ca56ab32e7f86445a06d0c</code>). Classical unforced 3D Navier–Stokes global regularity and smooth breakdown — Clay statements <strong>(A)</strong> on <code>R^3</code> and <strong>(B)</strong> on <code>R^3/Z^3</code> — remain strictly <strong>OPEN</strong>.</p>
+        <p>This standalone archive audits the literal 2000 wording and official undated Errata page of Charles L. Fefferman&#x27;s Clay Mathematics Institute Navier–Stokes Millennium Prize Problem statement (A)–(D) (audited CMI PDF SHA-256 <code>c1b5f27b1a64705cfaf1afceea513db5deedca8a18ca56ab32e7f86445a06d0c</code>). Classical unforced 3D Navier–Stokes global regularity and smooth breakdown — Clay statements <strong>(A)</strong> on <code>R^3</code> and <strong>(B)</strong> on <code>R^3/Z^3</code> — remain strictly <strong>OPEN</strong>.</p>
 <p><strong>Theorem 1 (Printed 2000 <code>(D)</code> from Rest — <code>PROVED</code> paper derivation; algebraic/Diophantine core Lean-checked):</strong> Because printed equations <code>(8)</code> and <code>(10)</code> omit spatial periodicity of the pressure <code>p</code>, every viscosity <code>nu &gt; 0</code> and every admissible spatially periodic force admits a global smooth slide-through escape from rest with periodic velocity and linearly tilting pressure, establishing NO breakdown from rest under the printed 2000 wording (with explicit <code>H^3</code> energy inequality and barrier comparison; non-rest printed <code>(D)</code> remains <strong>OPEN</strong>).</p>
 <p><strong>Theorem 2 (Unforced <code>(B)</code> Equivalence — <code>PROVED</code> paper derivation; Galilean core Lean-checked):</strong> Makes explicit Tao (2011/2013, §3 &amp; Lemma 4.1(ii)), proving full equivalence of unforced <code>(B)</code> between the printed 2000 wording and the periodic-pressure Errata.</p>
 <p><strong>Theorem 3 (Literal-Erratum Analysis &amp; Competitor Obstructions — <code>PROVED</code> / <code>COMPUTED</code> / <code>CONDITIONAL</code> / <code>OPEN</code>):</strong> Under literal replacement of <code>(10)</code> by <code>(E2)</code> without periodic pressure, there is NO breakdown from rest. With periodic pressure (<code>L_{per,p}</code>), the weak-form sign error between printed <code>(12)</code> and <code>(E2)</code> is verified from scratch by exact rational integration (<code>(-180, -50, 648, -94, -324) / 248,935,680,000</code>) and 2-panel composite 12-point Gauss–Legendre quadrature (<code>24</code> nodes), weighted <code>L^2</code> energy recovers velocity periodicity under bounded velocity and gradient, additive-shear/linear/polynomial/one-cell competitors are excluded, and Tychonoff&#x27;s heat shear provides a zero-force non-periodic control (<code>N = 800</code> exact rational sign-change enclosure and Cauchy tail bound <code>(4.3)</code>). Unrestricted <code>L_{per,p}</code> remains <strong>OPEN</strong>.</p>
@@ -199,7 +199,7 @@
         <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
         <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
         <a href="../../collections/can4k2/index.html">CAN(4,k,2) Table</a>
-        <a href="../../standard/index.html">GCY-2 / GCY-1 Standard</a>
+        <a href="../../standard/index.html">The GCY Standard</a>
       </div>
     </div>
   </footer>

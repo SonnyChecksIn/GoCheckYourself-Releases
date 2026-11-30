@@ -372,7 +372,7 @@ def render_shell(
     nav_items = [
         ("index", f"{rel_root}index.html", "Releases"),
         ("collections", f"{rel_root}collections/can4k2/index.html", "CAN(4,k,2) Table"),
-        ("standard", f"{rel_root}standard/index.html", "GCY-2 / GCY-1 Standard"),
+        ("standard", f"{rel_root}standard/index.html", "The GCY Standard"),
         ("verify", f"{rel_root}index.html#verify", "Verify Locally"),
         ("credits", f"{rel_root}index.html#shoulders", "Prior Work"),
     ]
@@ -403,7 +403,7 @@ def render_shell(
         <span class="brand-mark">GCY</span>
         <span class="brand-text">
           <span class="brand-name">GO CHECK YOURSELF</span>
-          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; The GCY Standard</span>
         </span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
@@ -429,7 +429,7 @@ def render_shell(
         <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
         <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
         <a href="{rel_root}collections/can4k2/index.html">CAN(4,k,2) Table</a>
-        <a href="{rel_root}standard/index.html">GCY-2 / GCY-1 Standard</a>
+        <a href="{rel_root}standard/index.html">The GCY Standard</a>
       </div>
     </div>
   </footer>{data_block}
@@ -569,7 +569,7 @@ def build_index_page(registry: dict[str, Any], mirrors: dict[str, dict[str, Any]
         )
         open_items = "".join(f"<li>{fmt_inline_md(o)}</li>" for o in r["open_boundaries"])
 
-        std_lbl = r.get("standard") or "GCY-1"
+        std_lbl = "The GCY Standard" if r.get("standard") == "GCY-2" else "The GCY Standard (Legacy 8-Gate)"
         return f"""      <article class="release-card" data-category="{esc(cat_name)}" data-categories="{esc('|'.join(all_cats))}" data-domain="{esc(r['domain'])}" data-search="{esc(search_blob)}">
         <div class="card-top">
           <div class="card-meta">
@@ -591,7 +591,7 @@ def build_index_page(registry: dict[str, Any], mirrors: dict[str, dict[str, Any]
 
         <div class="card-doi-row">
           <a href="{esc(r['doi_url'])}" target="_blank" rel="noopener">{inline_doi_svg(r['version_doi'])}</a>{concept_html}
-          <span class="tier-note">{esc(std_lbl)} Tier {int(r['verification']['gcy_tier'])}</span>
+          <span class="tier-note">{esc(std_lbl)} &middot; Tier {int(r['verification']['gcy_tier'])}</span>
         </div>
 
         <dl class="receipt-strip">
@@ -705,6 +705,15 @@ def build_index_page(registry: dict[str, Any], mirrors: dict[str, dict[str, Any]
             f'<section class="domain-credit-card"><h3>{esc(cat_name)}</h3>{"".join(entries_html)}</section>'
         )
 
+    all_tier1_version_dois = {r["version_doi"] for r in releases}
+    for r in releases:
+        for link in r.get("related_links", []):
+            if str(link.get("relation", "")).startswith("Supersedes"):
+                m_doi = re.search(r"10\.5281/zenodo\.[0-9]+", str(link.get("url", "")))
+                if m_doi:
+                    all_tier1_version_dois.add(m_doi.group(0))
+    total_zenodo_versions = len(all_tier1_version_dois) + 5
+
     body = f"""    <section class="hero">
       <p class="eyebrow">Go Check Yourself &middot; Canonical Zenodo-to-GitHub Mirror</p>
       <h1>Bit-Identical Offline Verification Mirrors</h1>
@@ -728,7 +737,7 @@ def build_index_page(registry: dict[str, Any], mirrors: dict[str, dict[str, Any]
       </aside>
 
       <dl class="metrics-bar">
-        <div><dt>Tier-1 Mirrored Releases</dt><dd>{total_releases} <span class="metric-sub">({total_concepts} Tier-1 Concepts &middot; {total_releases + 1}/{total_releases + 1} CI jobs; full Zenodo community = {total_concepts + 5} Concepts incl. 5 Tier-2 Lean libraries)</span></dd></div>
+        <div><dt>Tier-1 Mirrored Releases</dt><dd>{total_releases} <span class="metric-sub">({total_concepts} Tier-1 Concepts &middot; {total_releases + 1}/{total_releases + 1} CI jobs; full Zenodo community = {total_concepts + 5} Concepts / {total_zenodo_versions} DOIs incl. 5 Tier-2 Lean libraries)</span></dd></div>
         <div><dt>Lean 4.34.1 Targets</dt><dd>{total_targets} <span class="metric-sub">({total_lean_modules} modules, 0 Classical.choice)</span></dd></div>
         <div><dt>Planted Controls Rejected</dt><dd>{total_planted}</dd></div>
         <div><dt>Bit-Identical Mirrored Files</dt><dd>{total_files}</dd></div>
@@ -831,7 +840,7 @@ python -O -I scripts/verify_all.py</code></pre>
 
     checksum_json = json.dumps(checksum_index, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")
     return render_shell(
-        page_title="Go Check Yourself — Zenodo Releases Mirror (GCY-1 / GCY-2)",
+        page_title="Go Check Yourself — Zenodo Releases Mirror (The GCY Standard)",
         description="Bit-identical GitHub mirror and offline verification index for published Go Check Yourself Zenodo deposits.",
         rel_root="",
         active_nav="index",
@@ -942,7 +951,7 @@ def build_release_page(
             "Open Own CAN(4, k, 2) Collection Table</a>"
         )
 
-    std_lbl = rel.get("standard") or "GCY-1"
+    std_lbl = "The GCY Standard (G1–G11)" if rel.get("standard") == "GCY-2" else "The GCY Standard (Legacy 8-Gate)"
     bibtex = make_bibtex(rel)
     scope_html = f'<p class="scope-callout"><strong>Scope Note:</strong> {fmt_inline_md(rel["scope_note"])}</p>' if rel.get("scope_note") else ""
     cat_label = rel.get("category") or rel["domain"]
@@ -1127,33 +1136,33 @@ def build_standard_page(registry: dict[str, Any]) -> str:
         )
 
     body = f"""    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">Archive</a> <span>/</span> <span>GCY-2 &amp; GCY-1 Standards</span>
+      <a href="../index.html">Archive</a> <span>/</span> <span>The GCY Standard</span>
     </nav>
 
     <section class="release-hero">
-      <p class="eyebrow">Specification &middot; GCY-2 &amp; GCY-1</p>
-      <h1>The GCY-2 Verification Standard &amp; Bit-Identical GitHub Mirroring Architecture</h1>
+      <p class="eyebrow">Specification &middot; The GCY Standard</p>
+      <h1>The GCY Standard &amp; Bit-Identical GitHub Mirroring Architecture</h1>
       <p class="hero-lead">
         A reproducible mathematics archive requires two things at once: immutable archival DOIs on Zenodo and
-        transparent, diffable, CI-verified source trees on GitHub. This mirror hosts both legacy <strong>GCY-1</strong>
-        deposits (8-Gate pipeline) and current <strong>GCY-2</strong> deposits (Six Pillars mapped to Gates
+        transparent, diffable, CI-verified source trees on GitHub. This mirror hosts both earlier 8-Gate
+        deposits and current <strong>The GCY Standard</strong> deposits (Six Pillars mapped to Gates
         <code>G1</code>&ndash;<code>G11</code>, adding cryptographic B3+ kernel statement and helper pinning,
         fail-closed B4+ Lean version checks, zero-write replay, and optional <code>--exact-stdlib</code> modes).
       </p>
     </section>
 
     <section class="panel">
-      <h2>GCY-2 Six Pillars Mapped to Gates <code>G1</code>&ndash;<code>G11</code></h2>
+      <h2>The GCY Standard Six Pillars Mapped to Gates <code>G1</code>&ndash;<code>G11</code></h2>
       <div class="gates-grid">
         {"".join(pillar_cards)}
       </div>
       <p class="small-note">
-        Full GCY-2 specification: <a href="https://github.com/{esc(registry['repository'])}/blob/main/GCY-2-STANDARD.md" target="_blank" rel="noopener"><code>GCY-2-STANDARD.md</code></a>.
+        Full specification file: <a href="https://github.com/{esc(registry['repository'])}/blob/main/GCY-2-STANDARD.md" target="_blank" rel="noopener"><code>GCY-2-STANDARD.md</code></a>.
       </p>
     </section>
 
     <section class="panel">
-      <h2>Legacy GCY-1 8-Gate Pipeline &amp; Mirroring Contract</h2>
+      <h2>Earlier 8-Gate Pipeline &amp; Mirroring Contract</h2>
       <div class="gates-grid">
         {"".join(gate_cards)}
       </div>
@@ -1220,8 +1229,8 @@ python -O -I scripts/verify_all.py --release gcy-&lt;slug&gt;</code></pre>
     </section>"""
 
     return render_shell(
-        page_title="GCY-2 & GCY-1 Verification Standards | Go Check Yourself",
-        description="The GCY-2 Six Pillars (G1-G11), GCY-1 8-Gate pipeline, 5-tier ladder, and bit-identical Zenodo-to-GitHub mirroring architecture.",
+        page_title="The GCY Standard & Mirroring Architecture | Go Check Yourself",
+        description="The GCY Standard Six Pillars (G1-G11), earlier 8-Gate pipeline, 5-tier ladder, and bit-identical Zenodo-to-GitHub mirroring architecture.",
         rel_root="../",
         active_nav="standard",
         body_html=body,
@@ -2480,10 +2489,19 @@ def build_readme(registry: dict[str, Any]) -> str:
 
     auto_table = "\n\n".join(section_blocks)
 
+    all_tier1_version_dois = {r["version_doi"] for r in releases}
+    for r in releases:
+        for link in r.get("related_links", []):
+            if str(link.get("relation", "")).startswith("Supersedes"):
+                m_doi = re.search(r"10\.5281/zenodo\.[0-9]+", str(link.get("url", "")))
+                if m_doi:
+                    all_tier1_version_dois.add(m_doi.group(0))
+    total_zenodo_versions = len(all_tier1_version_dois) + 5
+
     return f"""# Go Check Yourself &mdash; Zenodo Releases Mirror
 
 [![Zenodo Community](https://img.shields.io/badge/Zenodo-Go%20Check%20Yourself-1B4965?style=flat-square)]({registry['community_url']})
-[![Standard](https://img.shields.io/badge/Standard-GCY--1%20%2F%20GCY--2-232A34?style=flat-square)](GCY-2-STANDARD.md)
+[![Standard](https://img.shields.io/badge/Standard-The%20GCY%20Standard-232A34?style=flat-square)](GCY-2-STANDARD.md)
 [![Lean](https://img.shields.io/badge/Lean-4.34.1%20trustLevel%3D0-145334?style=flat-square)](GCY-2-STANDARD.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC--BY--4.0-4E5663?style=flat-square)](LICENSE)
 
@@ -2496,8 +2514,8 @@ Canonical, bit-identical GitHub mirror and static verification showcase for all 
 - **Zenodo Community:** [{registry['community_url']}]({registry['community_url']})
 - **Static Showcase (GitHub Pages):** `https://sonnychecksin.github.io/GoCheckYourself-Releases/` *(built deterministically in `docs/`)*
 - **Own Collection Table:** [`collections/can4k2-table.md`](collections/can4k2-table.md) &middot; [`collections/can4k2-table.json`](collections/can4k2-table.json) &middot; [HTML Showcase](docs/collections/can4k2/index.html) (`CAN(4, k, 2)` 15 arrays / 77 widths; arrays + checkers + Zenodo [`10.5281/zenodo.24574179`](https://doi.org/10.5281/zenodo.24574179) links only)
-- **Current Mirror Totals (Tier-1 Papers):** `{total_releases}` mirrored Zenodo Version DOIs across `{total_concepts}` Tier-1 Concept records (`{total_releases + 1}/{total_releases + 1}` GitHub Actions CI jobs = `{total_releases}` release replay jobs + `1` Hygiene/Schema/SHA256SUMS job) &middot; `{total_modules}` Lean 4.34.1 modules (`{total_targets}` kernel-replayed targets, `0 Classical.choice`) &middot; `{total_planted}` planted negative controls rejected &middot; `{total_files}` bit-identical mirrored files
-- **Full Zenodo Community Scope (`{total_concepts + 5}` Live Concepts / `{total_releases + 5}` Version DOIs):** `{total_concepts}` Tier-1 self-contained paper archives mirrored bit-identically in this repository + `5` standalone Tier-2 Lean 4 formal libraries (`5,396` unique `0`-`sorry` structural theorems across `659` `.lean` files) archived directly on Zenodo and indexed at [`gocheckyourself.org/theorems/libraries/`](https://gocheckyourself.org/theorems/libraries/).
+- **Current Mirror Totals (Tier-1 Papers):** `{total_releases}` mirrored current releases across `{total_concepts}` Tier-1 Concept records (`{total_releases + 1}/{total_releases + 1}` GitHub Actions CI jobs = `{total_releases}` release replay jobs + `1` Hygiene/Schema/SHA256SUMS job) &middot; `{total_modules}` Lean 4.34.1 modules (`{total_targets}` kernel-replayed targets, `0 Classical.choice`) &middot; `{total_planted}` planted negative controls rejected &middot; `{total_files}` bit-identical mirrored files
+- **Full Zenodo Community Scope (`{total_concepts + 5}` Live Concepts / `{total_zenodo_versions}` Version DOIs):** `{total_concepts}` Tier-1 self-contained paper archives mirrored bit-identically in this repository + `5` standalone Tier-2 Lean 4 formal libraries (`5,396` unique `0`-`sorry` structural theorems across `659` `.lean` files) archived directly on Zenodo and indexed at [`gocheckyourself.org/theorems/libraries/`](https://gocheckyourself.org/theorems/libraries/).
 
 ---
 
@@ -2546,7 +2564,7 @@ python -O -I scripts/verify_all.py --skip-lean
 # 3. Full verification (Python + pinned Lean 4.34.1 trustLevel = 0 kernel replay)
 python -O -I scripts/verify_all.py
 
-# 4. Verify a single deposit (pass --exact-stdlib where supported by GCY-2 bundles)
+# 4. Verify a single deposit (pass --exact-stdlib where supported)
 python -O -I scripts/verify_all.py --release gcy-p41-v2 --skip-lean --exact-stdlib
 ```
 
@@ -2554,7 +2572,7 @@ python -O -I scripts/verify_all.py --release gcy-p41-v2 --skip-lean --exact-stdl
 
 ## Mirroring Every Future Zenodo Push (One-Command Automation)
 
-This repository follows the **[GCY-2 Verification Standard](GCY-2-STANDARD.md)** and **[GCY-1 Mirroring Standard](STANDARD.md)**. Adding a newly published Zenodo release requires one command:
+This repository follows **[The GCY Standard](GCY-2-STANDARD.md)** (Gates `G1`&ndash;`G11`; earlier 8-Gate specification in [`STANDARD.md`](STANDARD.md)). Adding a newly published Zenodo release requires one command:
 
 ```bash
 python -I scripts/mirror_release.py \\
@@ -2585,8 +2603,8 @@ Every deposit builds on prior mathematical literature, open benchmarks, and veri
 
 ## Repository Standards & Governance
 
-- [`GCY-2-STANDARD.md`](GCY-2-STANDARD.md) &mdash; GCY-2 Verification Standard (Six Pillars mapped to Gates `G1`–`G11`)
-- [`STANDARD.md`](STANDARD.md) &mdash; GCY-1 8-Gate Verification & GitHub Mirroring Standard
+- [`GCY-2-STANDARD.md`](GCY-2-STANDARD.md) &mdash; The GCY Standard specification file (Six Pillars mapped to Gates `G1`–`G11`)
+- [`STANDARD.md`](STANDARD.md) &mdash; Earlier 8-Gate Verification & GitHub Mirroring specification
 - [`collections/can4k2-table.md`](collections/can4k2-table.md) &middot; [`collections/can4k2-table.json`](collections/can4k2-table.json) &mdash; Own `CAN(4, k, 2)` Collection Table (arrays + checkers + Zenodo links)
 - [`schema/release.schema.json`](schema/release.schema.json) &mdash; JSON Schema Draft 2020-12 contract
 - [`registry/releases.json`](registry/releases.json) &mdash; Machine-readable single source of truth

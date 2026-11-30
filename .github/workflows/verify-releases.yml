@@ -1,4 +1,4 @@
-name: Verify GCY-1 / GCY-2 Mirrored Releases
+name: Verify Mirrored Releases (The GCY Standard)
 
 on:
   push:
@@ -31,7 +31,7 @@ jobs:
           python -B -I scripts/build_pages.py
           git diff --exit-code README.md docs/
 
-      - name: Run zero-defect GCY-1 / GCY-2 repository audit
+      - name: Run zero-defect repository audit
         run: python -B -O -I scripts/audit_repo.py
 
   verify-release:
@@ -78,6 +78,7 @@ jobs:
           - gcy-p83-hodge-fermat-110-conic-bundle-v1
           - gcy-p84-erdos36-lower-and-sdp-walls-v1
           - gcy-p85-hodge-sixfold-44-obstruction-v1
+          - gcy-p86-ym-su3-08322-and-obstructions-v1
     steps:
       - name: Checkout repository (preserving exact mirror bytes)
         uses: actions/checkout@v4

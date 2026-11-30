@@ -1,32 +1,32 @@
 {
   "schema_version": "gcy-zenodo-mirror-v1",
   "slug": "gcy-p70-erdos1186-delta4-v1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Unconditional 1230461/9531180832 Lower Bound for Monochromatic 4-AP Density (Erdős Problem #1186): Lemma B Certificates, Aut(A) = Z_2 Symmetry Compression, and Standalone Zero-Mathlib Lean 4 Core",
   "author": "Sonny",
   "license": "CC-BY-4.0",
-  "publication_date": "2026-11-28",
-  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "publication_date": "2026-11-29",
+  "mirrored_utc": "2026-11-30T00:47:09Z",
   "zenodo": {
     "community_url": "https://zenodo.org/communities/gocheckyourself",
-    "record_id": "24632701",
-    "version_doi": "10.5281/zenodo.24632701",
+    "record_id": "24666820",
+    "version_doi": "10.5281/zenodo.24666820",
     "concept_doi": "10.5281/zenodo.24632700",
-    "record_url": "https://zenodo.org/records/24632701",
-    "doi_url": "https://doi.org/10.5281/zenodo.24632701",
-    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632701.svg"
+    "record_url": "https://zenodo.org/records/24666820",
+    "doi_url": "https://doi.org/10.5281/zenodo.24666820",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24666820.svg"
   },
   "archive": {
-    "filename": "gcy-p70-erdos1186-delta4-v1.zip",
-    "size_bytes": 139105,
-    "sha256": "f15b13c0bfc46cd7eb10db2ab1eea5e021a683edb5a73078b4e4334334236237",
-    "md5": "fe9f0fa95318525707315b01a4adfe58",
-    "download_url": "https://zenodo.org/records/24632701/files/gcy-p70-erdos1186-delta4-v1.zip?download=1",
+    "filename": "gcy-p70-erdos1186-delta4-v101.zip",
+    "size_bytes": 142173,
+    "sha256": "d66c0b4e97bdc33fec52183ff26fa24a32277d88514cac3a1ca2f3d19fa1393a",
+    "md5": "35c602c8002041bbb3a10be259b0dd2d",
+    "download_url": "https://zenodo.org/records/24666820/files/gcy-p70-erdos1186-delta4-v101.zip?download=1",
     "mirrored_in_git": false
   },
   "companion_artifacts": [],
   "unpacked_layout": {
-    "bundle_root_dir": "gcy-p70-erdos1186-delta4-v1",
+    "bundle_root_dir": "gcy-p70-erdos1186-delta4-v101",
     "manuscript_relpath": "MANUSCRIPT.md",
     "sha256sums_relpath": "SHA256SUMS.txt",
     "verifier_relpath": "scripts/verify_bundle.py",
@@ -55,20 +55,20 @@
   },
   "verification": {
     "gcy_tier": 5,
-    "command": "cd releases/gcy-p70-erdos1186-delta4-v1/gcy-p70-erdos1186-delta4-v1 && python -O -I scripts/verify_bundle.py",
-    "skip_lean_command": "cd releases/gcy-p70-erdos1186-delta4-v1/gcy-p70-erdos1186-delta4-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "command": "cd releases/gcy-p70-erdos1186-delta4-v1/gcy-p70-erdos1186-delta4-v101 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p70-erdos1186-delta4-v1/gcy-p70-erdos1186-delta4-v101 && python -O -I scripts/verify_bundle.py --skip-lean",
     "skip_lean_supported": true,
     "python_dependencies": [
       "stdlib"
     ],
     "verifier_ast_asserts": 0,
-    "expected_runtime_seconds": "~25-50s (full Python + Lean 4.34.1) / ~5-15s (--exact-stdlib --skip-lean)",
+    "expected_runtime_seconds": "~19.5s (full Python + Lean 4.34.1) / ~8.5s (--exact-stdlib --skip-lean)",
     "sha256sums_entries": 10,
     "total_inner_files": 11,
     "crlf_preserved_files": 0,
     "exact_stdlib_supported": true,
-    "exact_stdlib_command": "cd releases/gcy-p70-erdos1186-delta4-v1/gcy-p70-erdos1186-delta4-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
-    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (from-scratch W(2,4)=35, exhaustive m=35 K=29 grid, exact WL |Aut(A_128)|=2, live 128-pivot Bareiss, 12 pinned targets + 107 helpers, 6/6 Lean + 9/9 Python controls)."
+    "exact_stdlib_command": "cd releases/gcy-p70-erdos1186-delta4-v1/gcy-p70-erdos1186-delta4-v101 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+    "notes": "The GCY Standard zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (v1.0.1 erratum keeps 100% of math/data/Lean/verifier identical to v1.0.0: from-scratch W(2,4)=35, exhaustive m=35 K=29 grid, exact WL |Aut(A_128)|=2, live 128-pivot Bareiss, 12 pinned targets + 107 helpers, 6/6 Lean + 9/9 Python controls)."
   },
   "inner_files": [
     {
@@ -79,20 +79,20 @@
     },
     {
       "path": "MANUSCRIPT.md",
-      "size_bytes": 44752,
-      "sha256": "cb95ff051a962379975f7184a1bf7a98ec1bb7e97d13c3d9b644043f863f6639",
+      "size_bytes": 51717,
+      "sha256": "ad58d634ad9f96358e9548ce2659acb51365f9fd2472f2ed9fc2f557a318bcec",
       "line_ending": "LF"
     },
     {
       "path": "README.md",
-      "size_bytes": 7374,
-      "sha256": "c2b583c8d9b0555a63f05e7d3c07624ac9ac26b4cdcf5856b8c2697abbd2caff",
+      "size_bytes": 10340,
+      "sha256": "3f5f4d0f81ac8284783c0d4f63f3c21e265309aac0794302a2b743de3a021573",
       "line_ending": "LF"
     },
     {
       "path": "SHA256SUMS.txt",
       "size_bytes": 901,
-      "sha256": "77011e343cfa0904a6b1b76ca3d151429dc0a1b2b138c9e56b2d1ac431edd52c",
+      "sha256": "1c396d6eb0f6bc543b520628c4afc45268a709fc20063e33de182da2ffaf07d0",
       "line_ending": "LF"
     },
     {

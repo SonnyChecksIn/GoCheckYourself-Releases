@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GCY-2 &amp; GCY-1 Verification Standards | Go Check Yourself</title>
-  <meta name="description" content="The GCY-2 Six Pillars (G1-G11), GCY-1 8-Gate pipeline, 5-tier ladder, and bit-identical Zenodo-to-GitHub mirroring architecture.">
+  <title>The GCY Standard &amp; Mirroring Architecture | Go Check Yourself</title>
+  <meta name="description" content="The GCY Standard Six Pillars (G1-G11), earlier 8-Gate pipeline, 5-tier ladder, and bit-identical Zenodo-to-GitHub mirroring architecture.">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -15,13 +15,13 @@
         <span class="brand-mark">GCY</span>
         <span class="brand-text">
           <span class="brand-name">GO CHECK YOURSELF</span>
-          <span class="brand-sub">Zenodo Releases Mirror &middot; GCY-1 / GCY-2 Standard</span>
+          <span class="brand-sub">Zenodo Releases Mirror &middot; The GCY Standard</span>
         </span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
           <a href="../index.html">Releases</a>
           <a href="../collections/can4k2/index.html">CAN(4,k,2) Table</a>
-          <a href="../standard/index.html" class="is-active">GCY-2 / GCY-1 Standard</a>
+          <a href="../standard/index.html" class="is-active">The GCY Standard</a>
           <a href="../index.html#verify">Verify Locally</a>
           <a href="../index.html#shoulders">Prior Work</a>
           <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
@@ -33,33 +33,33 @@
 
   <main id="main-content" class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">Archive</a> <span>/</span> <span>GCY-2 &amp; GCY-1 Standards</span>
+      <a href="../index.html">Archive</a> <span>/</span> <span>The GCY Standard</span>
     </nav>
 
     <section class="release-hero">
-      <p class="eyebrow">Specification &middot; GCY-2 &amp; GCY-1</p>
-      <h1>The GCY-2 Verification Standard &amp; Bit-Identical GitHub Mirroring Architecture</h1>
+      <p class="eyebrow">Specification &middot; The GCY Standard</p>
+      <h1>The GCY Standard &amp; Bit-Identical GitHub Mirroring Architecture</h1>
       <p class="hero-lead">
         A reproducible mathematics archive requires two things at once: immutable archival DOIs on Zenodo and
-        transparent, diffable, CI-verified source trees on GitHub. This mirror hosts both legacy <strong>GCY-1</strong>
-        deposits (8-Gate pipeline) and current <strong>GCY-2</strong> deposits (Six Pillars mapped to Gates
+        transparent, diffable, CI-verified source trees on GitHub. This mirror hosts both earlier 8-Gate
+        deposits and current <strong>The GCY Standard</strong> deposits (Six Pillars mapped to Gates
         <code>G1</code>&ndash;<code>G11</code>, adding cryptographic B3+ kernel statement and helper pinning,
         fail-closed B4+ Lean version checks, zero-write replay, and optional <code>--exact-stdlib</code> modes).
       </p>
     </section>
 
     <section class="panel">
-      <h2>GCY-2 Six Pillars Mapped to Gates <code>G1</code>&ndash;<code>G11</code></h2>
+      <h2>The GCY Standard Six Pillars Mapped to Gates <code>G1</code>&ndash;<code>G11</code></h2>
       <div class="gates-grid">
         <article class="gate-card"><div class="gate-num">Pillar 1 · G1, G7</div><h3>Deterministic Archive &amp; Root Anchor</h3><p>Single root folder, <code>0</code> directory entries, UTF-8 LF text with no BOM, <code>SHA256SUMS.txt</code> covering every non-checksum member 1-to-1, dual-build byte-identical, and zero stray files. The published archive SHA-256 digest is the root cryptographic integrity anchor.</p></article><article class="gate-card"><div class="gate-num">Pillar 2 · G2</div><h3>Offline Zero-Write Replay</h3><p>Unpacking to a fresh directory and running <code>python -O -I scripts/verify_bundle.py</code> (plus <code>--skip-lean</code>, and <code>--exact-stdlib</code> where applicable) exits <code>0</code>, writes <code>0</code> bytes inside the unpacked directory by default, contains <code>0</code> Python AST <code>assert</code> statements, and prints measured per-stage runtimes.</p></article><article class="gate-card"><div class="gate-num">Pillar 3 · G3, G4</div><h3>Anti-Spoofing Lean 4 Kernel Replay</h3><p>Lean 4.34.1 deposits compile with <code>-DwarningAsError=true</code>, replay all constants at <code>trustLevel = 0</code>, allow <code>0 sorry</code>, <code>0 admit</code>, <code>0 native_decide</code>, and <code>0 Classical.choice</code>, cryptographically pin canonical kernel <code>Expr</code> target types (<code>B3</code>) plus transitive local helper <code>(levelParams, type, value)</code> digests (<code>B3+</code>), enforce fail-closed <code>--lean</code> / <code>LEAN_BIN</code> resolution (<code>B4</code>), and check exact <code>lean --version</code> and exact <code>==</code> axiom sets (<code>B4+</code>).</p></article><article class="gate-card"><div class="gate-num">Pillar 4 · G5, G6</div><h3>Outward Rounding &amp; Full-Scope Replay</h3><p>Every displayed lower bound truncates strictly downward and every displayed upper bound or bracket width rounds strictly upward; stored JSON bounds are actively verified against recomputed intervals, and default verification replays the complete certificate claimed in the manuscript.</p></article><article class="gate-card"><div class="gate-num">Pillar 5 · G7, G8, G9</div><h3>Provenance Parity, Honest Scope &amp; Hygiene</h3><p><code>MANUSCRIPT.md</code>, <code>README.md</code>, and deposit metadata match verbatim on title, checksums, verdicts, attribution, and measured runtimes, with an explicit Formal-to-Informal Bridge table, explicit <code>PROVED</code>/<code>COMPUTED</code>/<code>CONDITIONAL</code>/<code>CITED</code>/<code>CONJECTURED</code>/<code>OPEN</code> tags, explicit <code>OPEN</code> walls, and zero PII, local paths, or generator source code.</p></article><article class="gate-card"><div class="gate-num">Pillar 6 · G10, G11</div><h3>Adversarial Controls &amp; Zero-Install Access</h3><p>Every deposit bundles built-in planted Python and Lean negative controls asserting expected failure diagnostics, backed by external tamper probes, and provides a zero-dependency pure-Python <code>--exact-stdlib</code> mode wherever algebraically feasible.</p></article>
       </div>
       <p class="small-note">
-        Full GCY-2 specification: <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/GCY-2-STANDARD.md" target="_blank" rel="noopener"><code>GCY-2-STANDARD.md</code></a>.
+        Full specification file: <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/GCY-2-STANDARD.md" target="_blank" rel="noopener"><code>GCY-2-STANDARD.md</code></a>.
       </p>
     </section>
 
     <section class="panel">
-      <h2>Legacy GCY-1 8-Gate Pipeline &amp; Mirroring Contract</h2>
+      <h2>Earlier 8-Gate Pipeline &amp; Mirroring Contract</h2>
       <div class="gates-grid">
         <article class="gate-card"><div class="gate-num">Gate 1</div><h3>Standardized Naming &amp; Deterministic Layout</h3><p>Canonical slug <code>gcy-&lt;id&gt;-&lt;topic&gt;-v&lt;N&gt;.zip</code> unpacking to a single clean UTF-8 root folder with zero bytecode, Lean build caches, or OS clutter.</p></article><article class="gate-card"><div class="gate-num">Gate 2</div><h3>Self-Contained Mathematics</h3><p>Complete definitions, explicit derivations, concrete witnesses or integer coordinates, and transparent paper-to-formalism bridges bundled inside the archive.</p></article><article class="gate-card"><div class="gate-num">Gate 3</div><h3>Evidence Boundaries &amp; Outward Rounding</h3><p>Strict <code>PROVED</code> / <code>COMPUTED</code> / <code>CITED</code> / <code>CONJECTURED</code> / <code>OPEN</code> labels, outward-sound rational rounding (up for upper bounds, down for lower bounds), and explicit open boundaries.</p></article><article class="gate-card"><div class="gate-num">Gate 4</div><h3>Primary-Source Attribution</h3><p>Accurate credit for every prior researcher with verified primary-source DOIs, arXiv identifiers, or permanent URLs, and zero unpublished internal IDs.</p></article><article class="gate-card"><div class="gate-num">Gate 5</div><h3>Offline Verification &amp; Planted Controls</h3><p>Exact <code>SHA256SUMS.txt</code> manifest, zero-Mathlib Lean 4.34.1 <code>trustLevel = 0</code> kernel replay (<code>CheckReplay.lean</code>, <code>0 Classical.choice</code>), and paired Lean + Python planted negative controls genuinely rejected.</p></article><article class="gate-card"><div class="gate-num">Gate 6</div><h3>Zero-Defect Hygiene &amp; Compliance Scan</h3><p>Automated check verifying zero local filesystem paths, zero personal contact data or emails, zero external vendor attribution, zero hype terms, and zero stray build files.</p></article><article class="gate-card"><div class="gate-num">Gate 7</div><h3>Independent Hostile Referee Audit</h3><p>Pre-release adversarial review of derivations, citations, numerical parity, and tamper probes prior to Zenodo archival.</p></article><article class="gate-card"><div class="gate-num">Gate 8</div><h3>Zenodo Deposit &amp; Bit-Identical GitHub Mirror</h3><p>Zenodo Version DOI minted under CC-BY-4.0 in the Go Check Yourself community, official zip SHA-256 and MD5 pinned in <code>ZENODO-MIRROR.json</code> + <code>registry/releases.json</code>, and <code>README.md</code> + <code>docs/</code> regenerated in one command.</p></article>
       </div>
@@ -136,7 +136,7 @@ python -O -I scripts/verify_all.py --release gcy-&lt;slug&gt;</code></pre>
         <a href="https://zenodo.org/communities/gocheckyourself" target="_blank" rel="noopener">Zenodo Community</a>
         <a href="https://github.com/SonnyChecksIn/GoCheckYourself-Releases" target="_blank" rel="noopener">GitHub Repository</a>
         <a href="../collections/can4k2/index.html">CAN(4,k,2) Table</a>
-        <a href="../standard/index.html">GCY-2 / GCY-1 Standard</a>
+        <a href="../standard/index.html">The GCY Standard</a>
       </div>
     </div>
   </footer>

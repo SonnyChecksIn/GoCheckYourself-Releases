@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this verification bundle, certificate data, or formal core, please cite it as below."
+title: "Four-Dimensional SU(3) Multi-Link 2B3 Lattice Yang-Mills Mass Gap Past 0.8320 to beta_W = 0.8322 (4.4384x SZZ) and Non-Abelian Multiscale RG Obstruction Theorems"
+type: software
+authors:
+  - name: "Sonny"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: "CC-BY-4.0"
+url: "https://gocheckyourself.org/reports/gcy-p86-ym-su3-08322-and-obstructions-v1/"
+keywords:
+  - "Go Check Yourself"
+  - "The GCY Standard"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Yang-Mills theory"
+  - "lattice gauge theory"
+  - "mass gap"
+  - "renormalization group"
+  - "constructive quantum field theory"
+references:
+  - type: article
+    title: "Exact 2nd-Order Strong-Coupling Bare-g Adjoint Hopping Suppression and Spin-Network Diagonalization for SU(N) Lattice Yang-Mills (v2)"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24570349"
+  - type: article
+    title: "Certified Strong-Coupling Block-Contraction Bounds, with Conditional Correlation-Decay and Langevin Spectral-Gap Consequences, for Four-Dimensional Lattice Yang-Mills Theory"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24574537"
+  - type: article
+    title: "Unconditional Strong-Coupling Correlation-Decay and Unrestricted L^2 Langevin Spectral-Gap Bounds for Four-Dimensional Lattice Yang-Mills Theory (SU(3) to beta_W = 0.7230, SU(2) to beta_W = 0.5325), Exact Rooted Minimum-Edge-Degree-2 Plaquette-Complex Counts c(15)-c(20) with Fernandez-Procacci Cluster Bounds, and Finite-Volume (2x2)xinf SU(2) Transfer-Matrix Gaps"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24592592"
+  - type: article
+    title: "Four-Dimensional Lattice Yang-Mills Addendum: Exact Adjoint-Isometry Equivalence, Rooted Complex Count c(21) = 796,719, Multi-Link Obstruction Theorems, and Clean-Room Haar Audits"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24633414"
+  - type: article
+    title: "Four-Dimensional Yang-Mills Continuum-UV Interface: HasExcitations Structural Bridge, Direct-Action Crossover Collapse, Frustrated SU(2) Collar Zero Modes, and Standalone Zero-Mathlib Lean 4 Core"
+    authors:
+      - name: "Sonny"
+    year: 2026
+    doi: "10.5281/zenodo.24633620"
