@@ -1,7 +1,7 @@
 # Unconditional 253/10000 Sparse Halves in Triangle-Free Graphs (Erdős Problem #128): Exact Level-8 Flag-Algebra Certificate, Finite-Sampling Implication, and Standalone Zero-Mathlib Lean 4 Core
 
 - **Author:** Sonny
-- **Archive ID & Version:** `gcy-erdos128-0253-v1` (Version `1.0.0`, `2026-11-27`, `GCY-2` Standard)
+- **Archive ID & Version:** `gcy-erdos128-0253-v1` (Version `1.0.0`, `2026-11-27`, `GCY Standard`)
 - **AMS / MSC Classification:** `05C35` (Extremal problems in graph theory), `05C69` (Vertex subsets with special properties), `05C30` (Enumeration in graph theory)
 - **License:** Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
 
@@ -21,7 +21,7 @@ $$-\frac{15162574515000158283235844852570943}{7000000000000000000000000000000000
 
 attained at census host index `61`. A self-contained finite-sampling blow-up contradiction with explicit collision bound $56M/(nt)$ and rational pipage plus odd-order downward rounding carry the finite inequality to every finite triangle-free graph.
 
-All certificate computations replay from scratch using pure Python 3 standard library arithmetic (`scripts/verify_bundle.py`, zero third-party packages, zero AST `assert` statements, zero writes inside the unpacked directory, `9/9` isolated planted Python negative controls rejected). A standalone zero-Mathlib Lean `4.34.1` core (`lean/Erdos128Certified.lean` + `lean/CheckReplay.lean`) compiles with `-DwarningAsError=true` and passes `trustLevel = 0` kernel replay (`172` constants, `12/12` target theorem types and `41/41` transitive local helper definitions cryptographically pinned by canonical `Expr` SHA-256 digests, `0 Classical.choice`, `6/6` planted Lean controls refuted by kernel `decide`), formally verifying the cleared-integer threshold chain, floor-half cardinality equivalence, vertex/edge/pair half validity, sum-of-squares PSD nonnegativity, coherent pair-bucket aggregation dominance, weighted host-average negativity, finite blow-up collision contradiction, pipage concavity, odd-order downward rounding, sampling denominators, and large-degree dichotomy.
+All certificate computations replay from scratch using pure Python 3 standard library arithmetic (`scripts/verify_bundle.py`, zero third-party packages, zero AST `assert` statements, zero writes inside the unpacked directory, `10/10` isolated planted Python negative controls rejected), corroborated by an independent second pure-Python evaluator (`scripts/independent_eval.py`). A standalone zero-Mathlib Lean `4.34.1` core (`lean/Erdos128Certified.lean` + `lean/CheckReplay.lean`) compiles with `-DwarningAsError=true` and passes `trustLevel = 0` kernel replay (`172` constants, `12/12` target theorem types and `41/41` transitive local helper definitions cryptographically pinned by canonical `Expr` SHA-256 digests, `0 Classical.choice`, `6/6` planted Lean controls refuted by kernel `decide`), kernel-checking `12` supporting arithmetic, cardinality, half-algebra, coherent-bucket, finite-sampling-step, pipage-rounding, and denominator lemmas; the `410`-host certificate check is exact Python stdlib, and the graph-theoretic steps are written proofs in Sections 2–4.
 
 **Explicit Scope Boundary (`OPEN`):** The sharp Erdős–Rousseau conjecture $\beta \le 1/50 = 0.0200$ remains strictly **`OPEN`**. On the Clebsch graph, the non-adjacent pair-half construction has an intrinsic ceiling of $6/256 = 3/128 = 0.0234375 \approx 0.0234$, so this family of halves cannot by itself reach $1/50$. Full kernelization of all `410` eight-vertex rooted density contractions inside Lean and outside specialist peer review also remain **`OPEN`**.
 
@@ -62,7 +62,7 @@ Every substantive claim in this deposit is tagged with one of six evidence label
 - **`CONJECTURED`:** Unproved mathematical conjecture (Erdős–Rousseau `1/50` bound).
 - **`OPEN`:** Explicitly outside the scope of this proof or not yet independently completed.
 
-**Root Cryptographic Integrity Anchor:** The published SHA-256 digest of the release zip archive (`gcy-erdos128-0253-v1-rc1.zip`, or `gcy-erdos128-0253-v1.zip` after upload renaming, which preserves every byte identically) is the **root cryptographic integrity anchor** for this bundle. Because an adversary who alters a local extracted copy could simultaneously alter `SHA256SUMS.txt` and `scripts/verify_bundle.py`, any independent verifier should confirm the zip archive's SHA-256 against the published deposit record before unpacking. Inside the unpacked directory, `scripts/verify_bundle.py` enforces exact file/directory inventory, `SHA256SUMS.txt` parity, pinned certificate SHA-256 (`d832965c232e40e2001afddd3d4a7fd6641cae86c4c65becd6bd71e76d3045a8`), manuscript/README parity, and canonical Lean `Expr` type and helper hashes to detect accidental drift or incomplete replays.
+**Root Cryptographic Integrity Anchor:** The published SHA-256 digest of the release zip archive (`gcy-erdos128-0253-v1.zip`) is the **root cryptographic integrity anchor** for this bundle. Because an adversary who alters a local extracted copy could simultaneously alter `SHA256SUMS.txt` and `scripts/verify_bundle.py`, any independent verifier should confirm the zip archive's SHA-256 against the published deposit record before unpacking. Inside the unpacked directory, `scripts/verify_bundle.py` enforces exact file/directory inventory, `SHA256SUMS.txt` parity, pinned certificate SHA-256 (`d832965c232e40e2001afddd3d4a7fd6641cae86c4c65becd6bd71e76d3045a8`), manuscript/README parity, and canonical Lean `Expr` type and helper hashes to detect accidental drift or incomplete replays.
 
 ### 1.3 Formal-to-Informal Bridge & Non-Goals Table
 
@@ -72,7 +72,7 @@ The Lean core compiles cleanly with `-DwarningAsError=true` (`0` errors, `0` war
 
 | Lean Declaration (`Erdos128Certified.*`) | Kernel Axioms | Mathematical Content Checked in Lean `4.34.1` (`PROVED`) | Bridge to Full Theorem / Remaining Non-Lean Scope |
 |---|---|---|---|
-| `threshold_chain_and_gaps` | `[]` | Exact cleared-integer inequalities $1/50 < 6/256 < 253/10000 < 131/5000 < 27/1024$, exact gap numerators ($683/640000$, $9/10000$, $53/10000$, $119/64000$), and $\kappa^* = 2\beta^*$ | Exact literature comparison and normalization; no gap |
+| `threshold_chain_and_gaps` | `[]` | Exact cleared-integer inequalities $1/50 < 6/256 < 253/10000 < 131/5000 < 27/1024$, exact gap numerators ($683/640000$, $9/10000$, $53/10000$, $149/80000$), and $\kappa^* = 2\beta^*$ | Exact literature comparison and normalization; no gap |
 | `cardinality_threshold_equiv_floor_half` | `[propext, Quot.sound]` | $\forall m, n \in \mathbb{N},\; (2m + 1 \ge n \iff m \ge \lfloor n/2 \rfloor) \land 2\lfloor n/2 \rfloor \le n \le 2\lfloor n/2 \rfloor + 1$ | Exact equivalence between Formal Conjectures cardinality predicate and $\lfloor n/2 \rfloor$; no gap |
 | `vertex_and_edge_padding_halves_valid` | `[propext, Quot.sound]` | For any $2d_u, 2d_w < n$: $r = n - d_u - d_w > 0$, padding weight in $(0, 1]$, exact total weight $n/2$, cleared coefficients $(4, 1)$ for $4N$ and $4$ for $4D$ | Algebraic validity of `V_pad`, `E_mu1`, `E_mu2`; graph-theoretic non-adjacency inside $N(v)$ is written in Section 2 |
 | `cside_pair_halves_validity_and_cleared_algebra` | `[propext, Quot.sound]` | On $C$-side ($2s \ge n$, $2d_u, 2d_w < n$): positive denominators $b, a, a+b, s > 0$, weights in $(0, 1]$, exact total weight $n/2$, cleared forms for `C_shr_u`, `C_shr_w`, `C_shr_sym`, `C_hom` | Algebraic validity of all four $C$-side halves; triangle-free edge structure inside $S = A \cup B' \cup C$ is written in Section 2 |
@@ -223,7 +223,7 @@ Notice the tight numerical margin: the worst host total is approximately $-2.166
 
 ## 5. Adversarial Controls, Tamper Detection, and Offline Replay (`COMPUTED`)
 
-To confirm that every verification stage fails closed on mathematical or structural faults rather than passing tautologically, `scripts/verify_bundle.py` embeds `9` isolated `python -O -I` planted negative controls (`NC1`–`NC9`) and `lean/Erdos128Certified_planted_fail.lean` embeds `6` standalone planted Lean `4.34.1` negative controls (`PL1`–`PL6`):
+To confirm that every verification stage fails closed on mathematical or structural faults rather than passing tautologically, `scripts/verify_bundle.py` embeds `10` isolated `python -O -I` planted negative controls (`NC1`–`NC10`) and `lean/Erdos128Certified_planted_fail.lean` embeds `6` standalone planted Lean `4.34.1` negative controls (`PL1`–`PL6`):
 
 | Control ID | Layer | Planted Mathematical / Structural Mutation | Expected & Verified Failure Mechanism |
 |---|---|---|---|
@@ -236,6 +236,7 @@ To confirm that every verification stage fails closed on mathematical or structu
 | `NC7` | Python Stage 0 | Simulate single-byte mutation of `data/cert_full_0253.json` | Rejected by `SHA256SUMS.txt` digest mismatch (exit `1`) |
 | `NC8` | Python Stage 3 | Mutate claimed constant `253/10000` to `252/10000` in `MANUSCRIPT.md` | Rejected by Stage 3 manuscript parity check (exit `1`) |
 | `NC9` | Python Stage 3 | Inject false `"zero Quot.sound"` claim into `lean/Erdos128Certified.lean` header | Rejected by Stage 3 Lean header axiom parity check (exit `1`) |
+| `NC10` | Python Stage 3 | Mutate stated Clebsch gap fraction `149/80000` to `148/80000` in the `threshold_chain_and_gaps` table row of `MANUSCRIPT.md` | Rejected by Stage 3 exact-rational row parity check (exit `1`) |
 | `PL1`–`PL6` | Lean Stage 5 | Six false Lean claims: `253/10000 <= 1/50`; wrong pipage quadratic sign; $C_5$ upward rounding; incoherent pair-bucket merge; negative `sosEval` weight; nonnegative worst-host numerator | All `6/6` individually refuted by kernel `decide` (`Tactic decide proved that the proposition ... is false`, exit `1`) |
 
 **Offline Verification Commands** (from inside the unpacked `gcy-erdos128-0253-v1/` directory; writes `0` bytes inside the unpacked tree):
@@ -263,15 +264,15 @@ Being cited below acknowledges prior mathematical work and does not imply endors
 - [1] P. Erdős, R. J. Faudree, C. C. Rousseau, and R. H. Schelp, *A local density condition for triangles*, Discrete Mathematics **127** (1994), 153–161.
 - [2] M. Krivelevich, *On the edge distribution of triangle-free graphs*, Journal of Combinatorial Theory, Series B **63** (1995), 245–260.
 - [3] P. Keevash and B. Sudakov, *Sparse halves in triangle-free graphs*, Journal of Combinatorial Theory, Series B **96** (2006), 614–620.
-- [4] S. Norin and L. Yepremyan, *Sparse halves in triangle-free graphs*, Journal of Combinatorial Theory, Series B **115** (2015), 1–25 (`arXiv:1311.5818`).
+- [4] S. Norin and L. Yepremyan, *Sparse halves in dense triangle-free graphs*, Journal of Combinatorial Theory, Series B **115** (2015), 1–25 (`arXiv:1311.5818`).
 - [5] W. Bedenknecht, G. O. Mota, C. Reiher, and M. Schacht, *On the local density problem for graphs of given odd-girth*, preprint (2016), `arXiv:1609.05712`.
 - [6] J. Balogh, F. C. Clemen, and B. Lidický, *Max cuts in triangle-free graphs*, EUROCOMB 2021 extended abstract (2021), `arXiv:2103.14179`.
 - [7] J. Balogh, F. C. Clemen, and B. Lidický, *10 problems for partitions of triangle-free graphs*, European Journal of Combinatorics (2023), DOI `10.1016/j.ejc.2023.103841` (`arXiv:2203.15764`).
 - [8] A. A. Razborov, *Flag algebras*, Journal of Symbolic Logic **72** (2007), 1239–1282.
 - [9] A. A. Razborov, *More about sparse halves in triangle-free graphs*, Sbornik: Mathematics **213** (2022), 109–128, DOI `10.1070/SM9615` (`arXiv:2104.09406`).
-- [10] A. Sarid, *Sparse halves in triangle-free graphs: a bound of 131/5000*, unrefereed preprint and repository `https://github.com/aimir/erdos-128-sparse-halves` (verified commit `ba85f319ebb33ec2194ef4c2929a12916329e1e7`, 4 August 2026, including `lean/Erdos128/ModuloBCL.lean`; proof-claim entry at `https://www.erdosproblems.com/forum/thread/128/proof-claims`, 7 August 2026), conditional on [6].
-- [11] Cormundus, *Erdős 128 strongly regular graph census*, `https://github.com/cormundus/erdos-128-census` (July 2026).
-- [12] chy4pro, *Independent re-derivation of strongly regular graph sparse halves*, `https://github.com/chy4pro/erdos-128-sparse-halves` (September 2026).
+- [10] A. Sarid, *Sparse halves in triangle-free graphs: a bound of 131/5000*, unrefereed preprint and repository `https://github.com/aimir/erdos-128-sparse-halves` (commit `ba85f319ebb33ec2194ef4c2929a12916329e1e7`, 3 August 2026 UTC, including `lean/Erdos128/ModuloBCL.lean`; proof-claim entry at `https://www.erdosproblems.com/forum/thread/128/proof-claims`, August 2026), conditional on [6].
+- [11] Cormundus, *Erdős 128 strongly regular graph census*, `https://github.com/cormundus/erdos-128-census` (commit `9840a63fe987`, 26 July 2026 UTC).
+- [12] chy4pro, *Independent re-derivation of strongly regular graph sparse halves*, `https://github.com/chy4pro/erdos-128-sparse-halves` (commit `34cf5d8978ab`, 25 September 2026 UTC).
 - [13] B. Borchers, *CSDP, a C library for semidefinite programming*, Optimization Methods and Software **11** (1999), 613–623 (numerical solver used to locate an initial floating-point certificate; not needed to verify this exact rational bundle).
 - [14] T. Bloom, *Erdős Problems: Problem #128*, `https://www.erdosproblems.com/128`.
 - [15] The Formal Conjectures Authors, *Formal Conjectures: Erdős Problem #128*, Lean 4 statement of the sharp `1/50` conjecture (2026).

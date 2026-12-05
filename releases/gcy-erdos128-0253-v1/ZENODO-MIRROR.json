@@ -1,27 +1,27 @@
 {
   "schema_version": "gcy-zenodo-mirror-v1",
   "slug": "gcy-erdos128-0253-v1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Unconditional 253/10000 Sparse Halves in Triangle-Free Graphs (Erdős Problem #128): Exact Level-8 Flag-Algebra Certificate, Finite-Sampling Implication, and Standalone Zero-Mathlib Lean 4 Core",
   "author": "Sonny",
   "license": "CC-BY-4.0",
-  "publication_date": "2026-11-28",
-  "mirrored_utc": "2026-11-28T19:03:47Z",
+  "publication_date": "2026-12-03",
+  "mirrored_utc": "2026-12-05T08:15:39Z",
   "zenodo": {
     "community_url": "https://zenodo.org/communities/gocheckyourself",
-    "record_id": "24632351",
-    "version_doi": "10.5281/zenodo.24632351",
+    "record_id": "24798490",
+    "version_doi": "10.5281/zenodo.24798490",
     "concept_doi": "10.5281/zenodo.24632350",
-    "record_url": "https://zenodo.org/records/24632351",
-    "doi_url": "https://doi.org/10.5281/zenodo.24632351",
-    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632351.svg"
+    "record_url": "https://zenodo.org/records/24798490",
+    "doi_url": "https://doi.org/10.5281/zenodo.24798490",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24798490.svg"
   },
   "archive": {
-    "filename": "gcy-erdos128-0253-v1.zip",
-    "size_bytes": 648394,
-    "sha256": "8c0ad99400b45628c7d32c224b86ec3731ae494b018494d8a03e1f6d6bde8724",
-    "md5": "4a58820d2869384afe14f20deb644189",
-    "download_url": "https://zenodo.org/records/24632351/files/gcy-erdos128-0253-v1.zip?download=1",
+    "filename": "gcy-erdos128-0253-v1-24798490.zip",
+    "size_bytes": 653667,
+    "sha256": "67aaaea3f3a825fbf34d9a4158ea8fdda01e489eec00aba94008aee46303a89a",
+    "md5": "66a871be7eb3cdc6fb2e163abab50f28",
+    "download_url": "https://zenodo.org/records/24798490/files/gcy-erdos128-0253-v1-24798490.zip?download=1",
     "mirrored_in_git": false
   },
   "companion_artifacts": [],
@@ -30,9 +30,11 @@
     "manuscript_relpath": "MANUSCRIPT.md",
     "sha256sums_relpath": "SHA256SUMS.txt",
     "verifier_relpath": "scripts/verify_bundle.py",
-    "total_files": 9,
-    "sha256sums_entries": 8,
-    "crlf_preserved_files": []
+    "total_files": 10,
+    "sha256sums_entries": 9,
+    "crlf_preserved_files": [
+      "SHA256SUMS.txt"
+    ]
   },
   "lean": {
     "toolchain": "leanprover/lean4:v4.34.1",
@@ -63,12 +65,12 @@
     ],
     "verifier_ast_asserts": 0,
     "expected_runtime_seconds": "~25-50s (full Python + Lean 4.34.1) / ~10-25s (--exact-stdlib --skip-lean)",
-    "sha256sums_entries": 8,
-    "total_inner_files": 9,
-    "crlf_preserved_files": 0,
+    "sha256sums_entries": 9,
+    "total_inner_files": 10,
+    "crlf_preserved_files": 1,
     "exact_stdlib_supported": true,
     "exact_stdlib_command": "cd releases/gcy-erdos128-0253-v1/gcy-erdos128-0253-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
-    "notes": "GCY-2 zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (410/410 hosts, 59/61 live Bareiss default or 61/61 under --bareiss-all-61, 12 pinned targets + 41 pinned helpers, 6/6 Lean + 9/9 Python controls rejected)."
+    "notes": "The GCY Standard zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (410/410 hosts, 59/61 live Bareiss default or 61/61 under --bareiss-all-61, 12 pinned targets + 41 pinned helpers, 6/6 Lean + 9/9 Python controls rejected)."
   },
   "inner_files": [
     {
@@ -79,21 +81,21 @@
     },
     {
       "path": "MANUSCRIPT.md",
-      "size_bytes": 42482,
-      "sha256": "19dc5a160abfe1c84f8246bc842bdfc1bc0c99e940efc94eee640b463f04662d",
+      "size_bytes": 42661,
+      "sha256": "82b872bae031412faf3b2c0f015b6d623d0d3fc4da2d0db4a1d8e7c29f94e09d",
       "line_ending": "LF"
     },
     {
       "path": "README.md",
-      "size_bytes": 5278,
-      "sha256": "35607256acee5dac1f2fa1dcb440309a78cbfe76a072f370e86665564d4fbb58",
+      "size_bytes": 5613,
+      "sha256": "522e9fdd2fbfd85ea7ce7c166add5c07d95c8261bc9d1a8c892ed06cd8dd57b1",
       "line_ending": "LF"
     },
     {
       "path": "SHA256SUMS.txt",
-      "size_bytes": 715,
-      "sha256": "029bd1d5ef94842c686e940db4bc25299c7910135243940b187a5b70f790089b",
-      "line_ending": "LF"
+      "size_bytes": 818,
+      "sha256": "f2cb9cdc90ffd7be7c3f44a5346e989c20e244ca8def0203c03adb838f6cd7fb",
+      "line_ending": "CRLF"
     },
     {
       "path": "data/cert_full_0253.json",
@@ -120,9 +122,15 @@
       "line_ending": "LF"
     },
     {
+      "path": "scripts/independent_eval.py",
+      "size_bytes": 13024,
+      "sha256": "e534f7444d71b1379084891da62d6ad409d5bdf4a0ab44ec7396c9808d5c1afb",
+      "line_ending": "LF"
+    },
+    {
       "path": "scripts/verify_bundle.py",
-      "size_bytes": 80282,
-      "sha256": "1679cb6df701ba870eb277c3b6a232d2ba940d7f6d8bc0c53e82f3fab83a2728",
+      "size_bytes": 83021,
+      "sha256": "6d8fa892d8c882937eba88c6eee40769ad7992c320c88d0dd51b46a323a0d294",
       "line_ending": "LF"
     }
   ],

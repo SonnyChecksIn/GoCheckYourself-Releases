@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-11-30T17:14:08Z",
+  "generated_utc": "2026-12-05T08:15:39Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -2084,29 +2084,29 @@
     },
     {
       "slug": "gcy-erdos128-0253-v1",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": "Unconditional 253/10000 Sparse Halves in Triangle-Free Graphs (Erdős Problem #128): Exact Level-8 Flag-Algebra Certificate, Finite-Sampling Implication, and Standalone Zero-Mathlib Lean 4 Core",
       "short_title": "Erdős Problem #128 Sparse Halves: Unconditional 253/10000 = 0.0253 Level-8 Exact Certificate",
       "category": "Extremal & Additive Combinatorics",
       "domain": "Extremal Graph Theory",
       "author": "Sonny",
       "license": "CC-BY-4.0",
-      "publication_date": "2026-11-28",
-      "zenodo_record_id": "24632351",
-      "version_doi": "10.5281/zenodo.24632351",
+      "publication_date": "2026-12-03",
+      "zenodo_record_id": "24798490",
+      "version_doi": "10.5281/zenodo.24798490",
       "concept_doi": "10.5281/zenodo.24632350",
-      "record_url": "https://zenodo.org/records/24632351",
-      "doi_url": "https://doi.org/10.5281/zenodo.24632351",
-      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24632351.svg",
-      "archive_filename": "gcy-erdos128-0253-v1.zip",
-      "archive_download_url": "https://zenodo.org/records/24632351/files/gcy-erdos128-0253-v1.zip?download=1",
-      "archive_size_bytes": 648394,
-      "archive_sha256": "8c0ad99400b45628c7d32c224b86ec3731ae494b018494d8a03e1f6d6bde8724",
-      "archive_md5": "4a58820d2869384afe14f20deb644189",
+      "record_url": "https://zenodo.org/records/24798490",
+      "doi_url": "https://doi.org/10.5281/zenodo.24798490",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24798490.svg",
+      "archive_filename": "gcy-erdos128-0253-v1-24798490.zip",
+      "archive_download_url": "https://zenodo.org/records/24798490/files/gcy-erdos128-0253-v1-24798490.zip?download=1",
+      "archive_size_bytes": 653667,
+      "archive_sha256": "67aaaea3f3a825fbf34d9a4158ea8fdda01e489eec00aba94008aee46303a89a",
+      "archive_md5": "66a871be7eb3cdc6fb2e163abab50f28",
       "bundle_root_dir": "gcy-erdos128-0253-v1",
       "manuscript_relpath": "MANUSCRIPT.md",
       "summary": "Offline-reproducible pure-Python stdlib and standalone zero-Mathlib Lean 4.34.1 deposit proving unconditionally that every finite triangle-free simple graph on n vertices contains floor(n/2) vertices spanning at most (253/10000) n^2 = 0.0253 n^2 edges, tightening Razborov (2022, 27/1024) without external max-cut assumptions or graphon attainment.",
-      "headline_result": "Unconditional sparse-half bound `<= (253/10000) n^2 = 0.0253 n^2` (`kappa* = 253/5000`) for every finite triangle-free graph via exact level-8 flag-algebra certificate (`410/410` hosts, `61/61` rational PSD matrices, `12/12` Lean 4.34.1 targets, `0` external max-cut premise).",
+      "headline_result": "Version 1.1.0: Unconditional sparse-half bound `<= (253/10000) n^2 = 0.0253 n^2` (`kappa* = 253/5000`) for every finite triangle-free graph via exact level-8 flag-algebra certificate (`410/410` hosts, `61/61` rational PSD matrices, `12/12` Lean 4.34.1 targets, `0` external max-cut premise).",
       "evidence_tags": [
         "PROVED",
         "COMPUTED",
@@ -2148,9 +2148,9 @@
         ],
         "verifier_ast_asserts": 0,
         "expected_runtime_seconds": "~25-50s (full Python + Lean 4.34.1) / ~10-25s (--exact-stdlib --skip-lean)",
-        "sha256sums_entries": 8,
-        "total_inner_files": 9,
-        "crlf_preserved_files": 0,
+        "sha256sums_entries": 9,
+        "total_inner_files": 10,
+        "crlf_preserved_files": 1,
         "exact_stdlib_supported": true,
         "exact_stdlib_command": "cd releases/gcy-erdos128-0253-v1/gcy-erdos128-0253-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
         "notes": "The GCY Standard zero-write, zero-assert pure-Python stdlib + Lean 4.34.1 verifier (410/410 hosts, 59/61 live Bareiss default or 61/61 under --bareiss-all-61, 12 pinned targets + 41 pinned helpers, 6/6 Lean + 9/9 Python controls rejected)."
@@ -2196,7 +2196,7 @@
         "extremal graph theory"
       ],
       "standard": "GCY-2",
-      "scope_note": "Certifies the unconditional finite bound (253/10000) n^2 = 0.0253 n^2 with zero external max-cut premise and zero graphon-attainment step. The Erdős–Rousseau 1/50 conjecture remains strictly OPEN (Clebsch pair-half ceiling 6/256 = 0.0234375).",
+      "scope_note": "Certifies the unconditional finite bound (253/10000) n^2 = 0.0253 n^2 with zero external max-cut premise and zero graphon-attainment step. The Erdős–Rousseau 1/50 conjecture remains strictly OPEN (Clebsch pair-half ceiling 6/256 = 0.0234375). Version 1.1.0 (10.5281/zenodo.24798490) supersedes Version 1.0.0 (10.5281/zenodo.24632351) in place: one corrected gap numerator (149/80000), the Lean scope stated precisely (12 supporting lemmas; the 410-host check is exact Python; graph-theoretic steps are written proofs), 10/10 planted Python controls, and an independent second evaluator (scripts/independent_eval.py).",
       "overview_summary_paragraphs": [
         "**Unconditional Finite Bound (`PROVED` + `COMPUTED`):** Every finite triangle-free simple graph on `n` vertices contains `floor(n/2)` vertices spanning at most `(253/10000) n^2 = 0.0253 n^2` edges (`kappa* = 253/5000`), tightening Razborov (2022, `27/1024 approx 0.026367`) unconditionally with zero external max-cut assumption and zero graphon-attainment step.",
         "**Exact Level-8 Certificate & Pure-Python Stdlib Replay (`COMPUTED`):** `data/cert_full_0253.json` supplies `48` uncoloured square blocks, `15` linear multiplier groups (`3,421` positive multipliers), and `13` PSD localisers (`61` rational PSD matrices, `1,885` positive weights with denominators dividing `10^12`). Pure-Python `scripts/verify_bundle.py` regenerates all `410` triangle-free 8-vertex hosts (`57` rooted flag families, `229,766` labelled graphs), checks `59/61` strict-PD matrices by live exact Bareiss elimination by default (`61/61` under `--bareiss-all-61`), confirms `0` nonnegative host totals (worst host `#61 approx -2.166e-8`), verifies `819/819` weighted-half identities, and rejects `9/9` planted Python controls.",
@@ -4759,6 +4759,119 @@
       ],
       "standard": "GCY-2",
       "scope_note": "Standalone 5-stage smooth C^inf bootstrap starting strictly from GNNW v2 Theorem 1 (3.7992027396) across 69,159 cells to Stage 5 <= 3.770755719127262690495232969344 (20d ceiling 3.77075571912726269050), dual-verified in pure-stdlib QBall and 256-bit Arb (<= 9.5e-31), with 12/12 Lean 4.34.1 kernel targets and exact literature counterexample witnesses for 3.6960839126 and 3.791993699438612. Exact c_Ramsey and peer review stay OPEN."
+    },
+    {
+      "slug": "gcy-ns-type1-418-v2",
+      "version": "2.0.0",
+      "title": "Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier–Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800) and Sharp 256-Bit Arb Structural Ceilings on Isotropic Quadratic Curl Multipliers",
+      "short_title": "3D Navier–Stokes Type I Blowup Exclusion (209/50 = 4.1800) & Curl-Multiplier Ceilings",
+      "category": "Fluid Dynamics & PDE",
+      "domain": "Fluid Dynamics & Partial Differential Equations",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-03",
+      "zenodo_record_id": "24796103",
+      "version_doi": "10.5281/zenodo.24796103",
+      "concept_doi": "10.5281/zenodo.24593290",
+      "record_url": "https://zenodo.org/records/24796103",
+      "doi_url": "https://doi.org/10.5281/zenodo.24796103",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24796103.svg",
+      "archive_filename": "gcy-ns-type1-418-v2-24796103.zip",
+      "archive_download_url": "https://zenodo.org/records/24796103/files/gcy-ns-type1-418-v2-24796103.zip?download=1",
+      "archive_size_bytes": 401947,
+      "archive_sha256": "7f494b4320f962d0db7615eabc170b66abdb0685b26f1f67c9b00f239bfc6d03",
+      "archive_md5": "4d3f7d8a914197453ee293b7bcc74cf9",
+      "bundle_root_dir": "gcy-ns-type1-418-v2",
+      "manuscript_relpath": "MANUSCRIPT.md",
+      "summary": "Offline-reproducible PDE and Matrix-SOS deposit proving explicit-constant finite-time Type I blowup exclusion at M = 209/50 = 4.1800 for general smooth finite-energy 3D unforced Navier–Stokes solutions without assuming a uniform-in-time L^3(R^3) bound (Theorem A), calibrated against a separate linear spectral inequality at 22/5 = 4.4000 (Proposition B) and sharp zero-quadrature 256-bit Arb upper ceilings <= 4.162875 / <= 4.209634 / <= 4.487782 (Theorem C), verified via symbolic Fraction matrix rebuild, 256-bit Arb, pure-Python --exact-stdlib, and standalone zero-Mathlib Lean 4.34.1.",
+      "headline_result": "Explicit-constant non-ESS 3D Navier–Stokes Type I blowup exclusion at `209/50 = 4.1800` (`PROVED`, `99.29%` of structural ceiling `<= 4.209634`), linear spectral bracket `[4.4000, 4.487782]`, symbolic `Fraction` rebuild (`--exact-stdlib` & 256-bit Arb), and `43/43` Lean 4.34.1 targets (`0 Classical.choice`).",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {
+        "PROVED": "Complete PDE-to-matrix derivations in MANUSCRIPT.md §§1–7 (Theorem A physical-space non-ESS finite-time Type I blowup exclusion at 209/50 = 4.1800 closing smoothness via Leray 1934 / Prodi 1959 / Serrin 1962 / Ladyzhenskaya 1967 with explicit non-ESS solenoidal Schwartz family diverging logarithmically in L^3; Proposition B linear spectral calibration at 22/5 = 4.4000 on D(G_lin); Theorem C zero-quadrature partial-fraction ceilings) paired with exact symbolic Fraction matrix rebuild and standalone zero-Mathlib Lean 4.34.1 Matrix-SOS core over r : Int (lean/NSType1Cert418.lean, trustLevel = 0, 300 constants, 43/43 pinned canonical Expr targets, 69/69 pinned transitive helpers, exact == axioms: 1 [], 1 [propext], 41 [Quot.sound, propext], 0 Classical.choice, 5/5 planted Lean controls refuted by decide; r : Int to R lift is a 1-line paper step in §1.3).",
+        "COMPUTED": "Exact fractions.Fraction symbolic rebuild of all 17 channel matrices (9 Theorem A + 8 Proposition B) bit-for-bit matched against sealed JSON certificates AND literal Lean matrices, zero-quadrature 256-bit Arb & pure-Python 280-bit dyadic (--exact-stdlib) Theorem C ceilings (<= 4.162875, <= 4.209634, <= 4.484883, <= 4.487782), and 13/13 isolated planted Python negative controls rejected including NC-13 swapping M from 209/50 (4.18) to 419/100 (4.19) with exact rational non-PSD witnesses (0 AST asserts, 0 writes).",
+        "CITED": "24 primary references in MANUSCRIPT.md including Leray (1934), Prodi (1959), Serrin (1962), Ladyzhenskaya (1967), Caffarelli–Kohn–Nirenberg (1982), Nečas–Růžička–Šverák (1996), Tsai (1998, 1999), Escauriaza–Seregin–Šverák (2003), Johansson (2017, Arb/FLINT), and B. Pineau & V. Vicol (2026, arXiv:2607.09619).",
+        "OPEN": "Unconditional 3D Navier–Stokes global regularity (Clay Millennium Problem), arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN."
+      },
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "lean/NSType1Cert418.lean"
+        ],
+        "target_declarations": 43,
+        "constants_replayed": 300,
+        "zero_axiom_declarations": 1,
+        "classical_choice_count": 0,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "planted_lean_controls_rejected": 5,
+        "planted_python_controls_rejected": 13
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py",
+        "skip_lean_command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+        "skip_lean_supported": true,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~8.5 min (full Arb + Lean 4.34.1) / ~11s (--skip-lean) / ~13s (--exact-stdlib --skip-lean)",
+        "sha256sums_entries": 19,
+        "total_inner_files": 20,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-ns-type1-418-v1/gcy-ns-type1-418-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean",
+        "notes": "The GCY Standard zero-write, zero-assert verifier supporting both 256-bit Arb and zero-dependency pure-Python 280-bit dyadic --exact-stdlib mode, symbolic Fraction rebuild against JSON + Lean literals, B3+ pinning (43 targets, 69 helpers), and 13/13 Python (incl. NC-13 M = 4.19) + 5/5 Lean planted controls."
+      },
+      "credits": [
+        "J. Leray (1934), G. Prodi (1959), J. Serrin (1962) & O. A. Ladyzhenskaya (1967) — Prodi–Serrin–Ladyzhenskaya regularity",
+        "L. Caffarelli, R. Kohn & L. Nirenberg (1982) — Partial regularity of suitable weak solutions",
+        "J. Nečas, M. Růžička & V. Šverák (1996) & T.-P. Tsai (1998, 1999) — Non-existence of self-similar Leray profiles",
+        "L. Escauriaza, G. Seregin & V. Šverák (2003) — L_{infinity,3} regularity criterion",
+        "F. Johansson (2017) — Arb arbitrary-precision ball arithmetic (FLINT)",
+        "B. Pineau & V. Vicol (2026, arXiv:2607.09619)"
+      ],
+      "open_boundaries": [
+        "Unconditional 3D Navier–Stokes global regularity (Clay Millennium Problem) remains strictly OPEN.",
+        "Arbitrary-constant non-axisymmetric Type I blowup exclusion and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN.",
+        "Lean 4.34.1 formally checks all 43 polynomial positivity and Matrix-SOS theorems over r : Int and v : Nat -> Int; lifting Z[r] identities to real r >= 0 and the 3D PDE energy derivations live in MANUSCRIPT.md."
+      ],
+      "related_links": [
+        {
+          "label": "Zenodo Concept DOI (All Versions)",
+          "url": "https://doi.org/10.5281/zenodo.24593290",
+          "relation": "Concept Record"
+        },
+        {
+          "label": "Go Check Yourself Portal",
+          "url": "https://gocheckyourself.org",
+          "relation": "Supplemented By"
+        }
+      ],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "The GCY Standard",
+        "Lean 4",
+        "Navier-Stokes equations",
+        "Type I blowup exclusion",
+        "Prodi-Serrin regularity",
+        "Matrix-SOS",
+        "interval arithmetic"
+      ],
+      "standard": "GCY-2",
+      "scope_note": "Explicit OPEN Wall: Unconditional 3D Navier–Stokes global regularity, arbitrary-constant non-axisymmetric Type I blowup exclusion, and localized large-constant Type I blowup exclusion on parabolic cylinders remain strictly OPEN. Steady/self-similar Leray profiles are already unconditionally zero by NRS (1996), Tsai (1998, 1999), and ESS (2003); Proposition B (22/5 = 4.4000) is strictly a linear spectral calibration, NOT a nonlinear blowup criterion. Version 2.0.0 supersedes Version 1.0.0 (10.5281/zenodo.24593291), which stays mirrored at releases/gcy-ns-type1-418-v1."
     }
   ]
 }

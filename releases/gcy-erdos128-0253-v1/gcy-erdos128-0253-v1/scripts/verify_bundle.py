@@ -85,6 +85,7 @@ EXPECTED_FILES = sorted([
     "lean/CheckReplay.lean",
     "lean/Erdos128Certified.lean",
     "lean/Erdos128Certified_planted_fail.lean",
+    "scripts/independent_eval.py",
     "scripts/verify_bundle.py",
 ])
 EXPECTED_DIRS = sorted(["data", "lean", "scripts"])
@@ -1350,6 +1351,62 @@ def run_stage_3_parity(prep: dict, s2: dict, plant: int = 0) -> dict[str, str]:
             "zero `Classical.choice`, zero `Quot.sound`",
             1,
         )
+    elif plant == 10:
+        # NC10: mutate Clebsch gap 149/80000 -> 148/80000 in the threshold_chain_and_gaps row
+        lines_out = []
+        mutated = False
+        for ln in ms.splitlines():
+            if not mutated and ln.strip().startswith("| `threshold_chain_and_gaps` |"):
+                ln2, nsub = re.subn(r"\$149/80000\$", "$148/80000$", ln, count=1)
+                require(nsub == 1, "NC10 setup failed to find $149/80000$ in threshold_chain_and_gaps row")
+                lines_out.append(ln2)
+                mutated = True
+            else:
+                lines_out.append(ln)
+        require(mutated, "NC10 setup failed to locate threshold_chain_and_gaps row")
+        ms = "\n".join(lines_out) + ("\n" if ms.endswith("\n") else "")
+
+    # Exact rational threshold gap parity gate anchored on threshold_chain_and_gaps row
+    b_raz = F(27, 1024)
+    b_sar = F(131, 5000)
+    b_claim = F(253, 10000)
+    b_conj = F(1, 50)
+    b_clebsch = F(6, 256)
+    expected_gaps = [
+        ("Razborov gap", b_raz - b_claim, F(683, 640000)),
+        ("Sarid gap", b_sar - b_claim, F(9, 10000)),
+        ("Conjecture gap", b_claim - b_conj, F(53, 10000)),
+        ("Clebsch gap", b_claim - b_clebsch, F(149, 80000)),
+    ]
+    gap_rows = [
+        ln for ln in ms.splitlines()
+        if ln.strip().startswith("| `threshold_chain_and_gaps` |")
+    ]
+    require(
+        len(gap_rows) == 1,
+        f"MANUSCRIPT.md must contain exactly 1 threshold_chain_and_gaps row, found {len(gap_rows)}",
+    )
+    row_cells = [c.strip() for c in gap_rows[0].strip().strip("|").split("|")]
+    require(len(row_cells) >= 3, f"Malformed threshold_chain_and_gaps row: {gap_rows[0]!r}")
+    gap_clause = re.search(r"exact\s+gap\s+numerators\s*\(([^)]+)\)", row_cells[2], re.I)
+    require(
+        gap_clause is not None,
+        f"threshold_chain_and_gaps row missing 'exact gap numerators (...)' clause: {row_cells[2]!r}",
+    )
+    gap_tokens = re.findall(r"\$(\d+/\d+)\$", gap_clause.group(1))
+    require(
+        len(gap_tokens) == 4,
+        f"Expected 4 exact $a/b$ gap fractions in threshold_chain_and_gaps row, got {gap_tokens!r}",
+    )
+    for (gname, gcomp, gpinned), tok in zip(expected_gaps, gap_tokens):
+        require(gcomp == gpinned, f"Internal exact Fraction gap mismatch for {gname}: {gcomp} != {gpinned}")
+        parsed = F(tok)
+        exact_str = f"{gcomp.numerator}/{gcomp.denominator}"
+        require(
+            parsed == gcomp and tok == exact_str,
+            f"MANUSCRIPT.md threshold_chain_and_gaps {gname} mismatch: got {tok!r} ({parsed}), expected {exact_str!r}",
+        )
+    require("119/64000" not in ms, "MANUSCRIPT.md still contains stale Clebsch gap 119/64000")
 
     for label, txt in (("MANUSCRIPT.md", ms), ("README.md", rd)):
         for tok in (
@@ -1424,7 +1481,7 @@ def run_stage_3_parity(prep: dict, s2: dict, plant: int = 0) -> dict[str, str]:
 # ---------------------------------------------------------------------------
 
 def run_stage_4_planted_python() -> int:
-    total_controls = 9
+    total_controls = 10
     for pid in range(1, total_controls + 1):
         proc = subprocess.run(
             [sys.executable, "-O", "-I", str(Path(__file__).resolve()), "--plant", str(pid), "--skip-lean"],
@@ -1697,7 +1754,7 @@ def main() -> int:
     ap.add_argument("--skip-planted", action="store_true", help="Skip spawning isolated planted Python negative controls")
     ap.add_argument("--bareiss-all-61", action="store_true", help="Also run Bareiss strict-PD elimination on block-4 (110x110) and block-3 (177x177)")
     ap.add_argument("--lean", default=None, help="Explicit path to Lean 4.34.1 binary (fails closed if invalid)")
-    ap.add_argument("--plant", type=int, default=0, help="Run isolated planted Python negative control 1..9")
+    ap.add_argument("--plant", type=int, default=0, help="Run isolated planted Python negative control 1..10")
     args = ap.parse_args()
 
     t0 = time.perf_counter()
@@ -1717,7 +1774,7 @@ def main() -> int:
                 run_stage_2_hosts_and_identities(prep, levels, plant=p)
             elif p == 6:
                 verify_c5_pipage_rounding(plant=6)
-            elif p in (8, 9):
+            elif p in (8, 9, 10):
                 run_stage_3_parity({}, {}, plant=p)
             else:
                 raise VerificationError(f"Unknown planted control id: {p}")
