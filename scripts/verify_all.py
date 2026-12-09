@@ -195,8 +195,11 @@ def run_one_release(
         # Use -B -O -I for zero-assert bundles (proving -O safety); use -B -I for
         # frozen legacy bundles with assert statements so every check executes.
         py_flags = ["-B", "-O", "-I"] if n_asserts == 0 else ["-B", "-I"]
-        # -S (no site-packages) whenever the deposit declares a stdlib-only verifier.
-        if list(rel_entry.get("verification", {}).get("python_dependencies", [])) == ["stdlib"]:
+        # -S (no site-packages) exactly when the bundle's own verifier requires it
+        # (it checks sys.flags.no_site and refuses to run otherwise). A "stdlib" label
+        # alone is not used: some older deposits carry it for their --exact-stdlib mode
+        # while their default mode needs numpy/scipy.
+        if "no_site" in verifier_path.read_text(encoding="utf-8", errors="replace"):
             py_flags.append("-S")
         result["python_flags"] = " ".join(py_flags)
 
