@@ -1,0 +1,8 @@
+name = "nist_mlkem512_fndsa512_audit"
+defaultTargets = ["VerifyAll"]
+
+[[lean_lib]]
+name = "NistAuditSpec"
+
+[[lean_lib]]
+name = "VerifyAll"

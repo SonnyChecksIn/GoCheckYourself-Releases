@@ -1,0 +1,155 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-quantum-info-sdp-cert-v2",
+  "version": "2.0.0",
+  "title": "GCY Exact Rational NPA-Hierarchy Dual Re-Certifications for CHSH, Tilted-CHSH, and Collins-Gisin I3322 Bell Inequalities (v2)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:17:06Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24867577",
+    "version_doi": "10.5281/zenodo.24867577",
+    "concept_doi": "10.5281/zenodo.24867576",
+    "record_url": "https://zenodo.org/records/24867577",
+    "doi_url": "https://doi.org/10.5281/zenodo.24867577",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24867577.svg"
+  },
+  "archive": {
+    "filename": "gcy-quantum-info-sdp-cert-v2.zip",
+    "size_bytes": 322632,
+    "sha256": "aa9b25c7d379ea2eb9578cdb63d49d008d27c1e24f6c6b9fc9833d764415e163",
+    "md5": "5615f5f3ad9fde1dd6a70527677ac819",
+    "download_url": "https://zenodo.org/records/24867577/files/gcy-quantum-info-sdp-cert-v2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-quantum-info-sdp-cert-v2",
+    "manuscript_relpath": "REPORT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/PlantedFault.lean",
+      "lean/QuantumNpaSpec.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-quantum-info-sdp-cert-v2/gcy-quantum-info-sdp-cert-v2 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 278,
+      "sha256": "eb0fd9e8324bcae1e6d0a14f87845d96c837b45028cf5531529dc5e414ee5f6a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 1327,
+      "sha256": "aeb432e07c5593f2aeb95ffc3d1f789e84222bdedb36156d12ae13ef03688652",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 2575,
+      "sha256": "56d55722c99d8d48d7a6b42807c609aca896af574579df00092ab8ad3d5b4032",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1144,
+      "sha256": "6fb358616bacd9db91044b08f1265893b4bf1d308bb4c03e5141ff0f98688f10",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/npa_certs.json",
+      "size_bytes": 228908,
+      "sha256": "f2c08b54277bac20fb838477769304938d2e8a3c6e2826077f3c4596e22f7f66",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 259,
+      "sha256": "70a66da86f0a86e9881607570efc23604b2ad7c6334373a171824338d6a1af53",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/QuantumNpaSpec.lean",
+      "size_bytes": 3640,
+      "sha256": "73c65e350b7373943887c55ecaadb629c975ec1a2a7c2c61cca5a1d504f874d4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 1367,
+      "sha256": "68c026691b790762791767cd2dacc0ff10d82a60d6a4960c894e84dc7d1cd9ed",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 133,
+      "sha256": "647dce7ff30083dd097c0b33ad7610fcc1496fa4959eea9135d624b92b5b7ff4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "preprint/quantum-info-sdp-cert.pdf",
+      "size_bytes": 60715,
+      "sha256": "36560367eba25eb2941725315d275c9b9d7a8eac83283a17f3ca79456028bc4d",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "preprint/quantum-info-sdp-cert.tex",
+      "size_bytes": 6177,
+      "sha256": "edfce51d9e199a08efb2a507386cf0fafb8077e29f2531fbefcd66c7bf944ee7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_all.sh",
+      "size_bytes": 1640,
+      "sha256": "aff36a0d987179263644829e7a780695c128d734303c8df71e6bb42cf45fbf34",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 11972,
+      "sha256": "1f494097321766f53588b52c7f67f714e3324dac0f7e80f8e668068c987a7331",
+      "line_ending": "LF"
+    }
+  ]
+}

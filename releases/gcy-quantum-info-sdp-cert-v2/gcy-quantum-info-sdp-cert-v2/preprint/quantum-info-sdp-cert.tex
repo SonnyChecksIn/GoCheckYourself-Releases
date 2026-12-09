@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype}
+
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+
+\title{Exact Zero-Float Integer Sum-of-Squares Re-Certification for Known NPA Quantum Bell Bounds}
+\author{Sonny\\Go Check Yourself (Open Verification Archive)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We provide exact zero-float integer re-certifications of seven known semidefinite upper bounds across three canonical bipartite Bell scenarios---CHSH, Tilted-CHSH ($\alpha = 1/2$), and Collins--Gisin $I_{3322}$---at Navascu\'es--Pironio--Ac\'in (NPA) hierarchy levels $1$ through $3$, replacing numerical solver trust with exact rational arithmetic. These are exact re-certifications of known literature bounds, not new tighter bounds. Every certificate furnishes an exact integer dual matrix $M \in \mathbb{Z}^{d \times d}$ satisfying $b_{\max} I - B = \sum_{u,v} (M_{uv}/D_{\mathrm{scale}}) w_u^\dagger w_v$ in the reduced $C^*$-algebra of involutive commuting party observables, alongside an exact lower-triangular integer congruence $P \in \mathbb{Z}^{d \times d}$ such that $P M P^T$ is strictly diagonally dominant. A zero-dependency pure-stdlib Python verifier (\texttt{[COMPUTED]}) reconstructs every word equivalence class from scratch, checks every SOS identity and integer Gershgorin margin, and rejects $10/10$ planted faults, while a zero-Mathlib Lean~4.34.1 kernel check (\texttt{[PROVED]}) verifies the elementary integer Gershgorin helper lemma and checks the stated rational comparisons and level ordering.
+\end{abstract}
+
+\section{Evidence Classification}
+\begin{itemize}
+\item \textbf{[CITED]} Tsirelson's bound $2\sqrt{2}$ (1980), Tilted-CHSH quantum bound $\sqrt{8+2\alpha^2}$ (Ac\'in--Massar--Pironio 2012), $I_{3322}$ (Collins--Gisin 2004), infinite-dimensional $I_{3322}$ reference value $\approx 0.250875384514$ (P\'al--V\'ertesi 2010), and the NPA convergence framework (Navascu\'es--Pironio--Ac\'in 2007/2008; Pironio--Navascu\'es--Ac\'in 2010).
+\item \textbf{[PROVED]} The Lean~4.34.1 module \texttt{QuantumNpaSpec.lean} proves the elementary integer inequality $0 \le |w|(a^2+b^2) + 2wab$, and \texttt{VerifyAll.lean} checks the rational bound comparisons and hierarchy ordering via kernel \texttt{decide}.
+\item \textbf{[COMPUTED]} All seven SOS dual certificates, word-class reductions, and integer $P M P^T$ strict diagonal-dominance checks are verified deterministically in pure exact Python arithmetic (\texttt{scripts/verify\_bundle.py}), confirming known NPA values rather than establishing new bounds.
+\end{itemize}
+
+\section{Certified Benchmarks}
+\begin{table}[ht]
+\centering
+\caption{Exact zero-float NPA upper bounds verified via $P M P^T$ strict diagonal dominance.}
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Scenario & Level & Dim & Rational Bound & Decimal (12d) \\
+\midrule
+\texttt{CHSH\_L1} & \texttt{1} & 5 & $1414213569887 / 500000000000$ & $2.828427139774$ \\
+\texttt{Tilted\_CHSH\_a0.5\_L1} & \texttt{1} & 5 & $13313708559321 / 4000000000000$ & $3.328427139830$ \\
+\texttt{Tilted\_CHSH\_a0.5\_L1AB} & \texttt{1+AB} & 9 & $11661903897937 / 4000000000000$ & $2.915475974484$ \\
+\texttt{I3322\_L1AB} & \texttt{1+AB} & 16 & $7858467103 / 31250000000$ & $0.251470947296$ \\
+\texttt{I3322\_L2} & \texttt{2} & 28 & $62734951441 / 250000000000$ & $0.250939805764$ \\
+\texttt{I3322\_L2AAB} & \texttt{2+AAB} & 64 & $501752373347 / 2000000000000$ & $0.250876186673$ \\
+\texttt{I3322\_L3} & \texttt{3} & 88 & $1003503305759 / 4000000000000$ & $0.250875826440$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Observe two sharp hierarchy signatures: for Tilted-CHSH ($\alpha = 1/2$), Level~1 treats $\langle A_0 \rangle$ decouplably from $\mathrm{CHSH}$ ($3.328427$), whereas Level~$1+AB$ immediately couples the cross-observables to re-certify $\sqrt{8.5} \approx 2.9154759474$. For $I_{3322}$ (classical local bound $0$), the exact rational NPA certificates descend monotonically from $0.251470947$ (Level $1+AB$) through $0.250939806$ (Level $2$) and $0.250876187$ (Level $2+AAB$) to $0.250875826440$ (Level $3$, approaching the P\'al--V\'ertesi~\cite{pv2010} infinite-dimensional reference $\approx 0.250875384514$; asymptotics beyond Level~$3$ remain \textbf{[OPEN]}).
+
+\section{Formal and Cross-Platform Verification}
+Executing the replay script \texttt{scripts/verify\_all.sh} validates the manifest, runs the standalone Python verifier ($10/10$ fault rejections), builds the Lean~4.34.1 library in an isolated temporary copy via \texttt{leanchecker} (exit~$0$), confirms \texttt{PlantedFault.lean} fails on $\le 2.828427$, and re-verifies every file digest and path after execution.
+
+\begin{thebibliography}{9}
+\bibitem{bell1964} J.~S.~Bell, On the Einstein Podolsky Rosen paradox, \emph{Physics} \textbf{1} (1964), 195--200.
+\bibitem{tsirelson1980} B.~S.~Cirel'son, Quantum generalizations of Bell's inequality, \emph{Lett.\ Math.\ Phys.} \textbf{4} (1980), 93--100.
+\bibitem{cg2004} D.~Collins and N.~Gisin, A relevant two qubit Bell inequality inequivalent to the CHSH inequality, \emph{J.\ Phys.\ A} \textbf{37} (2004), 1775--1787.
+\bibitem{npa2008} M.~Navascu\'es, S.~Pironio, and A.~Ac\'in, A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations, \emph{New J.\ Phys.} \textbf{10} (2008), 073013.
+\bibitem{pv2010} K.~F.~P\'al and T.~V\'ertesi, Maximal violation of a bipartite three-setting, two-outcome Bell inequality using infinite-dimensional quantum systems, \emph{Phys.\ Rev.\ A} \textbf{82} (2010), 022116.
+\bibitem{pna2010} S.~Pironio, M.~Navascu\'es, and A.~Ac\'in, Convergent relaxations of polynomial optimization problems with noncommuting variables, \emph{SIAM J.\ Optim.} \textbf{20} (2010), 2157--2180.
+\bibitem{amp2012} A.~Ac\'in, S.~Massar, and S.~Pironio, Randomness versus nonlocality and entanglement, \emph{Phys.\ Rev.\ Lett.} \textbf{108} (2012), 100402.
+\bibitem{clarabel} P.~J.~Goulart and Y.~Chen, Clarabel: An interior-point solver for conic programs with quadratic objectives, arXiv:2405.12762 (2024).
+\end{thebibliography}
+
+\end{document}

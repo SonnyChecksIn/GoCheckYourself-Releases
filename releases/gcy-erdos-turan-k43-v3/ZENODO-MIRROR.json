@@ -1,0 +1,155 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-erdos-turan-k43-v3",
+  "version": "3.0.0",
+  "title": "GCY Exact Zero-Float N=6 Flag-Algebra Re-Certification of Razborov's K_4^(3) Density Threshold (v3)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:17:09Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24867656",
+    "version_doi": "10.5281/zenodo.24867656",
+    "concept_doi": "10.5281/zenodo.24867655",
+    "record_url": "https://zenodo.org/records/24867656",
+    "doi_url": "https://doi.org/10.5281/zenodo.24867656",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24867656.svg"
+  },
+  "archive": {
+    "filename": "gcy-erdos-turan-k43-v3.zip",
+    "size_bytes": 1540120,
+    "sha256": "9fc2d807ce9d4721647d2ec621939f456510bb7a74d1e6ff9c9bd991e2bbbf27",
+    "md5": "98b337351380e7e2d8e22cfba36341a0",
+    "download_url": "https://zenodo.org/records/24867656/files/gcy-erdos-turan-k43-v3.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-erdos-turan-k43-v3",
+    "manuscript_relpath": "REPORT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/PlantedFault.lean",
+      "lean/TuranK43Spec.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-erdos-turan-k43-v3/gcy-erdos-turan-k43-v3 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 278,
+      "sha256": "eb0fd9e8324bcae1e6d0a14f87845d96c837b45028cf5531529dc5e414ee5f6a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2239,
+      "sha256": "924f494e46bf4e48923b24c5bae67ef668045b3e694bb595cb502de13ee38e88",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 4085,
+      "sha256": "aedd98353f83cb2b6abbfe3b057d163ae4416f354a90cab59ee49d19e55112b0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1129,
+      "sha256": "ce9464cf787a060f5897c2aed9ccf514292564e7095d49eb6545dcf761bbfc4c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/k43_cert.json",
+      "size_bytes": 1423890,
+      "sha256": "598c2150796427bc3a82bd56a13d7bc6dcde647aed605b3164d9c7663fa9cd84",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 282,
+      "sha256": "0afa9ceea12e496d796c439f1601737011c35410f526f3654cc22f69f453f52d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/TuranK43Spec.lean",
+      "size_bytes": 4996,
+      "sha256": "cbef29921ab93883a21d0f2e5c3faf224b65f3e5ccf6ea45252b0e42c495822c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 983,
+      "sha256": "6e4a6cf45c871f0c46aaa763aba086dd0e8517eac08a436a7321e515ff67c459",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 125,
+      "sha256": "a15186d35daa6bf40bd8dae32e0ff122f20ca53dc317158a2acc721f4fd1b4ee",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "preprint/erdos-turan-k43.pdf",
+      "size_bytes": 69513,
+      "sha256": "3c3e59f226705898c8692e3f3d1ec159af69320fe88699dc65dfca04c8e42c04",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "preprint/erdos-turan-k43.tex",
+      "size_bytes": 7182,
+      "sha256": "9b13a40bab92ac3c5ad88271826348d60bbe48577e292fdb1c5adb44275d6a8a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_all.sh",
+      "size_bytes": 1633,
+      "sha256": "5e6ab7cb20ca20fc98e9999cad43db1f6234d3f2ad9e5bf5bf1d96d8563d4745",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 21486,
+      "sha256": "b2d628c921bdd174a1b8c14269835b41724c5fa182bfb6bd6d2cbf29c36f4be5",
+      "line_ending": "LF"
+    }
+  ]
+}

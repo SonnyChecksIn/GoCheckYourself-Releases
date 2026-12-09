@@ -1,0 +1,12 @@
+name = "GmStage5R4V2Lean"
+version = "0.1.0"
+defaultTargets = ["GmStage5R4V2Lean"]
+
+[leanOptions]
+maxRecDepth = 131072
+maxHeartbeats = 0
+warningAsError = true
+
+[[lean_lib]]
+name = "GmStage5R4V2Lean"
+roots = ["GmStage5R4V2Checker", "VerifyAll"]

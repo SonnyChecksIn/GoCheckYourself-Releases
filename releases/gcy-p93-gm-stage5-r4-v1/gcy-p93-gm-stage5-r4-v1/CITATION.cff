@@ -1,0 +1,118 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Guth-Maynard Stage 5 Branch R4: Continuous Sigma-Interval Closure, Unconditional k=3 Threshold-Splitting, and Explicit Crossover Thresholds"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "Riemann zeta function"
+  - "zero-density estimates"
+  - "Dirichlet polynomials"
+  - "interval arithmetic"
+preferred-citation:
+  type: report
+  title: "Guth-Maynard Stage 5 Branch R4: Continuous Sigma-Interval Closure, Unconditional k=3 Threshold-Splitting, and Explicit Crossover Thresholds"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Preprint and verification archive deposited on Zenodo (GCY bundle gcy-p93-gm-stage5-r4-v1)."
+references:
+  - type: article
+    title: "New large value estimates for Dirichlet polynomials"
+    authors:
+      - family-names: "Guth"
+        given-names: "Larry"
+      - family-names: "Maynard"
+        given-names: "James"
+    year: 2024
+    identifiers:
+      - type: other
+        value: "arXiv:2405.20552"
+  - type: article
+    title: "Explicit zero-density estimates for the Riemann zeta-function"
+    authors:
+      - family-names: "Chiarini"
+        given-names: "Luca"
+      - family-names: "Swiatkowski"
+        given-names: "Jakub"
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2507.15184"
+  - type: article
+    title: "Explicit bounds for the Riemann zeta-function on the 1-line and applications to primes in short intervals"
+    authors:
+      - family-names: "Bellotti"
+        given-names: "Chiara"
+    year: 2024
+    identifiers:
+      - type: other
+        value: "arXiv:2402.04272"
+  - type: article
+    title: "Explicit log-free zero-density estimate for the Riemann zeta-function near the 1-line"
+    authors:
+      - family-names: "Bellotti"
+        given-names: "Chiara"
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2405.12545"
+  - type: article
+    title: "Explicit estimates for the primes in short intervals"
+    authors:
+      - family-names: "Cully-Hugill"
+        given-names: "Michaela"
+      - family-names: "Johnston"
+        given-names: "Daniel R."
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2111.10001"
+  - type: article
+    title: "The Riemann hypothesis is true up to 3*10^12"
+    authors:
+      - family-names: "Platt"
+        given-names: "David J."
+      - family-names: "Trudgian"
+        given-names: "Timothy S."
+    year: 2021
+    journal: "Bulletin of the London Mathematical Society"
+  - type: article
+    title: "An improved error term in the Riemann-von Mangoldt formula"
+    authors:
+      - family-names: "Trudgian"
+        given-names: "Timothy S."
+    year: 2014
+    journal: "Bulletin of the Australian Mathematical Society"
+  - type: article
+    title: "The twelfth power moment of the Riemann-zeta function"
+    authors:
+      - family-names: "Heath-Brown"
+        given-names: "D. R."
+    year: 1979
+    journal: "Journal of the London Mathematical Society"
+  - type: article
+    title: "On the estimation of N(sigma, T)"
+    authors:
+      - family-names: "Ingham"
+        given-names: "A. E."
+    year: 1940
+    journal: "Quarterly Journal of Mathematics"
+  - type: article
+    title: "On the difference between consecutive primes"
+    authors:
+      - family-names: "Huxley"
+        given-names: "M. N."
+    year: 1972
+    journal: "Inventiones Mathematicae"

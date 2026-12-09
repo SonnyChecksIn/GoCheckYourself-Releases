@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\newtheorem{theorem}{Theorem}
+
+\title{An Independent Exact Zero-Float Re-Certification of Razborov's $N=6$ Flag-Algebra Bound for $K_4^{(3)}$}
+\author{Sonny\\Go Check Yourself (Open Verification Archive)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present an independent, self-contained, zero-floating-point pure-Python re-certification (accompanied by Lean~4.34.1 rational bound checks) of Razborov's (2010) $N=6$ flag-algebra upper bound for Tur\'an's tetrahedron problem on $3$-uniform hypergraphs:
+\[\pi(K_4^{(3)}) \le \frac{842498608709}{1500000000000} = 0.561665739139\overline{3} < 0.561666.\]
+All $964$ unlabeled $K_4^{(3)}$-free $3$-uniform hypergraphs on $6$ vertices, all six semidefinite blocks ($2\times 2$ through $64\times 64$), integer congruence–Gershgorin strict positivity margins, and $11/11$ planted-fault negative controls are reproduced independently by a zero-dependency pure-stdlib Python verifier (\textbf{[COMPUTED]}), while a zero-Mathlib Lean~4.34.1 library checks the rational inequality, averaging denominators, and helper lemmas (\textbf{[PROVED]}). Stronger $N=7$ bounds are cited (Baber 2011 thesis $0.5615$; Jeong--Park--Im--Lee--Yang arXiv:2609.27495, October 2026, $\le 0.557789$).
+\end{abstract}
+
+\section{Background and Evidence Classification}
+Throughout this note, assertions are labeled by evidence class: \textbf{[PROVED]} for elementary algebraic theorems and finite rational checks verified in Lean~4.34.1 (\texttt{VerifyAll.lean}); \textbf{[COMPUTED]} for deterministic machine calculations (the $964$-model enumeration and all six integer $P_t M_t P_t^T$ Gershgorin certificates checked in Python); \textbf{[CITED]} for external theorems including the flag-algebra passage to $\pi(K_4^{(3)})$; and \textbf{[CONJECTURED]} / \textbf{[OPEN]} for Tur\'an's conjecture.
+
+\begin{itemize}
+\item \textbf{[OPEN / CONJECTURED]} P.~Tur\'an (1941) asked for $\pi(K_4^{(3)}) = \lim_{n \to \infty} \mathrm{ex}(n, K_4^{(3)})/\binom{n}{3}$ and conjectured $\pi(K_4^{(3)}) = 5/9 = 0.555\dots$
+\item \textbf{[CITED]} A.~A.~Razborov (2007, 2010) introduced flag algebras and established $\pi(K_4^{(3)}) \le 0.561666$ using $N=6$ semidefinite blocks (independently reproduced non-numerically with \texttt{DensityBounder} in Baber--Talbot 2011~\cite{baber2011}). At $N=7$, R.~Baber~\cite{baber2011thesis} proved $0.5615$, and Jeong, Park, Im, Lee, and Yang~\cite{jeong2026} (October 2026) proved the current record $\pi(K_4^{(3)}) \le 14993367693127837 / 2688000000000000 < 0.557789$.
+\item \textbf{[COMPUTED]} Using Clarabel for numerical conic optimization followed by exact integer lifting and Sylvester congruence, we independently reconstruct and replay an exact $N=6$ integer certificate showing $\pi(K_4^{(3)}) \le 842498608709 / 1500000000000 < 0.561666$ (via Razborov's \textbf{[CITED]} flag-algebra theorem).
+\end{itemize}
+
+\section{Flag-Algebra Formulation at $N=6$}
+A $3$-uniform hypergraph $H$ on $6$ vertices avoids $K_4^{(3)}$ if none of the $\binom{6}{4}=15$ vertex quadruples spans all $4$ triples. Extending all $23$ canonical $K_4^{(3)}$-free hypergraphs on $5$ vertices yields exactly $964$ unlabeled $K_4^{(3)}$-free models on $6$ vertices modulo $S_6$.
+Types $\sigma$ of size $k \in \{0,2,4\}$ with $m = (6+k)/2$ yield $6$ flag blocks so that every squared flag sum averages cleanly onto $6$-vertex models with denominators in $\{20, 180, 720\}$ ($\mathrm{lcm} = 720$).
+
+\begin{table}[h]
+\centering
+\caption{Canonical $N=6$ flag blocks and certified minimum integer Gershgorin margins.}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Block & $(k, m)$ & Flags $n_t$ & Denom & Min Margin $\min_i (B_{ii} - \sum_{j \ne i}|B_{ij}|)$ \\
+\midrule
+\texttt{s0\_t0} & $(0, 3)$ & 2  & 20  & 1,759,218,476,075,863,310,506,614 \\
+\texttt{s2\_t0} & $(2, 4)$ & 11 & 180 & 1,759,216,791,727,877,439,221,281 \\
+\texttt{s4\_t0} & $(4, 5)$ & 64 & 720 & 1,759,205,664,987,091,729,385,934 \\
+\texttt{s4\_t1} & $(4, 5)$ & 56 & 720 & 1,759,194,832,251,497,422,546,464 \\
+\texttt{s4\_t2} & $(4, 5)$ & 50 & 720 & 1,759,191,670,318,911,940,373,641 \\
+\texttt{s4\_t3} & $(4, 5)$ & 45 & 720 & 1,759,203,804,369,500,587,875,520 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Exact Positive-Definiteness and Soundness}
+For each symmetric integer matrix $M_t \in \mathbb{Z}^{n_t \times n_t}$ scaled by $S_M = 10^{11}$, the certificate provides an exact lower-triangular integer matrix $P_t \in \mathbb{Z}^{n_t \times n_t}$ with $(P_t)_{ii} > 0$ ($\det P_t > 0$) approximating $L_t^{-1}$ scaled by $S_P = 2^{22}$. Defining $B_t = P_t M_t P_t^T \in \mathbb{Z}^{n_t \times n_t}$, every row of every block is checked (\textbf{[COMPUTED]} in Python) to satisfy $(B_t)_{ii} > \sum_{j \ne i} |(B_t)_{ij}|$. By Gershgorin's circle theorem and Sylvester's law of inertia (\textbf{[CITED]}), every $B_t$ and hence every $M_t$ is strictly positive definite.
+
+Evaluated across all $964$ models with common denominator $D = 720 \cdot 10^{11}$, the worst-case model (\texttt{id = 737}) attains numerator $40{,}439{,}933{,}218{,}032$, giving
+\[\frac{40{,}439{,}933{,}218{,}032}{72{,}000{,}000{,}000{,}000} = \frac{842498608709}{1500000000000} < \frac{561666}{1000000}.\]
+
+\section{Reproducibility and Formal Kernel Check}
+\textbf{[PROVED]} The bundled zero-Mathlib Lean~4.34.1 library \texttt{TuranK43Spec.lean} proves the integer quadratic bound $0 \le |w|(a^2+b^2) + 2wab$, and \texttt{VerifyAll.lean} checks the rational inequality $842498608709/1500000000000 < 0.561666$, the averaging denominators $20, 180, 720$, and a $2\times 2$ sample matrix via \texttt{leanchecker VerifyAll} with exit code $0$. \textbf{[COMPUTED]} \texttt{PlantedFault.lean} rejects the false bound $0.561665$, and \texttt{scripts/verify\_bundle.py --self-test} independently re-enumerates all $964$ models and checks all six integer SDP blocks ($2\times 2$ through $64\times 64$) while rejecting $11/11$ planted negative controls under zero-write replay.
+
+\begin{thebibliography}{9}
+\bibitem{turan1941} P.~Tur\'an, On an extremal problem in graph theory, \emph{Mat.\ Fiz.\ Lapok} \textbf{48} (1941), 436--452.
+\bibitem{razborov2007} A.~A.~Razborov, Flag algebras, \emph{J.\ Symbolic Logic} \textbf{72} (2007), 1239--1282.
+\bibitem{razborov2010} A.~A.~Razborov, On $3$-hypergraphs with forbidden $4$-vertex configurations, \emph{SIAM J.\ Discrete Math.} \textbf{24} (2010), 946--963.
+\bibitem{baber2011} R.~Baber and J.~Talbot, Hypergraphs do jump, \emph{Combin.\ Probab.\ Comput.} \textbf{20} (2011), 161--171.
+\bibitem{baber2011thesis} R.~Baber, \emph{Some Results in Extremal Combinatorics}, PhD thesis, University College London, 2011.
+\bibitem{jeong2026} G.~Jeong, S.~Park, S.~Im, J.~Lee, and H.~Yang, A New Upper Bound for the Tur\'an Density of the Tetrahedron, arXiv:2609.27495 (2026).
+\bibitem{clarabel} P.~J.~Goulart and Y.~Chen, Clarabel: An interior-point solver for conic programs with quadratic objectives, arXiv:2405.12762 (2024).
+\end{thebibliography}
+
+\end{document}

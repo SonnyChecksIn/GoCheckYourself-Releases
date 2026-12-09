@@ -1,0 +1,8 @@
+name = "erdos_turan_k43"
+defaultTargets = ["VerifyAll"]
+
+[[lean_lib]]
+name = "TuranK43Spec"
+
+[[lean_lib]]
+name = "VerifyAll"

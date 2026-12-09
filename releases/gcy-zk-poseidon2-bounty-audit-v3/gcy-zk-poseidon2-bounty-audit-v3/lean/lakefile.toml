@@ -1,0 +1,8 @@
+name = "zk_poseidon2_bounty_audit"
+defaultTargets = ["VerifyAll"]
+
+[[lean_lib]]
+name = "Poseidon2Spec"
+
+[[lean_lib]]
+name = "VerifyAll"

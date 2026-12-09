@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,microtype}
+
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+
+\title{Exact Finite-Field Algebraic and Subspace-Trail Audit of Upstream-Pinned Poseidon2 Permutations}
+\author{Sonny\\Go Check Yourself (Open Verification Archive)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present an offline, zero-float algebraic audit of six upstream-pinned Poseidon2 zero-knowledge permutation configurations across four prime fields: Plonky3 BabyBear ($t=16, d=7, R_F+R_P=8+13$), Plonky3 KoalaBear ($t=16, d=3, 8+20$), Plonky3 Goldilocks ($t=8,12, d=7, 8+22$), HorizenLabs BN254 ($t=3, d=5, 8+56$), and Aztec Barretenberg BN254 ($t=4, d=5, 8+56$). A standalone pure-stdlib Python verifier performs full Rabin irreducibility and factorization checks over $\mathbb{F}_p[X]$ alongside $12/12$ planted fault rejections (\textbf{[COMPUTED]}), paired with zero-Mathlib Lean~4.34.1 S-box and round-degree arithmetic checks (\textbf{[PROVED]}). We confirm square-freeness, Grassi--Rechberger--Schofnegger (GRS) coprimality $\gcd(\chi_{M_I}, \chi_{M_I[1:,1:]}) = 1$, full Krylov rank, external full-matrix or $4\times 4$ \texttt{MDSMat4} block-level MDS minors, and a constructive weak-diagonal counterexample in BabyBear.
+\end{abstract}
+
+\section{Evidence Classification and Upstream Provenance}
+\begin{itemize}
+\item \textbf{[CITED]} Poseidon~\cite{poseidon}, GRS subspace trails (FSE/ToSC 2021(2)~\cite{grs2021}), Poseidon2~\cite{poseidon2}, and pinned upstream repos \texttt{Plonky3} (\texttt{0d803737}, including \texttt{external.rs} \texttt{05064c2c} and \texttt{monty-31/\allowbreak src/\allowbreak poseidon2.rs} \texttt{6fd399d8}), \texttt{HorizenLabs/\allowbreak poseidon2} (\texttt{055bde3f}), and \texttt{AztecProtocol/\allowbreak aztec-packages} (\texttt{10ed5e21}).
+\item \textbf{[PROVED]} \texttt{Poseidon2Spec.lean} proves in Lean~4.34.1 that modular inversion implies coprimality, and \texttt{VerifyAll.lean} checks all four S-box B\'ezout witnesses and all four arithmetic round-degree bounds ($7^{21} \ge 2^{58}$, $3^{28} \ge 2^{44}$, $7^{30} \ge 2^{84}$, $5^{64} \ge 2^{148}$) via kernel \texttt{decide}, while \texttt{PlantedFault.lean} rejects BabyBear $d=3$.
+\item \textbf{[COMPUTED]} Characteristic polynomials, exact monic irreducible factors (Rabin-verified in pure Python), GRS coprimality gcds, Krylov determinants, external MDS minors ($19$ for full $3\times 3$, $69$ for full $4\times 4$ HorizenLabs $M_4$ in BN254 $t=4$ and $4\times 4$ \texttt{MDSMat4} in Plonky3), upstream external-matrix parity, weak-diagonal eigenvector checks, pure-integer degree brackets, and $12/12$ planted negative controls are verified with zero floating-point operations. Non-linear algebraic security at reduced round counts remains \textbf{[OPEN]}.
+\end{itemize}
+
+\section{Summary Table}
+\begin{table}[ht]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Audited upstream-pinned Poseidon2 factorizations, Krylov ranks, MDS scope, and $\log_2(d^{R_F+R_P})$.}
+\begin{tabular}{@{}lrrrrllr@{}}
+\toprule
+Instance & $d$ & $(R_F,R_P)$ & $t$ & Krylov & External MDS & Degs & $\log_2(d^{R})$ \\
+\midrule
+\texttt{BabyBear\_t16\_d7} & 7 & $(8,13)$ & 16 & 16/16 & $B=5$ (\texttt{MDSMat4}, 69) & \texttt{[16]} & $58.95$ \\
+\texttt{KoalaBear\_t16\_d3} & 3 & $(8,20)$ & 16 & 16/16 & $B=5$ (\texttt{MDSMat4}, 69) & \texttt{[16]} & $44.38$ \\
+\texttt{Goldilocks\_t8\_d7} & 7 & $(8,22)$ & 8 & 8/8 & $B=5$ (\texttt{MDSMat4}, 69) & \texttt{[8]} & $84.22$ \\
+\texttt{Goldilocks\_t12\_d7} & 7 & $(8,22)$ & 12 & 12/12 & $B=5$ (\texttt{MDSMat4}, 69) & \texttt{[12]} & $84.22$ \\
+\texttt{BN254\_t3\_d5} & 5 & $(8,56)$ & 3 & 3/3 & $B=4$ (full $3\times 3$, 19) & \texttt{[1,1,1]} & $148.60$ \\
+\texttt{BN254\_t4\_d5} & 5 & $(8,56)$ & 4 & 4/4 & $B=5$ (full $4\times 4$ $M_4$, 69) & \texttt{[4]} & $148.60$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{GRS Subspace-Trail Sharpness and External Scope}
+Under the pinned Plonky3 and Barretenberg internal diagonals, five of six configurations possess an irreducible $\chi_{M_I}$ over $\mathbb{F}_p$, while HorizenLabs \texttt{BN254\_t3\_d5} splits as \texttt{[1, 1, 1]}; all six satisfy $\gcd(\chi_{M_I}, \chi'_{M_I})=1$, $\gcd(\chi_{M_I}, \chi_{M_I[1:,1:]})=1$, and full Krylov rank $t$, ruling out infinite-round invariant subspaces inside $e_0^\perp$. For Plonky3 $t=8,12,16$, the $69$ verified nonzero minors certify the $4\times 4$ block \texttt{MDSMat4} $= \mathrm{circ}(2,3,1,1)$ (\texttt{poseidon2/src/external.rs}); Plonky3's full-width external layer composes these blocks with an outer circulant sum, whereas Aztec Barretenberg BN254 $t=4$ uses the full HorizenLabs $4\times 4$ matrix $M_4$ (also $69$ minors). Colliding two inactive BabyBear shifts collapses $\mathrm{rank}(K)=15<16$ with $v = e_1 - e_2 \in e_0^\perp$. Note that $\log_2(d^{R_F+R_P})$ is reported purely as an algebraic univariate degree metric rather than a claimed CICO attack cost.
+
+\begin{thebibliography}{9}
+\bibitem{poseidon} L.~Grassi, D.~Khovratovich, C.~Rechberger, A.~Roy, and M.~Schofnegger, Poseidon: A new hash function for zero-knowledge proof systems, \emph{USENIX Security} (2021).
+\bibitem{grs2021} L.~Grassi, C.~Rechberger, and M.~Schofnegger, Proving resistance against infinitely long subspace trails: How to choose the linear layer, \emph{IACR Trans.\ Symmetric Cryptol.} \textbf{2021}(2), 314--352.
+\bibitem{poseidon2} L.~Grassi, D.~Khovratovich, and M.~Schofnegger, Poseidon2: A faster version of the Poseidon hash function, \emph{AFRICACRYPT} (2023), ePrint 2023/323.
+\end{thebibliography}
+
+\end{document}

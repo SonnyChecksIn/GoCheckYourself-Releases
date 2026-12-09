@@ -1,0 +1,8 @@
+name = "quantum_info_sdp_cert"
+defaultTargets = ["VerifyAll"]
+
+[[lean_lib]]
+name = "QuantumNpaSpec"
+
+[[lean_lib]]
+name = "VerifyAll"

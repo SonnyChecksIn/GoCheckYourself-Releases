@@ -1,0 +1,155 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-zk-poseidon2-bounty-audit-v3",
+  "version": "3.0.0",
+  "title": "GCY Exact Finite-Field Algebraic and GRS Subspace-Trail Audit of Upstream-Pinned Poseidon2 Permutations (v3)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:17:03Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24867457",
+    "version_doi": "10.5281/zenodo.24867457",
+    "concept_doi": "10.5281/zenodo.24867456",
+    "record_url": "https://zenodo.org/records/24867457",
+    "doi_url": "https://doi.org/10.5281/zenodo.24867457",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24867457.svg"
+  },
+  "archive": {
+    "filename": "gcy-zk-poseidon2-bounty-audit-v3.zip",
+    "size_bytes": 119222,
+    "sha256": "08fc41675755587c9112645802ad041e240d91ecea87b90c7be4a1d490617173",
+    "md5": "559cdac2bad787e42e8810580b442247",
+    "download_url": "https://zenodo.org/records/24867457/files/gcy-zk-poseidon2-bounty-audit-v3.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-zk-poseidon2-bounty-audit-v3",
+    "manuscript_relpath": "REPORT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/PlantedFault.lean",
+      "lean/Poseidon2Spec.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-zk-poseidon2-bounty-audit-v3/gcy-zk-poseidon2-bounty-audit-v3 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 278,
+      "sha256": "eb0fd9e8324bcae1e6d0a14f87845d96c837b45028cf5531529dc5e414ee5f6a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 1471,
+      "sha256": "bb270af1320e3e394b4ee647ed37c846774ec1b5334f6daf379e2999a5a18408",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 4506,
+      "sha256": "4c1b74bb52ba017439fd97844a114ce99d06fbf5520e92745432b915ef3c898b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1157,
+      "sha256": "149d946f98369f4c1c75dce25ac288bc8bb2f1a29827a885162bdc419ae4c991",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/poseidon2_audit.json",
+      "size_bytes": 17110,
+      "sha256": "db526c6c3419e56d34f05f294c09885fb15ff2481e11ead6f4bfcf889145ecb6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 271,
+      "sha256": "a2b94036adb55df7189eb386e3cdff7e3e4eb5eb31183f149048fa770f7a1976",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Poseidon2Spec.lean",
+      "size_bytes": 1372,
+      "sha256": "2ebd637e55c1875160bee3e748b455ff2c3432475f48f35ad08f51ea950de058",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 1307,
+      "sha256": "2a085416267487c872a19114d339c90cff2ea1038f4821dcab7e42f0d27c3c49",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 136,
+      "sha256": "888f1af2c93e9ddc79e383c4ba4d22a4b912f71ebc768072855e5330c2229b74",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "preprint/zk-poseidon2-bounty-audit.pdf",
+      "size_bytes": 63032,
+      "sha256": "34259e303a378cad1c0242d251cf520c69d8d0ef54c57877e0179496926b219e",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "preprint/zk-poseidon2-bounty-audit.tex",
+      "size_bytes": 5687,
+      "sha256": "f010706478d381574e0a45cc7e5cbc2d21e47d5edf3f6e5ac7126b75f711a4f0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_all.sh",
+      "size_bytes": 1635,
+      "sha256": "9036c68df2316e0b740c7ac53f6444aa9b82114bbafe825b80741940f76566bb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 18625,
+      "sha256": "0a7b06107ca10f41fd313dd2c4531b3579916e2577cefad8f9e8444309a296bc",
+      "line_ending": "LF"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,microtype}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+
+\title{Certified Zero-Float Audit of NIST FIPS~203 ML-KEM-512 and Falcon / Draft FIPS~206 FN-DSA-512:\\
+Two-Bit DFR Union Bounds, Eq.~(3.28) NTRU Trapdoors, and Core-SVP Margins}
+\author{Sonny \\ Go Check Yourself}
+\date{December 5, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+We present a self-contained, zero-floating-point verification bundle (\texttt{v2}) auditing NIST FIPS~203 \texttt{ML-KEM-512} ($n=256, k=2, q=3329, \eta_1=3, \eta_2=2, d_u=10, d_v=4$) and Falcon / NIST draft FIPS~206 \texttt{FN-DSA-512} ($n=512, q=12289, \dim=1024$). Using exact integer polynomial arithmetic in \texttt{FLINT}, pure-stdlib rational interval arithmetic (\texttt{Fraction}), exact integer Bareiss determinants, and a zero-Mathlib Lean~4.34.1 kernel module, we report (\textbf{COMPUTED} in Python; Lean checks in Section~\ref{sec:lean}): (i)~Burnside orbit counts $(65, 2667, 83392)$, stabilizers $\{1,127\},\{1,129\},\{1,255\}$, and norm floor $D_{\min}=2{,}140{,}356$ ($\log_2 p_{\mathrm{sq}} < -65.39$); (ii)~exact $1024$-product i.i.d.-model \texttt{ML-KEM-512} union bounds over both bit-$0$ ($[833,2496]$, $\log_2 p_0 = -147.135837$) and bit-$1$ ($[832,2496]$, $\log_2 p_1 = -146.942716$), yielding uniform-bit $\log_2(256 p_{\mathrm{avg}}) = -139.036048$ (and Chernoff $< 2^{-133}$ at threshold $832$); (iii)~an explicit $N=512$ NTRU trapdoor satisfying $fG - gF = 12289 \pmod{X^{512}+1}$ and both Falcon Eq.~(3.28) bounds ($\|b_0\|^2=16{,}346$, $\|b_1^*\|^2 \le 15{,}953.79 \le 16{,}822.41$) verified in pure integers, plus $\det(BB^T)=12289^{32}$ on $N=16$; and (iv)~exact scaled-integer Core-SVP tables under standard GSA and sieving exponents. Thirteen negative controls verify fail-closed rejection.
+\end{abstract}
+
+\section{Scope and Evidence Hygiene}
+Assertions computed deterministically by \texttt{scripts/verify\_bundle.py} are labelled \textbf{COMPUTED}. External parameters from NIST FIPS~203 (final), Falcon v1.2 / NIST FIPS~206 (draft in development), and sieving constants ($0.292$~\cite{bdgl16}, $0.265$~\cite{laarhoven16}, $0.257$~\cite{cl21}, and the $0.250$ heuristic lower exponent) are labelled \textbf{CITED}. Heuristic i.i.d.\ noise modeling in the $1024$-product DFR convolution, GSA in BKZ block-size selection, and modeling signature forgery as approximate SIS-SVP follow standard cryptanalytic models and are separated from exact algebraic identities. Side-channel and C implementation security remain \textbf{OPEN}.
+
+\section{ML-KEM-512 Orbits and Two-Bit DFR (\textbf{COMPUTED})}
+Under $(\mathbb{Z}/256\mathbb{Z})^\times$ ($|G|=128$) acting on $t$-subsets of $128$ CRT slots, Burnside's lemma yields $1, 1, 65, 2{,}667,$ and $83{,}392$ orbits for $t=0,1,2,3,4$ ($62 \times 128 + 3 \times 64 = 8{,}128$). The threshold $D_{\min} = 2{,}140{,}356$ satisfies $2{,}140{,}355 < 33 \ln(2)\, 3329^2/(12\pi^2) < 2{,}140{,}356$ and $\log_2 p_{\mathrm{sq}} = -65.396042$.
+
+For the exact $\Delta u_{10}$ compression law modulo $q=3329$, $\mathbb{E}[\Delta u_{10}] = 2/3329$, $\mathbb{E}[\Delta u_{10}^2] = 3076/3329$, and $\mathrm{Var}(\Delta u_{10}) = 10{,}240{,}000 / 11{,}082{,}241$. Enumerating all $3{,}329$ error residues through the FIPS~203 decoder gives failing intervals $[833, 2496]$ for encoded bit~$0$ ($\log_2 p_0 = -147.13583701$) and $[832, 2496]$ for encoded bit~$1$ ($\log_2 p_1 = -146.94271632$). Under a uniform message bit, $p_{\mathrm{avg}} = (p_0 + p_1)/2$ gives $\log_2 p_{\mathrm{avg}} = -147.03604766$ and $256$-bit union bound $\log_2(256\,p_{\mathrm{avg}}) = -139.03604766$ (compare FIPS~203 Table~1, $2^{-138.8}$ \textbf{CITED}). The pure-stdlib MGF Chernoff bound at worst-case threshold $832$ certifies $\mathrm{DFR}_{256} < 2^{-133}$.
+
+\section{FN-DSA-512 Trapdoor Quality and Core-SVP (\textbf{COMPUTED})}
+Tower NTRU synthesis produces $(f,g,F,G)$ satisfying $fG - gF = 12289 \pmod{X^{512}+1}$ and both Falcon Eq.~(3.28) bounds ($1.17^2 q = 16822.4121$): $\|b_0\|_2^2 = 16{,}346$ and, via exact integer projection polynomial $k_{\mathrm{proj}}$ ($D_{\mathrm{proj}}=10^6$), $\|b_1^*\|_2^2 \le \|(G,-F) - (k_{\mathrm{proj}}/D_{\mathrm{proj}})(g,-f)\|_2^2 = 15{,}953.7891 \le 16{,}822.4121$. On $N=16$ ($\dim=32$), Bareiss elimination confirms $\det(BB^T) = 12289^{32}$.
+
+Using $36$-term $\operatorname{atanh}$ rational interval enclosures for $\ln \delta_0(b)$, Table~\ref{tab:coresvp} checks each stated $b_{\mathrm{opt}}$ feasible while verifying $b_{\mathrm{opt}}-1$ strictly infeasible across all search dimensions, and verifies all four cost columns in exact scaled integers.
+
+\begin{table}[h]
+\centering
+\caption{Exact Scaled-Integer Core-SVP Table ($b_{\mathrm{opt}}$ and $b_{\mathrm{opt}}-1$ infeasibility checked offline).}
+\label{tab:coresvp}
+{\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Model Target & $b_{\mathrm{opt}}$ & Witness Dim & $0.292b$ & $0.265b$ & $0.257b$ & $0.250b$ \\
+\midrule
+ML-KEM-512 Key Primal USVP & 406 & 999 ($m=486$) & 118.5520 & 107.5900 & 104.3420 & 101.5000 \\
+ML-KEM-512 CT Primal ($e_1+\Delta u_{10}$) & 414 & 992 ($m=479$) & 120.8880 & 109.7100 & 106.3980 & 103.5000 \\
+FN-DSA-512 Key Primal USVP & 483 & 1021 ($m=508$) & 141.0360 & 127.9950 & 124.1310 & 120.7500 \\
+FN-DSA-512 SIS Approx-SVP & 415 & 1024 ($d=1024$) & 121.1800 & 109.9750 & 106.6550 & 103.7500 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Lean 4.34.1 Coverage and Negative Controls}
+\label{sec:lean}
+\textbf{PROVED} in zero-Mathlib Lean~4.34.1 (\texttt{VerifyAll.lean} via \texttt{leanchecker}): the involution list $[1,127,129,255]$, the scaled $D_{\min}=2{,}140{,}356$ inequalities, the Burnside pair-total identity for literals $(65,2667,83392)$, the explicit $N=16$ NTRU equation, and the four scaled Core-SVP decimal products; \texttt{PlantedFault.lean} fails on $D_{\min}=2{,}140{,}355$. The Burnside enumeration, $1024$-product DFR convolution, $N=512$ NTRU Eq.~(3.28) verification, Bareiss determinant, and Core-SVP block-size search are \textbf{COMPUTED} in \texttt{scripts/verify\_bundle.py}, which validates baseline execution before rejecting $13/13$ planted mutations.
+
+\begin{thebibliography}{9}
+\bibitem{bdgl16} A.~Becker, L.~Ducas, N.~Gama, and T.~Laarhoven, New directions in lattice sieving, \emph{SODA} (2016).
+\bibitem{laarhoven16} T.~Laarhoven, Sieving for shortest vectors in lattices using angular locality-sensitive hashing, \emph{CRYPTO} (2016).
+\bibitem{cl21} A.~Chailloux and J.~Loyer, Lattice sieving via quantum random walks, \emph{ASIACRYPT} (2021).
+\end{thebibliography}
+\end{document}

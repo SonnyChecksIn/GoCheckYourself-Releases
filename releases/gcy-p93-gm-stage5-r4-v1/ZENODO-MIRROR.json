@@ -1,0 +1,160 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p93-gm-stage5-r4-v1",
+  "version": "1.0.0",
+  "title": "Guth-Maynard Stage 5 Branch R4: Continuous Sigma-Interval Closure, Unconditional k=3 Threshold-Splitting, and Explicit Crossover Thresholds",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:17:10Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24877856",
+    "version_doi": "10.5281/zenodo.24877856",
+    "concept_doi": "10.5281/zenodo.24877855",
+    "record_url": "https://zenodo.org/records/24877856",
+    "doi_url": "https://doi.org/10.5281/zenodo.24877856",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24877856.svg"
+  },
+  "archive": {
+    "filename": "gcy-p93-gm-stage5-r4-v1.zip",
+    "size_bytes": 305106,
+    "sha256": "8555a0c776a385f44d13c903a53589152da97b6363c3d7da6eda72cc70000606",
+    "md5": "34a11e500f82306c09d821523e915313",
+    "download_url": "https://zenodo.org/records/24877856/files/gcy-p93-gm-stage5-r4-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p93-gm-stage5-r4-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": [
+      "data/stage5_r4_v2_verified.json"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/GmStage5R4V2Checker.lean",
+      "lean/PlantedFault.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p93-gm-stage5-r4-v1/gcy-p93-gm-stage5-r4-v1 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p93-gm-stage5-r4-v1/gcy-p93-gm-stage5-r4-v1 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 1,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p93-gm-stage5-r4-v1/gcy-p93-gm-stage5-r4-v1 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean"
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 3714,
+      "sha256": "9df4ef1862fcbea075922fe6010cdf065669b169ca2806fa6f25424d156cd495",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 930,
+      "sha256": "485c9569f88b1f893356db62d1f13c8a5f9e01b8c56b10d75ff7846bc202ff46",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 19413,
+      "sha256": "e70b342ddcc204b309650ea98c4a345064f29205b9ce30899d45fdba863a47e4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5360,
+      "sha256": "583c4940d9884e0992378049567e78bd30e9599009ba5aae86fa40a75017dfd1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "RELEASE-CHECKLIST.md",
+      "size_bytes": 6625,
+      "sha256": "3fd9f9db8616eb7e4cd6495074cea0446b835c7ec47d9a7adb302dc5a97c0b0c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1127,
+      "sha256": "72110fddc64aaf32b98f71e4b4bd96d001ebaa98dfcfd901d72184124f970707",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/stage5_r4_v2_verified.json",
+      "size_bytes": 73594,
+      "sha256": "d9199060799bc9aa243a7c17c679727626aa938fab35211b231f7ad70c24cb39",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "lean/GmStage5R4V2Checker.lean",
+      "size_bytes": 50531,
+      "sha256": "cecd5878780326838700c9c70f6a3a59c5a8f4b2ad6f81b8a576a2612d17fac6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 274,
+      "sha256": "3772af9b7f403af882d8d1351d85d2dfa9e268753ffc843103a7b718d01f94bd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 1066,
+      "sha256": "cc20c931bc6c6eb44603fe635063dc0bac7d31118fc3517dcacc03ceb48eb7cd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 243,
+      "sha256": "bdcc586f1062effbbe522a4a1cd4801a1497b4b1f1ae5196519913bf048574b3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 22119,
+      "sha256": "2f38d4f398ea4bfdc2cd93fe45e4ae1b74f6523eee70a6aa40c91b0a2a123e6d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_gm_stage5_r4_v2.py",
+      "size_bytes": 117787,
+      "sha256": "3bb1dcff7d453549dc8bd8fe1aa25b1fb44cab7c7ea003b1f6b514cb34c6aca5",
+      "line_ending": "LF"
+    }
+  ]
+}

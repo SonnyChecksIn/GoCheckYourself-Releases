@@ -1,0 +1,158 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-nist-mlkem512-fndsa512-audit-v2",
+  "version": "2.0.0",
+  "title": "GCY Exact Zero-Float Audit of NIST FIPS 203 ML-KEM-512 and Draft FIPS 206 FN-DSA-512 Soundness Parameters (v2)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:17:05Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24867511",
+    "version_doi": "10.5281/zenodo.24867511",
+    "concept_doi": "10.5281/zenodo.24867510",
+    "record_url": "https://zenodo.org/records/24867511",
+    "doi_url": "https://doi.org/10.5281/zenodo.24867511",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24867511.svg"
+  },
+  "archive": {
+    "filename": "gcy-nist-mlkem512-fndsa512-audit-v2.zip",
+    "size_bytes": 103376,
+    "sha256": "6088422030b054826161bbab73f87d86216379d4f5f9ae58081d1d75a3be0e62",
+    "md5": "888e0b392ba4b5e9054ae804794958ea",
+    "download_url": "https://zenodo.org/records/24867511/files/gcy-nist-mlkem512-fndsa512-audit-v2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-nist-mlkem512-fndsa512-audit-v2",
+    "manuscript_relpath": "REPORT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 14,
+    "sha256sums_entries": 13,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/NistAuditSpec.lean",
+      "lean/PlantedFault.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-nist-mlkem512-fndsa512-audit-v2/gcy-nist-mlkem512-fndsa512-audit-v2 && python -O -I scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-nist-mlkem512-fndsa512-audit-v2/gcy-nist-mlkem512-fndsa512-audit-v2 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 13,
+    "total_inner_files": 14,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-nist-mlkem512-fndsa512-audit-v2/gcy-nist-mlkem512-fndsa512-audit-v2 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean"
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 278,
+      "sha256": "eb0fd9e8324bcae1e6d0a14f87845d96c837b45028cf5531529dc5e414ee5f6a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2235,
+      "sha256": "854b62c5ddf49301871dea0a72b63983f60458d357307f857dc6cf52e6194699",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 3734,
+      "sha256": "02412874a2d1143f9293766a342f4944ac3ed013d8b4fb91a5f2a68b1b74a550",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1158,
+      "sha256": "678003ada9895fea19e872b6f15b80b6f1f0496c67ccdfc098911d94c1f53099",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/audit_cert.json",
+      "size_bytes": 84564,
+      "sha256": "143444fd572abbb893d053d26e0a531ba532b6fb0cb174e1516cc507af0c1a1a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/NistAuditSpec.lean",
+      "size_bytes": 2291,
+      "sha256": "81be277a2fcc5bd13e3525c95eb296cb6fab63c47c38eb0419f3ec00afd9785b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 129,
+      "sha256": "75f19f15f40dc591e3db4a661f628a8f7782d3eabce47586cec6ae8c89f53f5f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 1493,
+      "sha256": "0630646d0c7509bcc15bc2b893d71505dbb19d465898a0c5a846f24b81c15ea4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 139,
+      "sha256": "807d479d37a7957500635ed97cb02c97f1b94f16a33a7c3f3abd25dd3ff31d81",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "preprint/nist-mlkem512-fndsa512-audit.pdf",
+      "size_bytes": 68083,
+      "sha256": "2846642248f1b5cfddf567f9f82bbfe1421d58c7633fe1e7c22f4667587c4a17",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "preprint/nist-mlkem512-fndsa512-audit.tex",
+      "size_bytes": 6692,
+      "sha256": "19fb9bdc27fbeab435d1b4b30fc6192532f47bc51bcf9c4918f348dc07b4cecb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_all.sh",
+      "size_bytes": 1462,
+      "sha256": "a8a45a344e18854f16fdb264cced8faaada4566347641f960025fea0c9f7b4f3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 32759,
+      "sha256": "d584e09f6172927fa9bdced3cab0dbe44a1e37eec147f62968e49ef3bd281c01",
+      "line_ending": "LF"
+    }
+  ]
+}
