@@ -1,0 +1,178 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-mlkem-family-v1-2-6",
+  "version": "1.2.6",
+  "title": "ML-KEM Family Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-09",
+  "mirrored_utc": "2026-12-09T12:58:34Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "25012099",
+    "version_doi": "10.5281/zenodo.25012099",
+    "concept_doi": "10.5281/zenodo.24892462",
+    "record_url": "https://zenodo.org/records/25012099",
+    "doi_url": "https://doi.org/10.5281/zenodo.25012099",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.25012099.svg"
+  },
+  "archive": {
+    "filename": "gcy-mlkem-family-v1.2.6.zip",
+    "size_bytes": 4779499,
+    "sha256": "c601ed302c77ac85c9701e001e63e36b407dbc4d377829e3e9f8a64609cf7875",
+    "md5": "95800b97dd60af667ec332fa9a529701",
+    "download_url": "https://zenodo.org/records/25012099/files/gcy-mlkem-family-v1.2.6.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-mlkem-family-v1.2.6",
+    "manuscript_relpath": "CHANGES-v1.2.6.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "verify_mlkem_family.py",
+    "total_files": 18,
+    "sha256sums_entries": 17,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-mlkem-family-v1-2-6/gcy-mlkem-family-v1.2.6 && python -O -I verify_mlkem_family.py",
+    "verifier_relpath": "verify_mlkem_family.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 17,
+    "total_inner_files": 18,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-mlkem-family-v1-2-6/gcy-mlkem-family-v1.2.6 && python -O -I verify_mlkem_family.py --exact-stdlib --skip-lean"
+  },
+  "inner_files": [
+    {
+      "path": "CHANGES-v1.2.6.md",
+      "size_bytes": 4266,
+      "sha256": "d7f6af851f33e75df1b0957f090fb7d636df1df715623cbf90a4868b6976c666",
+      "line_ending": "LF"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 5815,
+      "sha256": "d82ec4b9e90f1b6ea07b3c02d09a927f4201ce3ec62d4ee24ec16ae8d491be86",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 8684,
+      "sha256": "fa31bf3532399e2ec2a20c660c163b4b6ebc4dd30cd251e8057c4ef47677d163",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 930,
+      "sha256": "485c9569f88b1f893356db62d1f13c8a5f9e01b8c56b10d75ff7846bc202ff46",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 9553,
+      "sha256": "341905d3642a31c7e87df29b5bf2698dfc7bef42d22fdaa8dbe79fbcb3339fd5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "RELEASE-CHECKLIST.md",
+      "size_bytes": 8459,
+      "sha256": "b89efeed30cfe9a839471a6b25738bc1579049b494b55a24c20f6b62dad36470",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1498,
+      "sha256": "75246f47cc45b13d5b77eed44db7ccd0f4282a5483376ee26142be15456f4f45",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SOURCES-AND-HASHES-PUBLIC.json",
+      "size_bytes": 8703,
+      "sha256": "af42d90587e6543d84051555988525e3d9ae54453afb220edd0d7ce5a22362d1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "size_bytes": 4950,
+      "sha256": "178cf3379143b065f176c1d4d7742e8a61dadf1196355d217621743820b6c7a5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 26076,
+      "sha256": "ad3b5b895453f1708005073a1069aa8510f7de82bd5776e2fd9e17a0d8f15fe3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "gcy-mlkem1024-dt-replay.zip",
+      "size_bytes": 190532,
+      "sha256": "c767af305bd2e2b52b6c6281f98c9f4b4dff234a0d4b513f7fb701a0e3db34ac",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "gcy-mlkem512-dt-proof-v1.2.zip",
+      "size_bytes": 226610,
+      "sha256": "a48ac1da04f6bf69af7fc858a18194c2e583eb47c78aec40ed3af3b8068d7446",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "gcy-mlkem768-c10c-cert.zip",
+      "size_bytes": 4103099,
+      "sha256": "9c4a840107c38ebc92ff792427e946932053d00323ece37872e374f23d6c7921",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "gcy-mlkem768-dt-replay.zip",
+      "size_bytes": 22909,
+      "sha256": "f2345cffa1275259fe1612a76a712cef7e4b3ffb6eae8050576fd97993bea08f",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "mlkem-family-public.pdf",
+      "size_bytes": 151188,
+      "sha256": "8d9b3cd1e3c0fdee74a2c5f36c0c76ce5772784a316fa4d051713e65aa37ce56",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "mlkem-family-public.tex",
+      "size_bytes": 34984,
+      "sha256": "cbce8712eefa94e2329ecc9b231fc9d36e81db033a792b6d23a1ee096efdb911",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 137350,
+      "sha256": "29c38278cff674e39b8bbda463e78d7df1c53fe94a40dac7504ca5863dbe2353",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify_mlkem_family.py",
+      "size_bytes": 55954,
+      "sha256": "9e26177d8136acb271ba7587848a27a6dfd95092f241f1d4a7c0ec01e2d11663",
+      "line_ending": "LF"
+    }
+  ]
+}

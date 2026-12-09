@@ -1,0 +1,218 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.0in]{geometry}
+\usepackage{amssymb,amsmath,array,booktabs,hyperref,microtype}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={Unified ML-KEM decryption-failure bounds on the Duriez-Tommasini route},
+  pdfcreator={Sonny}
+}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\Fq}{\mathbb{F}_q}
+\newcommand{\Z}{\mathbb{Z}}
+
+\title[Unified ML-KEM decryption-failure bounds on the Duriez--Tommasini route]{Unified verification of ML-KEM-512, ML-KEM-768, and ML-KEM-1024 decryption-failure bounds on the Duriez--Tommasini route}
+
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\email{Sonny@gocheckyourself.org}
+\thanks{Working preprint (family package \texttt{gcy-mlkem-family-v1.2.6}, version 1.2.6, public edition; verification hardening and findings ledger added). Companion bundles: \texttt{gcy-mlkem512-dt-proof-v1.2.zip} (CC~BY~4.0), \texttt{gcy-mlkem768-dt-replay.zip}, \texttt{gcy-mlkem768-c10c-cert.zip}, \texttt{gcy-mlkem1024-dt-replay.zip}. Aur\'elie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. (Prior release reviewed 6 Dec 2026; scope: declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates.)}
+
+\date{9 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+We assemble an offline, manifest-verified family archive (\texttt{gcy-mlkem-family-v1.2.6}) covering all three NIST FIPS~203 parameter sets of ML-KEM along the dependency-aware random-oracle and centred-binomial ($\mathrm{ROM}/\mathrm{CBD}$) transport framework of Duriez and Tommasini \cite{DT26}. (i) For \textbf{ML-KEM-768} ($k=3$), pure standard-library Python reproduces Duriez and Tommasini's theorem ($P_*\le 2^{-164.81}$, byte-identical fraction \texttt{46bcd82e\ldots 51ea47}, \textbf{CITED} + \textbf{COMPUTED}), while our independently written C++17/GMP and Python checkers verify a compact certificate of their C10C lattice argument and orbit list ($2{,}666$ ordinary orbits, $10$ short codewords in $T=\{0,16,35\}$, exact closure $u_3<2^{-65}$, \textbf{COMPUTED} + \textbf{CONDITIONAL}; replayed on both Linux x86-64 and native macOS ARM64). (ii) For \textbf{ML-KEM-1024} ($k=4$), rank-$4$ integer spectral certification gives $P_{*,1024}\le 2^{-174.96}$ (\texttt{eb98dd70\ldots cf06048}), matching Stehl\'e's $2^{-174.96}$ threshold at two decimal places in a different model (\textbf{CITED} + \textbf{COMPUTED} + \textbf{CONDITIONAL}). (iii) For \textbf{ML-KEM-512} ($k=2$, $\eta_1=3$, $\eta_2=2$), a four-half CRT intersection partition ($|T|=0,1,2,3$ and $|T|\ge 4$ over $83{,}392$ orbits under a quartic/sextic Taylor bound and $128$-dimensional block-shift lifting) yields chosen certified cutoffs at displayed precision of $P_{\mathrm{portable}}\le P_{\mathrm{pinned}}\le 2^{-138.941}$ (fixed message, $2^{-138.94174\dots}$, \texttt{cc455dc6\ldots ab4232}) and $\delta_{\mathrm{CBD}}=\mathbb{E}_K[\max_{m}\Pr_R[\operatorname{Dec}(sk,\operatorname{Enc}(pk,m;R))\neq m\mid K]]\le 2^{-138.0355}$ (adaptive joint event in the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment; $-\log_2 P_{\mathrm{adaptive}}\approx 138.036$), compared across models against Stehl\'e's $(\mathrm{Q})\mathrm{ROM}$ bounds $2^{-138.93}$ / $2^{-137.93}$ (\textbf{PROVED} + \textbf{COMPUTED} + \textbf{CONDITIONAL}). Following Stehl\'e \cite{Ste26}, earlier fixed-message bounds of $2^{-80.6}$ (ML-KEM-512), $2^{-127.4}$ (ML-KEM-768), and $2^{-157.2}$ (ML-KEM-1024) are credited to Qayyum and Bezzateev \cite{QB26}, while Stehl\'e holds priority for ``the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values.'' Aur\'elie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. Scope: declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates; fixed-SHAKE instantiation, IND-CCA reductions, and Lean~4 formalization remain \textbf{OPEN}.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and family headline ledger}
+
+NIST FIPS~203 \cite{FIPS203} standardizes ML-KEM at three parameter sets---ML-KEM-512 ($k=2$), ML-KEM-768 ($k=3$), and ML-KEM-1024 ($k=4$)---reporting heuristic decryption-failure estimates ($2^{-138.8}$, $2^{-164.8}$, $2^{-174.8}$) under uniform independent rounding assumptions (Table~1 of \cite{FIPS203}). Qayyum and Bezzateev \cite{QB26} proved earlier fixed-message bounds of $2^{-80.6}$ (ML-KEM-512), $2^{-127.4}$ (ML-KEM-768), and $2^{-157.2}$ (ML-KEM-1024) (cited in Table~1 of \cite{Ste26}). Duriez and Tommasini \cite{DT26} proved the ML-KEM-768 theorem in an explicit $\mathrm{ROM}/\mathrm{CBD}$ abstraction ($\Pr[K'\neq K]\le P_*\le 2^{-164.81}$) and originated the dependency-aware $(M,Q)$ and $\mathrm{C11B}/\mathrm{C11C}/\mathrm{C10B}/\mathrm{C10C}$ transport framework. Damien Stehl\'e \cite{Ste26} proved fixed-message and adaptive $\delta$-correctness bounds for all three parameter sets in Lean~4 ($\le 2^{-138.93}$ / $\le 2^{-137.93}$ for ML-KEM-512, $\le 2^{-164.86}$ / $\le 2^{-163.86}$ for ML-KEM-768, and $\le 2^{-174.96}$ / $\le 2^{-173.96}$ for ML-KEM-1024), holding priority for ``the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values.''
+
+Every claim in this family report carries explicit evidence labels: \textbf{PROVED} (derived analytically in the companion manuscripts), \textbf{CITED} (from \cite{DT26}, \cite{Ste26}, \cite{QB26}, or \cite{FIPS203}), \textbf{COMPUTED} (computed deterministically by the offline verification scripts), and \textbf{CONDITIONAL} (resting on explicitly cited reductions or declared-experiment hypotheses). \textbf{OPEN} marks boundaries awaiting Lean formalization or untested hardware/model scope.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{4.9cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.8cm}@{}}
+\toprule
+Parameter set & Bound ($\mathrm{ROM}/\mathrm{CBD}$) & Status & Priority \& review standing \\
+\midrule
+ML-KEM-768 ($k=3,\eta_1=2$) & Fixed $m$: $P_*\le 2^{-164.81}$ ($-\log_2 P_*=164.8107\dots$, $2^{-164.82}$ fails); C10C $u_3<2^{-65}$ & \textbf{CITED} + \textbf{COMPUTED} (C10C \textbf{CONDITIONAL} on 3 cited Sec.~5.5 steps) & Duriez--Tommasini theorem \cite{DT26}, replayed byte-for-byte (\texttt{46bcd82e\ldots}); independent C10C checker of their lattice argument \& orbit list; reviewed 3 Dec 2026 \\
+ML-KEM-1024 ($k=4,\eta_1=2$) & Fixed $m$: $P_{*,1024}\le 2^{-174.96}$ ($-\log_2 P_*\approx 174.9612$, $2^{-174.97}$ fails) & \textbf{COMPUTED} + \textbf{CONDITIONAL} + \textbf{CITED} & Prior \cite{QB26} ($2^{-157.2}$); Stehl\'e \cite{Ste26} holds priority for ``the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values''; rank-$4$ D--T replay (\texttt{eb98dd70\ldots}); reviewed 3 Dec 2026 \\
+ML-KEM-512 ($k=2,\eta_1=3$) & Fixed $m$: $\le 2^{-138.941}$ ($2^{-138.94174\dots}$, \texttt{cc455dc6\ldots}); Adaptive $\delta_{\mathrm{CBD}}$: $\le 2^{-138.0355}$ ($-\log_2 P_{\mathrm{adaptive}}\approx 138.036$) & \textbf{PROVED} + \textbf{COMPUTED} + \textbf{CONDITIONAL} & Chosen cutoffs at displayed precision in declared $\mathrm{ROM}/\mathrm{CBD}$ experiment (vs.\ Stehl\'e \cite{Ste26} $(\mathrm{Q})\mathrm{ROM}$ $2^{-138.93}$ / $2^{-137.93}$); prior \cite{QB26} ($2^{-80.6}$); Stehl\'e \cite{Ste26} priority as quoted; v1.2.3 independently reviewed (6 Dec 2026) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+\subsection*{Machine-verified claim ledger summary}
+\begin{sloppypar}
+% GCY-SUMMARY:tex_ledger:START
+\begin{itemize}
+\item \textbf{[CLAIM:MLKEM-768-FIXED]} (CITED): ML-KEM-768 ($k=3$, fixed-message $\mathrm{ROM}/\mathrm{CBD}$): replays Duriez--Tommasini (arXiv:2609.09983v1) certifying $P_* \le 2^{-164.81}$ ($-\log_2 P_* = 164.8107\dots$, $2^{-164.82}$ rejected; canonical fraction SHA-256 \texttt{46bcd82e\ldots 51ea47}; earlier QB26 bound $2^{-127.4}$).
+\item \textbf{[CLAIM:MLKEM-768-C10C]} (COMPUTED, CONDITIONAL): ML-KEM-768 C10C ($2{,}667$ orbits, $341{,}376$ triples): independent C++17/GMP checker verifies $2{,}666$ ordinary orbits ($\det(B)^2 = 3329^{58}$) and $10$ short codewords in $T = \{0,16,35\}$ (full energy $95{,}302{,}612$), closing $u_3 < 2^{-65}$ conditional on $3$ cited Sec. 5.5 reductions; shipped certificate \texttt{0ff8fc6b\ldots 7566} standard on Linux x86-64 and macOS ARM64.
+\item \textbf{[CLAIM:MLKEM-1024-FIXED]} (COMPUTED, CONDITIONAL): ML-KEM-1024 ($k=4$, fixed-message $\mathrm{ROM}/\mathrm{CBD}$): pure-integer spectral certification gives $P_{*,1024} \le 2^{-174.96}$ ($-\log_2 P_* \approx 174.9612$, $2^{-174.97}$ rejected; SHA-256 \texttt{eb98dd70\ldots cf06048}), matching Stehlé (IACR ePrint 2026/3104) at two decimal places across models while Stehlé holds priority for "the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values" (earlier QB26 bound $2^{-157.2}$).
+\item \textbf{[CLAIM:MLKEM-512-FIXED]} (PROVED, CONDITIONAL): ML-KEM-512 ($k=2$, fixed-message, declared $\mathrm{ROM}/\mathrm{CBD}$ experiment): $P_{\mathrm{portable}} \le P_{\mathrm{pinned}} \le 2^{-138.941}$ (chosen certified cutoff at displayed precision; $-\log_2 P_{\mathrm{pinned}} = 138.941741613631898901872 \pm 3.90\mathrm{e}{-23}$, exact fraction SHA-256 \texttt{cc455dc6\ldots ab4232}, $2^{-138.95}$ rejected; $83{,}392$ quadruple orbits, C10D table SHA-256 \texttt{13ef8fc3\ldots 7d8}; earlier QB26 bound $2^{-80.6}$).
+\item \textbf{[CLAIM:MLKEM-512-ADAPTIVE]} (PROVED, CONDITIONAL): ML-KEM-512 adaptive K-PKE experiment (declared $\mathrm{ROM}/\mathrm{CBD}$ experiment): generate $K=(pk,sk)$ with uniform matrix and independent key noise; a key-aware selector chooses $m \in \{0,1\}^{256}$; draw a fresh independent encryption tape $R=(r,e_1,e_2)$ independent of $K$ and $m$; then the expectation of the maximum satisfies $\delta_{\mathrm{CBD}} = \mathbb{E}_K[\max_{m \in \{0,1\}^{256}} \Pr_R[\operatorname{Dec}(sk,\operatorname{Enc}(pk,m;R)) \ne m \mid K]] \le 2^{-138.0355}$ (chosen certified cutoff at displayed precision; $2^{-138.036}$ rejected; $7.84$ percent additional $T_4$ headroom, $c_{\max} = 1.078391$; Hofheinz--Hövelmanns--Kiltz Sec. 2.1, Bindel et al. Def. 1). Two-model comparison: Stehlé (IACR ePrint 2026/3104, Lean 4.36.0) proves $\le 2^{-138.93}$ fixed and $\le 2^{-137.93}$ adaptive in $(\mathrm{Q})\mathrm{ROM}$, while our declared $\mathrm{ROM}/\mathrm{CBD}$ experiment yields cutoffs $0.01174$ bits (fixed) and $0.10553$ bits (adaptive) smaller.
+\item \textbf{[CLAIM:MLKEM-FAMILY-SCOPE]} (OPEN): Explicit OPEN boundaries: bounds apply strictly to the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates; deterministic SHAKE instantiation, full IND-CCA reductions, and Lean 4 formalization of these certificate chains remain OPEN.
+\item \textbf{[CLAIM:MLKEM-FAMILY-CREDIT-LICENSE]} (CITED): Credits and CC BY 4.0 license (prior release review): Aurélie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. Original material across root and 512 v1.2 is licensed CC BY 4.0 with 4 verbatim V8 MIT blocks preserved.
+\end{itemize}
+% GCY-SUMMARY:tex_ledger:END
+\end{sloppypar}
+
+\section{ML-KEM-768 replay and complete C10C verification}\label{sec:768}
+
+\begin{sloppypar}
+The ML-KEM-768 theorem and transport framework are due to Duriez and Tommasini \cite{DT26}. The standalone Python bundle \texttt{gcy-mlkem768-dt-replay.zip} recomputes (\textbf{COMPUTED}): the $d_u=10, d_v=4$ compression maps; the $W(a)$ table (denominator $218{,}169{,}344$); the $13{,}197$-state bivariate primitive matching V8 \texttt{W.tsv}, \texttt{primitive\_QZ.tsv}, and \texttt{primitive\_AQ.tsv}; the $768$-fold convolution ($B_0^{\mathrm{ind}}\approx 2^{-165.2448}$, $B_1^{\mathrm{ind}}\approx 2^{-165.0101}$); the outward-rounded integer audit of all $3{,}328$ nonzero modes ($\rho_{\pm 1024}<0.852925359<853/1000$, rest $<0.595483744<3/5$, $\|\hat G_\xi\|_1<0.395364875<2/5$); the four Eq.~(34) parity defects $\{1663,\dots,1666\}$; and exact terminal assembly matching the V8 fraction byte for byte (SHA-256 \texttt{46bcd82e\ldots 51ea47}), certifying $P_*\le 2^{-164.81}$ (arithmetic boundary check rejects $2^{-164.82}$).
+\end{sloppypar}
+
+\begin{sloppypar}
+For C10C \cite[Sec.~5.5]{DT26}, the lattice search, lattices $L_T\subset\Z^{32}$, orbit list, and analytic argument are due to Duriez and Tommasini \cite{DT26} (let $q=3329$, $\zeta=17$, $\alpha_i=\zeta^{2\ell_i+1}$, partitioning $\binom{128}{3}=341{,}376$ triples into $2{,}667$ orbits pinned to \texttt{triple\_orbit\_representatives\_v8.tsv}, SHA-256 \texttt{a50ce499\ldots c1d471}). In \texttt{gcy-mlkem768-c10c-cert.zip} (format \texttt{C10CCERT v1}, $5.48$~MB LLL $\delta=0.99$ bases), our independently written C++17/GMP checker and compact certificate verify (\textbf{COMPUTED}): (1) every basis row lies in $L_T$; (2) exact Bareiss \cite{Bar68} determinant $\det(B)^2=q^{58}$; and (3) $2^{40}$ fixed-point Fincke--Pohst \cite{FP85} enumeration ($0$ exact fallbacks) across all $2{,}666$ ordinary orbits ($\|z\|^2>D=3{,}250{,}000$), with sole witness in orbit $1424$ for $T=\{0,16,35\}$ (shipped witness $\|z\|^2=2{,}976{,}923$; reference traversal $14{,}998{,}486$ nodes, logged informational only). Under \texttt{C10C\_REGENERATE=1}, our generator reproduces the uncompressed certificate byte for byte (SHA-256 \texttt{0ff8fc6b\ldots 7566}). For $T=\{0,16,35\}$, exact GMP rational enumeration finds ten short codewords in five $\pm$ pairs (block-$0$ minima $2{,}967{,}467$, $2{,}976{,}923$, $3{,}121{,}130$, $3{,}143{,}866$, $3{,}182{,}785$; all ten with full-$128$ energy $95{,}302{,}612$). Conditional on the three cited Sec.~5.5 reductions of \cite{DT26} and $\cos x\le e^{-x^2/2}$ ($|x|\le\pi/2$), \texttt{c10c\_closure.py} proves $E\ge 13{,}000{,}001$, $2\pi^2 E/q^2>33\ln 2$, and $P_T=p_T^2\le(q^{-3}+(1-q^{-3})2^{-33})^2=u_3<2^{-65}$ (\textbf{COMPUTED} + \textbf{CONDITIONAL}).
+\end{sloppypar}
+
+\section{ML-KEM-1024 replay and integer spectral audit}\label{sec:1024}
+
+\begin{sloppypar}
+At rank $k=4$ with $(d_u,d_v)=(11,5)$, single-polynomial $\mathrm{CBD}_2$ bounds for C10B and C10C remain unchanged while C10B factor vanishing $p<0.000300391$ scales across $k$ polynomials and two parity halves as $p^{2k}$ ($p^8$ at $k=4$), alongside the $1024$-fold convolution and graph-coupling exponent $256k=1024$. Using pure-integer standard-library arithmetic (\texttt{spectral\_cert\_int.py}, contributed by Duriez and Tommasini) with Machin/Taylor $2^{40}$ brackets and \texttt{math.isqrt} ceilings, \texttt{gcy-mlkem1024-dt-replay.zip} certifies (\textbf{COMPUTED}, \textbf{CONDITIONAL} on cited V8 reductions and C10C $u_3$, priority \textbf{CITED} to Stehl\'e \cite{Ste26}): $\rho_{\pm 1281}<0.611325474<31/50$, second-tier spectral max $<0.463122383$, $\mathrm{TV}_{\mathrm{graph}}<2^{-695.5}$, $\|\hat G_\xi\|_1<0.384547735<2/5$, total affine correction $2^{-233.33}$, and $P_{*,1024}=2^{-174.9612\dots}\le 2^{-174.96}$ ($N^{100}2^{17496}\le D^{100}$; arithmetic boundary check rejects $2^{-174.97}$; terminal SHA-256 \texttt{eb98dd70\ldots cf06048}). These spectral ceilings match Stehl\'e's six-decimal values ($0.852926 / 0.595484$ for 768; $0.611326 / 0.463123$ for 1024) within $\sim 10^{-6}$.
+\end{sloppypar}
+
+\section{\texorpdfstring{ML-KEM-512: declared-experiment bounds on the $k=2$ route}{ML-KEM-512: declared-experiment bounds on the k=2 route}}\label{sec:512}
+
+\begin{sloppypar}
+\noindent\textbf{Audit scope (\textbf{CONDITIONAL}):} The analytical $k=2$ adaptations ($\mathrm{CBD}_3$ four-half intersection strata, ratio-order + $26$-coset $|T|=2$ split, $|T|=3$ four-block shift, and $|T|\ge 4$ $C_1$ Taylor bound with $128$-dimensional block-shift lifting) and finite certificates inside \texttt{gcy-mlkem512-dt-proof-v1.2.zip} (CC~BY~4.0) are scoped to the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates; confirmed in the independent prior v1.2.3 review (6 December 2026, native macOS ARM64 with the V8 capsule and full $83{,}392$-orbit scan; scope: declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates).
+\end{sloppypar}
+
+\subsection{\texorpdfstring{Four-half CRT intersection and why $|T|\ge 3$ fails}{Four-half CRT intersection and why |T| >= 3 fails}}\label{sec:512-split}
+\begin{sloppypar}
+Let $(k,\eta_1,\eta_2,d_u,d_v,n,q)=(2,3,2,10,4,256,3329)$, with $A\sim U(R_q^{2\times 2})$, $s,e,r\sim\mathrm{CBD}_3$, and $e_1,e_2\sim\mathrm{CBD}_2$. Writing $r_i(X)=r_i^{\mathrm{even}}(X^2)+X r_i^{\mathrm{odd}}(X^2)$ ($i\in\{0,1\}$) decomposes $r=(r_0,r_1)$ into four independent $128$-coefficient $\mathrm{CBD}_3$ halves. Letting $Z(h)\subset\{0,\dots,127\}$ be the set of CRT roots $\alpha_\ell=17^{2\ell+1}\bmod q$ where half $h$ vanishes, the active-free slot set is the four-half intersection
+\[
+  T = Z(r_0^{\mathrm{even}})\cap Z(r_0^{\mathrm{odd}})\cap Z(r_1^{\mathrm{even}})\cap Z(r_1^{\mathrm{odd}})\subset\{0,\dots,127\},
+\]
+so $\Pr[S\subset T]=\Pr[S\subset Z(r_{\mathrm{half}})]^4$ for any fixed $S$. A direct $|T|\ge 3$ (\texttt{C10C}) cutoff fails at $k=2$ because $256\binom{128}{3}u_3^2$ sits near $2^{-114.03}$. Partitioning $T$ into $|T|=0,1,2,3$ and $|T|\ge 4$ (separating $r=0$, which has $\Pr[r=0]=(5/16)^{512}=2^{-859.1728\dots}$) yields
+\[
+  \Delta_{\mathrm{affine,global}} = T_1 + T_2 + T_3 + T_4 + \Pr[r=0].
+\]
+\end{sloppypar}
+
+\subsection{Graph-coupled benchmarks and affine transport}\label{sec:512-bench}
+\begin{sloppypar}
+Brute-force checks over $[-1664,1664]$ confirm FIPS~203 $\mathrm{Compress}_1$ safe decode intervals $[-832,832]$ (bit $0$) and $[-832,831]$ (bit $1$). Outward-rounded rational enclosures of the $512$-fold polynomial convolution computed during offline replay by \texttt{benchmark\_cert\_int.py} (using $2^{-320}$-scaled big-integer brackets; historical FLINT \texttt{fmpz\_poly} digests match the sealed certificate data) yield $B_0^{\mathrm{ind}}\le 2^{-139.135837014\dots}$ and $B_1^{\mathrm{ind}}\le 2^{-138.942716319\dots}$. Pure-integer $\mathrm{C11B}$ spectral auditing (\texttt{spectral\_cert\_int.py}, $S\sim\mathrm{CBD}_3$, $E_1\sim\mathrm{CBD}_2$, $d_u=10$, denominator $3{,}408{,}896$) certifies $\rho_{\pm 1024}<0.794828900<795/1000$ and $\rho_{\mathrm{rest}}<0.515378602<516/1000$, giving $\mathrm{TV}_{\mathrm{graph}}\le 2^{-169.617288\dots}$, $B_0^{\mathrm{graph}}\le 2^{-139.1358367678\dots}$, and $B_1^{\mathrm{graph}}\le 2^{-138.9427161030\dots}$. For $\mathrm{C11C}$, dropping the $S=0$ slice certifies $\delta_{\mathrm{cert}}=\max_{\xi\neq 0}\|\hat G_\xi\|_1\le 1609849229456175979/3748120789879095296 < 0.429508365$.
+\end{sloppypar}
+
+\subsection{\texorpdfstring{Strata $|T|=1$, $|T|=2$, $|T|=3$, and $|T|\ge 4$}{Strata |T|=1, |T|=2, |T|=3, and |T| >= 4}}\label{sec:512-strata}
+\begin{sloppypar}
+\begin{itemize}
+\item \textbf{$|T|=1$ ($128$ slots):} Exact $128$-term mod-$q$ $\mathrm{CBD}_3$ DP gives $p_1^{(3)}=2^{-11.700873\dots}$ per half and $(p_1^{(3)})^4=2^{-46.803492\dots}$. With direct four-half singleton enumerator $W=1+(q-1)\delta_{\mathrm{cert}}^{128}$ and $\mathrm{tv}_1=(W^4-1)/2$, the portable replay certifies $T_1\le 2^{-175.16601203298509}$ (the pinned JSON stores the looser $W^8$ bound $2^{-174.16601203298509}$).
+\item \textbf{$|T|=2$ ($8{,}128$ pairs, ratio-order + $26$-coset split):} For the $64$ antipodal pairs ($d=\mathrm{ord}(\alpha_{\ell_2}/\alpha_{\ell_1})=2$), $\alpha_\ell^2$ generates $H_{128}=\langle 17^2\rangle\ni -1$; conjugate symmetry makes the $64$-term product constant on each of the $26$ cosets $\Fq^\times/H_{128}$, replacing $\delta_{\mathrm{cert}}^{64}$ by exact $26$-coset summation ($\sim 2^{-80.49}$), while vanishing decouples into two $64$-term DPs ($T_{2,d=2}\le 2^{-151.099331689394}$). For the $8{,}064$ pairs with $d\ge 4$, $w_{\min}\ge 128-128/d\ge 96$ yields $T_{2,d\ge 4}\le 2^{-180.946316616646}$, combined $T_2\le 2^{-151.09933168790027}$.
+\item \textbf{$|T|=3$ ($341{,}376$ triples, $2{,}667$ orbits, $4$-block shift):} Exact $3329^3$ weight enumeration verifies $w_{\min}\ge 64$ everywhere ($62$ orbits with $6{,}656$ weight-$64$ pair codewords tightened by the $26$-coset sum, plus $\{0,32,64\}$ with $19{,}968$ weight-$64$ codewords). Exact Bareiss ($\det^2=q^{58}$) + $2^{32}$-scaled \texttt{\_\_int128} straddle-guarded Fincke--Pohst at $D=2{,}140{,}356$ (directed cutoff margin $\approx 1.1139043\times 10^{-6}$ bit; $D-1$ fails) finds $\texttt{found}=0$, $\texttt{fallbacks}=0$. Because multiplying by $\alpha_\ell^{32b}\neq 0$ ($b\in\{0,1,2,3\}$) preserves nonzero dual codewords, each of the four $32$-coordinate blocks exceeds $D$, so $\|v\|_{128}^2>4D=8{,}561{,}424$ and $12\pi^2 D/q^2=22.87385773\dots > 33\ln 2=22.87385695\dots$, giving $T_3\le 2^{-178.34359369959443}$.
+\item \textbf{$|T|\ge 4$ ($83{,}392$ orbits, $C_1$ Taylor bound + $128$-dim block-shift lifting):} Burnside counting over $(\Z/256\Z)^\times$ ($128/d$ cycles of size $d$ fixing $\binom{128/d}{t/d}$ subsets when $d\mid t$; at $t=4$: one identity, three order-$2$, and four order-$4$ elements) confirms $2{,}667$ triple and $83{,}392$ quadruple orbits ($10{,}668{,}000$ quadruples). On $|x|<\pi/2$, $-\ln\cos^6(x)\ge 3x^2+\frac{1}{2}x^4+\frac{2}{15}x^6$. By Cauchy--Schwarz on a $32$-coordinate block, all four blocks exceeding $D=2{,}942{,}489$ (directed margin $\approx 3.2177408\times 10^{-6}$ bit; $D-1$ fails) forces $\prod_{m=0}^{127}\phi_3(v_m)<2^{-46}$. Any nonzero dual codeword exceeding $2^{-46}$ has at least one block $\le D$, which a $32b$-shift moves to block~$0$ ($\alpha_\ell^{128}=-1$ preserves all $128$ squared coordinates), placing $v$ among the $4\cdot\texttt{unique\_y}$ lifted vectors. Exhaustive $83{,}392$-orbit straddle-guarded enumeration (\texttt{phase\_c3\_full.cpp}, $\texttt{fallbacks}=0$) finds $8{,}921$ exception orbits ($\max\texttt{unique\_y}=232$) and minimum full-$128$ squared norm $18{,}639{,}071$ (attained at $\{0,32,64,96\}$, verified independently in pure-stdlib LLL + exact \texttt{Fraction} GSO on $3$ spot orbits; \texttt{phase\_c3\_block0\_ex.tsv} SHA-256 \texttt{13ef8fc3\ldots 7d8}). Hence $\prod\phi_3(v_m)\le 2^{-73.4508259\dots}$ and $T_4\le 2^{-150.03928413979436}$.
+\end{itemize}
+\end{sloppypar}
+
+\subsection{Sealed JSON vs.\ \texorpdfstring{$W^8$}{W8} reconstruction vs.\ portable assembly, theorem, and adaptive corollary}\label{sec:512-assembly}
+\begin{sloppypar}
+We distinguish three exact certificate expressions: (i) the sealed JSON certificate (\texttt{mlkem512\_dt\_proof\_cert.json}, $W^8$ singleton bound $T_1\le 2^{-174.16601203298509}$), (ii) the $W^8$ reconstruction with portable graph enclosures in Stage~[5/5] of \texttt{verify\_mlkem\_family.py}, and (iii) the direct $W^4$ portable replay in \texttt{verify\_phases.py} ($T_1\le 2^{-175.16601203298509}$). All three lie strictly between $2^{-138.036}$ and $2^{-138.0355}$ for $P_{\mathrm{adaptive}}$:
+\end{sloppypar}
+
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Quantity ($-\log_2$ upper bound) & Sealed JSON ($W^8$) & $W^8$ w/ portable encl. & Portable ($W^4$) \\
+\midrule
+Affine sum $\Delta_{\mathrm{affine,global}}$ & $149.4740610312197918961\pm 3.53\mathrm{e}{-20}$ & $149.47406103121979\dots$ & $149.47406105783480\dots$ \\
+Fixed-message $P_{\mathrm{total}}$ & $138.941741613631898901872\pm 3.90\mathrm{e}{-23}$ & $138.94174161363189\dots$ & $138.94174161364986\dots$ \\
+Adaptive $P_{\mathrm{adaptive}}$ ($E_0\cup E_1$) & $138.0355275389255234827\pm 1.76\mathrm{e}{-20}$ & $138.03552753892552\dots$ & $138.03552753893511\dots$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{sloppypar}
+For any fixed $256$-bit message $m$ in the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment (\textbf{PROVED} + \textbf{COMPUTED} + \textbf{CONDITIONAL}):
+\begin{align*}
+  \Pr[K'\neq K] &\le B_1^{\mathrm{graph}} + \Delta_{\mathrm{affine,global}}
+  = P_{\mathrm{portable}} \le P_{\mathrm{pinned}} \\
+  &= 2^{-138.9417416136318989\dots}
+  \le 2^{-138.941} < 2^{-138.93},
+\end{align*}
+with exact $N/D$ ($31{,}449$-bit numerator, $31{,}588$-bit denominator) SHA-256 \texttt{cc455dc6\ldots ab4232} ($N^{1000}2^{138941}\le D^{1000}$ holds; arithmetic boundary check rejects $2^{-138.95}$).
+
+For the adaptive $\mathrm{K\text{-}PKE}$ experiment, generate $K=(pk,sk)$ in the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment ($A\sim U(R_q^{2\times 2})$, $s,e\sim\mathrm{CBD}_3$). A selector may examine the entire key pair $K$ and choose $m\in\{0,1\}^{256}$ (a selector restricted to $pk$ alone obeys the same upper bound). Then draw a fresh encryption tape $R=(r,e_1,e_2)$, independent of $K$ and of $m$, with $r\sim\mathrm{CBD}_3$ and $e_1,e_2\sim\mathrm{CBD}_2$. The bounded quantity is the Fujisaki--Okamoto PKE correctness expectation-of-maximum \cite[\S2.1]{HHK17}, \cite[Def.~1]{BHH20}:
+\begin{align*}
+  \delta_{\mathrm{CBD}}
+  &= \mathbb{E}_K\left[\max_{m\in\{0,1\}^{256}}
+    \Pr_R\bigl[\operatorname{Dec}(sk,\operatorname{Enc}(pk,m;R))\neq m\mid K\bigr]\right] \\
+  &\le B_0^{\mathrm{graph}} + B_1^{\mathrm{graph}} + \Delta_{\mathrm{affine,global}}
+  \le 2^{-138.0355}.
+\end{align*}
+The order of $\mathbb{E}_K$ and $\max_m$ matters: maximizing a fixed-message bound after averaging over keys addresses a different probability quantity. Coupling both trial bits at coordinate $i$ to the same $(K,R)$ with pre-$c_v$ residual $X_i$ and pre-message compression input $Z_i$, the indicator predicate $F_{i,b}=\mathbf{1}\{\operatorname{center}(X_i+c_4(Z_i+\mu_b))\notin I_b\}$ ($\mu_0=0$, $\mu_1=1665$, $I_0=[-832,832]$, $I_1=[-832,831]$) bounds decryption failure at coordinate $i$ pointwise by $F_{i,0}\lor F_{i,1}$ for every $(K,R,m)$. Applying $\mathrm{C11C}$ once to $E_0\cup E_1$ on the common pre-message law and union-bounding in the graph model certifies $\delta_{\mathrm{CBD}}\le 2^{-138.0355}$ ($-\log_2 P_{\mathrm{adaptive}}\approx 138.036$; $2^{-138.036}<P_{\mathrm{adaptive,portable}}\le P_{\mathrm{adaptive,pinned}}\le 2^{-138.0355}$, so \texttt{verify\_mlkem\_family.py} rejects $\le 2^{-138.036}$). Here $138.941$ and $138.0355$ are the chosen certified cutoffs at displayed precision. Comparison with Stehl\'e \cite{Ste26} ($2^{-138.93}$ fixed, $2^{-137.93}$ adaptive in Stehl\'e's $(\mathrm{Q})\mathrm{ROM}$ Lean~4 formalization) compares numerical cutoffs across two distinct models (differences $0.01174$ bits fixed and $0.10553$ bits adaptive).
+\end{sloppypar}
+
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Portable $W^4$ cutoff ($P = X + T_4$) & Margin (bits) & Headroom ($\times T_4$) & Max mult.\ on $T_4$ \\
+\midrule
+Fixed, $138.941$ (chosen certified cutoff) & $0.000741614$ & $1.126699$ & $2.126699$ \\
+Fixed, $138.94$ & $0.001741614$ & $2.646870$ & $3.646870$ \\
+Fixed, $138.93$ (Stehl\'e cutoff) & $0.011741614$ & $17.906673$ & $18.906673$ \\
+Adaptive joint event, $138.0355$ (chosen certified cutoff) & $0.000027539$ & $0.078391$ & $1.078391$ \\
+Adaptive joint event, $138.035$ & $0.000527539$ & $1.501932$ & $2.501932$ \\
+Adaptive joint event, $138.03$ & $0.005527539$ & $15.764504$ & $16.764504$ \\
+Adaptive joint event, $137.93$ (Stehl\'e cutoff) & $0.105527539$ & $311.646576$ & $312.646576$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{sloppypar}
+With all other inputs fixed, the adaptive headline allows $\approx 7.84\%$ additional $T_4$ headroom ($c_{\max}=1+(2^{-\lambda}-P)/T_4=1.078391$); sensitivity to $T_4$ measures arithmetic headroom rather than replacing any transport argument. Replacing only the antipodal pair-coset product by uniform $\delta^{64}$ on the $6{,}656$ weight-$64$ words drops the fixed-message exponent to $\approx 138.89754$ ($<138.93$), confirming the pair-coset split is essential; the sealed $T_3$ / $P_{\mathrm{pinned}}$ calculation is kept unchanged.
+\end{sloppypar}
+
+\section{Unified verification, production-path controls, and OPEN boundaries}\label{sec:gate}
+
+\begin{sloppypar}
+The unified offline verifier \texttt{verify\_mlkem\_family.py} runs on a clean interpreter as \texttt{python3 -B -O -I -S verify\_mlkem\_family.py} (with \texttt{-{}-no-exec}, \texttt{-{}-run-all}, or \texttt{-{}-stage0-only}); omitting \texttt{-I} or \texttt{-S} prints \texttt{INCOMPATIBLE\_ENVIRONMENT} and exits with status~$3$, and startup hooks (\texttt{.pth} files, \texttt{sitecustomize.py}, \texttt{usercustomize.py}) are only excluded when \texttt{-S} is given together with \texttt{-I}. Because the root verifier resides inside the archive and cannot authenticate itself, obtain the archive SHA-256 digest from a trusted channel (Zenodo record or sidecar on \texttt{gocheckyourself.org}). Stage~0 enforces hardcoded per-file SHA-256 pins, exact directory/file inventory, strict canonical \texttt{SHA256SUMS.txt} integrity across all four inner zips, symlink/hardlink/bytecode guards, and recursive AST zero-assert checks before loading any helper module, verifies \texttt{FINDINGS-CLOSURE.md} counts/anchors and environment-independent startup/shadow controls, and checks that the unpacked tree is identical before and after execution (endpoint snapshot). Default \texttt{-{}-run-all} checks the shipped certificates (\texttt{phase\_c3\_block0\_ex.tsv}, SHA-256 \texttt{13ef8fc3\ldots 7d8}, with $3$-orbit C3 spot checks); \texttt{-{}-full-spectral-512} runs the full $3{,}328$-mode spectral audit; \texttt{-{}-regenerate-512} runs the full $83{,}392$-orbit straddle-guarded C10D scan; \texttt{-{}-ubsan} instruments the shipped-certificate verification path without forcing C10C regeneration; and \texttt{-{}-regenerate-c10c} invokes Linux x86-64 C10C byte-identity regeneration (\texttt{0ff8fc6b\ldots 7566}). On native \texttt{macOS ARM64} (\texttt{Apple Clang 21.0.0}), precision and floating-point contraction affect C10C generator basis records ($219$ differing records, \texttt{412c0c35\ldots} under default/\texttt{-ffp-contract=on}; $224$ records, \texttt{e2a35ccc\ldots} under \texttt{-ffp-contract=off}), both passing all $2{,}667$ orbits with the same witness ($\|z\|^2=2{,}976{,}923$). Straddle guards (\texttt{rp>=0 \&\& lp<=0}) in \texttt{phase\_b\_t3\_svp.cpp} and \texttt{phase\_c3\_full.cpp} keep enumeration local, invalid C3 lattice inputs exit cleanly with status $4$ (zero uncaught-exception aborts), and negative controls report separated counts for numerical boundary checks (\texttt{NC1}--\texttt{NC4}), invalid lattice inputs (\texttt{NC5}--\texttt{NC6}, skipped explicitly under \texttt{-{}-skip-cpp}), and E2E manifest-tamper checks. Stage~[5/5] performs an arithmetic and interval consistency check (confirming $2^{-138.0355}$ passes and $2^{-138.036}$ is rejected) plus $6/6$ production-path controls (including \texttt{-{}-skip-cpp} separation and clean nonzero exits).
+\end{sloppypar}
+
+\medskip
+\noindent\textbf{Specific \textbf{OPEN} boundaries:}
+\begin{enumerate}
+\item \textbf{Model and formalization scope (\textbf{OPEN}):} Bounds hold in the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment rather than deterministic \texttt{SHAKE} instantiation or adaptive IND-CCA security reductions; Lean~4 formalization of these certificate chains remains \textbf{OPEN}.
+\item \textbf{Cited V8 reductions (\textbf{CITED}):} C10C closure and the standalone 768/1024 replays take the Sec.~5.5 reductions of \cite{DT26} (and C10B $p_1$ in 768) as stated.
+\end{enumerate}
+
+\section*{Acknowledgements and methodology}
+The ML-KEM-768 theorem, the transport framework, and the C10C lattice argument and orbit list are due to A.~Duriez and C.~Tommasini \cite{DT26}; our C10C bundle provides an independently written C++17/GMP checker and compact certificate for those steps. Aur\'elie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. (Review details: 3 and 6 December 2026, including native macOS ARM64 replays with the V8 capsule and full $83{,}392$-orbit scan; scope: declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates; the licensing, adaptive-statement, margin, straddle-guard, UBSan, and clean-exit improvements recommended in their review are adopted here.) The C10C orbit list is reused from the V8 companion archive under its MIT licence (\texttt{LICENSE-MIT-V8.txt} verified byte-for-byte identical). Any errors in this work are the author's. Following Stehl\'e \cite{Ste26}, A.~Qayyum and S.~V.~Bezzateev \cite{QB26} are credited with earlier fixed-message bounds ($2^{-80.6}$ for ML-KEM-512, $2^{-127.4}$ for ML-KEM-768, $2^{-157.2}$ for ML-KEM-1024), and Damien Stehl\'e (\cite{Ste26}) holds priority for ``the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values.''
+
+\medskip
+\noindent
+Methodology note: Drafts, verification code, and adversarial cross-checks were developed with an AI-agnostic, multi-provider workflow; no single model forms a judgment or receives authorship credit. Every result labelled COMPUTED rests solely on the standalone, offline, deterministic replay scripts and planted-fault checks accompanying this note.
+
+\begin{thebibliography}{9}
+\bibitem{DT26} A.~Duriez and C.~Tommasini, \emph{Dependency-aware ROM/CBD correctness bounds for ML-KEM-768 at the heuristic failure scale}, arXiv:2609.09983v1, 2026.
+\bibitem{Ste26} D.~Stehl\'e, \emph{ML-KEM's failure probability is tiny, provably}, IACR ePrint 2026/3104 (received 28 November 2026, approved 1 December 2026).
+\bibitem{QB26} A.~Qayyum and S.~V.~Bezzateev, \emph{Reproducibility artifact for dependency-preserving certified correctness bounds for ML-KEM}, version 1.0.0, Zenodo record 21458662, 2026.
+\bibitem{FIPS203} NIST, \emph{FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard}, 2024.
+\bibitem{HHK17} D.~Hofheinz, K.~H\"ovelmanns, and E.~Kiltz, \emph{A modular analysis of the Fujisaki--Okamoto transformation}, TCC 2017 / IACR ePrint 2017/604, \S2.1.
+\bibitem{BHH20} N.~Bindel, M.~Hamburg, K.~H\"ovelmanns, A.~H\"ulsing, and E.~Persichetti, \emph{Tighter proofs of CCA security in the quantum random oracle model}, TCC 2019 / \texttt{20200207-decfail.pdf}, Definition~1.
+\bibitem{FP85} U.~Fincke and M.~Pohst, Improved methods for calculating vectors of short length in a lattice, \emph{Math.\ Comp.} 44 (1985), 463--471.
+\bibitem{Bar68} E.~H.~Bareiss, Sylvester's identity and multistep integer-preserving Gaussian elimination, \emph{Math.\ Comp.} 22 (1968), 565--578.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,74 @@
+cff-version: 1.2.0  # CFF schema baseline
+message: "If you use this work, please cite it as below."
+title: "ML-KEM Family Decryption-Failure Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.2.6"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+# GCY-SUMMARY:citation_abstract:START
+abstract: |
+  [CLAIM:MLKEM-768-FIXED] (CITED): ML-KEM-768 ($k=3$, fixed-message $\mathrm{ROM}/\mathrm{CBD}$): replays Duriez--Tommasini (arXiv:2609.09983v1) certifying $P_* \le 2^{-164.81}$ ($-\log_2 P_* = 164.8107\dots$, $2^{-164.82}$ rejected; canonical fraction SHA-256 \texttt{46bcd82e\ldots 51ea47}; earlier QB26 bound $2^{-127.4}$).
+  [CLAIM:MLKEM-768-C10C] (COMPUTED, CONDITIONAL): ML-KEM-768 C10C ($2{,}667$ orbits, $341{,}376$ triples): independent C++17/GMP checker verifies $2{,}666$ ordinary orbits ($\det(B)^2 = 3329^{58}$) and $10$ short codewords in $T = \{0,16,35\}$ (full energy $95{,}302{,}612$), closing $u_3 < 2^{-65}$ conditional on $3$ cited Sec. 5.5 reductions; shipped certificate \texttt{0ff8fc6b\ldots 7566} standard on Linux x86-64 and macOS ARM64.
+  [CLAIM:MLKEM-1024-FIXED] (COMPUTED, CONDITIONAL): ML-KEM-1024 ($k=4$, fixed-message $\mathrm{ROM}/\mathrm{CBD}$): pure-integer spectral certification gives $P_{*,1024} \le 2^{-174.96}$ ($-\log_2 P_* \approx 174.9612$, $2^{-174.97}$ rejected; SHA-256 \texttt{eb98dd70\ldots cf06048}), matching Stehlé (IACR ePrint 2026/3104) at two decimal places across models while Stehlé holds priority for "the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values" (earlier QB26 bound $2^{-157.2}$).
+  [CLAIM:MLKEM-512-FIXED] (PROVED, CONDITIONAL): ML-KEM-512 ($k=2$, fixed-message, declared $\mathrm{ROM}/\mathrm{CBD}$ experiment): $P_{\mathrm{portable}} \le P_{\mathrm{pinned}} \le 2^{-138.941}$ (chosen certified cutoff at displayed precision; $-\log_2 P_{\mathrm{pinned}} = 138.941741613631898901872 \pm 3.90\mathrm{e}{-23}$, exact fraction SHA-256 \texttt{cc455dc6\ldots ab4232}, $2^{-138.95}$ rejected; $83{,}392$ quadruple orbits, C10D table SHA-256 \texttt{13ef8fc3\ldots 7d8}; earlier QB26 bound $2^{-80.6}$).
+  [CLAIM:MLKEM-512-ADAPTIVE] (PROVED, CONDITIONAL): ML-KEM-512 adaptive K-PKE experiment (declared $\mathrm{ROM}/\mathrm{CBD}$ experiment): generate $K=(pk,sk)$ with uniform matrix and independent key noise; a key-aware selector chooses $m \in \{0,1\}^{256}$; draw a fresh independent encryption tape $R=(r,e_1,e_2)$ independent of $K$ and $m$; then the expectation of the maximum satisfies $\delta_{\mathrm{CBD}} = \mathbb{E}_K[\max_{m \in \{0,1\}^{256}} \Pr_R[\operatorname{Dec}(sk,\operatorname{Enc}(pk,m;R)) \ne m \mid K]] \le 2^{-138.0355}$ (chosen certified cutoff at displayed precision; $2^{-138.036}$ rejected; $7.84$ percent additional $T_4$ headroom, $c_{\max} = 1.078391$; Hofheinz--Hövelmanns--Kiltz Sec. 2.1, Bindel et al. Def. 1). Two-model comparison: Stehlé (IACR ePrint 2026/3104, Lean 4.36.0) proves $\le 2^{-138.93}$ fixed and $\le 2^{-137.93}$ adaptive in $(\mathrm{Q})\mathrm{ROM}$, while our declared $\mathrm{ROM}/\mathrm{CBD}$ experiment yields cutoffs $0.01174$ bits (fixed) and $0.10553$ bits (adaptive) smaller.
+  [CLAIM:MLKEM-FAMILY-SCOPE] (OPEN): Explicit OPEN boundaries: bounds apply strictly to the declared $\mathrm{ROM}/\mathrm{CBD}$ experiment and finite certificates; deterministic SHAKE instantiation, full IND-CCA reductions, and Lean 4 formalization of these certificate chains remain OPEN.
+  [CLAIM:MLKEM-FAMILY-CREDIT-LICENSE] (CITED): Credits and CC BY 4.0 license (prior release review): Aurélie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. Original material across root and 512 v1.2 is licensed CC BY 4.0 with 4 verbatim V8 MIT blocks preserved.
+# GCY-SUMMARY:citation_abstract:END
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "ML-KEM"
+  - "FIPS 203"
+  - "post-quantum cryptography"
+  - "decryption failure probability"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+preferred-citation:
+  type: report
+  title: "Unified Verification of ML-KEM-512, ML-KEM-768, and ML-KEM-1024 Decryption-Failure Bounds on the Duriez-Tommasini Route"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Preprint and offline-verifiable family archive staged for Zenodo deposit (GCY bundle gcy-mlkem-family-v1.2.6; verification hardening and findings ledger added)."
+references:
+  - type: article
+    title: "Dependency-Aware ROM/CBD Correctness Bounds for ML-KEM-768 at the Heuristic Failure Scale"
+    authors:
+      - family-names: "Duriez"
+        given-names: "Aurélie"
+      - family-names: "Tommasini"
+        given-names: "Christophe"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2609.09983"
+  - type: article
+    title: "ML-KEM's failure probability is tiny, provably"
+    authors:
+      - family-names: "Stehlé"
+        given-names: "Damien"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "IACR ePrint 2026/3104"
+  - type: software
+    title: "Reproducibility artifact for dependency-preserving certified correctness bounds for ML-KEM"
+    authors:
+      - family-names: "Qayyum"
+        given-names: "A."
+      - family-names: "Bezzateev"
+        given-names: "S. V."
+    year: 2026
+    identifiers:
+      - type: url
+        value: "https://zenodo.org/records/21458662"
+  - type: standard
+    title: "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard"
+    authors:
+      - name: "National Institute of Standards and Technology"
+    year: 2024

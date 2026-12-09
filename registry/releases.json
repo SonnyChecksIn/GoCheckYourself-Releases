@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-12-09T04:49:25Z",
+  "generated_utc": "2026-12-09T12:58:34Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -8201,6 +8201,162 @@
         "sha256sums_entries": 28,
         "total_inner_files": 29,
         "crlf_preserved_files": 0
+      },
+      "credits": [
+        "Prior literature credited in bundled manuscript"
+      ],
+      "open_boundaries": [
+        "Exact optimal constants remain OPEN."
+      ],
+      "related_links": [],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "reproducible mathematics"
+      ]
+    },
+    {
+      "slug": "gcy-ym-massgap-statement-v1-0-1",
+      "version": "1.0.1",
+      "title": "Yang–Mills Existence and Mass Gap",
+      "short_title": "Yang–Mills Existence and Mass Gap",
+      "category": "Lattice Gauge Theory & Mathematical Physics",
+      "domain": "Formal Verification & Quantum Field Theory",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-09",
+      "zenodo_record_id": "25012110",
+      "version_doi": "10.5281/zenodo.25012110",
+      "concept_doi": null,
+      "record_url": "https://zenodo.org/records/25012110",
+      "doi_url": "https://doi.org/10.5281/zenodo.25012110",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.25012110.svg",
+      "archive_filename": "gcy-ym-massgap-statement-v1.0.1.zip",
+      "archive_download_url": "https://zenodo.org/records/25012110/files/gcy-ym-massgap-statement-v1.0.1.zip?download=1",
+      "archive_size_bytes": 21274,
+      "archive_sha256": "cf250ce2ac30acffdb8dfac168270873941630b4fedeed7bbd2189dfeb06c687",
+      "archive_md5": "1e62a326d716907f91da5f344719fd39",
+      "bundle_root_dir": "gcy-ym-massgap-statement-v1.0.1",
+      "manuscript_relpath": "FINDINGS-CLOSURE.md",
+      "summary": "A Lean 4 formal statement of the Yang–Mills existence and mass gap problem, offered for anyone who wants to work on it. Statement only: it does not prove the problem and is not a claim toward a solution.",
+      "headline_result": "Yang–Mills Existence and Mass Gap",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {},
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 1,
+        "module_files": [
+          "YangMillsStatement.lean"
+        ],
+        "target_declarations": 0,
+        "constants_replayed": 0,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [],
+        "planted_lean_controls_rejected": 0,
+        "planted_python_controls_rejected": 0
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-ym-massgap-statement-v1-0-1/gcy-ym-massgap-statement-v1.0.1 && python -O -I verify.py",
+        "verifier_relpath": "verify.py",
+        "skip_lean_command": null,
+        "skip_lean_supported": false,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~30s",
+        "sha256sums_entries": 7,
+        "total_inner_files": 8,
+        "crlf_preserved_files": 0
+      },
+      "credits": [
+        "Prior literature credited in bundled manuscript"
+      ],
+      "open_boundaries": [
+        "Exact optimal constants remain OPEN."
+      ],
+      "related_links": [],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "reproducible mathematics"
+      ]
+    },
+    {
+      "slug": "gcy-mlkem-family-v1-2-6",
+      "version": "1.2.6",
+      "title": "ML-KEM Family Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route",
+      "short_title": "ML-KEM Family Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route",
+      "category": "Lattice Gauge Theory & Mathematical Physics",
+      "domain": "Cryptography & Computer-Assisted Verification",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-09",
+      "zenodo_record_id": "25012099",
+      "version_doi": "10.5281/zenodo.25012099",
+      "concept_doi": "10.5281/zenodo.24892462",
+      "record_url": "https://zenodo.org/records/25012099",
+      "doi_url": "https://doi.org/10.5281/zenodo.25012099",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.25012099.svg",
+      "archive_filename": "gcy-mlkem-family-v1.2.6.zip",
+      "archive_download_url": "https://zenodo.org/records/25012099/files/gcy-mlkem-family-v1.2.6.zip?download=1",
+      "archive_size_bytes": 4779499,
+      "archive_sha256": "c601ed302c77ac85c9701e001e63e36b407dbc4d377829e3e9f8a64609cf7875",
+      "archive_md5": "95800b97dd60af667ec332fa9a529701",
+      "bundle_root_dir": "gcy-mlkem-family-v1.2.6",
+      "manuscript_relpath": "CHANGES-v1.2.6.md",
+      "summary": "ML-KEM Family Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route",
+      "headline_result": "ML-KEM Family Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {},
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 0,
+        "module_files": [],
+        "target_declarations": 0,
+        "constants_replayed": 0,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [],
+        "planted_lean_controls_rejected": 0,
+        "planted_python_controls_rejected": 0
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-mlkem-family-v1-2-6/gcy-mlkem-family-v1.2.6 && python -O -I verify_mlkem_family.py",
+        "verifier_relpath": "verify_mlkem_family.py",
+        "skip_lean_command": null,
+        "skip_lean_supported": false,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~30s",
+        "sha256sums_entries": 17,
+        "total_inner_files": 18,
+        "crlf_preserved_files": 0,
+        "exact_stdlib_supported": true,
+        "exact_stdlib_command": "cd releases/gcy-mlkem-family-v1-2-6/gcy-mlkem-family-v1.2.6 && python -O -I verify_mlkem_family.py --exact-stdlib --skip-lean"
       },
       "credits": [
         "Prior literature credited in bundled manuscript"

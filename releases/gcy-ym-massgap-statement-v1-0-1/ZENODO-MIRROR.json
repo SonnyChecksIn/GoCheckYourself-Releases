@@ -1,0 +1,118 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-ym-massgap-statement-v1-0-1",
+  "version": "1.0.1",
+  "title": "Yang–Mills Existence and Mass Gap",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-09",
+  "mirrored_utc": "2026-12-09T12:55:12Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "25012110",
+    "version_doi": "10.5281/zenodo.25012110",
+    "concept_doi": null,
+    "record_url": "https://zenodo.org/records/25012110",
+    "doi_url": "https://doi.org/10.5281/zenodo.25012110",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.25012110.svg"
+  },
+  "archive": {
+    "filename": "gcy-ym-massgap-statement-v1.0.1.zip",
+    "size_bytes": 21274,
+    "sha256": "cf250ce2ac30acffdb8dfac168270873941630b4fedeed7bbd2189dfeb06c687",
+    "md5": "1e62a326d716907f91da5f344719fd39",
+    "download_url": "https://zenodo.org/records/25012110/files/gcy-ym-massgap-statement-v1.0.1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-ym-massgap-statement-v1.0.1",
+    "manuscript_relpath": "FINDINGS-CLOSURE.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "verify.py",
+    "total_files": 8,
+    "sha256sums_entries": 7,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 1,
+    "module_files": [
+      "YangMillsStatement.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-ym-massgap-statement-v1-0-1/gcy-ym-massgap-statement-v1.0.1 && python -O -I verify.py",
+    "verifier_relpath": "verify.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 7,
+    "total_inner_files": 8,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 1421,
+      "sha256": "a14297a2df776d42480a5e68ec86d53e304001b210ecd28c8de24177a2b0c8af",
+      "line_ending": "LF"
+    },
+    {
+      "path": "NOTICE",
+      "size_bytes": 862,
+      "sha256": "ed03c8201a442278f47b5682a6ebaf9eeffffafc1107c23cc645c72190d7d448",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4349,
+      "sha256": "4eb724fc93f34c477ea44a1bd57b6ac35acf366ad477c3ff2b747fe41c88bf04",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 562,
+      "sha256": "5e4798e39b611480881f9f6b07af880778357fe3bfeccefe3ec37f19ea73d034",
+      "line_ending": "LF"
+    },
+    {
+      "path": "YangMillsStatement.lean",
+      "size_bytes": 22454,
+      "sha256": "4e41a19244898ace4eae2ea956e08451aa2c341daf569d8ac62c1b65e67ee717",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lakefile.toml",
+      "size_bytes": 323,
+      "sha256": "08e96bc2653eac38056d99b3442eca066f15a3e2d12763d3e18f2090b3db592c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify.py",
+      "size_bytes": 31783,
+      "sha256": "ca5a5b0a474496652e58db01dbac8b5ad4355dd0a8da752f6248fa4f696e8b4d",
+      "line_ending": "LF"
+    }
+  ]
+}

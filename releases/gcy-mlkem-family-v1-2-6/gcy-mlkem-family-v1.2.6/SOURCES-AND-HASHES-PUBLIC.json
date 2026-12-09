@@ -1,0 +1,150 @@
+{
+  "schema": "gcy-sources-and-hashes/v1",
+  "package": "gcy-mlkem-family-v1.2.6",
+  "version": "1.2.6",
+  "generated_utc": "2026-12-09T04:28:02Z",
+  "owner": "Sonny",
+  "license": "CC-BY-4.0",
+  "upstream_qayyum_bezzateev_2026": {
+    "authors": [
+      "A. Qayyum",
+      "S. V. Bezzateev"
+    ],
+    "venue": "Zenodo 21458662 (2026, as cited in Stehlé ePrint 2026/3104 Table 1)",
+    "earlier_fixed_message_bounds": {
+      "ML-KEM-512": "2^-80.6",
+      "ML-KEM-768": "2^-127.4",
+      "ML-KEM-1024": "2^-157.2"
+    }
+  },
+  "upstream_duriez_tommasini_v8": {
+    "arxiv": "arXiv:2609.09983v1",
+    "authors": [
+      "Aurélie Duriez",
+      "Christophe Tommasini"
+    ],
+    "license": "MIT License (Copyright (c) 2026 Aurélie Duriez and Christophe Tommasini)",
+    "reviewed_bundles_2026_12_03": [
+      "ML-KEM-768 (independently reviewed in v1.2.3, including native macOS ARM64 V8 replay 6 Dec 2026)",
+      "C10C (lattice argument & orbit list; independent C++17/GMP checker; shipped cert replayed on native macOS ARM64 6 Dec 2026; byte-for-byte regeneration Linux x86-64 reference build)",
+      "ML-KEM-1024 (independently reviewed 3 Dec & 6 Dec 2026 in v1.2.3 on native macOS ARM64; scope: declared ROM/CBD experiment & finite certificates)",
+      "ML-KEM-512 (v1.2.3 bounds <= 2^-138.941 fixed & <= 2^-138.0355 adaptive confirmed 6 Dec 2026 on native macOS ARM64 + V8 capsule + 83,392-orbit scan; scope: declared ROM/CBD experiment & finite certificates)"
+    ],
+    "license_mit_v8_sha256": "6ea048ae6ef046430c09d9ad61ee43c255d0e7879fe574070c4c8ac1932ea022",
+    "license_mit_verified_verbatim_in_all_bundles": true,
+    "design_and_review_credit": "Aurélie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package.",
+    "macos_arm64_replay_note": "Confirmed in the independent v1.2.3 review on native macOS ARM64 (6 Dec 2026)."
+  },
+  "upstream_stehle": {
+    "author": "Damien Stehlé",
+    "title": "ML-KEM's failure probability is tiny, provably",
+    "venue": "IACR ePrint 2026/3104 (received 28 November 2026, approved 1 December 2026)",
+    "exact_priority_quote": "the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values",
+    "priority_bounds": {
+      "ML-KEM-1024": "fixed <= 2^-174.96, adaptive <= 2^-173.96",
+      "ML-KEM-512": "fixed <= 2^-138.93, adaptive <= 2^-137.93"
+    }
+  },
+  "inner_bundles": {
+    "gcy-mlkem768-dt-replay.zip": {
+      "bytes": 22909,
+      "sha256": "f2345cffa1275259fe1612a76a712cef7e4b3ffb6eae8050576fd97993bea08f",
+      "canonical_terminal_sha256": "46bcd82e73b61b2d0c37fc894a311fc1adf67f99ed756b9989866780fd51ea47",
+      "bound": "P_* <= 2^-164.81 (2^-164.82 rejected by arithmetic boundary check)"
+    },
+    "gcy-mlkem768-c10c-cert.zip": {
+      "bytes": 4103099,
+      "sha256": "9c4a840107c38ebc92ff792427e946932053d00323ece37872e374f23d6c7921",
+      "uncompressed_cert_sha256": "0ff8fc6b0a1f2c44e60ffbeb4b51952dacbd48f89da29fbf9bbf74140b1a7566",
+      "orbit_reps_v8_sha256": "a50ce499882e669ea7c214f1e8dc6e45ac08bd0b20e3f5ca095e3c1370c1d471"
+    },
+    "gcy-mlkem1024-dt-replay.zip": {
+      "bytes": 190532,
+      "sha256": "c767af305bd2e2b52b6c6281f98c9f4b4dff234a0d4b513f7fb701a0e3db34ac",
+      "terminal_Pstar_sha256": "eb98dd70c1abb12bbbef3e5152ff20ae36df71a88a8c72abcbcd685c3cf06048",
+      "bound": "P_{*,1024} <= 2^-174.96 (2^-174.97 rejected by arithmetic boundary check)"
+    },
+    "gcy-mlkem512-dt-proof-v1.2.zip": {
+      "bytes": 226610,
+      "sha256": "a48ac1da04f6bf69af7fc858a18194c2e583eb47c78aec40ed3af3b8068d7446",
+      "p_total_exact_sha256": "cc455dc69a087986d2bc26fce58f60bfa0d5a8439b447d425cdce99456ab4232",
+      "sealed_json_w8_interval_neg_log2": {
+        "Delta_affine_global": "[149.4740610312197918961 +/- 3.53e-20]",
+        "P_total": "[138.941741613631898901872 +/- 3.90e-23]",
+        "P_adaptive": "[138.0355275389255234827 +/- 1.76e-20]"
+      },
+      "w8_reconstruction_with_portable_enclosures_neg_log2": {
+        "Delta_affine_global": "149.474061031219791896...",
+        "P_adaptive": "138.035527538925522872..."
+      },
+      "portable_w4_neg_log2": {
+        "Delta_affine_global": "149.474061057834802546...",
+        "P_total": "138.941741613649869757...",
+        "P_adaptive": "138.035527538935112129..."
+      },
+      "fixed_bound": "P_portable <= P_pinned <= 2^-138.941 (new tighter bound)",
+      "adaptive_bound": "E_0 union E_1 <= 2^-138.0355 (-log2 P_adaptive approx 138.036; <= 2^-138.036 rejected)",
+      "md5": "b22a3bb3a22ffd23b67f277f20204653",
+      "license": "CC-BY-4.0 (Sonny original material; V8 companion material under verbatim MIT License)",
+      "c10d_exception_table_sha256": "13ef8fc3dc7eb536419ea36ab9b28f0a3f6907e1d8c8b70c942275f376e877d8",
+      "adaptive_experiment": "Generate K=(pk,sk) in declared ROM/CBD experiment (A~U, s,e~CBD_3); key-aware selector chooses m in {0,1}^256; fresh independent tape R=(r,e_1,e_2) drawn independently of K and m; the expectation of the maximum satisfies E_K[max_m Pr_R[Dec(sk,Enc(pk,m;R)) != m | K]] <= 2^-138.0355 (Hofheinz-Hovelmanns-Kiltz s2.1; Bindel et al. Def 1); ~7.84% additional T_4 headroom (c_max=1.078391); chosen certified cutoffs at displayed precision",
+      "model_qualified_stehle_comparison": "Stehle (IACR ePrint 2026/3104, Lean 4.36.0) proves <= 2^-138.93 fixed / <= 2^-137.93 adaptive in (Q)ROM; this package proves <= 2^-138.941 fixed / <= 2^-138.0355 adaptive in the declared ROM/CBD experiment (two distinct models)",
+      "review_status": "Aurélie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. Replay details (6 Dec 2026): native macOS ARM64 + V8 capsule + 83,392-orbit scan; scope: declared ROM/CBD experiment and finite certificates."
+    }
+  },
+  "open_boundaries": [
+    "Declared ROM/CBD experiment vs deterministic SHAKE instantiation and adaptive IND-CCA security reductions",
+    "Lean 4 formalization of replay certificates",
+    "Native macOS ARM64 execution of updated v1.2.6 wrapper (prior v1.2.3 confirmed 6 Dec 2026)"
+  ],
+  "prior_releases": {
+    "v1.2.3": {
+      "archive": "gcy-mlkem-family-v1.2.3.zip",
+      "sha256": "98189f310614d4960703743d3c3cb4cbac74d837c942d7c6aea5f32849482bf6"
+    },
+    "v1.2.4_zenodo_24900452": {
+      "archive": "gcy-mlkem-family-v1.2.4.zip",
+      "zenodo_record": "24900452",
+      "doi": "10.5281/zenodo.24900452",
+      "sha256": "5378651ae90c37bf3ff0e1fbb46abbbc8c53f2d0c0419daf914a9a7b0ac4d9ec"
+    },
+    "v1.2.5_unpublished": {
+      "archive": "gcy-mlkem-family-v1.2.5.zip",
+      "sha256": "919413d16701f4bc7bf3bc481bbce46ae8be13ee8d8800fa57365b93a0403d02"
+    }
+  },
+  "sealed_512_w8_neglog2": {
+    "Delta_affine_global": "[149.4740610312197918961 +/- 3.53e-20]",
+    "P_total": "[138.941741613631898901872 +/- 3.90e-23]",
+    "P_adaptive": "[138.0355275389255234827 +/- 1.76e-20]",
+    "p_total_exact_sha256": "cc455dc69a087986d2bc26fce58f60bfa0d5a8439b447d425cdce99456ab4232",
+    "c10d_exception_table_sha256": "13ef8fc3dc7eb536419ea36ab9b28f0a3f6907e1d8c8b70c942275f376e877d8"
+  },
+  "macos_arm64_v123_replay_2026_12_06": {
+    "environment": "Native macOS ARM64, Apple Clang 21.0.0, Python 3.14.6, GMP 6.3.0, 6 threads (--anc V8 capsule)",
+    "python_768_exact_stdlib_anc_s": 17.92,
+    "python_768_e2e_tamper_s": 14.66,
+    "c10c_shipped_cert_s": 5.99,
+    "c10c_basis_verification_s": 1.02,
+    "c10c_exceptional_closure_s": 0.41,
+    "c10c_shipped_cert_ubsan_s": 7.58,
+    "ubsan_diagnostics": 0,
+    "byte_for_byte_c10c_regeneration": "Linux x86-64 only (219 of 2,666 ordinary-orbit basis records differ on macOS ARM64 due to 53- vs 64-bit long double significand while passing exact verifier with same witness; direct verification is standard on both platforms)",
+    "full_512_83392_orbit_straddle_guard_audit": {
+      "phase_b_straddle_exits": 1737374,
+      "phase_c3_straddle_exits": 6566626454,
+      "straddle_continuations": 0,
+      "phase_c3_block0_ex_sha256": "13ef8fc3dc7eb536419ea36ab9b28f0a3f6907e1d8c8b70c942275f376e877d8",
+      "c10c_arm64_regen_ffp_contract_on": {
+        "differing_records": 219,
+        "verifier_nodes": 14993372,
+        "sha256": "412c0c3528607961786a1acaa5e71372627526510af4c5eb93223c8ce491df07"
+      },
+      "c10c_arm64_regen_ffp_contract_off": {
+        "differing_records": 224,
+        "verifier_nodes": 14994200,
+        "sha256": "e2a35ccc0d2ebd48bca24c883746e1bc7f8433bee112c6b21b326921e1ca16f0"
+      }
+    }
+  }
+}

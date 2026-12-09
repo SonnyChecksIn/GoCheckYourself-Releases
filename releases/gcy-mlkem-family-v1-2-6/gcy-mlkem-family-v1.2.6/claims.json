@@ -1,0 +1,581 @@
+{
+  "schema_version": "gcy-claims-v2.1",
+  "bundle_id": "gcy-mlkem-family-v1.2.6",
+  "version": "1.2.6",
+  "release_state": "PUBLISHED",
+  "publication_authorized": true,
+  "external_specialist_review": "N/A",
+  "verification_scope": {
+    "lean_invoked": false,
+    "not_invoked_tools": [
+      "lean"
+    ]
+  },
+  "required_files": [
+    "README.md",
+    "RELEASE-CHECKLIST.md",
+    "THIRD-PARTY-NOTICES.md",
+    "CITATION.cff",
+    "mlkem-family-public.tex",
+    "LICENSE-CC-BY-4.0.txt",
+    "CHANGES-v1.2.6.md",
+    "FINDINGS-CLOSURE.md"
+  ],
+  "generated_blocks": [
+    {
+      "id": "readme_headline",
+      "file": "README.md",
+      "format": "bullets",
+      "include_claim_prefix": true,
+      "marker_style": "html"
+    },
+    {
+      "id": "citation_abstract",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "include_claim_prefix": true,
+      "marker_style": "yaml",
+      "indent": 2
+    },
+    {
+      "id": "tex_ledger",
+      "file": "mlkem-family-public.tex",
+      "format": "latex_items",
+      "include_claim_prefix": true,
+      "wrap_itemize": true,
+      "marker_style": "latex"
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "v2_1": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "mlkem-family-public.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ]
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "(`gcy-mlkem-family-v1.2.6`, version 1.2.6)",
+      "reason": "Package title and version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "on 9 December 2026 under **CC BY 4.0** (`LICENSE-CC-BY-4.0.txt`)",
+      "reason": "Release date and license identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "all three NIST FIPS 203 ML-KEM parameter sets (**ML-KEM-512**, **ML-KEM-768** + complete **C10C**, and **ML-KEM-1024**)",
+      "reason": "Standard and parameter set identifiers",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`arXiv:2609.09983v1`), with earlier fixed-message bounds credited to A. Qayyum and S. V. Bezzateev (`Zenodo 21458662`, 2026) and priority credits to Damien Stehl\u00e9 (`IACR ePrint 2026/3104`)",
+      "reason": "Bibliographic citation identifiers and priority reference",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "all four inner archives unchanged",
+      "reason": "Release note invariance statement",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "findings closure ledger (`14` finding IDs across prior review rounds and verification hardening)",
+      "reason": "Findings ledger entry in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`T_4`/cutoff margins",
+      "reason": "Checklist table of contents token",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "and `OPEN` boundaries",
+      "reason": "Checklist table of contents token",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "SHA-256 changelog against prior `v1.2.5` (`919413d1...03d02`), `v1.2.3` (`98189f31...82bf6`), and live Zenodo `v1.2.4` (`24900452`, `5378651a...d9ec`)",
+      "reason": "Changelog file description and prior archive hash prefixes",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "attributions, `CC BY 4.0` scope across root & `512` `v1.2`, and verbatim V8 MIT License notice",
+      "reason": "License summary in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "citation metadata (`Sonny` only, `CC BY 4.0`)",
+      "reason": "Citation metadata summary in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`LICENSE-CC-BY-4.0.txt` \u2014 Creative Commons Attribution 4.0 International license",
+      "reason": "License filename and version in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "SHA-256 digests",
+      "reason": "Hash algorithm label in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`gcy-claims-v2.1`",
+      "reason": "Schema version identifier in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "ML-KEM-768 replay (Python 3.11+ stdlib, 8 planted controls + E2E tamper)",
+      "reason": "Inner bundle technical description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "C10C lattice certificate (`C10CCERT v1`, C++17/GMP + Python 3, 11 planted controls)",
+      "reason": "Inner bundle technical description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "ML-KEM-1024 v1.1 replay (Python 3.11+ stdlib, 11 planted controls + E2E tamper)",
+      "reason": "Inner bundle technical description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "ML-KEM-512 `k = 2` proof bundle (`CC BY 4.0`, straddle-guarded C++17/GMP + Python 3.11+ stdlib, 4 numerical + 2 invalid-lattice C++ controls + `--skip-cpp` separation + E2E tamper; SHA-256 `a48ac1da04f6bf69af7fc858a18194c2e583eb47c78aec40ed3af3b8068d7446`)",
+      "reason": "Inner 512 bundle description and SHA-256 pin",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "checking Stage-0 hardcoded pins, `claims.json` parity, `FINDINGS-CLOSURE.md` computed counts/anchors, all four inner bundles, arithmetic/interval consistency (`<= 2^-138.0355` passes while `<= 2^-138.036` is rejected), `--skip-cpp` separation, `6` production-path controls, and `6` startup/shadow hardening controls",
+      "reason": "Verifier technical description in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`SHA256SUMS.txt` \u2014 deterministic 1-to-1 SHA-256 manifest",
+      "reason": "Manifest filename description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Obtain the archive SHA-256 digest from a trusted channel (the Zenodo record or sidecar on `gocheckyourself.org`) and verify the zip before unpacking, because `verify_mlkem_family.py` resides inside the archive and cannot authenticate itself.",
+      "reason": "Trust root archive digest pre-verification instruction",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Running without `-I` or `-S` exits with status `3` (`INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify_mlkem_family.py on a clean interpreter`) naming the supported retry command. The verifier checks that the unpacked package tree (paths, directories, and file hashes) is identical before and after the run (an endpoint snapshot; it does not monitor transient writes during the run).",
+      "reason": "Entry-flag exit-3 and endpoint snapshot disclosure",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Manifest, pinned inner archive integrity, static `claims.json` ledger parity, & startup hardening controls (`--no-exec`)",
+      "reason": "Quick Start item 1 heading",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "all 4 bundles, `3`-orbit `512` spot check, pinned `C10D` `13ef8fc3...`",
+      "reason": "Quick Start item 2 description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "UBSan replay on shipped certificates (instruments shipped `C10C` & `512` without forcing `C10C` regeneration",
+      "reason": "Quick Start item 3 heading",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Full ML-KEM-512 regeneration (full `3,328`-mode spectral audit + full `83,392`-orbit straddle-guarded `C10D` scan)",
+      "reason": "Quick Start item 4 heading",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "--full-spectral-512 --regenerate-512 --threads 12",
+      "reason": "Quick Start CLI flags for 512 regeneration",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Linux x86-64 `C10C` byte-identity regeneration (`Ubuntu 24.04` / `Debian 13`, expected SHA-256 `0ff8fc6b...7566`)",
+      "reason": "Quick Start reference Linux configuration note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Pre-import Stage-0 trust-root check only (`--stage0-only`)",
+      "reason": "Quick Start item 6 heading",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Every result labelled COMPUTED rests solely on the standalone, offline, deterministic replay scripts",
+      "reason": "Standard GCY methodology boilerplate referencing COMPUTED label",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "\\title[Unified ML-KEM decryption-failure bounds on the Duriez--Tommasini route]{Unified verification of ML-KEM-512, ML-KEM-768, and ML-KEM-1024 decryption-failure bounds on the Duriez--Tommasini route}",
+      "reason": "Paper title parameter-set identifiers",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "archive (\\texttt{gcy-mlkem-family-v1.2.6}) covering all three NIST FIPS~203",
+      "reason": "Abstract bundle and standard identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "For \\textbf{ML-KEM-512} ($k=2$, $\\eta_1=3$, $\\eta_2=2$), a four-half CRT intersection partition ($|T|=0,1,2,3$ and $|T|\\ge 4$ over $83{,}392$ orbits under a quartic/sextic Taylor bound and $128$-dimensional block-shift lifting)",
+      "reason": "Abstract ML-KEM-512 proof method description",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "($-\\log_2 P_{\\mathrm{adaptive}}\\approx 138.036$)",
+      "reason": "Abstract approximate adaptive exponent",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "Following Stehl\\'e \\cite{Ste26}, earlier fixed-message bounds of $2^{-80.6}$ (ML-KEM-512), $2^{-127.4}$ (ML-KEM-768), and $2^{-157.2}$ (ML-KEM-1024) are credited to Qayyum and Bezzateev \\cite{QB26}, while Stehl\\'e holds priority for ``the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values.''",
+      "reason": "Abstract prior-work citation and Stehle priority quote",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "Qayyum and Bezzateev \\cite{QB26} proved earlier fixed-message bounds",
+      "reason": "Introduction citation of prior work QB26",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "Duriez and Tommasini \\cite{DT26} proved the ML-KEM-768 theorem",
+      "reason": "Introduction citation of prior work DT26",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "Damien Stehl\\'e \\cite{Ste26} proved fixed-message and adaptive $\\delta$-correctness bounds for all three parameter sets in Lean~4",
+      "reason": "Introduction citation of prior work Stehle ePrint 2026/3104 (upstream Lean 4 theorem)",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "\\textbf{PROVED} (derived analytically in the companion manuscripts)",
+      "reason": "Evidence legend definition of PROVED label in Section 1",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "\\bibitem{Ste26} D.~Stehl\\'e, \\emph{ML-KEM's failure probability is tiny, provably}",
+      "reason": "Verbatim title of cited IACR ePrint 2026/3104 paper",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "\\texttt{c10c\\_closure.py} proves $E\\ge 13{,}000{,}001$",
+      "reason": "Exact finite inequality proven by c10c_closure.py conditional on cited V8 Sec. 5.5 reductions",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "The unified offline verifier \\texttt{verify\\_mlkem\\_family.py} runs on a clean interpreter as \\texttt{python3 -B -O -I -S verify\\_mlkem\\_family.py} (with \\texttt{-{}-no-exec}, \\texttt{-{}-run-all}, or \\texttt{-{}-stage0-only})",
+      "reason": "Section 6 supported invocation requirement and mode flags",
+      "occurrences": 1
+    },
+    {
+      "file": "mlkem-family-public.tex",
+      "match": "invalid C3 lattice inputs exit cleanly with status $4$ (zero uncaught-exception aborts)",
+      "reason": "Section 6 clean C3 exit note",
+      "occurrences": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "MLKEM-768-FIXED",
+      "status": "CITED",
+      "conditional": false,
+      "assumptions": [
+        "Declared ROM/CBD abstraction of Duriez and Tommasini (arXiv:2609.09983v1)"
+      ],
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL",
+        "PROVED-WRITTEN",
+        "OPEN"
+      ],
+      "statement": "ML-KEM-768 ($k=3$, fixed-message $\\mathrm{ROM}/\\mathrm{CBD}$): replays Duriez--Tommasini (arXiv:2609.09983v1) certifying $P_* \\le 2^{-164.81}$ ($-\\log_2 P_* = 164.8107\\dots$, $2^{-164.82}$ rejected; canonical fraction SHA-256 \\texttt{46bcd82e\\ldots 51ea47}; earlier QB26 bound $2^{-127.4}$).",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "\\(i\\) For \\\\textbf\\{ML-KEM-768\\}[^\\n]*?P_\\*\\\\le 2\\^\\{-[0-9.]+\\}[^\\n]*?\\\\textbf\\{(?P<status>[A-Z]+)\\} \\+ \\\\textbf\\{COMPUTED\\}\\)"
+        },
+        {
+          "file": "RELEASE-CHECKLIST.md",
+          "pattern": "gcy-mlkem768-dt-replay\\.zip"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "mlkem768_neglog2_cutoff",
+          "direction": ">=",
+          "endpoint": "164.8107",
+          "locations": [
+            {
+              "file": "mlkem-family-public.tex",
+              "pattern": "P_\\*\\\\le 2\\^\\{-(?P<val>[0-9.]+)\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "cited_source": "arXiv:2609.09983v1",
+        "canonical_terminal_sha256": "46bcd82e73b61b2d0c37fc894a311fc1adf67f99ed756b9989866780fd51ea47"
+      }
+    },
+    {
+      "id": "MLKEM-768-C10C",
+      "status": "COMPUTED",
+      "conditional": true,
+      "assumptions": [
+        "3 cited Sec. 5.5 reductions of arXiv:2609.09983v1",
+        "cos x <= exp(-x^2/2) on |x| <= pi/2"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ML-KEM-768 C10C ($2{,}667$ orbits, $341{,}376$ triples): independent C++17/GMP checker verifies $2{,}666$ ordinary orbits ($\\det(B)^2 = 3329^{58}$) and $10$ short codewords in $T = \\{0,16,35\\}$ (full energy $95{,}302{,}612$), closing $u_3 < 2^{-65}$ conditional on $3$ cited Sec. 5.5 reductions; shipped certificate \\texttt{0ff8fc6b\\ldots 7566} standard on Linux x86-64 and macOS ARM64.",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "while our independently written C\\+\\+17/GMP and Python checkers verify a compact certificate of their C10C lattice argument and orbit list \\(\\$2\\{,\\}666\\$ ordinary orbits[^\\n]*?u_3<2\\^\\{-65\\}[^\\n]*?\\\\textbf\\{(?P<status>[A-Z]+)\\} \\+ \\\\textbf\\{CONDITIONAL\\}; replayed on both Linux x86-64 and native macOS ARM64\\)"
+        },
+        {
+          "file": "RELEASE-CHECKLIST.md",
+          "pattern": "2,667` triple orbits \\(`341,376` triples\\)"
+        }
+      ],
+      "bounds": [],
+      "evidence": {
+        "cited_source": "arXiv:2609.09983v1",
+        "shipped_cert_sha256": "0ff8fc6b0a1f2c44e60ffbeb4b51952dacbd48f89da29fbf9bbf74140b1a7566"
+      }
+    },
+    {
+      "id": "MLKEM-1024-FIXED",
+      "status": "COMPUTED",
+      "conditional": true,
+      "assumptions": [
+        "Declared ROM/CBD experiment",
+        "Cited V8 reductions and C10C u3"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ML-KEM-1024 ($k=4$, fixed-message $\\mathrm{ROM}/\\mathrm{CBD}$): pure-integer spectral certification gives $P_{*,1024} \\le 2^{-174.96}$ ($-\\log_2 P_* \\approx 174.9612$, $2^{-174.97}$ rejected; SHA-256 \\texttt{eb98dd70\\ldots cf06048}), matching Stehl\u00e9 (IACR ePrint 2026/3104) at two decimal places across models while Stehl\u00e9 holds priority for \"the first bounds for ML-KEM-512 and -1024 within one bit of the heuristic values\" (earlier QB26 bound $2^{-157.2}$).",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "\\(ii\\) For \\\\textbf\\{ML-KEM-1024\\} \\(\\$k=4\\$\\), rank-\\$4\\$ integer spectral certification gives \\$P_\\{\\*,1024\\}\\\\le 2\\^\\{-[0-9.]+\\}\\$ \\(\\\\texttt\\{eb98dd70\\\\ldots cf06048\\}\\), matching Stehl\\\\'e's \\$2\\^\\{-174\\.96\\}\\$ threshold at two decimal places in a different model \\(\\\\textbf\\{CITED\\} \\+ \\\\textbf\\{(?P<status>[A-Z]+)\\} \\+ \\\\textbf\\{CONDITIONAL\\}\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "mlkem1024_neglog2_cutoff",
+          "direction": ">=",
+          "endpoint": "174.961185",
+          "locations": [
+            {
+              "file": "mlkem-family-public.tex",
+              "pattern": "P_\\{\\*,1024\\}\\\\le 2\\^\\{-(?P<val>[0-9.]+)\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "cited_source": "IACR ePrint 2026/3104",
+        "terminal_pstar_sha256": "eb98dd70c1abb12bbbef3e5152ff20ae36df71a88a8c72abcbcd685c3cf06048"
+      }
+    },
+    {
+      "id": "MLKEM-512-FIXED",
+      "status": "PROVED",
+      "conditional": true,
+      "assumptions": [
+        "Declared ROM/CBD experiment",
+        "Finite C10C/C10D dual-lattice certificates"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ML-KEM-512 ($k=2$, fixed-message, declared $\\mathrm{ROM}/\\mathrm{CBD}$ experiment): $P_{\\mathrm{portable}} \\le P_{\\mathrm{pinned}} \\le 2^{-138.941}$ (chosen certified cutoff at displayed precision; $-\\log_2 P_{\\mathrm{pinned}} = 138.941741613631898901872 \\pm 3.90\\mathrm{e}{-23}$, exact fraction SHA-256 \\texttt{cc455dc6\\ldots ab4232}, $2^{-138.95}$ rejected; $83{,}392$ quadruple orbits, C10D table SHA-256 \\texttt{13ef8fc3\\ldots 7d8}; earlier QB26 bound $2^{-80.6}$).",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "P_\\{\\\\mathrm\\{portable\\}\\}\\\\le P_\\{\\\\mathrm\\{pinned\\}\\}\\\\le 2\\^\\{-[0-9.]+\\}[^\\n]*?\\\\textbf\\{(?P<status>[A-Z]+)\\} \\+ \\\\textbf\\{COMPUTED\\} \\+ \\\\textbf\\{CONDITIONAL\\}"
+        },
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "\\\\textbf\\{(?P<status>[A-Z]+)\\} \\+ \\\\textbf\\{COMPUTED\\} \\+ \\\\textbf\\{CONDITIONAL\\} & Chosen cutoffs at displayed precision"
+        },
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "For any fixed \\$256\\$-bit message \\$m\\$ in the declared \\$\\\\mathrm\\{ROM\\}/\\\\mathrm\\{CBD\\}\\$ experiment \\(\\\\textbf\\{(?P<status>[A-Z]+)\\} \\+ \\\\textbf\\{COMPUTED\\} \\+ \\\\textbf\\{CONDITIONAL\\}\\):"
+        },
+        {
+          "file": "RELEASE-CHECKLIST.md",
+          "pattern": "Chosen certified cutoffs at displayed precision \\(`138\\.941` fixed, `138\\.0355` adaptive\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "mlkem512_fixed_neglog2",
+          "direction": ">=",
+          "endpoint": "[138.941741613631898901872 +/- 3.90e-23]",
+          "locations": [
+            {
+              "file": "mlkem-family-public.tex",
+              "pattern": "P_\\{\\\\mathrm\\{pinned\\}\\}\\\\le 2\\^\\{-(?P<val>[0-9.]+)\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "written_proof": "gcy-mlkem512-dt-proof-v1.2.zip::MANUSCRIPT.md",
+        "p_total_exact_sha256": "cc455dc69a087986d2bc26fce58f60bfa0d5a8439b447d425cdce99456ab4232"
+      }
+    },
+    {
+      "id": "MLKEM-512-ADAPTIVE",
+      "status": "PROVED",
+      "conditional": true,
+      "assumptions": [
+        "Declared ROM/CBD experiment",
+        "Key-aware selector m(K)",
+        "Fresh independent tape R=(r,e_1,e_2)"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ML-KEM-512 adaptive K-PKE experiment (declared $\\mathrm{ROM}/\\mathrm{CBD}$ experiment): generate $K=(pk,sk)$ with uniform matrix and independent key noise; a key-aware selector chooses $m \\in \\{0,1\\}^{256}$; draw a fresh independent encryption tape $R=(r,e_1,e_2)$ independent of $K$ and $m$; then the expectation of the maximum satisfies $\\delta_{\\mathrm{CBD}} = \\mathbb{E}_K[\\max_{m \\in \\{0,1\\}^{256}} \\Pr_R[\\operatorname{Dec}(sk,\\operatorname{Enc}(pk,m;R)) \\ne m \\mid K]] \\le 2^{-138.0355}$ (chosen certified cutoff at displayed precision; $2^{-138.036}$ rejected; $7.84$ percent additional $T_4$ headroom, $c_{\\max} = 1.078391$; Hofheinz--H\u00f6velmanns--Kiltz Sec. 2.1, Bindel et al. Def. 1). Two-model comparison: Stehl\u00e9 (IACR ePrint 2026/3104, Lean 4.36.0) proves $\\le 2^{-138.93}$ fixed and $\\le 2^{-137.93}$ adaptive in $(\\mathrm{Q})\\mathrm{ROM}$, while our declared $\\mathrm{ROM}/\\mathrm{CBD}$ experiment yields cutoffs $0.01174$ bits (fixed) and $0.10553$ bits (adaptive) smaller.",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "\\\\delta_\\{\\\\mathrm\\{CBD\\}\\}=\\\\mathbb\\{E\\}_K\\[\\\\max_\\{m\\}\\\\Pr_R\\[\\\\operatorname\\{Dec\\}\\(sk,\\\\operatorname\\{Enc\\}\\(pk,m;R\\)\\)\\\\neq m\\\\mid K\\]\\]\\\\le 2\\^\\{-[0-9.]+\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "mlkem512_adaptive_neglog2",
+          "direction": ">=",
+          "endpoint": "[138.0355275389255234827 +/- 1.76e-20]",
+          "locations": [
+            {
+              "file": "mlkem-family-public.tex",
+              "pattern": "\\\\delta_\\{\\\\mathrm\\{CBD\\}\\}.*?\\\\le 2\\^\\{-(?P<val>[0-9.]+)\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "written_proof": "gcy-mlkem512-dt-proof-v1.2.zip::MANUSCRIPT.md",
+        "c10d_exception_table_sha256": "13ef8fc3dc7eb536419ea36ab9b28f0a3f6907e1d8c8b70c942275f376e877d8"
+      }
+    },
+    {
+      "id": "MLKEM-FAMILY-SCOPE",
+      "status": "OPEN",
+      "conditional": false,
+      "open_boundary": "Deterministic SHAKE instantiation, full IND-CCA reductions, and Lean 4 formalization",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL",
+        "PROVED-WRITTEN"
+      ],
+      "statement": "Explicit OPEN boundaries: bounds apply strictly to the declared $\\mathrm{ROM}/\\mathrm{CBD}$ experiment and finite certificates; deterministic SHAKE instantiation, full IND-CCA reductions, and Lean 4 formalization of these certificate chains remain OPEN.",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "Scope: declared \\$\\\\mathrm\\{ROM\\}/\\\\mathrm\\{CBD\\}\\$ experiment and finite certificates; fixed-SHAKE instantiation, IND-CCA reductions, and Lean~4 formalization remain \\\\textbf\\{(?P<status>OPEN)\\}"
+        },
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "Model and formalization scope \\(\\\\textbf\\{OPEN\\}\\):.*?Lean~4 formalization of these certificate chains remains \\\\textbf\\{(?P<status>OPEN)\\}"
+        },
+        {
+          "file": "RELEASE-CHECKLIST.md",
+          "pattern": "Bounds hold in the declared `ROM/CBD` experiment.*?Lean 4 formalization of these certificate chains remains `(?P<status>OPEN)`"
+        }
+      ],
+      "evidence": {
+        "scope_boundary": "Declared ROM/CBD experiment only; SHAKE, IND-CCA, and Lean 4 remain OPEN"
+      }
+    },
+    {
+      "id": "MLKEM-FAMILY-CREDIT-LICENSE",
+      "status": "CITED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Credits and CC BY 4.0 license (prior release review): Aur\u00e9lie Duriez and Christophe Tommasini contributed the integer-only spectral verification design and the manifest-checked temporary-copy workflow. They also independently reviewed v1.2.3 of the ML-KEM family package. Original material across root and 512 v1.2 is licensed CC BY 4.0 with 4 verbatim V8 MIT blocks preserved.",
+      "locations": [
+        {
+          "file": "mlkem-family-public.tex",
+          "pattern": "Aur\\\\'elie\\ Duriez\\ and\\ Christophe\\ Tommasini\\ contributed\\ the\\ integer\\-only\\ spectral\\ verification\\ design\\ and\\ the\\ manifest\\-checked\\ temporary\\-copy\\ workflow\\.\\ They\\ also\\ independently\\ reviewed\\ v1\\.2\\.3\\ of\\ the\\ ML\\-KEM\\ family\\ package\\."
+        },
+        {
+          "file": "THIRD-PARTY-NOTICES.md",
+          "pattern": "Aur\u00e9lie\\ Duriez\\ and\\ Christophe\\ Tommasini\\ contributed\\ the\\ integer\\-only\\ spectral\\ verification\\ design\\ and\\ the\\ manifest\\-checked\\ temporary\\-copy\\ workflow\\.\\ They\\ also\\ independently\\ reviewed\\ v1\\.2\\.3\\ of\\ the\\ ML\\-KEM\\ family\\ package\\."
+        },
+        {
+          "file": "RELEASE-CHECKLIST.md",
+          "pattern": "Aur\u00e9lie\\ Duriez\\ and\\ Christophe\\ Tommasini\\ contributed\\ the\\ integer\\-only\\ spectral\\ verification\\ design\\ and\\ the\\ manifest\\-checked\\ temporary\\-copy\\ workflow\\.\\ They\\ also\\ independently\\ reviewed\\ v1\\.2\\.3\\ of\\ the\\ ML\\-KEM\\ family\\ package\\."
+        }
+      ],
+      "evidence": {
+        "cited_source": "arXiv:2609.09983v1",
+        "license_mit_v8_sha256": "6ea048ae6ef046430c09d9ad61ee43c255d0e7879fe574070c4c8ac1932ea022"
+      }
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "905c84f2669ab3126742d227012a7da11724378088f4e8b2364a828e9b73487f",
+    "CITATION.cff": "e893bc0a9c2282c1250e5f2163fe29b15f112484b8c2dd856c43385d066135f8",
+    "mlkem-family-public.tex": "c71b12173340ba587ff4dc645fc2f9d2fe3d58eb8a6aa5fb60a07a9cef7837fd"
+  }
+}

@@ -1,0 +1,16 @@
+gcy-ym-massgap-statement v1.0.1 — Attribution and License Notice
+==================================================================
+
+Author / maintainer: Sonny (formal statement and verification package).
+Original mathematical problem statement:
+  Arthur Jaffe and Edward Witten, 'Quantum Yang-Mills Theory',
+  Clay Mathematics Institute Millennium Prize Problems problem description.
+Proof assistant and mathematics library:
+  Lean 4 (leanprover/lean4:v4.34.1) and Mathlib
+  (commit d13f23b723b8a846827a245b89c10fc7d3f11612).
+
+This package is licensed under the Apache License, Version 2.0 (for code
+and Lean formalization files) and CC BY 4.0 (for documentation).
+Statement-only notice: this artifact formalizes the Yang-Mills existence
+and mass gap statement in Lean 4; it does not claim or provide a proof
+or solution of the Clay Millennium Prize Problem.
