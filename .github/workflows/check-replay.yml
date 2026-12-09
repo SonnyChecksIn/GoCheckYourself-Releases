@@ -1,0 +1,202 @@
+name: External Check Intake & Clean Replay
+
+on:
+  pull_request:
+    paths:
+      - "checks/**"
+      - "schema/check.schema.json"
+      - "scripts/validate_check.py"
+      - "scripts/test_check_intake.py"
+      - "CHECKS.md"
+      - "CONTRIBUTING.md"
+      - "docs/api/openapi.yaml"
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/labels-check-intake.json"
+      - ".github/workflows/check-replay.yml"
+  push:
+    branches: ["check-intake"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: check-replay-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  intake-audit-and-fault-tests:
+    name: Schema, Hygiene Audit & Planted-Fault Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Confirm deterministic static site build
+        run: |
+          python -B -I scripts/build_pages.py
+          git diff --exit-code README.md docs/
+
+      - name: Run zero-defect repository audit
+        run: python -B -O -I scripts/audit_repo.py
+
+      - name: Run identity kill test
+        run: python -B -O -I scripts/test_audit_identity.py
+
+      - name: Run external-check planted-fault and clean replay self-tests
+        run: python -B -O -I -S scripts/test_check_intake.py
+
+  replay-submitted-checks:
+    name: Validate & Replay Submitted Check PRs
+    if: github.event_name == 'pull_request'
+    needs: intake-audit-and-fault-tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head with base history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Detect added or modified files under checks/
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python -B -O -I -S - <<'PY'
+          import json, os, re, subprocess, sys
+          from pathlib import Path
+
+          base = os.environ["BASE_SHA"]
+          head = os.environ["HEAD_SHA"]
+          proc = subprocess.run(
+              ["git", "diff", "--name-only", "--diff-filter=AM", base, head, "--", "checks"],
+              capture_output=True, text=True, check=True,
+          )
+          files = [l.strip() for l in proc.stdout.splitlines() if l.strip()]
+          path_re = re.compile(r"^checks/gcy-[a-z0-9-]+/[a-z0-9][a-z0-9._-]{2,79}\.json$")
+          bad = [f for f in files if not path_re.match(f)]
+          if bad:
+              sys.stderr.write(f"FAIL: disallowed path(s) under checks/: {bad}\n")
+              raise SystemExit(1)
+
+          reg = json.loads(Path("registry/releases.json").read_text(encoding="utf-8"))
+          by_slug = {r["slug"]: r for r in reg.get("releases", [])}
+          allowed_pip = {"numpy", "scipy", "python-flint"}
+          deps = set()
+          needs_lean = False
+          for f in files:
+              slug = Path(f).parts[1]
+              entry = by_slug.get(slug)
+              if entry is not None:
+                  for d in entry.get("verification", {}).get("python_dependencies", []):
+                      if d in allowed_pip:
+                          deps.add(d)
+                  if int(entry.get("lean", {}).get("modules", 0)) > 0:
+                      needs_lean = True
+
+          Path("/tmp/changed_checks.json").write_text(
+              json.dumps({"files": files, "pip_deps": sorted(deps), "needs_lean": needs_lean}, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          out = Path(os.environ["GITHUB_OUTPUT"])
+          with out.open("a", encoding="utf-8") as fh:
+              fh.write(f"has_checks={'true' if files else 'false'}\n")
+              fh.write(f"has_pip_deps={'true' if deps else 'false'}\n")
+              fh.write(f"needs_lean={'true' if needs_lean else 'false'}\n")
+          print(f"Detected {len(files)} check file(s): {files}")
+          PY
+
+      - name: Validate submitted check JSON files (fail closed)
+        if: steps.changed.outputs.has_checks == 'true'
+        run: |
+          python -B -O -I -S - <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          files = json.loads(Path("/tmp/changed_checks.json").read_text(encoding="utf-8"))["files"]
+          rc = subprocess.call([sys.executable, "-B", "-O", "-I", "-S", "scripts/validate_check.py", "--require-received", *files])
+          raise SystemExit(rc)
+          PY
+
+      - name: Install release-declared Python dependencies (if required)
+        if: steps.changed.outputs.has_checks == 'true' && steps.changed.outputs.has_pip_deps == 'true'
+        run: |
+          python -B -O -I - <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          allowed = {"numpy", "scipy", "python-flint"}
+          deps = [d for d in json.loads(Path("/tmp/changed_checks.json").read_text(encoding="utf-8"))["pip_deps"] if d in allowed]
+          if deps:
+              rc = subprocess.call([sys.executable, "-m", "pip", "install", "--disable-pip-version-check", *deps])
+              raise SystemExit(rc)
+          PY
+
+      - name: Install pinned Lean 4.34.1 via elan (if required)
+        if: steps.changed.outputs.has_checks == 'true' && steps.changed.outputs.needs_lean == 'true'
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lean" --version
+
+      - name: Replay submitted check(s) in clean runner
+        id: replay
+        if: steps.changed.outputs.has_checks == 'true'
+        continue-on-error: true
+        run: |
+          python -B -O -I - <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          files = json.loads(Path("/tmp/changed_checks.json").read_text(encoding="utf-8"))["files"]
+          rc = subprocess.call([
+              sys.executable, "-B", "-O", "-I", "scripts/validate_check.py",
+              "--replay", "--fail-on-contradicted",
+              "--out-json", "/tmp/check-replay-report.json",
+              *files,
+          ])
+          raise SystemExit(rc)
+          PY
+
+      - name: Comment Shown or Contradicted verdict on PR (never auto-merge)
+        if: always() && steps.changed.outputs.has_checks == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            let body = `### External Check Clean-Runner Replay\n\n- **Run URL:** ${runUrl}\n`;
+            if (!fs.existsSync("/tmp/check-replay-report.json")) {
+              body += "- **Verdict:** `Contradicted` (validation or replay aborted before writing report)\n";
+            } else {
+              const report = JSON.parse(fs.readFileSync("/tmp/check-replay-report.json", "utf8"));
+              body += "\n| File | Slug | Submitted | Replay | Verdict |\n|---|---|---|---|---|\n";
+              for (const item of report.results || []) {
+                const rep = item.replay || {};
+                const verdict = item.verdict || "Contradicted";
+                body += `| \`${item.file}\` | \`${item.slug || "?"}\` | \`${rep.submitted_result || "?"}\` | \`${rep.replay_result || "error"}\` (exit \`${rep.replay_exit_code ?? "?"}\`) | **${verdict}** |\n`;
+              }
+            }
+            body += "\n> CI never auto-merges. Only a maintainer moves a check to `Shown`, `Contradicted`, or `Listed`.\n";
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+
+      - name: Enforce fail-closed replay outcome
+        if: steps.changed.outputs.has_checks == 'true' && steps.replay.outcome != 'success'
+        run: |
+          echo "Replay step did not succeed (Contradicted or error); failing closed." >&2
+          exit 1

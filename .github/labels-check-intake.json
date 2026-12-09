@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Received",
+    "color": "0e8a16",
+    "description": "External check or issue intake received and awaiting validation/replay."
+  },
+  {
+    "name": "Replaying",
+    "color": "1d76db",
+    "description": "Clean-runner verification replay is in progress."
+  },
+  {
+    "name": "Shown",
+    "color": "006b75",
+    "description": "Maintainer-confirmed: clean-runner replay matched the reported passing check."
+  },
+  {
+    "name": "Contradicted",
+    "color": "d93f0b",
+    "description": "Maintainer-confirmed: clean-runner replay disagreed with the reported check."
+  },
+  {
+    "name": "Not shown",
+    "color": "6a737d",
+    "description": "Maintainer-set: intake closed without public display (invalid, duplicate, or out of scope)."
+  },
+  {
+    "name": "Listed",
+    "color": "5319e7",
+    "description": "Maintainer-set: verified external check is included in the public checks ledger."
+  }
+]

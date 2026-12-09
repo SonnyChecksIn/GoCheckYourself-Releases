@@ -1,0 +1,56 @@
+name: Citation fix
+description: Report a missing prior-work citation, author attribution fix, or bibliographic correction.
+title: "[Citation] "
+labels: ["Received"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a citation or prior-work attribution correction for a mirrored release.
+        Please include a primary-source DOI, arXiv identifier, or permanent HTTPS URL.
+  - type: input
+    id: slug
+    attributes:
+      label: Release slug
+      description: Exact release slug from registry/releases.json.
+      placeholder: gcy-p92-krajicek-rank-obstruction-v1-r3-3
+    validations:
+      required: true
+  - type: input
+    id: zenodo_record_id
+    attributes:
+      label: Zenodo record ID
+      description: Numeric Zenodo record ID for the affected release.
+      placeholder: "24990281"
+    validations:
+      required: true
+  - type: input
+    id: affected_location
+    attributes:
+      label: Affected file and section
+      description: Path and line/section where the citation should be added or corrected.
+      placeholder: MANUSCRIPT.md §2
+    validations:
+      required: true
+  - type: input
+    id: primary_source
+    attributes:
+      label: Primary-source DOI, arXiv ID, or permanent URL
+      description: Permanent reference identifying the prior work and authors.
+      placeholder: https://doi.org/... or arXiv:YYYY.NNNNN
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed citation correction
+      description: Exact author credit, title, year, and what should be updated in the next release version.
+    validations:
+      required: true
+  - type: input
+    id: submitter_credit
+    attributes:
+      label: Submitter credit (optional; leave blank to stay anonymous)
+      description: Public name or handle to credit, or leave blank to stay anonymous.
+    validations:
+      required: false

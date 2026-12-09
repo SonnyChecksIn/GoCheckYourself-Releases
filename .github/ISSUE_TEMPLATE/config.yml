@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: External Check Intake & Status Rules
+    url: https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/CHECKS.md
+    about: State machine, schema fields, and replay rules for external verification checks.
+  - name: Contributing & Offline Replay Guide
+    url: https://github.com/SonnyChecksIn/GoCheckYourself-Releases/blob/main/CONTRIBUTING.md
+    about: Offline replay instructions and pull request rules for checks/<slug>/<check_id>.json.

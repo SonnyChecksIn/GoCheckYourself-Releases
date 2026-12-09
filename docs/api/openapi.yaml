@@ -1,0 +1,236 @@
+openapi: 3.1.0
+info:
+  title: Go Check Yourself — External Check Intake API
+  version: 0.1.0-draft
+  summary: Draft specification for submitting external offline verification checks.
+  description: |
+    Draft OpenAPI specification for POST /api/v1/checks using the exact schema
+    defined in schema/check.schema.json. Specification only; the edge intake
+    endpoint is deployed separately. All accepted checks enter with status
+    "Received". Only a maintainer may move a check to "Shown", "Contradicted",
+    or "Listed" (see CHECKS.md).
+  contact:
+    name: Sonny
+    email: hello@gocheckyourself.org
+  license:
+    name: CC-BY-4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+servers:
+  - url: https://gocheckyourself.org
+    description: Production portal origin (endpoint not yet deployed)
+paths:
+  /api/v1/checks:
+    post:
+      operationId: submitExternalCheck
+      summary: Submit one external verification check
+      description: |
+        Validates an external verification record against the canonical
+        ExternalCheck schema and cross-checks slug, zenodo_record_id, and
+        archive_sha256 against the mirrored release registry. Valid submissions
+        are stored with status "Received" and queued for clean-runner replay.
+        Submissions are never promoted directly to "Shown", "Contradicted", or
+        "Listed".
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ExternalCheckSubmission"
+            examples:
+              anonymousPass:
+                summary: Anonymous passing replay via API
+                value:
+                  check_id: 2026-12-09-ubuntu24-py312-01
+                  slug: gcy-pvsnp-uacd-audit-v1-r3-2
+                  zenodo_record_id: "24990279"
+                  archive_sha256: d75bf9634e94be811e6c52322871e0b01493a30ecf0aba72f343e243fb7f1481
+                  command_run: python3 -B -O -I -S verify.py
+                  python_version: 3.12.8
+                  os: Ubuntu 24.04.1 LTS (Linux x86_64)
+                  cpu: AMD EPYC 7763 64-Core
+                  result: pass
+                  final_output_line: "PASS: gcy-pvsnp-uacd-audit-v1-r3.2 (version 1.0.13)"
+                  log_sha256: null
+                  log_url: null
+                  submitter_credit: null
+                  route: api
+                  status: Received
+      responses:
+        "202":
+          description: Check validated and accepted in Received status for replay and maintainer review.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ExternalCheckAccepted"
+        "400":
+          description: Malformed JSON or schema validation failure.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "409":
+          description: Duplicate check_id already exists for this release slug.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "422":
+          description: Unknown release slug, or zenodo_record_id / archive_sha256 mismatch against registry.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "429":
+          description: Rate limit exceeded.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+components:
+  schemas:
+    CheckStatus:
+      type: string
+      enum:
+        - Received
+        - Replaying
+        - Shown
+        - Contradicted
+        - Not shown
+        - Listed
+      description: Exact external check lifecycle status.
+    CheckRoute:
+      type: string
+      enum:
+        - web
+        - github
+        - api
+      description: Intake channel for the check.
+    CheckResult:
+      type: string
+      enum:
+        - pass
+        - fail
+      description: Reported verification result.
+    ExternalCheck:
+      type: object
+      additionalProperties: false
+      required:
+        - check_id
+        - slug
+        - zenodo_record_id
+        - archive_sha256
+        - command_run
+        - python_version
+        - os
+        - cpu
+        - result
+        - final_output_line
+        - route
+        - status
+      properties:
+        check_id:
+          type: string
+          pattern: "^[a-z0-9][a-z0-9._-]{2,79}$"
+          description: Stable lowercase identifier for this external check.
+        slug:
+          type: string
+          pattern: "^gcy-[a-z0-9-]+$"
+          description: Release slug matching registry/releases.json.
+        zenodo_record_id:
+          type: string
+          pattern: "^[0-9]+$"
+          description: Numeric Zenodo record identifier.
+        archive_sha256:
+          type: string
+          pattern: "^[0-9a-f]{64}$"
+          description: Lowercase 64-character hex SHA-256 of the checked Zenodo archive.
+        command_run:
+          type: string
+          minLength: 1
+          maxLength: 500
+          description: Exact verification command run by the submitter.
+        python_version:
+          type: string
+          minLength: 1
+          maxLength: 120
+          description: Python interpreter version string.
+        os:
+          type: string
+          minLength: 1
+          maxLength: 120
+          description: Operating system name and version.
+        cpu:
+          type: string
+          minLength: 1
+          maxLength: 120
+          description: CPU model or architecture.
+        result:
+          $ref: "#/components/schemas/CheckResult"
+        final_output_line:
+          type: string
+          minLength: 1
+          maxLength: 500
+          description: Exact final non-empty receipt or failure line printed by the verifier.
+        log_sha256:
+          type:
+            - string
+            - "null"
+          pattern: "^[0-9a-f]{64}$"
+          description: Optional lowercase SHA-256 digest of the full verification log.
+        log_url:
+          type:
+            - string
+            - "null"
+          pattern: "^https://[^\\s\"'<>]+$"
+          maxLength: 500
+          description: Optional HTTPS link to the verification log.
+        submitter_credit:
+          type:
+            - string
+            - "null"
+          maxLength: 120
+          description: Optional public credit name or handle; null or omitted for anonymous.
+        route:
+          $ref: "#/components/schemas/CheckRoute"
+        status:
+          $ref: "#/components/schemas/CheckStatus"
+    ExternalCheckSubmission:
+      allOf:
+        - $ref: "#/components/schemas/ExternalCheck"
+        - type: object
+          properties:
+            status:
+              type: string
+              const: Received
+              description: New intake submissions must start in Received status.
+    ExternalCheckAccepted:
+      type: object
+      additionalProperties: false
+      required:
+        - check
+        - intake_path
+        - status
+      properties:
+        check:
+          $ref: "#/components/schemas/ExternalCheck"
+        intake_path:
+          type: string
+          pattern: "^checks/gcy-[a-z0-9-]+/[a-z0-9][a-z0-9._-]{2,79}\\.json$"
+          description: Target path for the mirrored JSON record in the releases repository.
+        status:
+          type: string
+          const: Received
+    ErrorResponse:
+      type: object
+      additionalProperties: false
+      required:
+        - error
+        - details
+      properties:
+        error:
+          type: string
+          minLength: 1
+        details:
+          type: array
+          items:
+            type: string

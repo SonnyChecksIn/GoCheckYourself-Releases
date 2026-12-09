@@ -1,0 +1,116 @@
+name: Replay result
+description: Submit an independent offline verification result for a mirrored Zenodo release.
+title: "[Replay] "
+labels: ["Received"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit one independent replay of a release listed in `registry/releases.json`.
+        Fields mirror `schema/check.schema.json`. A maintainer reviews the clean-runner replay before setting status to `Shown`, `Contradicted`, or `Listed` (see `CHECKS.md`).
+  - type: input
+    id: check_id
+    attributes:
+      label: Check ID
+      description: Lowercase identifier matching ^[a-z0-9][a-z0-9._-]{2,79}$ (for example, 2026-12-09-ubuntu24-py312).
+      placeholder: 2026-12-09-ubuntu24-py312
+    validations:
+      required: true
+  - type: input
+    id: slug
+    attributes:
+      label: Release slug
+      description: Exact release slug from registry/releases.json (pattern ^gcy-[a-z0-9-]+$).
+      placeholder: gcy-c1-covering-arrays-v1-r3-3
+    validations:
+      required: true
+  - type: input
+    id: zenodo_record_id
+    attributes:
+      label: Zenodo record ID
+      description: Numeric Zenodo record ID for the checked archive.
+      placeholder: "24990275"
+    validations:
+      required: true
+  - type: input
+    id: archive_sha256
+    attributes:
+      label: Archive SHA-256
+      description: Lowercase 64-character hex SHA-256 of the Zenodo zip archive you verified.
+      placeholder: 64 lowercase hex characters
+    validations:
+      required: true
+  - type: input
+    id: command_run
+    attributes:
+      label: Command run
+      description: Exact verification command you ran.
+      placeholder: python3 -B -O -I -S verify.py
+    validations:
+      required: true
+  - type: input
+    id: python_version
+    attributes:
+      label: Python version
+      description: Output of python3 --version.
+      placeholder: 3.12.8
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: OS name, release, and architecture.
+      placeholder: Ubuntu 24.04.1 LTS (Linux x86_64)
+    validations:
+      required: true
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU
+      description: Processor model or architecture.
+      placeholder: AMD Ryzen 9 7950X (x86_64)
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      description: Reported outcome of the verification run.
+      options:
+        - pass
+        - fail
+    validations:
+      required: true
+  - type: input
+    id: final_output_line
+    attributes:
+      label: Final output line
+      description: Exact final non-empty receipt or failure line printed by the verifier.
+      placeholder: ALL_STAGES_PASSED
+    validations:
+      required: true
+  - type: input
+    id: log_sha256
+    attributes:
+      label: Log SHA-256 (optional)
+      description: Lowercase 64-character hex SHA-256 of the saved full log, if published.
+      placeholder: optional 64 lowercase hex characters
+    validations:
+      required: false
+  - type: input
+    id: log_url
+    attributes:
+      label: Log URL (optional)
+      description: Optional HTTPS URL to the full verification log.
+      placeholder: https://...
+    validations:
+      required: false
+  - type: input
+    id: submitter_credit
+    attributes:
+      label: Submitter credit (optional; leave blank to stay anonymous)
+      description: Public name or handle to show if listed. Anonymous submissions are welcome.
+      placeholder: optional handle or leave blank
+    validations:
+      required: false

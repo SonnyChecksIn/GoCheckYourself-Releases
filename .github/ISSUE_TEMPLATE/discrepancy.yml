@@ -1,0 +1,119 @@
+name: Discrepancy
+description: Report a failed replay, checksum mismatch, or verifier discrepancy on a mirrored release.
+title: "[Discrepancy] "
+labels: ["Received"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report any verification failure, hash mismatch, or unexpected output on a release listed in `registry/releases.json`.
+        Structured fields match `schema/check.schema.json`. See `CHECKS.md` for lifecycle statuses.
+  - type: input
+    id: check_id
+    attributes:
+      label: Check ID
+      description: Lowercase identifier matching ^[a-z0-9][a-z0-9._-]{2,79}$.
+      placeholder: 2026-12-09-discrepancy-01
+    validations:
+      required: true
+  - type: input
+    id: slug
+    attributes:
+      label: Release slug
+      description: Exact release slug from registry/releases.json.
+      placeholder: gcy-p90-ym-aniso-explicit-bstar-v1-r3-2
+    validations:
+      required: true
+  - type: input
+    id: zenodo_record_id
+    attributes:
+      label: Zenodo record ID
+      description: Numeric Zenodo record ID for the checked archive.
+      placeholder: "24990283"
+    validations:
+      required: true
+  - type: input
+    id: archive_sha256
+    attributes:
+      label: Archive SHA-256
+      description: Lowercase 64-character hex SHA-256 of the archive you checked.
+      placeholder: 64 lowercase hex characters
+    validations:
+      required: true
+  - type: input
+    id: command_run
+    attributes:
+      label: Command run
+      description: Minimal command that reproduces the discrepancy.
+      placeholder: python3 -B -O -I -S verify.py
+    validations:
+      required: true
+  - type: input
+    id: python_version
+    attributes:
+      label: Python version
+      description: Output of python3 --version.
+      placeholder: 3.12.8
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: OS name, release, and architecture.
+      placeholder: Ubuntu 24.04.1 LTS (Linux x86_64)
+    validations:
+      required: true
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU
+      description: Processor model or architecture.
+      placeholder: x86_64
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      description: Verification outcome (defaults to fail for discrepancies).
+      options:
+        - fail
+        - pass
+    validations:
+      required: true
+  - type: input
+    id: final_output_line
+    attributes:
+      label: Final output line
+      description: Exact final error or exit line observed.
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy_details
+    attributes:
+      label: Expected vs. observed output
+      description: Include the failing stage, exit code, and minimal excerpt showing expected vs. observed output.
+    validations:
+      required: true
+  - type: input
+    id: log_sha256
+    attributes:
+      label: Log SHA-256 (optional)
+      description: Lowercase 64-character hex SHA-256 of the full log.
+    validations:
+      required: false
+  - type: input
+    id: log_url
+    attributes:
+      label: Log URL (optional)
+      description: Optional HTTPS link to the full log.
+    validations:
+      required: false
+  - type: input
+    id: submitter_credit
+    attributes:
+      label: Submitter credit (optional; leave blank to stay anonymous)
+      description: Public name or handle to credit, or leave blank to stay anonymous.
+    validations:
+      required: false
