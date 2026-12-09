@@ -203,6 +203,9 @@ def run_one_release(
             py_flags.append("-S")
         result["python_flags"] = " ".join(py_flags)
 
+        # Some bundles take --lean as a bare switch (live Lake/Mathlib build), not --lean <path>.
+        _vsrc = verifier_path.read_text(encoding="utf-8", errors="replace")
+        bare_lean_flag = 'argv[1] == "--lean"' in _vsrc and not re.search(r"add_argument\(\s*[\"']--lean", _vsrc)
         cmd = [sys.executable, *py_flags, verifier_rel]
         if exact_stdlib and has_exact_stdlib:
             cmd.append("--exact-stdlib")
@@ -214,7 +217,10 @@ def run_one_release(
             result["verifier_mode"] = f"python-only (--skip-lean{suffix})"
             result["lean_executed"] = False
         elif skip_lean and not has_skip_lean:
-            if lean_bin:
+            if lean_bin and bare_lean_flag:
+                result["verifier_mode"] = "python-static (bundle's --lean needs a Mathlib workspace; not run in mirror CI)"
+                result["lean_executed"] = False
+            elif lean_bin:
                 if has_lean_arg:
                     cmd.extend(["--lean", lean_bin])
                 result["verifier_mode"] = "full (bundle requires Lean 4.34.1)"
@@ -230,9 +236,13 @@ def run_one_release(
         else:
             if not lean_bin:
                 raise VerifyError("Lean 4.34.1 not found; install leanprover/lean4:v4.34.1 or pass --skip-lean")
-            if has_lean_arg:
-                cmd.extend(["--lean", lean_bin])
-            result["verifier_mode"] = "full (Python + Lean 4.34.1)"
+            if bare_lean_flag:
+                result["verifier_mode"] = "python-static (bundle's --lean needs a Mathlib workspace; not run in mirror CI)"
+                result["lean_executed"] = False
+            else:
+                if has_lean_arg:
+                    cmd.extend(["--lean", lean_bin])
+                result["verifier_mode"] = "full (Python + Lean 4.34.1)"
             result["lean_executed"] = True
 
         env = os.environ.copy()
