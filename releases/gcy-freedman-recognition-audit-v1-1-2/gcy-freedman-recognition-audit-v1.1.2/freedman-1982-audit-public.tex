@@ -1,0 +1,149 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.0in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl,alltt,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdfauthor={Sonny},pdftitle={Independent audit: a Lean proof of the 4D topological Poincare conjecture for smooth manifolds inside openai/math @ 231fff3d (Family 381)}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\dotbrk}{.\allowbreak}
+\newcommand{\usbrk}{\_\allowbreak}
+
+\title[Smooth 4D sphere recognition in Lean 4]{Independent audit: a Lean proof of the 4D topological Poincar\'e conjecture for smooth manifolds inside \texttt{openai/math @ 231fff3d} (Family~381)}
+
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\email{Sonny@gocheckyourself.org}
+\thanks{Identified and independently verified by Go Check Yourself, 5 Dec 2026; proof by OpenAI. Archive: \texttt{gcy-freedman-recognition-audit-v1.1.2.zip}. Version Note: \texttt{v1.1.2: verification hardening; documentation and metadata consistency fixes; results unchanged.}}
+
+\date{7 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+In December 2026, OpenAI released a Lean~4.34.1 formalization (\texttt{openai/math}, commit \texttt{231fff3d8465}, Apache License, Version~2.0, Family~381) claiming the existence of exotic smooth 4-spheres. Inside the kernel dependency cone of that exotic-sphere disproof sits \texttt{OAI\dotbrk GeometricTopology\dotbrk SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk homotopy} (\texttt{SmoothSphere.lean}, line~93, \texttt{105} lines of code in a \texttt{132}-line file): a kernel-checked Lean proof that every closed (compact, no boundary) smooth homotopy 4-sphere is homeomorphic to $S^4$, the smooth case of the four-dimensional topological Poincar\'e conjecture, which Freedman proved in 1982 (and not the smooth Poincar\'e conjecture OpenAI disproved). OpenAI's Lean proof of the exotic sphere uses this theorem to show its filling is homeomorphic to $S^4$ (\texttt{smooth\usbrk dimension\usbrk four\usbrk false} $\to$ \texttt{exotic\usbrk four\usbrk sphere\usbrk exists} $\to$ \texttt{filling\usbrk has\usbrk degree\usbrk two\usbrk and\usbrk is\usbrk exotic} $\to$ \texttt{filling\usbrk homeomorphic} $\to$ \texttt{ExceptionalCap\dotbrk recognize} $\to$ \texttt{homeomorphic\usbrk of\usbrk euler} $\to$ \texttt{homeomorphic\usbrk of\usbrk H2} $\to$ \texttt{homeomorphic\usbrk of\usbrk homotopy}; verified in the \texttt{132,902}-constant kernel BFS cone). Conversely, the recognition proof uses none of the release's gauge-theory code; the dependency runs the other way (using only \texttt{OAI\dotbrk Yamabe\dotbrk FourSphere}). Identified and independently verified by Go Check Yourself (5 Dec 2026; proof by OpenAI): we isolate the theorem via an 8-line wrapper \texttt{GcySmoothTopPoincareFour} over \texttt{M : Type} (universe~$0$, zero \texttt{OAI.*} symbols in its type, unfolding the upstream statement's Mathlib definitions via two one-line abbreviations \texttt{Coord4} and \texttt{Sphere4}), verify non-vacuity on $S^4$ (which meets every hypothesis under both identity and antipodal maps) while $S^2 \times S^2$ discharges the manifold typeclasses only and \texttt{exotic\usbrk four\usbrk sphere\usbrk exists} also discharges them (\texttt{exit 0}, standard axioms only), run a planted diffeomorphism sanity check failing at \texttt{exit 1} (planted proof rejected, distinct from formal disproof; \texttt{COMPUTED}), and replay the wrapper under one operator/environment across three distinct kernel implementations---Lean's own (\texttt{leanchecker}, \texttt{4.53\,s}, \texttt{exit 0}) plus two independent implementations, Rust \texttt{nanoda\_bin 0.4.32} (\texttt{72,489} declarations, \texttt{26.05\,s}, \texttt{exit 0}) and Lean-in-Lean \texttt{lean4lean --fresh} (\texttt{481,883} declarations, \texttt{12:11.05}, \texttt{exit 0}). The \texttt{SmoothSphere.lean} closure in OpenAI's own library spans \texttt{579} files and \texttt{70,009} non-comment lines ($\sim$70,000 lines; dropping the two imports used only by \texttt{homotopy\usbrk of\usbrk H2} yields the \texttt{565}-file / \texttt{68,887}-line reduced source-import closure associated with \texttt{homeomorphic\usbrk of\usbrk homotopy}; two closure files carry ``Parts adapted from Mathlib''), with \texttt{71,376} reachable constants strictly under \texttt{[propext, Classical.choice, Quot.sound]}, \texttt{0} \texttt{sorryAx}, \texttt{0} \texttt{ofReduceBool}, and \texttt{0} \texttt{OAI} opaque constants. Four \texttt{OPEN} boundaries remain: external specialist read of the 8-line Mathlib statement \texttt{GcySmoothTopPoincareFour} remains \texttt{OPEN}, trust in Lean and Mathlib, specialist review of the 300-file handle-calculus proof, and local GCY execution of \texttt{con-leche} and \texttt{con-ron} (third-party X user Maxirex publicly reports running both on the main theorem, \texttt{CITED}).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and Attribution}
+
+In 1982, Michael H.~Freedman~\cite{Fre82} classified closed simply connected topological 4-manifolds and proved the four-dimensional topological Poincar\'e conjecture: every closed topological 4-manifold homotopy equivalent to $S^4$ is homeomorphic to $S^4$. On 4--5 December 2026, OpenAI released six preprints and a Lean~4.34.1 codebase in \texttt{openai/math} (commit \texttt{231fff3d\dotbrk 8465\dotbrk 7fd4\dotbrk e362\dotbrk 82e3\dotbrk 2c09\dotbrk 9d04\dotbrk 8bbe\dotbrk 6b68}, Family~381, Apache License, Version~2.0~\cite{OAI381}) targeting exotic smooth structures on $S^4$. OpenAI's Lean proof of the exotic sphere uses \texttt{OAI\dotbrk GeometricTopology\dotbrk SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk homotopy} to show the constructed manifold \texttt{OAI\dotbrk Yamabe\dotbrk Surgery\dotbrk filling} is homeomorphic to $S^4$, while four of the six inspected Family~381 papers cite Freedman (1982) as an external theorem for this step: Exact Yamabe (\texttt{E-introduction.tex:22}, source of the quoted sentence \emph{``By Freedman's theorem $X$ is homeomorphic to $S^4$''}), Khovanov (\texttt{X-head.tex:193}), Monopole degrees (\texttt{D-intro.tex:3-4}), and Connected sums (\texttt{M-intro.tex:14-15}). The recognition proof itself uses none of the release's gauge-theory code; the dependency runs the other way, using only the coordinate-space and sphere abbreviations in \texttt{OAI\dotbrk Yamabe\dotbrk FourSphere}.
+
+Identified and independently verified by Go Check Yourself on 5 Dec 2026 (proof by OpenAI), this note isolates and checks that sphere-recognition theorem: a kernel-checked Lean proof that every closed (compact, no boundary) smooth homotopy 4-sphere is homeomorphic to $S^4$: the smooth case of the four-dimensional topological Poincar\'e conjecture, a special case of Freedman's 1982 theorem (and not the smooth Poincar\'e conjecture OpenAI disproved). Every claim below is tagged by its evidence category (\texttt{PROVED}, \texttt{COMPUTED}, \texttt{CITED}, \texttt{REVIEWED}, or \texttt{OPEN}).
+
+\section{Pure-Mathlib Statement and Binder Analysis (\texttt{PROVED} / \texttt{REVIEWED})}
+
+In \texttt{GcyFreedmanWrapper.lean} (and \texttt{GcyFreedman\allowbreak SmoothCheck.lean}), we state the smooth 4D topological Poincar\'e conjecture strictly in pinned Mathlib definitions (Mathlib commit \texttt{d13f23b7\dotbrk 23b8\dotbrk a846\dotbrk 827a\dotbrk 245b\dotbrk 89c1\dotbrk 0fc7\dotbrk d3f1\dotbrk 1612}), with zero \texttt{OAI.*} symbols in the theorem type:
+
+\begin{footnotesize}
+\begin{alltt}
+def GcySmoothTopPoincareFour : Prop :=
+  \(\forall\) (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M]
+    [ChartedSpace (EuclideanSpace \(\mathbb{R}\) (Fin 4)) M]
+    [IsManifold (\(\mathcal{R}\) 4) \(\infty\) M],
+    Nonempty (M \(\simeq\sb{h}\) Metric.sphere (0 : EuclideanSpace \(\mathbb{R}\) (Fin 5)) 1) \(\to\)
+    Nonempty (M \(\simeq\sb{t}\) Metric.sphere (0 : EuclideanSpace \(\mathbb{R}\) (Fin 5)) 1)
+
+theorem gcy_smooth_top_poincare_4 : GcySmoothTopPoincareFour := by
+  intro M _ _ _ _ _ heq
+  exact OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy heq
+\end{alltt}
+\end{footnotesize}
+
+\begin{proposition}[\texttt{PROVED} in Lean~4.34.1; \texttt{REVIEWED} binder-by-binder]\label{prop:wrapper}
+The theorem \texttt{GcyFreedman\allowbreak Wrapper\dotbrk gcy\usbrk smooth\usbrk top\usbrk poincare\usbrk 4} compiles directly from \texttt{OAI\dotbrk Geometric\allowbreak Topology\dotbrk Sphere\allowbreak Recognition\dotbrk homeomorphic\usbrk of\usbrk homotopy} under strictly \texttt{[propext, Classical.\allowbreak choice, Quot.\allowbreak sound]}, providing a reusable pure-Mathlib formal theorem interface without \texttt{OAI.*} symbols in its statement. In the statement binders, \texttt{T2Space} (Hausdorff) is a hypothesis; second-countability is derived (\texttt{second\usbrk countable\usbrk of\usbrk compact\usbrk chart}). Specifically, \texttt{second\usbrk countable\usbrk of\usbrk compact\usbrk chart} proves \texttt{Second\allowbreak Countable\allowbreak Topology M} directly from \texttt{[Charted\allowbreak Space (Euclidean\allowbreak Space \(\R\) (Fin 4)) M]} and \texttt{[Compact\allowbreak Space M]} via Mathlib's \texttt{Charted\allowbreak Space\dotbrk second\allowbreak Countable\usbrk of\usbrk sigma\allowbreak Compact}, serving as a reusable statement-correspondence lemma.
+\end{proposition}
+
+Unfolding every binder of \texttt{GcySmoothTopPoincareFour} against verbatim \texttt{\#print} receipts (\texttt{freedman\usbrk wrapper\usbrk prints.log}) establishes four structural properties:
+\begin{enumerate}
+\item \emph{Zero hidden \texttt{OAI.*} hypotheses or h-cobordism assumptions.} Every hypothesis is a standard Mathlib typeclass or type: \texttt{M : Type} (universe~$0$), Hausdorff (\texttt{T2Space}), compact (\texttt{CompactSpace}), 4-dimensional Euclidean chart without boundary (\texttt{ChartedSpace (EuclideanSpace \(\R\) (Fin 4)) M}), $C^\infty$ smoothness (\texttt{IsManifold (\(\mathcal{R}\) 4) \(\infty\) M}), and homotopy equivalence (\texttt{ContinuousMap\dotbrk HomotopyEquiv}, bundling continuous \texttt{toFun}, \texttt{invFun} with homotopy inverses) to the unit sphere \texttt{Metric.sphere (0 : EuclideanSpace \(\R\) (Fin 5)) 1}. The conclusion is \texttt{Homeomorph} (\(\simeq_t\)), bundling \texttt{Equiv} with continuity of both directions. Because \texttt{OAI\dotbrk Yamabe\dotbrk Sphere4} and \texttt{OAI\dotbrk Yamabe\dotbrk Coord4} are \texttt{@[reducible]} aliases of those exact Mathlib types, the wrapper compiles without rewriting.
+\item \emph{Not a Mathlib re-export, and not trivialized by smoothness.} In \texttt{mathlib4}, \texttt{proof\usbrk wanted ContinuousMap\dotbrk HomotopyEquiv\dotbrk nonempty\usbrk homeomorph\usbrk sphere} lives in \texttt{Wanted/\allowbreak Geometry/\allowbreak Manifold/\allowbreak PoincareConjecture.lean} and assumes neither smoothness nor compactness; \texttt{homeomorphic\usbrk of\usbrk homotopy} is its smooth, compact, $n = 4$ case and does not discharge it. The upstream statement uses Mathlib definitions via two one-line abbreviations (\texttt{Coord4}, \texttt{Sphere4}), and its proof rests on OpenAI's own library (\texttt{579} files / \texttt{70,009} non-comment lines in the \texttt{SmoothSphere.lean} closure, including \texttt{300} files in \texttt{OAI\dotbrk DifferentialTopology\dotbrk Handles}, tower filling, and Bing shrinking; dropping the two imports used only by \texttt{homotopy\usbrk of\usbrk H2} gives the \texttt{565}-file / \texttt{68,887}-line reduced source-import closure associated with \texttt{homeomorphic\usbrk of\usbrk homotopy}; two closure files carry ``Parts adapted from Mathlib''). The binders \texttt{[IsManifold (\(\mathcal{R}\) 4) \(\infty\) M]} and \texttt{[CompactSpace M]} restrict the domain to closed (compact, no boundary) smooth 4-manifolds (the smooth case of Freedman's 1982 theorem, not the smooth Poincar\'e conjecture OpenAI disproved), without assuming diffeomorphism or an h-cobordism.
+\item \emph{Non-vacuity (\texttt{PROVED}, \texttt{exit 0}, standard axioms only).} In \texttt{GcyFreedman\allowbreak NonVacuity.lean}, $S^4$ meets every hypothesis (verified under both identity and antipodal maps), while pure-Mathlib $S^2 \times S^2$ discharges the manifold typeclasses only (it is not homotopy-equivalent to $S^4$ and does not satisfy the homotopy hypothesis), and \texttt{OAI\dotbrk Yamabe\dotbrk exotic\usbrk four\usbrk sphere\usbrk exists} also discharges the hypotheses; all checks pass cleanly under \texttt{lake env lean}, \texttt{lake build}, and \texttt{leanchecker} (\texttt{exit 0}).
+\item \emph{Planted diffeomorphism sanity check (\texttt{COMPUTED}).} Replacing \(\simeq_t\) by diffeomorphic (\(\simeq_m\langle\mathcal{R}\ 4, \mathcal{R}\ 4\rangle\)) in \texttt{GcyFreedman\allowbreak NegControl.lean} fails type-checking (\texttt{NEG\usbrk CONTROL\usbrk RC=1}, \texttt{neg\usbrk control\usbrk diffeo.log}): this records a planted proof rejected by Lean, distinct from formal disproof of the stronger proposition.
+\end{enumerate}
+
+\section{Three-Kernel-Checker Verification and Cone Independence (\texttt{COMPUTED})}
+
+All Lean checks were executed by GCY in a single clean-room WSL2 Ubuntu 24.04 environment (\texttt{leanprover/\allowbreak lean4:\allowbreak v4.34.1}, pinned Mathlib \texttt{d13f23b7}) using a declarative \texttt{lakefile.toml} without executing any upstream \texttt{lakefile.lean} scripts. Table~\ref{tab:kernels} summarizes the recorded historical runs across three distinct kernel implementations executed in that environment---Lean's own (\texttt{leanchecker}) plus two independent implementations (\texttt{nanoda\_bin 0.4.32}, \texttt{lean4lean})---and the planted sanity check recorded in \texttt{freedman\usbrk 3kernels.log}, \texttt{leanchecker\usbrk freedman.log}, and \texttt{neg\usbrk control\usbrk diffeo.log}.
+
+\begin{table}[ht]
+\centering
+\caption{Three-kernel-checker verification and planted sanity-check receipts (\texttt{COMPUTED}).}
+\label{tab:kernels}
+\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Check / kernel & Scope & Wall / peak RSS & Result \\
+\midrule
+\texttt{lake build GcyFreedmanWrapper} & 4,224 jobs, pinned Mathlib & 4.30\,s / 3.85\,GiB & \texttt{exit 0} \\
+C++ \texttt{lake env leanchecker} & \texttt{GcyFreedmanWrapper} & 4.53\,s / 3.42\,GiB & \texttt{exit 0} \\
+C++ \texttt{lake env leanchecker} & \texttt{GcyFreedmanSmoothCheck} & 22.32\,s / 4.63\,GiB & \texttt{exit 0} \\
+\texttt{lean4export} & 11,409,596 lines (\texttt{afa5254d\dots}) & 43.97\,s / 4.15\,GiB & \texttt{exit 0} \\
+Rust \texttt{nanoda\_bin 0.4.32} & 72,489 exported declarations & 26.05\,s / 0.81\,GiB & \texttt{exit 0} (0 errors) \\
+Lean-in-Lean \texttt{lean4lean --fresh} & 481,883 declarations & 12:11.05 / 4.22\,GiB & \texttt{exit 0} \\
+\texttt{GcyFreedmanNegControl.lean} & Planted diffeo conclusion & Type-check failure & \texttt{exit 1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Walking \texttt{env.find?} by BFS in \texttt{GcyFreedmanSmoothCheck.lean} (\texttt{freedman\usbrk audit.log}) shows that \texttt{homeomorphic\usbrk of\usbrk homotopy} reaches \texttt{71,376} constants (\texttt{ax = 3}, \texttt{op = 41}, \texttt{thm = 54,294}, \texttt{def = 13,758}, \texttt{ind = 1,421}, \texttt{ctor = 1,536}, \texttt{rec = 319}, \texttt{quot = 4}), and \texttt{gcy\usbrk smooth\usbrk top\usbrk poincare\usbrk 4} reaches \texttt{71,378} constants (\texttt{+1 def}, \texttt{+1 thm}). Axioms are strictly \texttt{[propext, Classical.choice, Quot.sound]} with \texttt{0} \texttt{sorryAx}, \texttt{0} \texttt{Lean\dotbrk ofReduceBool}, \texttt{0} \texttt{Lean\dotbrk trustCompiler}, and \textbf{\texttt{0} \texttt{OAI.*} \texttt{opaqueInfo} declarations} (all 41 \texttt{opaqueInfo} entries belong to Mathlib or Lean core; the four \texttt{OAI.Yamabe} opaques reside strictly on the exotic-sphere gauge-theory branch).
+
+To verify the internal structure without relying solely on transitive BFS, \texttt{directUses} checked every direct one-hop edge (\texttt{ConstantInfo\dotbrk type\dotbrk getUsedConstants} and \texttt{(ci.value? true)\dotbrk getUsedConstants}) across the 12-row chain in Table~\ref{tab:edges}. All \texttt{14/14} direct one-hop edges returned \texttt{true} (\texttt{freedman\usbrk audit.log:57-70}).
+
+\begin{table}[ht]
+\centering
+\caption{Verified \texttt{14/14} direct one-hop dependency edges (\texttt{COMPUTED}); every node uses strictly \texttt{[propext, Classical.choice, Quot.sound]}.}
+\label{tab:edges}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.48\linewidth}@{}}
+\toprule
+Source declaration (\texttt{a}) & Direct one-hop target (\texttt{b}) \\
+\midrule
+\texttt{GcyFreedmanAudit\dotbrk gcy\usbrk smooth\usbrk top\usbrk poincare\usbrk 4} & \texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk homotopy} \\
+\texttt{OAI.Yamabe.Surgery\dotbrk filling\usbrk homeomorphic} & \texttt{OAI.Yamabe.Surgery\dotbrk ExceptionalCap.recognize} \\
+\texttt{OAI.Yamabe.Surgery\dotbrk ExceptionalCap.recognize} & \texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk euler} \\
+\texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk euler} & \texttt{homeomorphic\usbrk of\usbrk H2} \& \texttt{H2\usbrk of\usbrk euler} \\
+\texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk H2} & \texttt{homeomorphic\usbrk of\usbrk homotopy} \& \texttt{homotopy\usbrk of\usbrk H2} \\
+\texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk homotopy} & \texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk disk\usbrk extensions} \\
+\texttt{SphereRecognition\dotbrk homeomorphic\usbrk of\usbrk disk\usbrk extensions} & \texttt{SphereRecognition\dotbrk recognize\usbrk doubled\usbrk level} \\
+\texttt{SphereRecognition\dotbrk recognize\usbrk doubled\usbrk level} & \texttt{Handles\dotbrk sphere\usbrk recognition\usbrk of\usbrk handle\usbrk moves} \\
+\texttt{SphereRecognition\dotbrk recognize\usbrk doubled\usbrk level} & \texttt{Handles\dotbrk handle\usbrk slide\usbrk principle} \\
+\texttt{SphereRecognition\dotbrk recognize\usbrk doubled\usbrk level} & \texttt{Handles\dotbrk finger\usbrk move\usbrk principle} \\
+\texttt{SphereRecognition\dotbrk recognize\usbrk doubled\usbrk level} & \texttt{Handles\dotbrk WhitneyDisk\dotbrk whitney\usbrk move\usbrk of\usbrk tower\usbrk filling} \\
+\texttt{SphereRecognition\dotbrk recognize\usbrk doubled\usbrk level} & \texttt{Handles\dotbrk CommonExterior\dotbrk fill\usbrk tower\usbrk disk} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Because \texttt{GcySmoothTopPoincareFour} uses strictly Mathlib symbols in its statement and \texttt{homeomorphic\usbrk of\usbrk homotopy} sits downstream of \texttt{filling\usbrk homeomorphic} while using none of the release's gauge-theory code (the dependency runs the other way, using only the coordinate-space and sphere abbreviations in \texttt{OAI\dotbrk Yamabe\dotbrk FourSphere}), its formal validity does not depend on OpenAI's exotic-sphere gauge-theory claims. Conversely, the verified dependency chain \texttt{smooth\usbrk dimension\usbrk four\usbrk false} $\to$ \texttt{exotic\usbrk four\usbrk sphere\usbrk exists} $\to$ \texttt{filling\usbrk has\usbrk degree\usbrk two\usbrk and\usbrk is\usbrk exotic} $\to$ \texttt{filling\usbrk homeomorphic} $\to$ \texttt{ExceptionalCap\dotbrk recognize} $\to$ \texttt{homeomorphic\usbrk of\usbrk euler} $\to$ \texttt{homeomorphic\usbrk of\usbrk H2} $\to$ \texttt{homeomorphic\usbrk of\usbrk homotopy} (\texttt{smooth\usbrk poincare\usbrk bfs\usbrk dep.log}, \texttt{132,902} constants) establishes that OpenAI's Lean proof of the exotic sphere uses this theorem to show the filling is homeomorphic to $S^4$.
+
+\section{Explicit \texttt{OPEN} Boundaries}
+
+The three-kernel-checker replay establishes formal derivability in Lean~4.34.1 from pinned Mathlib, and does not close the following four \texttt{OPEN} boundaries:
+\begin{enumerate}
+\item \textbf{Human read of the 8-line Mathlib statement (\texttt{OPEN}):} External specialist read of \texttt{GcySmoothTopPoincareFour} remains \texttt{OPEN}: independent specialist confirmation that Mathlib's \texttt{ChartedSpace}, \texttt{IsManifold (\(\mathcal{R}\) 4) \(\infty\)}, \texttt{ContinuousMap\dotbrk HomotopyEquiv}, \texttt{Homeomorph}, and \texttt{Metric.sphere} over \texttt{M : Type} (universe~$0$) match classical smooth 4-manifold topology without subtle edge cases.
+\item \textbf{Trust in Lean and Mathlib (\texttt{OPEN}):} Soundness of the Lean~4.34.1 type theory, its three kernel checkers (\texttt{leanchecker}, \texttt{nanoda\_bin}, \texttt{lean4lean}), the core axioms \texttt{[propext, Classical.choice, Quot.sound]}, and pinned Mathlib (\texttt{d13f23b7}).
+\item \textbf{Human reading and understanding of the handle-calculus proof (\texttt{OPEN}):} Specialist mathematical review and human-readable exposition of the 300-file \texttt{OAI\dotbrk DifferentialTopology\dotbrk Handles} proof (handle slides, finger moves, Whitney disk reduction, and tower disk filling).
+\item \textbf{Local \texttt{con-leche} and \texttt{con-ron} replay (\texttt{OPEN} / \texttt{CITED}):} GCY has not yet executed the alternative Lean kernels \texttt{con-leche} and \texttt{con-ron} locally. A third-party X user, Maxirex, publicly reports running both on the main theorem (\texttt{CITED}).
+\end{enumerate}
+
+\section*{Acknowledgements and Methodology}
+
+We credit Michael H.~Freedman~\cite{Fre82} for the 1982 topological 4D Poincar\'e theorem, OpenAI~\cite{OAI381} for releasing the Lean~4.34.1 formalization under the Apache License, Version~2.0, and X user Maxirex (\texttt{CITED}) for publicly reporting \texttt{con-leche} and \texttt{con-ron} checks on the main theorem.
+
+Methodology note: Drafts, verification code, and cross-checks were developed with an AI-agnostic, multi-provider workflow; no single model forms a judgment or receives authorship credit. The standalone offline script (\texttt{scripts/\allowbreak verify\_receipts.py}) is a receipt-integrity, statement-binding, and log-consistency checker; it verifies recorded receipts, manifest integrity, static Lean declarations, claim parity, and planted controls rather than re-running Lean kernels offline. The kernel replays in \texttt{logs/} are recorded historical runs from the pinned Lean~4.34.1 / Mathlib~\texttt{d13f23b7} environment, accompanied by the exact reproduction recipe to repeat them independently.
+
+\begin{thebibliography}{9}
+\bibitem{Fre82} M.~H.~Freedman, \emph{The topology of four-dimensional manifolds}, J. Differential Geom. \textbf{17} (1982), no.~3, 357--453.
+\bibitem{OAI381} OpenAI, \emph{Formalization of exotic smooth four-spheres and smooth sphere recognition} (\texttt{openai/math}, commit \texttt{231fff3d84657fd4e36282e32c099d048bbe6b68}, Family~381), Apache License, Version~2.0, December~2026, \url{https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68}.
+\end{thebibliography}
+
+\end{document}

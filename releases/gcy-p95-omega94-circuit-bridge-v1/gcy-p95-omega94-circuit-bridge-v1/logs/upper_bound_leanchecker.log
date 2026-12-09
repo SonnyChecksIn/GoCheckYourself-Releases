@@ -1,0 +1,45 @@
+=== UTC: 2026-12-05T20:31:30Z ===
+=== GcyCircuitBridge.lean SHA-256 ===
+f9c9f25b2f8af798a867db9950d3404ab3209fce8c5dbf3dac55d33461bcd3f1  GcyCircuitBridge.lean
+=== GcyCircuitUpperBound.lean SHA-256 ===
+a275afda47cddb3423c44b4705c221c1d6c6300673a1575fc54fb4fb1f22dd0d  GcyCircuitUpperBound.lean
+=== lake build GcyCircuitBridge GcyCircuitUpperBound ===
+ℹ [3353/3356] Replayed GcyCircuitBridge
+info: GcyCircuitBridge.lean:464:0: 'GcyCircuitBridge.boolean_element_distinctness_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3355/3356] Replayed GcyCircuitUpperBound
+info: GcyCircuitUpperBound.lean:503:0: 'GcyCircuitUpperBound.empty_boolCircuit_zero' depends on axioms: [propext, Quot.sound]
+info: GcyCircuitUpperBound.lean:504:0: 'GcyCircuitUpperBound.not_exists_boolCircuit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyCircuitUpperBound.lean:505:0: 'GcyCircuitUpperBound.exists_boolCircuit_computesDistinctness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyCircuitUpperBound.lean:506:0: 'GcyCircuitUpperBound.exists_boolCircuit_computesDistinctness_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyCircuitUpperBound.lean:507:0: 'GcyCircuitUpperBound.eventually_exists_boolCircuit_computesDistinctness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyCircuitUpperBound.lean:508:0: 'GcyCircuitUpperBound.nonvacuous_boolean_element_distinctness_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (3356 jobs).
+BUILD_RC=0
+=== lake env lean -DwarningAsError=true GcyCircuitUpperBound.lean ===
+'GcyCircuitUpperBound.empty_boolCircuit_zero' depends on axioms: [propext, Quot.sound]
+'GcyCircuitUpperBound.not_exists_boolCircuit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcyCircuitUpperBound.exists_boolCircuit_computesDistinctness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GcyCircuitUpperBound.exists_boolCircuit_computesDistinctness_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GcyCircuitUpperBound.eventually_exists_boolCircuit_computesDistinctness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GcyCircuitUpperBound.nonvacuous_boolean_element_distinctness_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_WARN_AS_ERR_RC=0
+=== lake env leanchecker GcyCircuitBridge ===
+LEANCHECKER_BRIDGE_RC=0
+=== lake env leanchecker GcyCircuitUpperBound ===
+LEANCHECKER_UPPER_BOUND_RC=0

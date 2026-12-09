@@ -1,0 +1,4162 @@
+{
+  "schema_version": "gcy-tier2-lean-library-index-v1",
+  "library_id": "gcy-lean-combinatorics-v1",
+  "title": "Covering-Array Extension Hardness, Erdős #1186 Density Core, and Symmetry Averaging (Lean 4 Formal Library)",
+  "domain": "Combinatorics and Discrete Complexity",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "additional_license_files": [],
+  "status": "Staged offline — pending Zenodo release",
+  "generated_utc": "2026-11-29T03:08:17Z",
+  "families": [
+    "COMB-2",
+    "COMB-1",
+    "TOOL-1"
+  ],
+  "toolchain": "Lean 4.34.1 + Mathlib d13f23b723b8 (Erdos #1186 Lemma B archival snapshot targets Lean v4.27.0; Rule.lean is standalone zero-Mathlib Lean 4.34.1)",
+  "upstream_lean_toolchain": "leanprover/lean4:v4.34.1 (and v4.27.0 for Erdos1186/LemmaB)",
+  "upstream_mathlib_commit": "d13f23b723b8 (plus v4.27.0 for Erdos1186/LemmaB)",
+  "companion_tier1_reports": [
+    "gcy-p70-erdos1186-delta4-v1 (10.5281/zenodo.24632701)",
+    "gcy-p71-covering-array-extension-v1 (10.5281/zenodo.24632948)"
+  ],
+  "related_live_deposits": [
+    "gcy-p35-covering-arrays-can4-v1 (10.5281/zenodo.24574179)"
+  ],
+  "heavy_supplement_note": "The 180 machine-generated Erdős #1186 VdW/PSD row-data and weight-check supplement files (9,381 generated chunk lemmas, 1.58 MB raw; including the 155 external modules `CertRowA0..A12`, `CertRowB0..B12`, `SGE1186.MinustRow000..063`, `SGE1186.PlustRow000..063`, and `SGE1186.Weights` declared in `LIBRARY-INDEX.json`) are separated as a data supplement for the companion live Tier-1 Erdős #1186 report (`gcy-p70-erdos1186-delta4-v1`, `10.5281/zenodo.24632701`). Consequently, the final wrapper files `Erdos1186/LemmaB/Final.lean` (via `CertData.lean`) and `Erdos1186/Symmetry/SGE1186Final.lean` do not typecheck from this standalone archive alone without that companion supplement; all structural Lemma B, `VdwDefs`, `VdwLeaf0..7`, `Grid`, `SGBridge`, and `SGCentro` modules are included here. In COMB-2, `lean/TransferChain/MartysColumn.lean` is retained alongside `lean/OneColumnExtension/OneColumnExtension.lean` as the predecessor namespace snapshot imported by `lean/TransferChain/RowCount.lean` (deduplicated under `UniqS`).",
+  "shoulders_of_giants": [
+    "Paul Erdos (Problem #1186 on k=4 van der Waerden density lower bounds)",
+    "Carlos Toledo (Lemma B density-averaging approach for Erdos #1186)",
+    "Snively and veljjanoski (Formal Conjectures Erdos #1186 problem statement infrastructure)",
+    "Karin Gatermann and Pablo A. Parrilo (2004), symmetry groups, semidefinite programs, and sums of squares",
+    "Charles J. Colbourn (covering-array theory and strength-t tables)",
+    "Lean 4 and Mathlib community contributors"
+  ],
+  "summary": {
+    "lean_file_count": 46,
+    "total_structural_theorem_occurrences": 346,
+    "unique_structural_theorems_qsig": 344,
+    "unique_structural_theorems_ssig": 289,
+    "zero_mathlib_files": 1,
+    "live_compiled_zero_mathlib_files": 1,
+    "live_compiled_zero_mathlib_theorems": 6,
+    "archival_mathlib_files": 45,
+    "direct_mathlib_import_files": 19,
+    "transitive_mathlib_depend_files": 26,
+    "sorry_count": 0,
+    "admit_count": 0,
+    "custom_axiom_count": 0,
+    "native_decide_count": 0
+  },
+  "declared_external_imports": [
+    {
+      "module": "CertRowA0",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA1",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA10",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA11",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA12",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA2",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA3",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA4",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA5",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA6",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA7",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA8",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowA9",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB0",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB1",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB10",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB11",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB12",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB2",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB3",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB4",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB5",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB6",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB7",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB8",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "CertRowB9",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Lemma B machine-generated VdW/PSD row-chunk supplement (180 files, 1.58 MB raw; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow000",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow001",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow002",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow003",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow004",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow005",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow006",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow007",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow008",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow009",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow010",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow011",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow012",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow013",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow014",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow015",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow016",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow017",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow018",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow019",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow020",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow021",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow022",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow023",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow024",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow025",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow026",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow027",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow028",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow029",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow030",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow031",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow032",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow033",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow034",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow035",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow036",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow037",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow038",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow039",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow040",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow041",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow042",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow043",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow044",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow045",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow046",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow047",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow048",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow049",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow050",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow051",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow052",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow053",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow054",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow055",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow056",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow057",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow058",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow059",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow060",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow061",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow062",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.MinustRow063",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow000",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow001",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow002",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow003",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow004",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow005",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow006",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow007",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow008",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow009",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow010",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow011",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow012",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow013",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow014",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow015",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow016",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow017",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow018",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow019",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow020",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow021",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow022",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow023",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow024",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow025",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow026",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow027",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow028",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow029",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow030",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow031",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow032",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow033",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow034",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow035",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow036",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow037",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow038",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow039",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow040",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow041",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow042",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow043",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow044",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow045",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow046",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow047",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow048",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow049",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow050",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow051",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow052",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow053",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow054",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow055",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow056",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow057",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow058",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow059",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow060",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow061",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow062",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.PlustRow063",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated PSD row-chunk supplement (128 row chunks; companion to gcy-p70-erdos1186-delta4-v1, 10.5281/zenodo.24632701)"
+    },
+    {
+      "module": "SGE1186.Weights",
+      "category": "separated_heavy_supplement",
+      "source": "Erdős #1186 Z_2-symmetry machine-generated 128-weight positivity check file (`SGE1186/Weights.lean`, 13.4 KB; companion to SGE1186 row chunks)"
+    }
+  ],
+  "live_compile_groups": [
+    {
+      "group": "COMB-2 Rule (Zero-Mathlib)",
+      "modules": [
+        {
+          "rel_path": "lean/ArraysLean/Rule.lean",
+          "module_name": "Rule"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rel_path": "lean/ArraysLean/Anchored.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "afd68ec149e6d634db192690ff3c363fa5fefd2744ea9d671e60ad0f5a147067",
+      "bytes": 4525,
+      "lines": 108,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Hypergraph"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "anchored_extension_iff",
+          "qualified_name": "ArraysLean.anchored_extension_iff",
+          "sig_sha256": "149d82da3c95c384"
+        },
+        {
+          "kind": "theorem",
+          "name": "anchored_strength_iff",
+          "qualified_name": "ArraysLean.anchored_strength_iff",
+          "sig_sha256": "02fbdd74efebd6b4"
+        },
+        {
+          "kind": "theorem",
+          "name": "anchored_forward_reduction",
+          "qualified_name": "ArraysLean.anchored_forward_reduction",
+          "sig_sha256": "1075bc67e287bccc"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/ArraysBridge.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "1ae15bcd4d296c66b91c0dce6f5f06381dc1bbaf6b5132a2cf3209898dd0ba78",
+      "bytes": 2965,
+      "lines": 69,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Core",
+        "Growth",
+        "Parity",
+        "Rule"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "growth_covers_iff_strength",
+          "qualified_name": "ArraysBridge.growth_covers_iff_strength",
+          "sig_sha256": "f107ddc67a9ef5a4"
+        },
+        {
+          "kind": "theorem",
+          "name": "ca4_iff_strength_four",
+          "qualified_name": "ArraysBridge.ca4_iff_strength_four",
+          "sig_sha256": "83c19500e699b887"
+        },
+        {
+          "kind": "theorem",
+          "name": "paritySeed_strength_four",
+          "qualified_name": "ArraysBridge.paritySeed_strength_four",
+          "sig_sha256": "6a323bb19468e2c0"
+        },
+        {
+          "kind": "theorem",
+          "name": "tiny_not_strength_four",
+          "qualified_name": "ArraysBridge.tiny_not_strength_four",
+          "sig_sha256": "022bc9a3a861e1f6"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/ArraysLean.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "fb5ebd6b9999bc4f4e899bf7b4d92763f9fdffbc0526eeff4bcd9c8f9904329b",
+      "bytes": 341,
+      "lines": 12,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Anchored",
+        "ArraysLean.Clutters",
+        "ArraysLean.Core",
+        "ArraysLean.FiniteConsequences",
+        "ArraysLean.Hypergraph",
+        "ArraysLean.LocalTests",
+        "ArraysLean.Normalization",
+        "ArraysLean.Raising",
+        "ArraysLean.RaisingSize",
+        "ArraysLean.Reverse",
+        "ArraysLean.TotalReverse",
+        "ArraysLean.Width"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/ArraysLean/Clutters.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "7f505350488eaf7968b01e4d22c4f6b500e7b94e2977b65c15941893d5dcfdd6",
+      "bytes": 5457,
+      "lines": 129,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Normalization",
+        "ArraysLean.Reverse"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "minimize_correct",
+          "qualified_name": "ArraysLean.minimize_correct",
+          "sig_sha256": "9a390496a7b64f53"
+        },
+        {
+          "kind": "theorem",
+          "name": "transversals_minimize",
+          "qualified_name": "ArraysLean.transversals_minimize",
+          "sig_sha256": "d3fbefbaa5300494"
+        },
+        {
+          "kind": "theorem",
+          "name": "transversals_clutter",
+          "qualified_name": "ArraysLean.transversals_clutter",
+          "sig_sha256": "109990790f90b226"
+        },
+        {
+          "kind": "theorem",
+          "name": "transversals_involution",
+          "qualified_name": "ArraysLean.transversals_involution",
+          "sig_sha256": "8427331ebcde4328"
+        },
+        {
+          "kind": "theorem",
+          "name": "forward_clutter_reduction",
+          "qualified_name": "ArraysLean.forward_clutter_reduction",
+          "sig_sha256": "f9d8a9849e09ebd3"
+        },
+        {
+          "kind": "theorem",
+          "name": "forward_nonempty_edges",
+          "qualified_name": "ArraysLean.forward_nonempty_edges",
+          "sig_sha256": "ea2be4a3e7a9ed0f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Core.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "50544c62e57c3dcac31ebc7e67f4781e11ab1ddd311d60cdb682f0b3e2805a33",
+      "bytes": 3567,
+      "lines": 89,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Finset.Option",
+        "Mathlib.Data.Fintype.Powerset"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "class_lemma",
+          "qualified_name": "ArraysLean.class_lemma",
+          "sig_sha256": "4d370be7f676d829"
+        },
+        {
+          "kind": "theorem",
+          "name": "extension_iff_two_coloring",
+          "qualified_name": "ArraysLean.extension_iff_two_coloring",
+          "sig_sha256": "785331d72a5bca7f"
+        },
+        {
+          "kind": "theorem",
+          "name": "support_criterion",
+          "qualified_name": "ArraysLean.support_criterion",
+          "sig_sha256": "ea89e4295e76c96c"
+        },
+        {
+          "kind": "theorem",
+          "name": "strength_mono",
+          "qualified_name": "ArraysLean.strength_mono",
+          "sig_sha256": "ff9d6e3f5b870d7c"
+        },
+        {
+          "kind": "theorem",
+          "name": "strength_on_small_set",
+          "qualified_name": "ArraysLean.strength_on_small_set",
+          "sig_sha256": "80e64dd8fc9e8e81"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/FiniteConsequences.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "f4140fe28f6c10b0d63c0100121c22cc12651bd34a30485f37a693eff22ca729",
+      "bytes": 3035,
+      "lines": 74,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Raising",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "repeated_row_lemma",
+          "qualified_name": "ArraysLean.repeated_row_lemma",
+          "sig_sha256": "f6c938effc4e43ce"
+        },
+        {
+          "kind": "theorem",
+          "name": "outside_column_transfer",
+          "qualified_name": "ArraysLean.outside_column_transfer",
+          "sig_sha256": "62d70bcef1d5210b"
+        },
+        {
+          "kind": "theorem",
+          "name": "uncolorable_classes_cover",
+          "qualified_name": "ArraysLean.uncolorable_classes_cover",
+          "sig_sha256": "88c4a0cab3e3cdb2"
+        },
+        {
+          "kind": "theorem",
+          "name": "uncolorable_class_count",
+          "qualified_name": "ArraysLean.uncolorable_class_count",
+          "sig_sha256": "18088f8cea010c79"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Growth.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "88d68ad8ab37a4a5a61bfb14b06f180d19249ec3f17e13f64c1c0a085fb6948e",
+      "bytes": 7341,
+      "lines": 198,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Tactic"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "clone_repair_preserves",
+          "qualified_name": "ArraysGrowth.clone_repair_preserves",
+          "sig_sha256": "75a2f0a17e4d1ca9"
+        },
+        {
+          "kind": "theorem",
+          "name": "clone_demands_injective",
+          "qualified_name": "ArraysGrowth.clone_demands_injective",
+          "sig_sha256": "f72782e2a01d74a0"
+        },
+        {
+          "kind": "theorem",
+          "name": "clone_requires_eight",
+          "qualified_name": "ArraysGrowth.clone_requires_eight",
+          "sig_sha256": "6582f83294172ba1"
+        },
+        {
+          "kind": "theorem",
+          "name": "triangle_not_two_colorable",
+          "qualified_name": "ArraysGrowth.triangle_not_two_colorable",
+          "sig_sha256": "840889779425a7f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "label_rows_cover_two",
+          "qualified_name": "ArraysGrowth.label_rows_cover_two",
+          "sig_sha256": "f57a52ea929401d8"
+        },
+        {
+          "kind": "theorem",
+          "name": "repeatable_growth",
+          "qualified_name": "ArraysGrowth.repeatable_growth",
+          "sig_sha256": "63855a42b65f14ee"
+        },
+        {
+          "kind": "theorem",
+          "name": "growth_row_count",
+          "qualified_name": "ArraysGrowth.growth_row_count",
+          "sig_sha256": "d49b0244a70c56f1"
+        },
+        {
+          "kind": "theorem",
+          "name": "growth_column_count",
+          "qualified_name": "ArraysGrowth.growth_column_count",
+          "sig_sha256": "e9f0b631634f10e8"
+        },
+        {
+          "kind": "theorem",
+          "name": "fixed_rows_width_bound",
+          "qualified_name": "ArraysGrowth.fixed_rows_width_bound",
+          "sig_sha256": "90a49d43b290917e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Hypergraph.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "587ebc80fb2f40fac0b4840956129566eaed0406f27018234e26d5b84480047a",
+      "bytes": 5846,
+      "lines": 140,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Core",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Order.Minimal"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "minimal_hit_subset",
+          "qualified_name": "ArraysLean.minimal_hit_subset",
+          "sig_sha256": "7ec005065487f5eb"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_primal",
+          "qualified_name": "ArraysLean.hits_primal",
+          "sig_sha256": "b1e3ae8c72e14b02"
+        },
+        {
+          "kind": "theorem",
+          "name": "forward_nonddual",
+          "qualified_name": "ArraysLean.forward_nonddual",
+          "sig_sha256": "9726899ae3229d20"
+        },
+        {
+          "kind": "theorem",
+          "name": "forward_size_bounds",
+          "qualified_name": "ArraysLean.forward_size_bounds",
+          "sig_sha256": "8e966bea8f6a5633"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/LocalTests.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "49f57a110b66b58118b2085a66ff6ae04bd5b0b448664fa7e5a5159454f445be",
+      "bytes": 1298,
+      "lines": 41,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Hypergraph"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "minimal_transversal_local_test",
+          "qualified_name": "ArraysLean.minimal_transversal_local_test",
+          "sig_sha256": "9ec78f1c03de652b"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Normalization.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "f9dba1d7c2e4c09c258f7314e228557bf9ca1a11cc6114024e25d8d9208be2fd",
+      "bytes": 4527,
+      "lines": 118,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Anchored",
+        "Mathlib.Data.Fintype.Option"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 7,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "strength_flip_iff",
+          "qualified_name": "ArraysLean.strength_flip_iff",
+          "sig_sha256": "29e303e9d87a716a"
+        },
+        {
+          "kind": "theorem",
+          "name": "extension_flip_iff",
+          "qualified_name": "ArraysLean.extension_flip_iff",
+          "sig_sha256": "1665fb0334d5f5f0"
+        },
+        {
+          "kind": "theorem",
+          "name": "strength_row_equiv",
+          "qualified_name": "ArraysLean.strength_row_equiv",
+          "sig_sha256": "ee83df397a485502"
+        },
+        {
+          "kind": "theorem",
+          "name": "extension_row_equiv",
+          "qualified_name": "ArraysLean.extension_row_equiv",
+          "sig_sha256": "efcca615c9b603ca"
+        },
+        {
+          "kind": "theorem",
+          "name": "normalized_array_eq",
+          "qualified_name": "ArraysLean.normalized_array_eq",
+          "sig_sha256": "30c191d52acdec4d"
+        },
+        {
+          "kind": "theorem",
+          "name": "full_forward_reduction",
+          "qualified_name": "ArraysLean.full_forward_reduction",
+          "sig_sha256": "be0c630be93fe749"
+        },
+        {
+          "kind": "theorem",
+          "name": "normalized_reduction_sizes",
+          "qualified_name": "ArraysLean.normalized_reduction_sizes",
+          "sig_sha256": "7896825fb257ea01"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Parity.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "d25de8a2d1748d1085942e8476aac7145419cd92fe9371c6d887fa7e974e950e",
+      "bytes": 3522,
+      "lines": 73,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Growth"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "parity_seed_covers",
+          "qualified_name": "ArraysGrowth.parity_seed_covers",
+          "sig_sha256": "21b2a904910ca520"
+        },
+        {
+          "kind": "theorem",
+          "name": "repair_bit_surjective",
+          "qualified_name": "ArraysGrowth.repair_bit_surjective",
+          "sig_sha256": "906905c81e309f6a"
+        },
+        {
+          "kind": "theorem",
+          "name": "finite_triangle_certificate",
+          "qualified_name": "ArraysGrowth.finite_triangle_certificate",
+          "sig_sha256": "d3a0879bc7de1bc3"
+        },
+        {
+          "kind": "theorem",
+          "name": "parity_cannot_add_column_and_one_row",
+          "qualified_name": "ArraysGrowth.parity_cannot_add_column_and_one_row",
+          "sig_sha256": "07ffd4081656b87f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Raising.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "bcc30c3bd9247efa99ea04c137784a47b7d03b4b36e1993050025b60f145cc56",
+      "bytes": 4259,
+      "lines": 109,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Core",
+        "Mathlib.Data.Fintype.Option",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Fintype.Sum"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "raised_strength",
+          "qualified_name": "ArraysLean.raised_strength",
+          "sig_sha256": "19d376da48133b58"
+        },
+        {
+          "kind": "theorem",
+          "name": "raised_extends_iff",
+          "qualified_name": "ArraysLean.raised_extends_iff",
+          "sig_sha256": "53b4f839ac4f9dd7"
+        },
+        {
+          "kind": "theorem",
+          "name": "raised_counts",
+          "qualified_name": "ArraysLean.raised_counts",
+          "sig_sha256": "4c72b22b606b592e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/RaisingSize.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "544836adf046d5d340c9a53df7d9a6c2981579887dd47672db886238cfa0ea75",
+      "bytes": 1862,
+      "lines": 53,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Raising",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "padding_bound",
+          "qualified_name": "ArraysLean.padding_bound",
+          "sig_sha256": "5ef46bff12103648"
+        },
+        {
+          "kind": "theorem",
+          "name": "raised_row_bound",
+          "qualified_name": "ArraysLean.raised_row_bound",
+          "sig_sha256": "8f03695014661a64"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Reverse.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "626665484f5ebc437dda86ff44c09b64cee8eb52aa50761f4b003c10eb247d2e",
+      "bytes": 9971,
+      "lines": 231,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Anchored",
+        "Mathlib.Data.Fintype.Option",
+        "Mathlib.Data.Fintype.Sum"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "hits_transversals_iff",
+          "qualified_name": "ArraysLean.hits_transversals_iff",
+          "sig_sha256": "5db0a751c72db73c"
+        },
+        {
+          "kind": "theorem",
+          "name": "reverse_support_iff",
+          "qualified_name": "ArraysLean.reverse_support_iff",
+          "sig_sha256": "53146ce4a6f4edff"
+        },
+        {
+          "kind": "theorem",
+          "name": "sym_strength",
+          "qualified_name": "ArraysLean.sym_strength",
+          "sig_sha256": "942dcbc624bc68ed"
+        },
+        {
+          "kind": "theorem",
+          "name": "reverse_reduction",
+          "qualified_name": "ArraysLean.reverse_reduction",
+          "sig_sha256": "c83932f924521545"
+        },
+        {
+          "kind": "theorem",
+          "name": "reverse_counts",
+          "qualified_name": "ArraysLean.reverse_counts",
+          "sig_sha256": "27062dc616c28014"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Rule.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "4108595577d2aaf875e4fa1333f679e645649d5ff7cf30e226615285d5cc41e2",
+      "bytes": 3775,
+      "lines": 103,
+      "zero_mathlib": true,
+      "direct_mathlib_import": false,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "completion_iff_coloring",
+          "qualified_name": "ArraysRule.completion_iff_coloring",
+          "sig_sha256": "22355884a13d4142"
+        },
+        {
+          "kind": "theorem",
+          "name": "residual_completion",
+          "qualified_name": "ArraysRule.residual_completion",
+          "sig_sha256": "d2a70dd072f3a7c1"
+        },
+        {
+          "kind": "theorem",
+          "name": "residual_coloring",
+          "qualified_name": "ArraysRule.residual_coloring",
+          "sig_sha256": "14c3228047776116"
+        },
+        {
+          "kind": "theorem",
+          "name": "projection",
+          "qualified_name": "ArraysRule.projection",
+          "sig_sha256": "aa5db41f66367e17"
+        },
+        {
+          "kind": "theorem",
+          "name": "support_split",
+          "qualified_name": "ArraysRule.support_split",
+          "sig_sha256": "b7b07c8412b431ee"
+        },
+        {
+          "kind": "theorem",
+          "name": "singleton_false",
+          "qualified_name": "ArraysRule.singleton_false",
+          "sig_sha256": "25756a54818af5bc"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/TotalReverse.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "2bc0898b868fd714c6367b0e71b0a05e542ad13d592e4c9662bd87b129ed9178",
+      "bytes": 5167,
+      "lines": 133,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Clutters"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "dual_implies_local",
+          "qualified_name": "ArraysLean.dual_implies_local",
+          "sig_sha256": "2af0d6fa0836ee00"
+        },
+        {
+          "kind": "theorem",
+          "name": "fixed_yes_correct",
+          "qualified_name": "ArraysLean.fixed_yes_correct",
+          "sig_sha256": "afea0603530aaf6b"
+        },
+        {
+          "kind": "theorem",
+          "name": "total_reverse_correct",
+          "qualified_name": "ArraysLean.total_reverse_correct",
+          "sig_sha256": "7969147007364e28"
+        },
+        {
+          "kind": "theorem",
+          "name": "total_reverse_sizes",
+          "qualified_name": "ArraysLean.total_reverse_sizes",
+          "sig_sha256": "9f66a41b11c58259"
+        },
+        {
+          "kind": "theorem",
+          "name": "reverse_promise_sizes",
+          "qualified_name": "ArraysLean.reverse_promise_sizes",
+          "sig_sha256": "a984a25a7236b84f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysLean/Width.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "0735c8b68537652a0e04ffd436e450c3ce37b8b2f00680e670b2f43047f82403",
+      "bytes": 1798,
+      "lines": 45,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ArraysLean.Core",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "normalized_injective",
+          "qualified_name": "ArraysLean.normalized_injective",
+          "sig_sha256": "53868bd59e943632"
+        },
+        {
+          "kind": "theorem",
+          "name": "width_bound",
+          "qualified_name": "ArraysLean.width_bound",
+          "sig_sha256": "f499989bc699a550"
+        },
+        {
+          "kind": "theorem",
+          "name": "strength_four_width_bound",
+          "qualified_name": "ArraysLean.strength_four_width_bound",
+          "sig_sha256": "8d1bc5ed9ef1851c"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysRules/Coloring.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "6ee55484f01c691494e3ef7ea416dab311d3f7f3b0221293ed4505da12998264",
+      "bytes": 2240,
+      "lines": 52,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Growth",
+        "Rule"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "covers_gives_residual_coloring",
+          "qualified_name": "ArraysGrowth.covers_gives_residual_coloring",
+          "sig_sha256": "cea8d74186aa2792"
+        },
+        {
+          "kind": "theorem",
+          "name": "growth_residual_coloring",
+          "qualified_name": "ArraysGrowth.growth_residual_coloring",
+          "sig_sha256": "b5a19c98a0bd1ae3"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysRules/ParityCost.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "9fe91465470b68f84846e133fd86afcae54e69b03831eb25acb50e318bc73086",
+      "bytes": 3881,
+      "lines": 92,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.CharP.Two",
+        "Mathlib.Data.Finset.Powerset",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Tactic"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "short_sums_injective",
+          "qualified_name": "ParityCost.short_sums_injective",
+          "sig_sha256": "a8ab2b85d44b6eb0"
+        },
+        {
+          "kind": "theorem",
+          "name": "short_sets_card",
+          "qualified_name": "ParityCost.short_sets_card",
+          "sig_sha256": "4c0758f4ebe66793"
+        },
+        {
+          "kind": "theorem",
+          "name": "full_linear_block_bound",
+          "qualified_name": "ParityCost.full_linear_block_bound",
+          "sig_sha256": "fe4047fe831fa3ab"
+        },
+        {
+          "kind": "theorem",
+          "name": "width_345_requires_65536",
+          "qualified_name": "ParityCost.width_345_requires_65536",
+          "sig_sha256": "2527251ec57dadb6"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/ArraysRules/RepairClique.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "38726a2f0b8ec75ef343c520e9e86196e3de82f5d3ff0c53b5c9aa5371e04709",
+      "bytes": 1932,
+      "lines": 53,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Tactic",
+        "Rule"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "all_pairs_conflict",
+          "qualified_name": "ParityRepair.all_pairs_conflict",
+          "sig_sha256": "9aadf7d94d5b5f9c"
+        },
+        {
+          "kind": "theorem",
+          "name": "four_colors_necessary",
+          "qualified_name": "ParityRepair.four_colors_necessary",
+          "sig_sha256": "fe567c6812c45ebf"
+        },
+        {
+          "kind": "theorem",
+          "name": "complete_words_need_four",
+          "qualified_name": "ParityRepair.complete_words_need_four",
+          "sig_sha256": "fc27b409cee416ef"
+        },
+        {
+          "kind": "theorem",
+          "name": "twelve_block_repair_lower_bound",
+          "qualified_name": "ParityRepair.twelve_block_repair_lower_bound",
+          "sig_sha256": "6a5566a73bbaaaf8"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/CertData.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "f259a4e402dafb1dcfff65959e8ed28d5a67d4b8354b18472991be986171e89a",
+      "bytes": 24744,
+      "lines": 94,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "CertRowA0",
+        "CertRowA1",
+        "CertRowA10",
+        "CertRowA11",
+        "CertRowA12",
+        "CertRowA2",
+        "CertRowA3",
+        "CertRowA4",
+        "CertRowA5",
+        "CertRowA6",
+        "CertRowA7",
+        "CertRowA8",
+        "CertRowA9",
+        "CertRowB0",
+        "CertRowB1",
+        "CertRowB10",
+        "CertRowB11",
+        "CertRowB12",
+        "CertRowB2",
+        "CertRowB3",
+        "CertRowB4",
+        "CertRowB5",
+        "CertRowB6",
+        "CertRowB7",
+        "CertRowB8",
+        "CertRowB9"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "cert_grid",
+          "qualified_name": "Erdos1186.LemmaB.cert_grid",
+          "sig_sha256": "7f9aaf3f7ccb45fe"
+        },
+        {
+          "kind": "theorem",
+          "name": "certSharp_grid",
+          "qualified_name": "Erdos1186.LemmaB.certSharp_grid",
+          "sig_sha256": "903951a1642d13d2"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/CertDefs.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "2a96dd5f668ff85f43e35cbf9a033616d9f7066d44132dae014d5eec833a9de0",
+      "bytes": 2232,
+      "lines": 30,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Grid"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/Final.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "d049ad1e94bcf5a30b4bcf4170c172411c32e4cc781e70b6aa0fce11edf2f22a",
+      "bytes": 2455,
+      "lines": 48,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "CertData"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "cert_K",
+          "qualified_name": "Erdos1186.LemmaB.cert_K",
+          "sig_sha256": "d333a433e150b9f9"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert_m",
+          "qualified_name": "Erdos1186.LemmaB.cert_m",
+          "sig_sha256": "3ecac80564382cb3"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert_A",
+          "qualified_name": "Erdos1186.LemmaB.cert_A",
+          "sig_sha256": "aaf76319a47e1013"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert_B",
+          "qualified_name": "Erdos1186.LemmaB.cert_B",
+          "sig_sha256": "0764da175570a461"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert_value",
+          "qualified_name": "Erdos1186.LemmaB.cert_value",
+          "sig_sha256": "46b82f3eb05390b4"
+        },
+        {
+          "kind": "theorem",
+          "name": "delta4_ge_of_windowMin",
+          "qualified_name": "Erdos1186.LemmaB.delta4_ge_of_windowMin",
+          "sig_sha256": "038248a4a2e5d853"
+        },
+        {
+          "kind": "theorem",
+          "name": "certSharp_value",
+          "qualified_name": "Erdos1186.LemmaB.certSharp_value",
+          "sig_sha256": "c0a2f2dfdeb4c6db"
+        },
+        {
+          "kind": "theorem",
+          "name": "certPlanted_fails",
+          "qualified_name": "Erdos1186.LemmaB.certPlanted_fails",
+          "sig_sha256": "0da06c5877c57897"
+        },
+        {
+          "kind": "theorem",
+          "name": "certPlanted_grid_rejected",
+          "qualified_name": "Erdos1186.LemmaB.certPlanted_grid_rejected",
+          "sig_sha256": "45dd7e603f2a262d"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/Grid.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "8d2cd3f1015cf9360664c091cd18b65232c922cf2082015b760b558c27fb5a56",
+      "bytes": 10763,
+      "lines": 232,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "LemmaB"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "sumRange_eq",
+          "qualified_name": "Erdos1186.LemmaB.sumRange_eq",
+          "sig_sha256": "961e8a3672d68c16"
+        },
+        {
+          "kind": "theorem",
+          "name": "allRange_spec",
+          "qualified_name": "Erdos1186.LemmaB.allRange_spec",
+          "sig_sha256": "f0ec32d930b25694"
+        },
+        {
+          "kind": "theorem",
+          "name": "allRange_succ_of",
+          "qualified_name": "Erdos1186.LemmaB.allRange_succ_of",
+          "sig_sha256": "61151ca2c6b114d7"
+        },
+        {
+          "kind": "theorem",
+          "name": "Data.gridOK_spec",
+          "qualified_name": "Erdos1186.LemmaB.Data.gridOK_spec",
+          "sig_sha256": "8971fb955a3a3e8f"
+        },
+        {
+          "kind": "theorem",
+          "name": "Data.card_le_bnd",
+          "qualified_name": "Erdos1186.LemmaB.Data.card_le_bnd",
+          "sig_sha256": "c63b2ce79fb3b944"
+        },
+        {
+          "kind": "theorem",
+          "name": "covBound_of_grid",
+          "qualified_name": "Erdos1186.LemmaB.covBound_of_grid",
+          "sig_sha256": "d549885ebe6057fc"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/LemmaB.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "510da8e9d92e73ae785949d8b531a72c23ad596e00d5a587735a8c529d4f41d3",
+      "bytes": 22735,
+      "lines": 462,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Data.Rat.Cast.Order",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Order.LiminfLimsup",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.Algebra.Order.LiminfLimsup"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 12,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "minMonoCount_le",
+          "qualified_name": "Erdos1186.minMonoCount_le",
+          "sig_sha256": "475ecd7321dcd9fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "mset_card",
+          "qualified_name": "Erdos1186.LemmaB.mset_card",
+          "sig_sha256": "183fe26ce947b321"
+        },
+        {
+          "kind": "theorem",
+          "name": "Data.S_three_le",
+          "qualified_name": "Erdos1186.LemmaB.Data.S_three_le",
+          "sig_sha256": "6921e7c8d498b771"
+        },
+        {
+          "kind": "theorem",
+          "name": "Data.d_le",
+          "qualified_name": "Erdos1186.LemmaB.Data.d_le",
+          "sig_sha256": "a5dcb323f7019d21"
+        },
+        {
+          "kind": "theorem",
+          "name": "Data.card_step_le",
+          "qualified_name": "Erdos1186.LemmaB.Data.card_step_le",
+          "sig_sha256": "df9b1d3db5deecd4"
+        },
+        {
+          "kind": "theorem",
+          "name": "finite_ineq",
+          "qualified_name": "Erdos1186.LemmaB.finite_ineq",
+          "sig_sha256": "25d6c207375231e1"
+        },
+        {
+          "kind": "theorem",
+          "name": "sum_Ioc_lin",
+          "qualified_name": "Erdos1186.LemmaB.sum_Ioc_lin",
+          "sig_sha256": "1c638f4008d2b4ce"
+        },
+        {
+          "kind": "theorem",
+          "name": "count_alg",
+          "qualified_name": "Erdos1186.LemmaB.count_alg",
+          "sig_sha256": "62b08dcbdd00000a"
+        },
+        {
+          "kind": "theorem",
+          "name": "card_win_ge",
+          "qualified_name": "Erdos1186.LemmaB.card_win_ge",
+          "sig_sha256": "46197417cb849c1a"
+        },
+        {
+          "kind": "theorem",
+          "name": "monoCount_le_sq",
+          "qualified_name": "Erdos1186.LemmaB.monoCount_le_sq",
+          "sig_sha256": "fcc38970b8097059"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_min",
+          "qualified_name": "Erdos1186.LemmaB.exists_min",
+          "sig_sha256": "2c7d3d4726588262"
+        },
+        {
+          "kind": "theorem",
+          "name": "lemmaB",
+          "qualified_name": "Erdos1186.LemmaB.lemmaB",
+          "sig_sha256": "12c97abb54ace514"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/Vdw35Core.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "be40a5df4f2294572844740a33be7c9417da79404f20cd04f1e0c2c32dab30f0",
+      "bytes": 5562,
+      "lines": 136,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Grid"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 7,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "anyRange_spec",
+          "qualified_name": "Erdos1186.LemmaB.anyRange_spec",
+          "sig_sha256": "70c9fa07d04b0a11"
+        },
+        {
+          "kind": "theorem",
+          "name": "search_sound",
+          "qualified_name": "Erdos1186.LemmaB.search_sound",
+          "sig_sha256": "4b35eeb78a837249"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_35",
+          "qualified_name": "Erdos1186.LemmaB.vdw_35",
+          "sig_sha256": "b2fb02301de79567"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert35_windowMin",
+          "qualified_name": "Erdos1186.LemmaB.cert35_windowMin",
+          "sig_sha256": "aa1efe6ac2a26ae1"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert35_grid",
+          "qualified_name": "Erdos1186.LemmaB.cert35_grid",
+          "sig_sha256": "2035bd90b6c4954c"
+        },
+        {
+          "kind": "theorem",
+          "name": "cert35_value",
+          "qualified_name": "Erdos1186.LemmaB.cert35_value",
+          "sig_sha256": "67d3c1624de91cc2"
+        },
+        {
+          "kind": "theorem",
+          "name": "delta4_ge_explicit",
+          "qualified_name": "Erdos1186.LemmaB.delta4_ge_explicit",
+          "sig_sha256": "b228cecb93f3d93d"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwDefs.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "7c35bc85f6a49bef8060bad52931f7af3c502e96e7dd0f6540720d25bb571e7f",
+      "bytes": 4094,
+      "lines": 98,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Grid"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "anyRange_spec",
+          "qualified_name": "Erdos1186.LemmaB.anyRange_spec",
+          "sig_sha256": "70c9fa07d04b0a11"
+        },
+        {
+          "kind": "theorem",
+          "name": "search_sound",
+          "qualified_name": "Erdos1186.LemmaB.search_sound",
+          "sig_sha256": "4b35eeb78a837249"
+        },
+        {
+          "kind": "theorem",
+          "name": "search_succ_of",
+          "qualified_name": "Erdos1186.LemmaB.search_succ_of",
+          "sig_sha256": "98e16d4453fa1868"
+        },
+        {
+          "kind": "theorem",
+          "name": "or_right_true",
+          "qualified_name": "Erdos1186.LemmaB.or_right_true",
+          "sig_sha256": "43cfb460ba48d3a7"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf0.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "da79a87919aa4116d9a9e118825323ea64ba026400e7d2b2b11377f1af33bca2",
+      "bytes": 1611,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_111011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_111011",
+          "sig_sha256": "8258116034fce983"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_111010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_111010",
+          "sig_sha256": "77cbbcb58cd8be7e"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_111001",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_111001",
+          "sig_sha256": "9fa1fae7248df46b"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_111000",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_111000",
+          "sig_sha256": "7081f2f97a8e4d5f"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110111",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110111",
+          "sig_sha256": "c34d60e12c7cb9a6"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110110",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110110",
+          "sig_sha256": "a015dc0261f52193"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf1.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "d5a8408113d505ad52b1cb807c306ffe224d2fe830fe31d0c50488979e0d7bae",
+      "bytes": 1615,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110101",
+          "sig_sha256": "e5ee7e30c4351b47"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110100",
+          "sig_sha256": "1e5c8c3e795d4c1b"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110011",
+          "sig_sha256": "72873ed17162673d"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110010",
+          "sig_sha256": "1ec874a2ffd7fc5c"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_110001",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_110001",
+          "sig_sha256": "029e9a009be61865"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101110",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101110",
+          "sig_sha256": "1e42d9e698fc1434"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf2.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "1c3d2bea47ceea8c2319092db556f8e9f8841c2288ac9edda60b867c424f0983",
+      "bytes": 1617,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101101",
+          "sig_sha256": "28fc5177b302dff1"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101100",
+          "sig_sha256": "5b4f19e5a83004d2"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101011",
+          "sig_sha256": "e4ba078cb7b5ce2f"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101010",
+          "sig_sha256": "b1b4720b77a6c308"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101001",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101001",
+          "sig_sha256": "a2fb88101fdb3731"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_101000",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_101000",
+          "sig_sha256": "5edd7c4b85b1eddd"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf3.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "17db18408155a07794b42a02945099e275e2b454e68f1876f5fe6d49cc32d201",
+      "bytes": 1619,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_100111",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_100111",
+          "sig_sha256": "0e8a44e76aaefbe3"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_100110",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_100110",
+          "sig_sha256": "44a04af705733d9e"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_100101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_100101",
+          "sig_sha256": "4c6e956b3d505ccd"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_100100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_100100",
+          "sig_sha256": "314eda0a99195d3b"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_100011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_100011",
+          "sig_sha256": "22f90c5f24c1d279"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_100010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_100010",
+          "sig_sha256": "914a6a20cc2e3119"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf4.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "eb996a2e850458712409fe7a56fa8fbdde32f0114e5f3884fb6cddaf41c0e288",
+      "bytes": 1617,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_011101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_011101",
+          "sig_sha256": "36691a08c49e7ffc"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_011100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_011100",
+          "sig_sha256": "93af943aed266f3a"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_011011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_011011",
+          "sig_sha256": "a72db11b010e78f6"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_011010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_011010",
+          "sig_sha256": "547ee07dc95fde90"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_011001",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_011001",
+          "sig_sha256": "af65998aa1c202e8"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_011000",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_011000",
+          "sig_sha256": "ad09622648e02ef0"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf5.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "f0ede8ddff47b12bf3a9d9a4a579c9e0ced58122bad8d851befa04b24921ec9e",
+      "bytes": 1619,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010111",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010111",
+          "sig_sha256": "7a539a769bcabec8"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010110",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010110",
+          "sig_sha256": "861356580358b6a7"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010101",
+          "sig_sha256": "ef0caebdb37b0820"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010100",
+          "sig_sha256": "9eed72ad0179ed71"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010011",
+          "sig_sha256": "378e2553bc571f45"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010010",
+          "sig_sha256": "cad35d7dbbb6fab3"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf6.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "3bb178eccf1feeacc7c870d0a121d79a91e090ce08b7c2d1a75b6d790142ec2a",
+      "bytes": 1621,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_010001",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_010001",
+          "sig_sha256": "7c089aef2a73ae49"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001110",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001110",
+          "sig_sha256": "a7c9f368701c2595"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001101",
+          "sig_sha256": "6ce4e6936697e9df"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001100",
+          "sig_sha256": "1d4b6df671b5040a"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001011",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001011",
+          "sig_sha256": "f242f2b5a11b0479"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001010",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001010",
+          "sig_sha256": "da7ebb303619f208"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/LemmaB/VdwLeaf7.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "63c5641f15b4020f0e3e27e4d7f7708ea5c6555e261c28c615716f6616e20433",
+      "bytes": 1625,
+      "lines": 21,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "VdwDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001001",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001001",
+          "sig_sha256": "17975bb0627b04bd"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_001000",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_001000",
+          "sig_sha256": "bb33752d1fe2738e"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_000111",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_000111",
+          "sig_sha256": "ec7db9a91a915116"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_000110",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_000110",
+          "sig_sha256": "2e00b0ebc12c5257"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_000101",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_000101",
+          "sig_sha256": "2263035fa3eb99cc"
+        },
+        {
+          "kind": "theorem",
+          "name": "vdw_node_000100",
+          "qualified_name": "Erdos1186.LemmaB.vdw_node_000100",
+          "sig_sha256": "2e3ea3e5970de064"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/Symmetry/SGBridge.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "45700b4cfc197274a7881cce82c180879aaec30e14597bade3ae7e30df65bab3",
+      "bytes": 1881,
+      "lines": 50,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.Order.Star.Real",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "SGCentro"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "gram_as_congruence",
+          "qualified_name": "SGBridge.gram_as_congruence",
+          "sig_sha256": "93570ed3beb1350c"
+        },
+        {
+          "kind": "theorem",
+          "name": "gram_psd",
+          "qualified_name": "SGBridge.gram_psd",
+          "sig_sha256": "b79e996594c87279"
+        },
+        {
+          "kind": "theorem",
+          "name": "cast_gram",
+          "qualified_name": "SGBridge.cast_gram",
+          "sig_sha256": "822359635e942bab"
+        },
+        {
+          "kind": "theorem",
+          "name": "compact_sound",
+          "qualified_name": "SGBridge.compact_sound",
+          "sig_sha256": "d110499a7ee1595e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/Symmetry/SGCentro.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "0f47bc897df5b2e83197affbb2313f482cbf3aad8d8237f1cf17548d344a88a6",
+      "bytes": 4329,
+      "lines": 83,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.Order.Star.Real",
+        "Mathlib.Data.Matrix.ColumnRowPartitioned",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.LinearAlgebra.Matrix.PosDef"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "decomp",
+          "qualified_name": "SGCentro.decomp",
+          "sig_sha256": "7a65dca5c297c1df"
+        },
+        {
+          "kind": "theorem",
+          "name": "psd_of_blocks",
+          "qualified_name": "SGCentro.psd_of_blocks",
+          "sig_sha256": "9daa26b93045d625"
+        },
+        {
+          "kind": "theorem",
+          "name": "e_flip",
+          "qualified_name": "SGCentro.e_flip",
+          "sig_sha256": "f305ccdf0f6175d5"
+        },
+        {
+          "kind": "theorem",
+          "name": "psd_of_blocks_fin",
+          "qualified_name": "SGCentro.psd_of_blocks_fin",
+          "sig_sha256": "7bb728013a7d0e4c"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/Symmetry/SGE1186Data.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "6f017ef1b5e021441bf3a096232187474d7d41443a67ff64e3fd3e3674f7eba8",
+      "bytes": 261220,
+      "lines": 150,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "SGBridge"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/Erdos1186/Symmetry/SGE1186Final.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "bef5935b09589958b6b7a1103f4f3d9097829cf39a884a2582ce9f6e5817b5d0",
+      "bytes": 9658,
+      "lines": 319,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "SGCentro",
+        "SGE1186.MinustRow000",
+        "SGE1186.MinustRow001",
+        "SGE1186.MinustRow002",
+        "SGE1186.MinustRow003",
+        "SGE1186.MinustRow004",
+        "SGE1186.MinustRow005",
+        "SGE1186.MinustRow006",
+        "SGE1186.MinustRow007",
+        "SGE1186.MinustRow008",
+        "SGE1186.MinustRow009",
+        "SGE1186.MinustRow010",
+        "SGE1186.MinustRow011",
+        "SGE1186.MinustRow012",
+        "SGE1186.MinustRow013",
+        "SGE1186.MinustRow014",
+        "SGE1186.MinustRow015",
+        "SGE1186.MinustRow016",
+        "SGE1186.MinustRow017",
+        "SGE1186.MinustRow018",
+        "SGE1186.MinustRow019",
+        "SGE1186.MinustRow020",
+        "SGE1186.MinustRow021",
+        "SGE1186.MinustRow022",
+        "SGE1186.MinustRow023",
+        "SGE1186.MinustRow024",
+        "SGE1186.MinustRow025",
+        "SGE1186.MinustRow026",
+        "SGE1186.MinustRow027",
+        "SGE1186.MinustRow028",
+        "SGE1186.MinustRow029",
+        "SGE1186.MinustRow030",
+        "SGE1186.MinustRow031",
+        "SGE1186.MinustRow032",
+        "SGE1186.MinustRow033",
+        "SGE1186.MinustRow034",
+        "SGE1186.MinustRow035",
+        "SGE1186.MinustRow036",
+        "SGE1186.MinustRow037",
+        "SGE1186.MinustRow038",
+        "SGE1186.MinustRow039",
+        "SGE1186.MinustRow040",
+        "SGE1186.MinustRow041",
+        "SGE1186.MinustRow042",
+        "SGE1186.MinustRow043",
+        "SGE1186.MinustRow044",
+        "SGE1186.MinustRow045",
+        "SGE1186.MinustRow046",
+        "SGE1186.MinustRow047",
+        "SGE1186.MinustRow048",
+        "SGE1186.MinustRow049",
+        "SGE1186.MinustRow050",
+        "SGE1186.MinustRow051",
+        "SGE1186.MinustRow052",
+        "SGE1186.MinustRow053",
+        "SGE1186.MinustRow054",
+        "SGE1186.MinustRow055",
+        "SGE1186.MinustRow056",
+        "SGE1186.MinustRow057",
+        "SGE1186.MinustRow058",
+        "SGE1186.MinustRow059",
+        "SGE1186.MinustRow060",
+        "SGE1186.MinustRow061",
+        "SGE1186.MinustRow062",
+        "SGE1186.MinustRow063",
+        "SGE1186.PlustRow000",
+        "SGE1186.PlustRow001",
+        "SGE1186.PlustRow002",
+        "SGE1186.PlustRow003",
+        "SGE1186.PlustRow004",
+        "SGE1186.PlustRow005",
+        "SGE1186.PlustRow006",
+        "SGE1186.PlustRow007",
+        "SGE1186.PlustRow008",
+        "SGE1186.PlustRow009",
+        "SGE1186.PlustRow010",
+        "SGE1186.PlustRow011",
+        "SGE1186.PlustRow012",
+        "SGE1186.PlustRow013",
+        "SGE1186.PlustRow014",
+        "SGE1186.PlustRow015",
+        "SGE1186.PlustRow016",
+        "SGE1186.PlustRow017",
+        "SGE1186.PlustRow018",
+        "SGE1186.PlustRow019",
+        "SGE1186.PlustRow020",
+        "SGE1186.PlustRow021",
+        "SGE1186.PlustRow022",
+        "SGE1186.PlustRow023",
+        "SGE1186.PlustRow024",
+        "SGE1186.PlustRow025",
+        "SGE1186.PlustRow026",
+        "SGE1186.PlustRow027",
+        "SGE1186.PlustRow028",
+        "SGE1186.PlustRow029",
+        "SGE1186.PlustRow030",
+        "SGE1186.PlustRow031",
+        "SGE1186.PlustRow032",
+        "SGE1186.PlustRow033",
+        "SGE1186.PlustRow034",
+        "SGE1186.PlustRow035",
+        "SGE1186.PlustRow036",
+        "SGE1186.PlustRow037",
+        "SGE1186.PlustRow038",
+        "SGE1186.PlustRow039",
+        "SGE1186.PlustRow040",
+        "SGE1186.PlustRow041",
+        "SGE1186.PlustRow042",
+        "SGE1186.PlustRow043",
+        "SGE1186.PlustRow044",
+        "SGE1186.PlustRow045",
+        "SGE1186.PlustRow046",
+        "SGE1186.PlustRow047",
+        "SGE1186.PlustRow048",
+        "SGE1186.PlustRow049",
+        "SGE1186.PlustRow050",
+        "SGE1186.PlustRow051",
+        "SGE1186.PlustRow052",
+        "SGE1186.PlustRow053",
+        "SGE1186.PlustRow054",
+        "SGE1186.PlustRow055",
+        "SGE1186.PlustRow056",
+        "SGE1186.PlustRow057",
+        "SGE1186.PlustRow058",
+        "SGE1186.PlustRow059",
+        "SGE1186.PlustRow060",
+        "SGE1186.PlustRow061",
+        "SGE1186.PlustRow062",
+        "SGE1186.PlustRow063",
+        "SGE1186.Weights"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "plus_relation",
+          "qualified_name": "SGE1186.plus_relation",
+          "sig_sha256": "9639142b8234ac9d"
+        },
+        {
+          "kind": "theorem",
+          "name": "minus_relation",
+          "qualified_name": "SGE1186.minus_relation",
+          "sig_sha256": "52f972872713e816"
+        },
+        {
+          "kind": "theorem",
+          "name": "diag_palindrome",
+          "qualified_name": "SGE1186.diag_palindrome",
+          "sig_sha256": "6604acc9fd36aad3"
+        },
+        {
+          "kind": "theorem",
+          "name": "entry_centro",
+          "qualified_name": "SGE1186.entry_centro",
+          "sig_sha256": "ad45c16564441097"
+        },
+        {
+          "kind": "theorem",
+          "name": "centro",
+          "qualified_name": "SGE1186.centro",
+          "sig_sha256": "cccc055cef46cce6"
+        },
+        {
+          "kind": "theorem",
+          "name": "target_psd_real",
+          "qualified_name": "SGE1186.target_psd_real",
+          "sig_sha256": "8b272722e6cdf763"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Erdos1186/Symmetry/SGFull128Data.lean",
+      "family_id": "COMB-1",
+      "license": "CC-BY-4.0",
+      "sha256": "087efc9788f1ac8d78f2a2bdf78eb5481bbb034a228232755a185891dfab74a9",
+      "bytes": 847677,
+      "lines": 142,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "SGBridge"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/OneColumnExtension/OneColumnExtension.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "7e18fb46a8cd902de9dde0866b92154611c3e4646c2b90ce67ba989e5fd58989",
+      "bytes": 33410,
+      "lines": 850,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.Powerset",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Fintype.Sum",
+        "Mathlib.Tactic.DeriveFintype",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.SplitIfs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 55,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "strength_append_iff",
+          "qualified_name": "OneColumnExtension.strength_append_iff",
+          "sig_sha256": "2797ced9f9238f92"
+        },
+        {
+          "kind": "theorem",
+          "name": "extends_iff_splits",
+          "qualified_name": "OneColumnExtension.extends_iff_splits",
+          "sig_sha256": "9b0e3bf7bf2f3f42"
+        },
+        {
+          "kind": "theorem",
+          "name": "side_root",
+          "qualified_name": "OneColumnExtension.Column.side_root",
+          "sig_sha256": "2b0f5bffbe85295d"
+        },
+        {
+          "kind": "theorem",
+          "name": "side_owned",
+          "qualified_name": "OneColumnExtension.Column.side_owned",
+          "sig_sha256": "9c8869eb26062995"
+        },
+        {
+          "kind": "theorem",
+          "name": "owner_root",
+          "qualified_name": "OneColumnExtension.Column.owner_root",
+          "sig_sha256": "48256580aff32f93"
+        },
+        {
+          "kind": "theorem",
+          "name": "owner_owned",
+          "qualified_name": "OneColumnExtension.Column.owner_owned",
+          "sig_sha256": "b83815fcef178b1b"
+        },
+        {
+          "kind": "theorem",
+          "name": "designated_symm",
+          "qualified_name": "OneColumnExtension.designated_symm",
+          "sig_sha256": "6c2f134dabc257e6"
+        },
+        {
+          "kind": "theorem",
+          "name": "designated_ne",
+          "qualified_name": "OneColumnExtension.designated_ne",
+          "sig_sha256": "9a132b9953e77845"
+        },
+        {
+          "kind": "theorem",
+          "name": "entry_false",
+          "qualified_name": "OneColumnExtension.entry_false",
+          "sig_sha256": "eec2c5eed875de1e"
+        },
+        {
+          "kind": "theorem",
+          "name": "entry_true",
+          "qualified_name": "OneColumnExtension.entry_true",
+          "sig_sha256": "c597336cf11d6946"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_clause_class",
+          "qualified_name": "OneColumnExtension.hub_clause_class",
+          "sig_sha256": "e35316ccbea6ae2a"
+        },
+        {
+          "kind": "theorem",
+          "name": "variable_clause_class",
+          "qualified_name": "OneColumnExtension.variable_clause_class",
+          "sig_sha256": "7e430322ed091f25"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_excluded",
+          "qualified_name": "OneColumnExtension.padding_excluded",
+          "sig_sha256": "525f84a0235ec2d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_class",
+          "qualified_name": "OneColumnExtension.clause_class",
+          "sig_sha256": "5af3245c83000693"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_link_class",
+          "qualified_name": "OneColumnExtension.hub_link_class",
+          "sig_sha256": "2bfb5551c8b88a74"
+        },
+        {
+          "kind": "theorem",
+          "name": "link_class",
+          "qualified_name": "OneColumnExtension.link_class",
+          "sig_sha256": "4faca4da039e3fc4"
+        },
+        {
+          "kind": "theorem",
+          "name": "other_hub",
+          "qualified_name": "OneColumnExtension.other_hub",
+          "sig_sha256": "349471122e2945fe"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_nonempty",
+          "qualified_name": "OneColumnExtension.clause_nonempty",
+          "sig_sha256": "ac1a74423dafe148"
+        },
+        {
+          "kind": "theorem",
+          "name": "distinct_clause_witness",
+          "qualified_name": "OneColumnExtension.distinct_clause_witness",
+          "sig_sha256": "c16da36157444243"
+        },
+        {
+          "kind": "theorem",
+          "name": "outside_owner",
+          "qualified_name": "OneColumnExtension.outside_owner",
+          "sig_sha256": "3ee3fc399deaa350"
+        },
+        {
+          "kind": "theorem",
+          "name": "variable_outside",
+          "qualified_name": "OneColumnExtension.variable_outside",
+          "sig_sha256": "0bc536ae8d53adaa"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_outside",
+          "qualified_name": "OneColumnExtension.clause_outside",
+          "sig_sha256": "c14ac7809b21dd0e"
+        },
+        {
+          "kind": "theorem",
+          "name": "link_outside",
+          "qualified_name": "OneColumnExtension.link_outside",
+          "sig_sha256": "1d1e93ccc85bbc39"
+        },
+        {
+          "kind": "theorem",
+          "name": "designated_outside",
+          "qualified_name": "OneColumnExtension.designated_outside",
+          "sig_sha256": "28bc587995461c6a"
+        },
+        {
+          "kind": "theorem",
+          "name": "zeroSet_small",
+          "qualified_name": "OneColumnExtension.zeroSet_small",
+          "sig_sha256": "75130d1321f17451"
+        },
+        {
+          "kind": "theorem",
+          "name": "zeroSet_independent",
+          "qualified_name": "OneColumnExtension.zeroSet_independent",
+          "sig_sha256": "2c7f27d3bfde77fa"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_triple",
+          "qualified_name": "OneColumnExtension.padding_triple",
+          "sig_sha256": "38d24f39a0fa7023"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_strength",
+          "qualified_name": "OneColumnExtension.hub_strength",
+          "sig_sha256": "7f851c46be92d7ac"
+        },
+        {
+          "kind": "theorem",
+          "name": "pairZeroSet_small",
+          "qualified_name": "OneColumnExtension.pairZeroSet_small",
+          "sig_sha256": "f88f459f849a873d"
+        },
+        {
+          "kind": "theorem",
+          "name": "pairZeroSet_independent",
+          "qualified_name": "OneColumnExtension.pairZeroSet_independent",
+          "sig_sha256": "e8c7761200b1e7cc"
+        },
+        {
+          "kind": "theorem",
+          "name": "pair_padding",
+          "qualified_name": "OneColumnExtension.pair_padding",
+          "sig_sha256": "fb9fe9ac4afb1fe8"
+        },
+        {
+          "kind": "theorem",
+          "name": "satisfying_colour_splits",
+          "qualified_name": "OneColumnExtension.satisfying_colour_splits",
+          "sig_sha256": "8e300f5951546bfa"
+        },
+        {
+          "kind": "theorem",
+          "name": "link_colours_differ",
+          "qualified_name": "OneColumnExtension.link_colours_differ",
+          "sig_sha256": "0205ab21174b5f3f"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_frame",
+          "qualified_name": "OneColumnExtension.hub_frame",
+          "sig_sha256": "ff16afb120698d7f"
+        },
+        {
+          "kind": "theorem",
+          "name": "splitting_colour_satisfies",
+          "qualified_name": "OneColumnExtension.splitting_colour_satisfies",
+          "sig_sha256": "09223cfa3a517779"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_extends_iff",
+          "qualified_name": "OneColumnExtension.hub_extends_iff",
+          "sig_sha256": "4100f2c7e691e9db"
+        },
+        {
+          "kind": "theorem",
+          "name": "cube_strength",
+          "qualified_name": "OneColumnExtension.cube_strength",
+          "sig_sha256": "262d9e5e5e2dc580"
+        },
+        {
+          "kind": "theorem",
+          "name": "cube_extends",
+          "qualified_name": "OneColumnExtension.cube_extends",
+          "sig_sha256": "53dc8eeae983241c"
+        },
+        {
+          "kind": "theorem",
+          "name": "oddParity_strength",
+          "qualified_name": "OneColumnExtension.oddParity_strength",
+          "sig_sha256": "95efb8a830900e63"
+        },
+        {
+          "kind": "theorem",
+          "name": "two_row_class_different",
+          "qualified_name": "OneColumnExtension.two_row_class_different",
+          "sig_sha256": "aa209d9eb4fbf23d"
+        },
+        {
+          "kind": "theorem",
+          "name": "oddParity_not_extends",
+          "qualified_name": "OneColumnExtension.oddParity_not_extends",
+          "sig_sha256": "3b850601811f7939"
+        },
+        {
+          "kind": "theorem",
+          "name": "active_of_clause",
+          "qualified_name": "OneColumnExtension.Input.active_of_clause",
+          "sig_sha256": "646d94789e2f8acc"
+        },
+        {
+          "kind": "theorem",
+          "name": "cleaned_three",
+          "qualified_name": "OneColumnExtension.Input.cleaned_three",
+          "sig_sha256": "04d033173300d615"
+        },
+        {
+          "kind": "theorem",
+          "name": "cleaned_distinct",
+          "qualified_name": "OneColumnExtension.Input.cleaned_distinct",
+          "sig_sha256": "bfa6772f3363dc16"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_nonempty",
+          "qualified_name": "OneColumnExtension.Input.clause_nonempty",
+          "sig_sha256": "acadec972715ce77"
+        },
+        {
+          "kind": "theorem",
+          "name": "cleaned_satisfiable_iff",
+          "qualified_name": "OneColumnExtension.Input.cleaned_satisfiable_iff",
+          "sig_sha256": "03274c2c39be5e7e"
+        },
+        {
+          "kind": "theorem",
+          "name": "empty_source_satisfiable",
+          "qualified_name": "OneColumnExtension.Input.empty_source_satisfiable",
+          "sig_sha256": "746a9bfa4e766a7c"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_strength",
+          "qualified_name": "OneColumnExtension.Input.output_strength",
+          "sig_sha256": "98bda51ef3e07e4c"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_extends_iff",
+          "qualified_name": "OneColumnExtension.Input.output_extends_iff",
+          "sig_sha256": "98b3bf04d8830034"
+        },
+        {
+          "kind": "theorem",
+          "name": "toSets_wellFormed",
+          "qualified_name": "OneColumnExtension.ListedInput.toSets_wellFormed",
+          "sig_sha256": "8366088fef4ab786"
+        },
+        {
+          "kind": "theorem",
+          "name": "toSets_colouring_iff",
+          "qualified_name": "OneColumnExtension.ListedInput.toSets_colouring_iff",
+          "sig_sha256": "903f4de74082a6e0"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_strength",
+          "qualified_name": "OneColumnExtension.ListedInput.output_strength",
+          "sig_sha256": "558350e0bad06560"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_extends_iff",
+          "qualified_name": "OneColumnExtension.ListedInput.output_extends_iff",
+          "sig_sha256": "1d5edf1df5908f78"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_copies_distinct",
+          "qualified_name": "OneColumnExtension.padding_copies_distinct",
+          "sig_sha256": "37da8ef2837c7332"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_copies_identical",
+          "qualified_name": "OneColumnExtension.padding_copies_identical",
+          "sig_sha256": "f39dfd0227738b25"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Tooling/CertifiedReductions.lean",
+      "family_id": "TOOL-1",
+      "license": "CC-BY-4.0",
+      "sha256": "f83b86c086dd149a19847979deea0d3940b071a6a282c7f52521fb610a5401f3",
+      "bytes": 22117,
+      "lines": 486,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.Convex.Combination",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.GroupTheory.Perm.Sign",
+        "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+        "Mathlib.RepresentationTheory.Basic",
+        "Mathlib.Tactic"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 34,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "average_const",
+          "qualified_name": "CertifiedReductions.average_const",
+          "sig_sha256": "91b6dd1b2a6007a9"
+        },
+        {
+          "kind": "theorem",
+          "name": "average_add",
+          "qualified_name": "CertifiedReductions.average_add",
+          "sig_sha256": "7c4986ce5cbd57d1"
+        },
+        {
+          "kind": "theorem",
+          "name": "average_sub",
+          "qualified_name": "CertifiedReductions.average_sub",
+          "sig_sha256": "163c92334673cfb1"
+        },
+        {
+          "kind": "theorem",
+          "name": "average_mulLeft",
+          "qualified_name": "CertifiedReductions.average_mulLeft",
+          "sig_sha256": "59aec865b80339e5"
+        },
+        {
+          "kind": "theorem",
+          "name": "linear_average",
+          "qualified_name": "CertifiedReductions.linear_average",
+          "sig_sha256": "41fa05ca860f8af2"
+        },
+        {
+          "kind": "theorem",
+          "name": "affine_average",
+          "qualified_name": "CertifiedReductions.affine_average",
+          "sig_sha256": "1114a9e3090ef2a5"
+        },
+        {
+          "kind": "theorem",
+          "name": "average_orbit_fixed",
+          "qualified_name": "CertifiedReductions.average_orbit_fixed",
+          "sig_sha256": "ac38074a28e7fba4"
+        },
+        {
+          "kind": "theorem",
+          "name": "average_orbit_of_invariant",
+          "qualified_name": "CertifiedReductions.average_orbit_of_invariant",
+          "sig_sha256": "412b318b99382279"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_invariant_solution",
+          "qualified_name": "CertifiedReductions.exists_invariant_solution",
+          "sig_sha256": "be700c2f116f146b"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_solution_iff_invariant",
+          "qualified_name": "CertifiedReductions.exists_solution_iff_invariant",
+          "sig_sha256": "148554816f93ec21"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_invariant_solution_rep",
+          "qualified_name": "CertifiedReductions.exists_invariant_solution_rep",
+          "sig_sha256": "be4c2c116a89dd0d"
+        },
+        {
+          "kind": "theorem",
+          "name": "card_ne_zero_zmod_two_of_odd",
+          "qualified_name": "CertifiedReductions.card_ne_zero_zmod_two_of_odd",
+          "sig_sha256": "ee6ffee89b3d2420"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_invariant_solution_zmod_two",
+          "qualified_name": "CertifiedReductions.exists_invariant_solution_zmod_two",
+          "sig_sha256": "2324410fb8da97ee"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_fixed_point_affineSubspace",
+          "qualified_name": "CertifiedReductions.exists_fixed_point_affineSubspace",
+          "sig_sha256": "6013932784c60c26"
+        },
+        {
+          "kind": "theorem",
+          "name": "permAct_apply",
+          "qualified_name": "CertifiedReductions.permAct_apply",
+          "sig_sha256": "cacf8695c054f9e2"
+        },
+        {
+          "kind": "theorem",
+          "name": "card_perm_fin_two",
+          "qualified_name": "CertifiedReductions.card_perm_fin_two",
+          "sig_sha256": "db34d7df6f259f50"
+        },
+        {
+          "kind": "theorem",
+          "name": "invariantSolutionPrincipleNoCard_false",
+          "qualified_name": "CertifiedReductions.invariantSolutionPrincipleNoCard_false",
+          "sig_sha256": "a126450aba4d588f"
+        },
+        {
+          "kind": "theorem",
+          "name": "card_perm_fin_two_eq_zero",
+          "qualified_name": "CertifiedReductions.card_perm_fin_two_eq_zero",
+          "sig_sha256": "a17c3273e2c27eca"
+        },
+        {
+          "kind": "theorem",
+          "name": "card_ne_zero_real",
+          "qualified_name": "CertifiedReductions.card_ne_zero_real",
+          "sig_sha256": "825d8bfe71e8d708"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_fixed_point_convex",
+          "qualified_name": "CertifiedReductions.exists_fixed_point_convex",
+          "sig_sha256": "306f7b545ff6d411"
+        },
+        {
+          "kind": "theorem",
+          "name": "nonempty_iff_fixed_point_convex",
+          "qualified_name": "CertifiedReductions.nonempty_iff_fixed_point_convex",
+          "sig_sha256": "0abf72d4a9efeebf"
+        },
+        {
+          "kind": "theorem",
+          "name": "signAct_apply",
+          "qualified_name": "CertifiedReductions.signAct_apply",
+          "sig_sha256": "60bf0f6f5dcf5cc0"
+        },
+        {
+          "kind": "theorem",
+          "name": "fixedPointPrincipleNoConvexity_false",
+          "qualified_name": "CertifiedReductions.fixedPointPrincipleNoConvexity_false",
+          "sig_sha256": "ba50bb27f2429281"
+        },
+        {
+          "kind": "theorem",
+          "name": "findsOnly_sound",
+          "qualified_name": "CertifiedReductions.findsOnly_sound",
+          "sig_sha256": "a60d858873297509"
+        },
+        {
+          "kind": "theorem",
+          "name": "findsOnly_not_complete",
+          "qualified_name": "CertifiedReductions.findsOnly_not_complete",
+          "sig_sha256": "2fa5eed615ac6153"
+        },
+        {
+          "kind": "theorem",
+          "name": "findsOnlyConverse_false",
+          "qualified_name": "CertifiedReductions.findsOnlyConverse_false",
+          "sig_sha256": "59925cf76fb53dd1"
+        },
+        {
+          "kind": "theorem",
+          "name": "findsOnly_not_licenses_impossible",
+          "qualified_name": "CertifiedReductions.findsOnly_not_licenses_impossible",
+          "sig_sha256": "672f6b1696e54cf3"
+        },
+        {
+          "kind": "theorem",
+          "name": "licenses_impossible_iff",
+          "qualified_name": "CertifiedReductions.licenses_impossible_iff",
+          "sig_sha256": "a2565d6f43475a81"
+        },
+        {
+          "kind": "theorem",
+          "name": "unverified_licenses_nothing",
+          "qualified_name": "CertifiedReductions.unverified_licenses_nothing",
+          "sig_sha256": "e58a58e91d4b353f"
+        },
+        {
+          "kind": "theorem",
+          "name": "licenses_sound",
+          "qualified_name": "CertifiedReductions.licenses_sound",
+          "sig_sha256": "6d98668a564daaa7"
+        },
+        {
+          "kind": "theorem",
+          "name": "findsOnly_promise_not_impossible",
+          "qualified_name": "CertifiedReductions.findsOnly_promise_not_impossible",
+          "sig_sha256": "8fcd81ccf178bbc0"
+        },
+        {
+          "kind": "theorem",
+          "name": "unverified_promise_not_found",
+          "qualified_name": "CertifiedReductions.unverified_promise_not_found",
+          "sig_sha256": "ded782846d69a08d"
+        },
+        {
+          "kind": "theorem",
+          "name": "exactLinear_promise",
+          "qualified_name": "CertifiedReductions.exactLinear_promise",
+          "sig_sha256": "2c85d61a4849b115"
+        },
+        {
+          "kind": "theorem",
+          "name": "exactConvex_promise",
+          "qualified_name": "CertifiedReductions.exactConvex_promise",
+          "sig_sha256": "ce673b44e0e01101"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/TransferChain/MartysColumn.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "8e2433f65681122762c7844c14c87ef3003d4b58e2326b0a0b79d3b941453d26",
+      "bytes": 33341,
+      "lines": 850,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.Powerset",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Fintype.Sum",
+        "Mathlib.Tactic.DeriveFintype",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.SplitIfs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 55,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "strength_append_iff",
+          "qualified_name": "MartysColumn.strength_append_iff",
+          "sig_sha256": "2797ced9f9238f92"
+        },
+        {
+          "kind": "theorem",
+          "name": "extends_iff_splits",
+          "qualified_name": "MartysColumn.extends_iff_splits",
+          "sig_sha256": "9b0e3bf7bf2f3f42"
+        },
+        {
+          "kind": "theorem",
+          "name": "side_root",
+          "qualified_name": "MartysColumn.Column.side_root",
+          "sig_sha256": "2b0f5bffbe85295d"
+        },
+        {
+          "kind": "theorem",
+          "name": "side_owned",
+          "qualified_name": "MartysColumn.Column.side_owned",
+          "sig_sha256": "9c8869eb26062995"
+        },
+        {
+          "kind": "theorem",
+          "name": "owner_root",
+          "qualified_name": "MartysColumn.Column.owner_root",
+          "sig_sha256": "48256580aff32f93"
+        },
+        {
+          "kind": "theorem",
+          "name": "owner_owned",
+          "qualified_name": "MartysColumn.Column.owner_owned",
+          "sig_sha256": "b83815fcef178b1b"
+        },
+        {
+          "kind": "theorem",
+          "name": "designated_symm",
+          "qualified_name": "MartysColumn.designated_symm",
+          "sig_sha256": "6c2f134dabc257e6"
+        },
+        {
+          "kind": "theorem",
+          "name": "designated_ne",
+          "qualified_name": "MartysColumn.designated_ne",
+          "sig_sha256": "9a132b9953e77845"
+        },
+        {
+          "kind": "theorem",
+          "name": "entry_false",
+          "qualified_name": "MartysColumn.entry_false",
+          "sig_sha256": "eec2c5eed875de1e"
+        },
+        {
+          "kind": "theorem",
+          "name": "entry_true",
+          "qualified_name": "MartysColumn.entry_true",
+          "sig_sha256": "c597336cf11d6946"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_clause_class",
+          "qualified_name": "MartysColumn.hub_clause_class",
+          "sig_sha256": "e35316ccbea6ae2a"
+        },
+        {
+          "kind": "theorem",
+          "name": "variable_clause_class",
+          "qualified_name": "MartysColumn.variable_clause_class",
+          "sig_sha256": "7e430322ed091f25"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_excluded",
+          "qualified_name": "MartysColumn.padding_excluded",
+          "sig_sha256": "525f84a0235ec2d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_class",
+          "qualified_name": "MartysColumn.clause_class",
+          "sig_sha256": "5af3245c83000693"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_link_class",
+          "qualified_name": "MartysColumn.hub_link_class",
+          "sig_sha256": "2bfb5551c8b88a74"
+        },
+        {
+          "kind": "theorem",
+          "name": "link_class",
+          "qualified_name": "MartysColumn.link_class",
+          "sig_sha256": "4faca4da039e3fc4"
+        },
+        {
+          "kind": "theorem",
+          "name": "other_hub",
+          "qualified_name": "MartysColumn.other_hub",
+          "sig_sha256": "349471122e2945fe"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_nonempty",
+          "qualified_name": "MartysColumn.clause_nonempty",
+          "sig_sha256": "ac1a74423dafe148"
+        },
+        {
+          "kind": "theorem",
+          "name": "distinct_clause_witness",
+          "qualified_name": "MartysColumn.distinct_clause_witness",
+          "sig_sha256": "c16da36157444243"
+        },
+        {
+          "kind": "theorem",
+          "name": "outside_owner",
+          "qualified_name": "MartysColumn.outside_owner",
+          "sig_sha256": "3ee3fc399deaa350"
+        },
+        {
+          "kind": "theorem",
+          "name": "variable_outside",
+          "qualified_name": "MartysColumn.variable_outside",
+          "sig_sha256": "0bc536ae8d53adaa"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_outside",
+          "qualified_name": "MartysColumn.clause_outside",
+          "sig_sha256": "c14ac7809b21dd0e"
+        },
+        {
+          "kind": "theorem",
+          "name": "link_outside",
+          "qualified_name": "MartysColumn.link_outside",
+          "sig_sha256": "1d1e93ccc85bbc39"
+        },
+        {
+          "kind": "theorem",
+          "name": "designated_outside",
+          "qualified_name": "MartysColumn.designated_outside",
+          "sig_sha256": "28bc587995461c6a"
+        },
+        {
+          "kind": "theorem",
+          "name": "zeroSet_small",
+          "qualified_name": "MartysColumn.zeroSet_small",
+          "sig_sha256": "75130d1321f17451"
+        },
+        {
+          "kind": "theorem",
+          "name": "zeroSet_independent",
+          "qualified_name": "MartysColumn.zeroSet_independent",
+          "sig_sha256": "2c7f27d3bfde77fa"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_triple",
+          "qualified_name": "MartysColumn.padding_triple",
+          "sig_sha256": "38d24f39a0fa7023"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_strength",
+          "qualified_name": "MartysColumn.hub_strength",
+          "sig_sha256": "7f851c46be92d7ac"
+        },
+        {
+          "kind": "theorem",
+          "name": "pairZeroSet_small",
+          "qualified_name": "MartysColumn.pairZeroSet_small",
+          "sig_sha256": "f88f459f849a873d"
+        },
+        {
+          "kind": "theorem",
+          "name": "pairZeroSet_independent",
+          "qualified_name": "MartysColumn.pairZeroSet_independent",
+          "sig_sha256": "e8c7761200b1e7cc"
+        },
+        {
+          "kind": "theorem",
+          "name": "pair_padding",
+          "qualified_name": "MartysColumn.pair_padding",
+          "sig_sha256": "fb9fe9ac4afb1fe8"
+        },
+        {
+          "kind": "theorem",
+          "name": "satisfying_colour_splits",
+          "qualified_name": "MartysColumn.satisfying_colour_splits",
+          "sig_sha256": "8e300f5951546bfa"
+        },
+        {
+          "kind": "theorem",
+          "name": "link_colours_differ",
+          "qualified_name": "MartysColumn.link_colours_differ",
+          "sig_sha256": "0205ab21174b5f3f"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_frame",
+          "qualified_name": "MartysColumn.hub_frame",
+          "sig_sha256": "ff16afb120698d7f"
+        },
+        {
+          "kind": "theorem",
+          "name": "splitting_colour_satisfies",
+          "qualified_name": "MartysColumn.splitting_colour_satisfies",
+          "sig_sha256": "09223cfa3a517779"
+        },
+        {
+          "kind": "theorem",
+          "name": "hub_extends_iff",
+          "qualified_name": "MartysColumn.hub_extends_iff",
+          "sig_sha256": "4100f2c7e691e9db"
+        },
+        {
+          "kind": "theorem",
+          "name": "cube_strength",
+          "qualified_name": "MartysColumn.cube_strength",
+          "sig_sha256": "262d9e5e5e2dc580"
+        },
+        {
+          "kind": "theorem",
+          "name": "cube_extends",
+          "qualified_name": "MartysColumn.cube_extends",
+          "sig_sha256": "53dc8eeae983241c"
+        },
+        {
+          "kind": "theorem",
+          "name": "oddParity_strength",
+          "qualified_name": "MartysColumn.oddParity_strength",
+          "sig_sha256": "95efb8a830900e63"
+        },
+        {
+          "kind": "theorem",
+          "name": "two_row_class_different",
+          "qualified_name": "MartysColumn.two_row_class_different",
+          "sig_sha256": "aa209d9eb4fbf23d"
+        },
+        {
+          "kind": "theorem",
+          "name": "oddParity_not_extends",
+          "qualified_name": "MartysColumn.oddParity_not_extends",
+          "sig_sha256": "3b850601811f7939"
+        },
+        {
+          "kind": "theorem",
+          "name": "active_of_clause",
+          "qualified_name": "MartysColumn.Input.active_of_clause",
+          "sig_sha256": "646d94789e2f8acc"
+        },
+        {
+          "kind": "theorem",
+          "name": "cleaned_three",
+          "qualified_name": "MartysColumn.Input.cleaned_three",
+          "sig_sha256": "04d033173300d615"
+        },
+        {
+          "kind": "theorem",
+          "name": "cleaned_distinct",
+          "qualified_name": "MartysColumn.Input.cleaned_distinct",
+          "sig_sha256": "bfa6772f3363dc16"
+        },
+        {
+          "kind": "theorem",
+          "name": "clause_nonempty",
+          "qualified_name": "MartysColumn.Input.clause_nonempty",
+          "sig_sha256": "acadec972715ce77"
+        },
+        {
+          "kind": "theorem",
+          "name": "cleaned_satisfiable_iff",
+          "qualified_name": "MartysColumn.Input.cleaned_satisfiable_iff",
+          "sig_sha256": "03274c2c39be5e7e"
+        },
+        {
+          "kind": "theorem",
+          "name": "empty_source_satisfiable",
+          "qualified_name": "MartysColumn.Input.empty_source_satisfiable",
+          "sig_sha256": "746a9bfa4e766a7c"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_strength",
+          "qualified_name": "MartysColumn.Input.output_strength",
+          "sig_sha256": "98bda51ef3e07e4c"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_extends_iff",
+          "qualified_name": "MartysColumn.Input.output_extends_iff",
+          "sig_sha256": "98b3bf04d8830034"
+        },
+        {
+          "kind": "theorem",
+          "name": "toSets_wellFormed",
+          "qualified_name": "MartysColumn.ListedInput.toSets_wellFormed",
+          "sig_sha256": "8366088fef4ab786"
+        },
+        {
+          "kind": "theorem",
+          "name": "toSets_colouring_iff",
+          "qualified_name": "MartysColumn.ListedInput.toSets_colouring_iff",
+          "sig_sha256": "903f4de74082a6e0"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_strength",
+          "qualified_name": "MartysColumn.ListedInput.output_strength",
+          "sig_sha256": "558350e0bad06560"
+        },
+        {
+          "kind": "theorem",
+          "name": "output_extends_iff",
+          "qualified_name": "MartysColumn.ListedInput.output_extends_iff",
+          "sig_sha256": "1d5edf1df5908f78"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_copies_distinct",
+          "qualified_name": "MartysColumn.padding_copies_distinct",
+          "sig_sha256": "37da8ef2837c7332"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_copies_identical",
+          "qualified_name": "MartysColumn.padding_copies_identical",
+          "sig_sha256": "f39dfd0227738b25"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/TransferChain/PaddingBound.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "584487b728f489f265434311552d809d5ee2c8f3d0d61624b4c3f3b77314a125",
+      "bytes": 3870,
+      "lines": 112,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Finset.Powerset",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring",
+        "RowCount"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "choose_two_scaled",
+          "qualified_name": "MartysColumn.TransferBound.choose_two_scaled",
+          "sig_sha256": "fe47579c500f3a49"
+        },
+        {
+          "kind": "theorem",
+          "name": "binomial_sum_scaled",
+          "qualified_name": "MartysColumn.TransferBound.binomial_sum_scaled",
+          "sig_sha256": "e46409e74c929333"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_le_binomial",
+          "qualified_name": "MartysColumn.TransferBound.padding_le_binomial",
+          "sig_sha256": "f1279dc4f792263c"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_bound_cleared",
+          "qualified_name": "MartysColumn.TransferBound.padding_bound_cleared",
+          "sig_sha256": "75969718f71ac652"
+        },
+        {
+          "kind": "theorem",
+          "name": "padding_bound",
+          "qualified_name": "MartysColumn.TransferBound.padding_bound",
+          "sig_sha256": "60e1a400846b69ca"
+        },
+        {
+          "kind": "theorem",
+          "name": "division_convention_equiv",
+          "qualified_name": "MartysColumn.TransferBound.division_convention_equiv",
+          "sig_sha256": "bc31da202e418fe1"
+        },
+        {
+          "kind": "theorem",
+          "name": "row_numerator_div_exact",
+          "qualified_name": "MartysColumn.TransferBound.row_numerator_div_exact",
+          "sig_sha256": "cd6e78cbd7641793"
+        },
+        {
+          "kind": "theorem",
+          "name": "lemma2_row_bound",
+          "qualified_name": "MartysColumn.TransferBound.lemma2_row_bound",
+          "sig_sha256": "bdcb78ede3ddc409"
+        },
+        {
+          "kind": "theorem",
+          "name": "lemma2_main",
+          "qualified_name": "MartysColumn.TransferBound.lemma2_main",
+          "sig_sha256": "79444221d280f79d"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/TransferChain/PaddingFourWitness.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "a12b5bf61ec176e625197a180657c04134dc4368e11b27db0518a8c78a4cf69f",
+      "bytes": 4563,
+      "lines": 128,
+      "zero_mathlib": false,
+      "direct_mathlib_import": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Fintype.BigOperators",
+        "PaddingBound"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 7,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "recover_slots",
+          "qualified_name": "MartysColumn.TransferControl.recover_slots",
+          "sig_sha256": "f41bf9a7c968b003"
+        },
+        {
+          "kind": "theorem",
+          "name": "selectionPadding_injective",
+          "qualified_name": "MartysColumn.TransferControl.selectionPadding_injective",
+          "sig_sha256": "9c9301152bd4fddc"
+        },
+        {
+          "kind": "theorem",
+          "name": "fourSlots_card",
+          "qualified_name": "MartysColumn.TransferControl.fourSlots_card",
+          "sig_sha256": "78d069111994fd57"
+        },
+        {
+          "kind": "theorem",
+          "name": "selections_card",
+          "qualified_name": "MartysColumn.TransferControl.selections_card",
+          "sig_sha256": "70ff88e45fd4e795"
+        },
+        {
+          "kind": "theorem",
+          "name": "paddingFour_lower",
+          "qualified_name": "MartysColumn.TransferControl.paddingFour_lower",
+          "sig_sha256": "8102af9c8df83e18"
+        },
+        {
+          "kind": "theorem",
+          "name": "paddingFour_counterexample",
+          "qualified_name": "MartysColumn.TransferControl.paddingFour_counterexample",
+          "sig_sha256": "3efd056d26b95a03"
+        },
+        {
+          "kind": "theorem",
+          "name": "rowFour_counterexample",
+          "qualified_name": "MartysColumn.TransferControl.rowFour_counterexample",
+          "sig_sha256": "f93784b9ec70724d"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/TransferChain/RowCount.lean",
+      "family_id": "COMB-2",
+      "license": "CC-BY-4.0",
+      "sha256": "9e12f196859cfd3698c12f8224942cf5fa54b5d47ef252e63c85a31c26e6a13b",
+      "bytes": 1954,
+      "lines": 61,
+      "zero_mathlib": false,
+      "direct_mathlib_import": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "MartysColumn"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "column_count",
+          "qualified_name": "MartysColumn.TransferCount.column_count",
+          "sig_sha256": "a66df2e7528e401c"
+        },
+        {
+          "kind": "theorem",
+          "name": "row_count",
+          "qualified_name": "MartysColumn.TransferCount.row_count",
+          "sig_sha256": "3d48231257fc521d"
+        },
+        {
+          "kind": "theorem",
+          "name": "row_count_fin",
+          "qualified_name": "MartysColumn.TransferCount.row_count_fin",
+          "sig_sha256": "29f15b411b42a75f"
+        }
+      ]
+    }
+  ]
+}

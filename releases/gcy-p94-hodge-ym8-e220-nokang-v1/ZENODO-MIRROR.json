@@ -1,0 +1,210 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p94-hodge-ym8-e220-nokang-v1",
+  "version": "1.0.0",
+  "title": "Hodge Conjecture Closure for All Klein 8-Folds Y_m^8 (m >= 2) Without Kang (2016), Conditional on H1-H4, H7, Cited Theorems of Hironaka, Conte-Murre, and Deligne, and gcy-p83 Geometry (Z'' ~_bir Z''_mod and Psi Dominance/Birationality)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:22:14Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24877933",
+    "version_doi": "10.5281/zenodo.24877933",
+    "concept_doi": "10.5281/zenodo.24877932",
+    "record_url": "https://zenodo.org/records/24877933",
+    "doi_url": "https://doi.org/10.5281/zenodo.24877933",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24877933.svg"
+  },
+  "archive": {
+    "filename": "gcy-p94-hodge-ym8-e220-nokang-v1.zip",
+    "size_bytes": 1097980,
+    "sha256": "3cd0168935d540a77e4b6065aa98bf598d1b1fd8e8ff1578625343d37d6dd692",
+    "md5": "d1a5d1f0bdd2a692056e8141b27dd3ef",
+    "download_url": "https://zenodo.org/records/24877933/files/gcy-p94-hodge-ym8-e220-nokang-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p94-hodge-ym8-e220-nokang-v1",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 22,
+    "sha256sums_entries": 21,
+    "crlf_preserved_files": [
+      "inputs/MANIFEST.sha256",
+      "inputs/hodge_nonabelian_certificates.json",
+      "inputs/w110_witnesses.json"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 5,
+    "module_files": [
+      "lean/BridgeProofs.lean",
+      "lean/CertsE220.lean",
+      "lean/HodgeChecker.lean",
+      "lean/PlantedFault.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p94-hodge-ym8-e220-nokang-v1/gcy-p94-hodge-ym8-e220-nokang-v1 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 21,
+    "total_inner_files": 22,
+    "crlf_preserved_files": 3
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 3132,
+      "sha256": "489504396b2a87a6de0ed84025c0a37f0f90667833d08a2236ff3e13b428a4c9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 22504,
+      "sha256": "43ac1c4c8a9493501f9b0f8ee9a8fc5c7250bbfafda4519baa9b4c993af4b1bd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7290,
+      "sha256": "b448158da558490a4b75fe681e7546481163d4ace5a4da5ad612540833898745",
+      "line_ending": "LF"
+    },
+    {
+      "path": "RELEASE-CHECKLIST.md",
+      "size_bytes": 3386,
+      "sha256": "3b2d58d764ab6b84e0e2b6deb8e2997696bb0db2ae838cb44c06f180aca0cb99",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1862,
+      "sha256": "2242fdd281225511a5bd92a6e1c6ac01223585221e7de7163a36e5f3eba27dd8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "inputs/MANIFEST.sha256",
+      "size_bytes": 458,
+      "sha256": "89b74dfa616cf6558887305bc175e0d54a45046f3449fab5b064551c9486adfb",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "inputs/alg1_all_certificates.json",
+      "size_bytes": 5776163,
+      "sha256": "e8c0ed8b0e83a6e21513aee6adf031ade4803b69803e8d16f3f55032baf53065",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "inputs/certs_n8_nokang.json",
+      "size_bytes": 3864628,
+      "sha256": "236d3a1c51bca501f82c496583329151010fc38c518b730ca1b0e89ea270c2db",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "inputs/exceptional_n8.json",
+      "size_bytes": 1901,
+      "sha256": "8ab232f2a439f5f2109440552292bc7d2d8694475f284d677412fd1b4f8d7c94",
+      "line_ending": "LF"
+    },
+    {
+      "path": "inputs/hodge_nonabelian_certificates.json",
+      "size_bytes": 196204,
+      "sha256": "685288cf04631f39c37a9ff7c66ec896a47a714086002bdc4f91b0cc362e6cba",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "inputs/w110_witnesses.json",
+      "size_bytes": 2840,
+      "sha256": "87c4b023b7be3a44d456b14aee4b171a12fa593611433b1afecbfc4e1d34540f",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "lean/BridgeProofs.lean",
+      "size_bytes": 20286,
+      "sha256": "15c596308ff022300f2164482c87e77f48d1e6fcd41399d2af68aa074d50a6b9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CertsE220.lean",
+      "size_bytes": 208380,
+      "sha256": "3aeacbd11fa9451c12bf9c0200a69867c864998236dd75bb27456d0cc9764f69",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/CheckReplay.lean",
+      "size_bytes": 9144,
+      "sha256": "7cfd3061383cf4839ec8239b5a4307c2a720c65ad9a1568b212fa3363f25f231",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HodgeChecker.lean",
+      "size_bytes": 6888,
+      "sha256": "5bbb5c1f8f826ab087c31b6f83225afe0458e77742cca86eccd162750d16f74e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 568,
+      "sha256": "71d39b8963c02fd93e5d26bdee66b20b96e1a51045a8c270623620b3322d48d3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 2389,
+      "sha256": "584aa08f381c0100362e59eca78af2fae189cea562d79ad6ce7b68b77cdf78cc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 246,
+      "sha256": "e469708d74277d53fba44f81fedc631dab498bc4ca36e38e939045929fd81966",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 12558,
+      "sha256": "602a940c0cbb19feec74ee096124f7c56d4d5ece93ffdbcef01f001bdee265d4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_ym8_e220_bridge.py",
+      "size_bytes": 36205,
+      "sha256": "305d88838b5bc87c276103d0edc3543593de77281d8cc4f03ddfeb748a672d31",
+      "line_ending": "LF"
+    }
+  ]
+}

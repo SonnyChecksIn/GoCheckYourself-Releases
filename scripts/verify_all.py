@@ -4,7 +4,7 @@
 Checks every mirrored Zenodo deposit listed in `registry/releases.json`:
   1. Verifies `releases/<slug>/ZENODO-MIRROR.json` parity with `registry/releases.json`.
   2. Verifies 100% of `releases/<slug>/<bundle_root_dir>/SHA256SUMS.txt` bit-for-bit.
-  3. Invokes each deposit's native `scripts/verify_bundle.py` with bytecode writes
+  3. Invokes each deposit's recorded root verifier (default `scripts/verify_bundle.py`) with bytecode writes
      disabled (`-B -O -I` for zero-assert bundles, `-B -I` for frozen legacy bundles
      containing `assert` statements so every legacy check executes).
   4. Emits a structured verification matrix table and optional JSON/log reports.
@@ -179,16 +179,28 @@ def run_one_release(
             raise VerifyError(f"SHA256SUMS failed ({len(sum_errs)} errors)")
         result["sha256sums_ok"] = True
 
-        verifier_path = bundle_root / "scripts" / "verify_bundle.py"
-        require(verifier_path.is_file(), "Missing scripts/verify_bundle.py")
+        verifier_rel = (
+            mirror.get("unpacked_layout", {}).get("verifier_relpath")
+            or rel_entry.get("verification", {}).get("verifier_relpath")
+            or "scripts/verify_bundle.py"
+        )
+        require(
+            isinstance(verifier_rel, str) and not verifier_rel.startswith("/") and ".." not in Path(verifier_rel).parts,
+            f"Unsafe recorded verifier path {verifier_rel!r}",
+        )
+        verifier_path = bundle_root / verifier_rel
+        require(verifier_path.is_file(), f"Missing recorded verifier {verifier_rel}")
         n_asserts, has_skip_lean, has_lean_arg, has_exact_stdlib = inspect_verifier_script(verifier_path)
 
         # Use -B -O -I for zero-assert bundles (proving -O safety); use -B -I for
         # frozen legacy bundles with assert statements so every check executes.
         py_flags = ["-B", "-O", "-I"] if n_asserts == 0 else ["-B", "-I"]
+        # -S (no site-packages) whenever the deposit declares a stdlib-only verifier.
+        if list(rel_entry.get("verification", {}).get("python_dependencies", [])) == ["stdlib"]:
+            py_flags.append("-S")
         result["python_flags"] = " ".join(py_flags)
 
-        cmd = [sys.executable, *py_flags, "scripts/verify_bundle.py"]
+        cmd = [sys.executable, *py_flags, verifier_rel]
         if exact_stdlib and has_exact_stdlib:
             cmd.append("--exact-stdlib")
         run_lean = not skip_lean
@@ -253,7 +265,7 @@ def run_one_release(
         else:
             result["status"] = "FAIL"
             if proc.returncode != 0:
-                result["errors"].append(f"verify_bundle.py exited with code {proc.returncode}")
+                result["errors"].append(f"{verifier_rel} exited with code {proc.returncode}")
     except VerifyError as exc:
         result["errors"].append(str(exc))
         result["status"] = "FAIL"

@@ -1,0 +1,2966 @@
+{
+  "mul_checks": [
+    {
+      "check": "mul_stage1_decomp_u16",
+      "status": "unsat",
+      "time_s": 0.0215
+    },
+    {
+      "check": "mul_stage1_decomp_weakened_fp",
+      "status": "unsat",
+      "time_s": 0.0214
+    },
+    {
+      "check": "mul_stage1_neg_drop_bhi_u8",
+      "status": "sat",
+      "time_s": 0.0269
+    },
+    {
+      "check": "mul_stage1_neg_drop_b_msb",
+      "status": "sat",
+      "time_s": 0.0445
+    },
+    {
+      "check": "mul_stage2_carry_prop",
+      "status": "unsat",
+      "time_s": 5.1194
+    },
+    {
+      "check": "mul_stage2_neg_drop_k0_u16",
+      "status": "sat",
+      "time_s": 6.4091
+    },
+    {
+      "check": "mul_stage2_neg_drop_p0_u8",
+      "status": "sat",
+      "time_s": 3.2085
+    }
+  ],
+  "divrem_checks": [
+    {
+      "check": "neg_drop_rem_lt",
+      "opcode": "divu",
+      "c": "0x3",
+      "status": "sat",
+      "time_s": 0.2776,
+      "b_u64": "0x7",
+      "w1_a": "0x0",
+      "w2_a": "0x1",
+      "spec_a": "0x2"
+    },
+    {
+      "check": "neg_drop_div_by_zero",
+      "opcode": "divu",
+      "c": "0x0",
+      "status": "sat",
+      "time_s": 0.1116,
+      "b_u64": "0x8001000100000001",
+      "w1_a": "0x8001000000000000",
+      "w2_a": "0x8000000100010001",
+      "spec_a": "0xffffffffffffffff"
+    },
+    {
+      "check": "neg_drop_overflow_pin",
+      "opcode": "div",
+      "c": "0xffffffffffffffff",
+      "status": "sat",
+      "time_s": 0.7334,
+      "b_u64": "0x8000000000000000",
+      "w1_a": "0x10000fffe0000",
+      "w2_a": "0x7ffffffeffff0001",
+      "spec_a": "0x8000000000000000"
+    },
+    {
+      "check": "neg_drop_rem_sign_neg",
+      "opcode": "rem",
+      "c": "0x3",
+      "status": "sat",
+      "time_s": 0.4816,
+      "b_u64": "0x7",
+      "w1_a": "0x1",
+      "w2_a": "0xfffffffffffffffe",
+      "spec_a": "0x1"
+    },
+    {
+      "check": "neg_drop_abs_add_zero",
+      "opcode": "divw",
+      "c": "0xfffffffffffffffd",
+      "status": "sat",
+      "time_s": 0.2595,
+      "b_u64": "0xfffffffffffffff9",
+      "w1_a": "0x2",
+      "w2_a": "0x0",
+      "spec_a": "0x2"
+    },
+    {
+      "check": "dual_and_spec_all_divisors_div",
+      "opcode": "div",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 6.4775,
+      "spec_time_s": 5.4626
+    },
+    {
+      "check": "dual_and_spec_all_divisors_divu",
+      "opcode": "divu",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 2.0136,
+      "spec_time_s": 1.9917
+    },
+    {
+      "check": "dual_and_spec_all_divisors_rem",
+      "opcode": "rem",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 5.388,
+      "spec_time_s": 5.3504
+    },
+    {
+      "check": "dual_and_spec_all_divisors_remu",
+      "opcode": "remu",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 1.9901,
+      "spec_time_s": 1.9732
+    },
+    {
+      "check": "dual_and_spec_all_divisors_divw",
+      "opcode": "divw",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 2.6231,
+      "spec_time_s": 2.1693
+    },
+    {
+      "check": "dual_and_spec_all_divisors_remw",
+      "opcode": "remw",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 2.7969,
+      "spec_time_s": 2.1322
+    },
+    {
+      "check": "dual_and_spec_all_divisors_divuw",
+      "opcode": "divuw",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 0.9257,
+      "spec_time_s": 0.9761
+    },
+    {
+      "check": "dual_and_spec_all_divisors_remuw",
+      "opcode": "remuw",
+      "num_spec_divisors": 16,
+      "num_dual_divisors": 7,
+      "dual_all_unsat": true,
+      "spec_all_unsat": true,
+      "dual_time_s": 0.9031,
+      "spec_time_s": 0.8633
+    },
+    {
+      "check": "weakened_caller_no_u16_b_div",
+      "opcode": "div",
+      "c": "0x3",
+      "status": "unsat",
+      "time_s": 1.1186
+    },
+    {
+      "check": "weakened_caller_no_u16_b_divu",
+      "opcode": "divu",
+      "c": "0x3",
+      "status": "unsat",
+      "time_s": 0.4235
+    },
+    {
+      "check": "weakened_caller_no_u16_b_divw",
+      "opcode": "divw",
+      "c": "0x3",
+      "status": "unsat",
+      "time_s": 0.4174
+    },
+    {
+      "check": "weakened_caller_no_u16_b_remw",
+      "opcode": "remw",
+      "c": "0x3",
+      "status": "unsat",
+      "time_s": 0.4931
+    }
+  ],
+  "divrem_runs_184": [
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.1347,
+      "smt2_sha256": "ca54a76e41078aebbf96c645fc0a716300f3953ab8a787112041dfd5a9310132"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.5586,
+      "smt2_sha256": "ee0049f4321c4c1c7f6290cc05c208200e8f66052b88cddb19cabdc27cf8cb28"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.7853,
+      "smt2_sha256": "d63930b2295d6585a547f65a9a8c2e644227bb56fa9b3e1103afcfc32af61c20"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.6745,
+      "smt2_sha256": "8df11245f0729fcbccbb53ad0e2cae78b28d56cfa935bc79f87309daab2faa16"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.3995,
+      "smt2_sha256": "8a54f59dd147f3b57ff088a31b6aaad22c3d8eb79f37b26a758b8aa6e2423bdf"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.9993,
+      "smt2_sha256": "b9ee71c3579364d862dc52ea2b35702923670cb2e804bc4587d32affe4661029"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.6857,
+      "smt2_sha256": "47b8f79d7287962262b75961a896af54a230f6fc8e9526bff2c2a104dc5bb725"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.421,
+      "smt2_sha256": "b5cbada95b1f72459adb74d0c83f46eb5257ac28279f7d9368383e215f467306"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.9559,
+      "smt2_sha256": "fca83f23c6c28b95aab2ff339e8f16cdef4fb1acd0118e26cc6244945abcfd2a"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.1205,
+      "smt2_sha256": "9bdfa7369cd2196a7585f4fb3c3823d131d48165d0e01fb326fe5abed75490d5"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.7298,
+      "smt2_sha256": "3da25d1419b5e3bc7adbd6f93c4506d2234243fe20484cd9fcd94478586c52bf"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.3486,
+      "smt2_sha256": "eb33484e24dabd22587ef9f5ace8e1840cbed2b7e4c5ff51c20ff5581bc08e87"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.8903,
+      "smt2_sha256": "924307ed3c3a18b56c3231b2c5024c8232f3d94dd0409eeca3aba02a45bf4517"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.8123,
+      "smt2_sha256": "ce0b4070521375c0bc6d7142e27170e19c8d7b75e7d5de48741fb9eaeb746397"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.3145,
+      "smt2_sha256": "305661a70e7ade269fc26c61809c4589bba1313d643c0870f3ef66803991d392"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|div|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 3.3952,
+      "smt2_sha256": "7f4f4280064383e0cf1e1699693671dfddf475afe3b1c2c4542791981b53cad8"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.1068,
+      "smt2_sha256": "69afd737d23394d0461a8238983cc04a2716255d15a91b0fa35c5945cacf73c0"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 6.0838,
+      "smt2_sha256": "88ddf32f5376b298d5966d4ae70c05e6fb72334fcfcf8f76b6ce7cab6ba83fcc"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 4.6265,
+      "smt2_sha256": "767f87bcbfc191474c4845688f750436d1d74a29a4ef94114943079d2132f70d"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 4.7198,
+      "smt2_sha256": "c38f5db55293da6cbaf3699c8457e9b6ab687555047b944fd1858815b81193fb"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 6.2457,
+      "smt2_sha256": "7c64c2ea5c6ea400ef8e27a06730f436b0fd012d306d77b6506dacd93a89fc63"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 7.4363,
+      "smt2_sha256": "a6f8efff36f27f043d8ae20dbde16ff8f0e4d9cf3d73602c26e1104cc29f11fd"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|div|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "div",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 10.4569,
+      "smt2_sha256": "ba51247b670c1cacbbb2c428716cb5c45a351d3646a4f45a4af0685e9d262b73"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0873,
+      "smt2_sha256": "c9d3ae8259812571a5a231dff7f7fb6bff71069e3fc294322c42ab85c50c6f50"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8882,
+      "smt2_sha256": "b203c9ab660ca149c364cc15c21312b539d3426fe9fafb5734fbbaa9d8d3d289"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8553,
+      "smt2_sha256": "66e880e933bf9d3e14512ffe416f9533710e4b2af7e20c9f7a1c776b498c87f7"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7031,
+      "smt2_sha256": "753ec15471b9f1be60c44b5e8bf8dae20ce28f51bb7650c5d4d683ee86108ed6"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9281,
+      "smt2_sha256": "15d96d699f35a16517412b696582ee67a35180f00caeb164a63e64eb9bb7d56d"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9029,
+      "smt2_sha256": "aaad07bec3be368e5c3ea8b6ff8c82569f20dcddfe912895081cb739773e6992"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8318,
+      "smt2_sha256": "646ba96d98f34795fe235b28cfd968372bb278c6c4b1935aa226a5594d018b48"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8053,
+      "smt2_sha256": "caf033a54d2e6e370b9de2e2a6a3986aa53b6fa534b4f1e7fe1c212d5d52463c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4514,
+      "smt2_sha256": "a0fdce41ab0df2dd9dbef2f34ca727f0bfb8a243a615bcb988b8baa3676b636b"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7635,
+      "smt2_sha256": "f97178c773f6a10ab8fea0cfa7e22e3ce72e71d6ca39c56cdc7353d1be31ede8"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.6653,
+      "smt2_sha256": "f63a280dcb8408321b62e572223e7a27985ea012af89744c38417f902098166d"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8646,
+      "smt2_sha256": "e2c65dca0f1e69287a3076de9e372c3f8ac4853f91a11ab26f486b82af3ab895"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7363,
+      "smt2_sha256": "20d26e15b922002f4c7f7326fe01ffb008432931eed18be7972f583fd8b8f0c8"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.1146,
+      "smt2_sha256": "2329533858aed99220c95c9362784607ad2042ea5df7d80f6fef0bbebf8376f1"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4752,
+      "smt2_sha256": "aa4d0b46815cda1f798bb96c037dab1b2e4e80690fe045ff083cedb57a4590b1"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7957,
+      "smt2_sha256": "e985391b17713d7af45dee86cc092da971c922a00a09e327429c7f419a94beec"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.1236,
+      "smt2_sha256": "b7b8d71568de99477805eb0566c39d31043ac38f49a81f33ec92a7118aff1401"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.2477,
+      "smt2_sha256": "732dd08e18b49cfd610a91e2a7909601a4710e1acda7d7c54f76be40ea8216a1"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.759,
+      "smt2_sha256": "66ef359f7fe4506f96fa15c0b801ff97661ab0508636887a105c56d423fc4536"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.3604,
+      "smt2_sha256": "96c8b2802a4360adcf36a16af349a7f0fce33629124f4f0b1b69c31181f955e9"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.2233,
+      "smt2_sha256": "1d818cdff9d22f700f4cb675605201b0a75c954bbfde099a63b74925ed862c1e"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.201,
+      "smt2_sha256": "9417038ecf825d48cc892c3efd1926264419f7fe3800a12dbc4014828b3288de"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divu",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.8613,
+      "smt2_sha256": "f844cb37ab01477675ae35a9ca55446c665c7b7e8825526c15f52500391b703f"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.1431,
+      "smt2_sha256": "4e55e7f27b63938b24dafc0a531eb04cd694a762984038a7913de2539c622e72"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.4514,
+      "smt2_sha256": "300bc3c967229266e923059a1a3d1d2f145fff709f07af30156eed7156e5e3e2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.8824,
+      "smt2_sha256": "b360fddd30c30be9392f62483049ea04b72225fcbe63d348c9803c55ce22b86a"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.3361,
+      "smt2_sha256": "8737ea6efb926e17302ed4c8da3b288737973968d6e519087db48c46dde930df"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.6607,
+      "smt2_sha256": "482f71f161266647066da177a43221b1071bb7d445cbdc25f5eaf1423a96d1d9"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.2026,
+      "smt2_sha256": "a0a9d7d7c2ef88d46b1d02d71f3d32f050652c77898e3052d871287593ed9e9a"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.2341,
+      "smt2_sha256": "99b2d94791aae0fe9f14266f9d7405a5a6f5ee18beb97f1f23967a77386cff5b"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.0966,
+      "smt2_sha256": "975816c0bf186e6e46b2eac096be5fcb2bf2d9960ae654f8081e4c3e91ec5830"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.8394,
+      "smt2_sha256": "3f7fb5213dbf63aca81dce1c3cb70c8d6882adf677786fddfdcccfe4ef6cc5f7"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.8067,
+      "smt2_sha256": "f9b0fd0cbe42737e9e55c0768a7889ea9ebd6dc04e42947b2ad6a737fa261569"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.0361,
+      "smt2_sha256": "1f8f5579d3d6c71f6dfbe679f81122851c1e639406c56a207428058969fb274a"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.7197,
+      "smt2_sha256": "2ddfbd1e49790663262fa962fe155bc1cdb38788069069fd20438e113d9fc2cf"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.7216,
+      "smt2_sha256": "abe33994d236ffa85058357dde08d03a38dab8689c94370fc65b0b0907609744"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.9928,
+      "smt2_sha256": "38802ce9e851720e7294eb4ad843991dd36e0c9a48aa18c283be643edde6e795"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.6655,
+      "smt2_sha256": "c7b64cb080011e4fa8264d0ff93fd05ea6cd3afc5ab8211c3c049158d01e56b7"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|rem|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.786,
+      "smt2_sha256": "eda2eb33c4e322bba0f8870389de3ba16af3c696005e1abd7360a39e03926fbb"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.1461,
+      "smt2_sha256": "61143dde831a1c7601b62016ebfa5d2a1d2ac6f03e2f42b2c38a19c8debd8ff2"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 4.6306,
+      "smt2_sha256": "18cfe7819cef0323217875e181dd5acd5b2d59046985642f038622c8dc87cd82"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 6.3559,
+      "smt2_sha256": "2ef7ca45c1457a7b5a09c7479aa4311b64a053643973d80faf39f4cac4705ab2"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 5.6755,
+      "smt2_sha256": "67ce8e88c4719441ab046afeba6a4d23e05ecd1f013922da3175b27d9021aea0"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 3.2496,
+      "smt2_sha256": "3913e76215349dfb9fd24ac44964bdf885357cf5a306265aa223c5ce069d4b00"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 3.699,
+      "smt2_sha256": "3ee44d7263789751145991709fdc85c2c9b431192d12bd84bf956fc273f27db6"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|rem|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "rem",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 5.6631,
+      "smt2_sha256": "51af8fa2ba45a0b682fbfd0a86d9a7057ac1fdb2358a16ebde5c5e32ac647cc3"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0275,
+      "smt2_sha256": "3d7553b603a18587141986f132937ecdc7c8d0c0e9a87c2649c8b85cc82e4281"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9673,
+      "smt2_sha256": "bcf811d2427a1662cd47b1e280f8926086d4a815df28c9d27062c713947c0c30"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7101,
+      "smt2_sha256": "79f57ba754289e96c0baf0597c4767e222040f99100d57b5cb573d7019fb780a"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5407,
+      "smt2_sha256": "68dbb93c2dac5acf42a5697c54d0fd8f11def751075b1d9141d292a727931649"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7319,
+      "smt2_sha256": "423b4dd7dbc698129a1a4c9e69fc1ab3fe8fab29f4f5936af0714414fb97d60c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.699,
+      "smt2_sha256": "5cb1d09e16cbcef8d3792f1bad19b08a78ef1c0bab23a03ca3c58d1752bdaed8"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.6158,
+      "smt2_sha256": "c1cbbbafd6e6c1ac9ae66852d55b06736e8b7d7e234bece4d098bff5807fd37c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5986,
+      "smt2_sha256": "262507a53bc1d9dd9e93044c3612bc7cd13856552413b27cb31dcd483f95c913"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4625,
+      "smt2_sha256": "f6c117f67c63bd93256e7022cc7b09e6b3402f91ebb6f5e36ec58f3082c255fc"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.1844,
+      "smt2_sha256": "3e647f8bee74c3d6efb535101d4cb8edc42017a99405d1ce89dd1df6af0d4673"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.459,
+      "smt2_sha256": "3a6be55e9f5ed33b6a49afab99acb99a8fc270e5eafc7fa773af02062b69dbb6"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8919,
+      "smt2_sha256": "9fa581b842b12fa466b67a2030c7268ee195b5ab1ec2aa43dc48c659f35543f2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.647,
+      "smt2_sha256": "ff49f8f16da9523625ce4460ef4ba36b24b7bedf02957a36edd10d81118f9313"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.993,
+      "smt2_sha256": "43e615ff3ecb9a5f2bf78497def1453959c47dcc02d806764a030dfa52e880d9"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5935,
+      "smt2_sha256": "221d47cb0dd07a8820607d6b5ca587a271756232b91b0188642f1d7d4d8b9bc1"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8947,
+      "smt2_sha256": "e156285c8626125c504afd9860eb6c219e92bb02a269d69e6b57d9730d0b5cca"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0652,
+      "smt2_sha256": "e35e6cf4ab8f0c97e64665dcba29701c4ba4bc5ebb481cffb889fd960e66a2ad"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.5866,
+      "smt2_sha256": "98351a46e71dc15dce5e1115d0e77e62e60c4a25c00753fa39e494b79ebbbdbc"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.7091,
+      "smt2_sha256": "9ec2bc36c473a45659456465c17d730bea3e90d77cf086b28579f17fa4b557bd"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.803,
+      "smt2_sha256": "d87efa36dc22ebad3f4a1c8beb1150feb2c8e6f287db1e9cdb7a2acee6a22830"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.5346,
+      "smt2_sha256": "0f7dd5cd324b08854d1f158b4eb3cb31bf86c166a64e181250bfcf31b3c8f07e"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.1387,
+      "smt2_sha256": "b617431de4028337809b2b1a5ed581364150bf41875b1777facd9832a170ebbc"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remu",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.0774,
+      "smt2_sha256": "e7da1e779ec6df4bccf0bd95653579c779971ea29b0c36db081f1fe4b14187b0"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3394,
+      "smt2_sha256": "c47db78f25be1cf1f73dcb26bdd3d96cb3c3da75724946d059e17feeff82d963"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.8319,
+      "smt2_sha256": "3b7c530a95ec0d6eea504d86933884226fa95481352fd2459a901478d945d7ea"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.3194,
+      "smt2_sha256": "433041d6d96fa9caf8b7355de29b64da2426867c3fddd70417b840bf12d8e209"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9744,
+      "smt2_sha256": "c7aa76dc63b0b7a55e23b917b6b027d1be4045b07ff1ce2dc6f24e6b7ecff27f"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7697,
+      "smt2_sha256": "cfcb10fadfe88d6041d12bcf3636879dbc45aaaa4219de3df205ae1d68f7246d"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5591,
+      "smt2_sha256": "91f22fe6999a899c6d5ea3b5eb9aa292495e3f396a2fb6954d1c484002ae4dd6"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.641,
+      "smt2_sha256": "521c01897f5ab9ab625e0c384a8c638142de91f3b8aee248948e1185fc3582d4"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7189,
+      "smt2_sha256": "518e9a97a801a36c76ad535dab3ff84563dcbb4a2ae00a126bf652d6af54484f"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7594,
+      "smt2_sha256": "e51274cdda1eb7c3af31870dd44c8e97db5ea05e4c63127a0b939d0363002b70"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7493,
+      "smt2_sha256": "3cc06d8b09880d0c1479580dded4d607966bdb783040deafc34bcd459697a416"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5856,
+      "smt2_sha256": "9fac15e12b8662d7656156f9882a4e75ec69e629e652bf12941dd0bfad0af0c4"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7509,
+      "smt2_sha256": "411b49d8a24dfae213c5c6e1d8b5a16a2f5c51d7ab2153cae375983b4f592011"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5395,
+      "smt2_sha256": "c47db78f25be1cf1f73dcb26bdd3d96cb3c3da75724946d059e17feeff82d963"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.0794,
+      "smt2_sha256": "411b49d8a24dfae213c5c6e1d8b5a16a2f5c51d7ab2153cae375983b4f592011"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.319,
+      "smt2_sha256": "c47db78f25be1cf1f73dcb26bdd3d96cb3c3da75724946d059e17feeff82d963"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.756,
+      "smt2_sha256": "411b49d8a24dfae213c5c6e1d8b5a16a2f5c51d7ab2153cae375983b4f592011"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9273,
+      "smt2_sha256": "eb521cae2030f2ae2517fa67ef85b790eaa554c94ff68e44739667240a6e7410"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.465,
+      "smt2_sha256": "46b8ea58f44e5782af5cb9874edf0874a21b909d909cdeaf60e7662ebbbcd6f9"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.8284,
+      "smt2_sha256": "2b673f27e89a6da1f2f44760eb10ab2435a29a56b12510730c51cd46df8c1636"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.4631,
+      "smt2_sha256": "bf89b4d06599ce3e7dee3c78bf07f1cfd95045fcf58c04c51a7d64bfdeb1e467"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 3.0472,
+      "smt2_sha256": "7741a1b83bc0dca0760021e268ac9542b601084175cec9c4f07dd7f02e7e6e82"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9119,
+      "smt2_sha256": "eb521cae2030f2ae2517fa67ef85b790eaa554c94ff68e44739667240a6e7410"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divw",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 3.3875,
+      "smt2_sha256": "a195e88d743e71de89c320bc23000dcc3b9cd3feec3621ad9907e30341c83d12"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3509,
+      "smt2_sha256": "ab856a9c600316da252f886acfbc9a81e1c0e334436efae91901e7e1adc4479c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7208,
+      "smt2_sha256": "7130d595388644c635377d6c63b649470379cb1a6a369b6315da2395844fc65f"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.6501,
+      "smt2_sha256": "1495246f4beab795913170f0c90b8b016bd09c7b0a18d6abdc13316b270c62f4"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5925,
+      "smt2_sha256": "0cb556eb31b1b8ca357d34635baef4308163919668dbabb97b3cc605f862501b"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4226,
+      "smt2_sha256": "de724b28920e6fc5f19a4e417f484e2fadc884ca3e13708f48667384a67671d8"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3978,
+      "smt2_sha256": "80b1ae02e941bc589fc73d36572a5c294e557ba9b88f8528d9dedc121e476aae"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4594,
+      "smt2_sha256": "fb254a784d818ee967462597668c515d2c3f1b5b166833d88bcca4a9d1f51984"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7404,
+      "smt2_sha256": "4f621b7ba3138658119c1553976226a5bf08772ca17487f8ff505517c26558ec"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5954,
+      "smt2_sha256": "6d25b7a8278c397fdde5665fb1b62b34cd2efbb68c4c287a5b4e19233c4b0a3f"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.6192,
+      "smt2_sha256": "ff755dd0b6ea7a17eb3fe77fa6deb46b0f2ef913d84ab1175ad6b9cb8fb850f8"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7128,
+      "smt2_sha256": "3a6279d5435d16b421b1888734a74799944512e5d5d6f07e15f525ab4db8f4c9"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9779,
+      "smt2_sha256": "374665f759c14ddf6fdc007f234bfe2e7744cfc5c399aee2dc98b27940e5e491"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2572,
+      "smt2_sha256": "ab856a9c600316da252f886acfbc9a81e1c0e334436efae91901e7e1adc4479c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.9936,
+      "smt2_sha256": "374665f759c14ddf6fdc007f234bfe2e7744cfc5c399aee2dc98b27940e5e491"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4716,
+      "smt2_sha256": "ab856a9c600316da252f886acfbc9a81e1c0e334436efae91901e7e1adc4479c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.1287,
+      "smt2_sha256": "374665f759c14ddf6fdc007f234bfe2e7744cfc5c399aee2dc98b27940e5e491"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.1307,
+      "smt2_sha256": "23502edee938fdbc03ee39c498d2ac4318392007672d48ad2f9bdaee9de390e5"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.0981,
+      "smt2_sha256": "5f9066fe36b6717e27229bdbc2a3382919df261e025a5123cff9c27c2a2c6426"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.0019,
+      "smt2_sha256": "d25ad7917ef90292939febf4985240126d4ee76f54228fe63e953871ff2b4d50"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.9291,
+      "smt2_sha256": "7b5252b764e679b294598d7318259a1ce72af21c73f6683d0caf85a8a1f6dae0"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 2.329,
+      "smt2_sha256": "98687752f42e44947be147ec19459f1ee9da661ddc527195f8095f225a77fdc9"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7902,
+      "smt2_sha256": "23502edee938fdbc03ee39c498d2ac4318392007672d48ad2f9bdaee9de390e5"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remw",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 3.7923,
+      "smt2_sha256": "b05adcd2277cde7cd74bb24a23f23d6731e42d07e4e2fd554cd5753cfe6b1a0e"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0583,
+      "smt2_sha256": "49420bc68aac34bf18866aea3f847670807ae2ee703911410a21c6644d556bd2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3483,
+      "smt2_sha256": "6fb29ef8916e4714e37596b6add3b8ea290815b35de837dcd54f6faf17539c4b"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3225,
+      "smt2_sha256": "5960f8dce268b0a8c577eaa29efcc33e0c4758b68c673cbf2b283e6c84800b93"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4136,
+      "smt2_sha256": "72be3754cfedadef96cd0fa8fff715ceef11ab4c3fa4940ce5e9c2244f98d0a9"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4099,
+      "smt2_sha256": "be0a31f33391852b144fb21d314c87781876ef752bbfe9f2e67fef3731b6e978"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5275,
+      "smt2_sha256": "d662e9bc4a5187e59a0c6fdddebb173aeb4045093dae67d9ad93883a668205b6"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4271,
+      "smt2_sha256": "99fa079f99d85f648918d283f134810d80829ec15fb5dca94b6e290f6fb307c2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2291,
+      "smt2_sha256": "50e2b0e5f4f75969ad84d42465cbe769a391a37840cc647d6a33296c6b83ff41"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.1938,
+      "smt2_sha256": "a74afd52083e0c45114d182e12964f6d77e70f16dbcbd3617076857620304545"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3638,
+      "smt2_sha256": "3ed76434dad667b956c6ce1870f8412772c61c56b83c8def64f19cb2dda5dc11"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2549,
+      "smt2_sha256": "44055595321558415b052176342c5055781bdb0a42e1b014e3a7e60708f7143c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5679,
+      "smt2_sha256": "8b430dda19c620c992c12b71be7d2c2b2a3ef8eb1613660701244a0e56bdb897"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0627,
+      "smt2_sha256": "49420bc68aac34bf18866aea3f847670807ae2ee703911410a21c6644d556bd2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4978,
+      "smt2_sha256": "8b430dda19c620c992c12b71be7d2c2b2a3ef8eb1613660701244a0e56bdb897"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0274,
+      "smt2_sha256": "49420bc68aac34bf18866aea3f847670807ae2ee703911410a21c6644d556bd2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|divuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2948,
+      "smt2_sha256": "8b430dda19c620c992c12b71be7d2c2b2a3ef8eb1613660701244a0e56bdb897"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2654,
+      "smt2_sha256": "befbfa2478afa33e58ee9b404be975381553cad2480610e4e21c8c1b90805873"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.3311,
+      "smt2_sha256": "692f886ec5fb68d5b58a5481420e53efe800cf30db5715e3db0ff02e25ca30df"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.3396,
+      "smt2_sha256": "82502d00d8a6b197a9dd4f2ee19baa6b0fb9badafd5ceb2f5d534c72b1da118c"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.3619,
+      "smt2_sha256": "a5a9374a4f17a374cbae5252a6ad5d04b78bdcaa2ede5153a4dc4b153776764f"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.0603,
+      "smt2_sha256": "51ae821d7d516b32ff4f09076c7425b398dbf0724d848864cebdffdc6d8cbe74"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2376,
+      "smt2_sha256": "befbfa2478afa33e58ee9b404be975381553cad2480610e4e21c8c1b90805873"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|divuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "divuw",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.7161,
+      "smt2_sha256": "31339842319fb2501d2e9faa4fe3efeff12e63779ebca9ddb21aa7b4f9c97dea"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0387,
+      "smt2_sha256": "1ab6b65dfe2f728a7c6ef666ece90c25ed2fb70b6d1242f5e4cd731f714ef8c7"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5749,
+      "smt2_sha256": "b5fa014df638f0ad8cbc1c16a0e494f8d72860b53c743cd42321b2598a708b0c"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.6242,
+      "smt2_sha256": "6b7d82c4460de4b2cf038ebe473ab2aa9d5a304be2f25954c62d16c2c6d2f132"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4035,
+      "smt2_sha256": "cfbc3faae59ee413290d152c313ad499d603395330d256905392b0eacc7236e2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x7|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x7",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3361,
+      "smt2_sha256": "56df9dd5d6f5efda5b778351a3eecb385d5d0172813c5c507172c102d76d11df"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x7fff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x7fff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3986,
+      "smt2_sha256": "dd6132e73fb3653f0f6348a0eb9e73a826c6caf3254c04d014e7f1c8d13bca97"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x8000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x8000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3234,
+      "smt2_sha256": "565af3469546bf027880ee11a31cca2a8b8d37f72be45c19e30219e0f95bfbce"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0xffff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0xffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4195,
+      "smt2_sha256": "85ee7584f792ded8828c2cce10e885763f9d9235f4968803ff2da4a706b8d2e2"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x10000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x10000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4057,
+      "smt2_sha256": "4390efcabab744b3577ad965b705bf734e0783f414b473e8b7472b7ee43b763e"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x7fffffff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x7fffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.2929,
+      "smt2_sha256": "bae01b024c053c622ac1ddf99e10654ba40177cf72d151c09bd683a1dd92ae52"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4947,
+      "smt2_sha256": "dfb2e40155c76e6b7bab628fc9b33b44782b0106a2e489bc6fcdbdea4d201d6b"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0xffffffff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0xffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4476,
+      "smt2_sha256": "93d469c20c87cebdaf0bad3c3fecf903e144ea52c79ba5ec630876cb6406310d"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x100000000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x100000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0702,
+      "smt2_sha256": "1ab6b65dfe2f728a7c6ef666ece90c25ed2fb70b6d1242f5e4cd731f714ef8c7"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x7fffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4802,
+      "smt2_sha256": "93d469c20c87cebdaf0bad3c3fecf903e144ea52c79ba5ec630876cb6406310d"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.0706,
+      "smt2_sha256": "1ab6b65dfe2f728a7c6ef666ece90c25ed2fb70b6d1242f5e4cd731f714ef8c7"
+    },
+    {
+      "receipt_id": "DivRemChip|spec|remuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "spec",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.3244,
+      "smt2_sha256": "93d469c20c87cebdaf0bad3c3fecf903e144ea52c79ba5ec630876cb6406310d"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0x0|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0x0",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.5272,
+      "smt2_sha256": "9161166d455d243d2b7903cc44989cb4f04bf631ed9110232083c1071e4fa876"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0x1|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0x1",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.0031,
+      "smt2_sha256": "50fefc0c552e643122c4796b1f8b429fc64e8418ea42b1811c27ecb58b475053"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0x2|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0x2",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.3509,
+      "smt2_sha256": "b279607396d44c16bbd9948b72e509bedfc3942aa5d1281fae41e51f67d0e1e2"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0x3|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0x3",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.358,
+      "smt2_sha256": "53165c25ca218eae58dd1f02a36e38bf34a6648aee0da31e18b66ade158a8444"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0x80000000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0x80000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.1122,
+      "smt2_sha256": "221c87d51f265aab52aec83c13ed8a27a77a9e7ce969edca329549f27f33c3d8"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0x8000000000000000",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 0.4989,
+      "smt2_sha256": "9161166d455d243d2b7903cc44989cb4f04bf631ed9110232083c1071e4fa876"
+    },
+    {
+      "receipt_id": "DivRemChip|dual|remuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+      "opcode": "remuw",
+      "query_type": "dual",
+      "divisor": "0xffffffffffffffff",
+      "assumptions": [
+        "assume_u16_b=True",
+        "drop=None",
+        "z3_4.8.12_QF_LIA",
+        "exact_c_q_over_Z"
+      ],
+      "status": "unsat",
+      "time_s": 1.12,
+      "smt2_sha256": "6dbffe7b0a63b012da4b86ca218c805cab2007508ba33529c209bb302314d167"
+    }
+  ]
+}

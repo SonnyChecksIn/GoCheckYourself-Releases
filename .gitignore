@@ -17,6 +17,8 @@ build/
 *.tar
 *.tar.gz
 *.tgz
+# ...except nested zips inside immutable mirrored Zenodo bundles
+!releases/*/*/**/*.zip
 
 # OS / Editor clutter
 .DS_Store

@@ -1,0 +1,11 @@
+Run 2026-12-03, cloud workspace, python3 -I, stdlib only. Script: php_rank_check_rref.py (order-independent F2 rank).
+Result agrees with php_rank_check-OUTPUT.txt (same folder) (rank 15 on all 200 sampled designs of PHP^5_4, d=3).
+m=3 n=2 d=2: no design (1 in degree-2 span)
+m=3 n=2 d=3: no design (1 in degree-3 span)
+m=4 n=3 d=3: no design (1 in degree-3 span)
+m=5 n=4 d=3: vars=20 monomials=1351 design-space dim=95 (200 sampled) rank histogram={15: 200}
+m=4 n=3 d=4: no design (1 in degree-4 span)
+
+real	0m3.148s
+user	0m1.517s
+sys	0m0.008s

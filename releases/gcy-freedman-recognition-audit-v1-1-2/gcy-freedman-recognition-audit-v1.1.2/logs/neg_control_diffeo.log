@@ -1,0 +1,7 @@
+lean/GcyFreedmanNegControl.lean:19:2: error: Type mismatch
+  OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy heq
+has type
+  Nonempty (M ≃ₜ OAI.Yamabe.Sphere4)
+but is expected to have type
+  Nonempty (M ≃ₘ⟮𝓡 4, 𝓡 4⟯ ↑(Metric.sphere 0 1))
+NEG_CONTROL_RC=1

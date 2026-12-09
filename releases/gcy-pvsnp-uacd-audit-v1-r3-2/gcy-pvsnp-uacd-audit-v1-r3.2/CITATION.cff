@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Clean-Room Audit of zizorobotics/pvsnp (UACD GF(3) Degree-4 Closure)"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:PVSNP-AUDIT-VERDICT] (OPEN): zizorobotics/pvsnp's P = NP claim remains unestablished (CLAIMED), and this deposit does not claim to establish or refute P = NP or P != NP; third-party Lean kernels and external peer review remain OPEN.
+  [CLAIM:PVSNP-LEAN-AUDIT] (COMPUTED): Historical reported WSL2 session results state all 25 active Lean 4.31.0 library targets built and passed lake env leanchecker (exit 0); archived logs pin 0 unsafe and 0 non-standard axioms across 2,757 audited declarations.
+  [CLAIM:PVSNP-TSEITIN-COUNTEREXAMPLES] (COMPUTED): By mod-2 parity contradiction (Tseitin_K44 also exhaustive 2^16 = 65,536 UNSAT), Tseitin_K44, Tseitin_K55_minus_M, and Tseitin_Bip66_4reg are UNSAT, yet stabilize in historical EquationClosure (verify_closed = True) and return UNDECIDED in quartic_bridge_SAT.py.
+  [CLAIM:PVSNP-LITERATURE-CITED] (CITED): Lauria-Nordstrom (CCC 2017, Thm 4.1/Cor 4.2), Conneryd et al. (FOCS 2023, Thms 1.1-1.2), and Buss-Grigoriev-Impagliazzo-Pitassi (JCSS 2001, Thm 3.3/Cor 3.4) establish Omega(n) PC degree lower bounds.
+  [CLAIM:PVSNP-PROVED-FOUNDATIONS] (PROVED): Tseitin_K44 is exhaustively proved UNSAT over all 2^16 = 65,536 assignments (with K55_minus_M and Bip66_4reg UNSAT by mod-2 parity), and sorted-tuple injection proves M_4(n) <= C(n+4, 4) <= (n+1)^4 <= 5(n+1)^4 for all n >= 0 on the mathematical set of distinct normal-form monomials (spot-checked for 0 <= n <= 40; not an offline Lean list replay).
+# GCY-SUMMARY:citation_abs:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.0.13"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "proof complexity"
+  - "Polynomial Calculus"
+  - "Lean 4"
+  - "3-colouring"
+  - "Tseitin"
+  - "audit"
+preferred-citation:
+  type: report
+  title: "Clean-Room Audit of zizorobotics/pvsnp (UACD GF(3) Degree-4 Closure)"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Prepared for archival deposit (GCY bundle gcy-pvsnp-uacd-audit-v1-r3.2, DRAFT)."
+references:
+  - type: software
+    title: "zizorobotics/pvsnp"
+    authors: [{family-names: "Ramadan", given-names: "Ziad"}]
+    url: "https://github.com/zizorobotics/pvsnp"
+    commit: "bd8740e2c2723a465e01706efa9f41aec5ef0aeb"
+    license: Apache-2.0

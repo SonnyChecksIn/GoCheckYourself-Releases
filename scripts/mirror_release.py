@@ -55,7 +55,7 @@ DEFAULT_REPO = "SonnyChecksIn/GoCheckYourself-Releases"
 SLUG_RE = re.compile(r"^gcy-[a-z0-9-]+$")
 RECORD_ID_RE = re.compile(r"^[0-9]+$")
 DOI_RE = re.compile(r"^10\.5281/zenodo\.[0-9]+$")
-SEMVER_RE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+$")
+SEMVER_RE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$")
 DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 JUNK_PATTERNS = ("__pycache__", ".pyc", ".pyo", ".olean", ".ilean", ".DS_Store", "Thumbs.db", "__MACOSX")
 
@@ -136,6 +136,25 @@ def verify_unpacked_sha256sums(bundle_root: Path) -> tuple[int, list[str]]:
     return len(entries), on_disk
 
 
+VERIFIER_CANDIDATES = (
+    "scripts/verify_bundle.py",
+    "verify.py",
+    "scripts/verify_receipts.py",
+    "scripts/verify_phase3_offline.py",
+    "scripts/verify_library.py",
+)
+
+
+def detect_verifier(bundle_root: Path) -> str:
+    """Return the bundle's declared root verifier (fixed priority order, then a single top-level verify*.py)."""
+    for cand in VERIFIER_CANDIDATES:
+        if (bundle_root / cand).is_file():
+            return cand
+    top = sorted(p.name for p in bundle_root.glob("verify*.py") if p.is_file())
+    require(len(top) == 1, f"No unambiguous verifier in {bundle_root.name} (top-level verify*.py: {top})")
+    return top[0]
+
+
 def inspect_bundle(bundle_root: Path) -> dict[str, Any]:
     """Auto-detect manuscript, verifier capabilities, Lean modules, and file inventory."""
     inner_files: list[dict[str, Any]] = []
@@ -178,9 +197,8 @@ def inspect_bundle(bundle_root: Path) -> dict[str, Any]:
     else:
         manuscript_rel = "README.md"
 
-    verifier_rel = "scripts/verify_bundle.py"
+    verifier_rel = detect_verifier(bundle_root)
     verifier_path = bundle_root / verifier_rel
-    require(verifier_path.is_file(), f"Missing standard verifier {verifier_rel} in {bundle_root.name}")
     vb_src = verifier_path.read_text(encoding="utf-8")
     tree = ast.parse(vb_src)
     vb_asserts = sum(1 for node in ast.walk(tree) if isinstance(node, ast.Assert))
@@ -227,12 +245,14 @@ def extract_zip_cleanly(zip_path: Path, slug_dir: Path) -> tuple[str, int, str, 
         require(len(names) > 0, "Zip archive contains no files")
 
         top_dirs: set[str] = set()
+        # Flat archives (files at the zip root) are unpacked under a root folder named after the slug.
+        flat = any(len(n.split("/")) == 1 for n in names)
+        prefix = (slug_dir.name + "/") if flat else ""
         for name in names:
             require(not name.startswith("/") and ".." not in Path(name).parts, f"Unsafe zip member path: {name}")
             for junk in JUNK_PATTERNS:
                 require(junk not in name, f"Disallowed junk entry inside zip: {name}")
-            parts = name.split("/")
-            require(len(parts) >= 2, f"Expected single top-level root folder in zip, found bare file: {name}")
+            parts = (prefix + name).split("/")
             top_dirs.add(parts[0])
 
         require(len(top_dirs) == 1, f"Zip must have exactly 1 top-level directory, found {sorted(top_dirs)}")
@@ -244,7 +264,7 @@ def extract_zip_cleanly(zip_path: Path, slug_dir: Path) -> tuple[str, int, str, 
             shutil.rmtree(target_bundle_dir)
 
         for name in names:
-            dest = slug_dir / Path(*name.split("/"))
+            dest = slug_dir / Path(*(prefix + name).split("/"))
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(zf.read(name))
 
@@ -350,20 +370,22 @@ def mirror_one(args: argparse.Namespace) -> dict[str, Any]:
     }
 
     ver_in = dict(meta.get("verification", {}))
-    default_cmd = f"cd releases/{slug}/{bundle_root_name} && python -O -I scripts/verify_bundle.py"
+    vrel = inspected["verifier_relpath"]
+    default_cmd = f"cd releases/{slug}/{bundle_root_name} && python -O -I {vrel}"
     skip_cmd = (
-        f"cd releases/{slug}/{bundle_root_name} && python -O -I scripts/verify_bundle.py --skip-lean"
+        f"cd releases/{slug}/{bundle_root_name} && python -O -I {vrel} --skip-lean"
         if inspected["skip_lean_supported"]
         else None
     )
     exact_cmd = (
-        f"cd releases/{slug}/{bundle_root_name} && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean"
+        f"cd releases/{slug}/{bundle_root_name} && python -O -I {vrel} --exact-stdlib --skip-lean"
         if inspected["exact_stdlib_supported"]
         else None
     )
     verification_info: dict[str, Any] = {
         "gcy_tier": int(ver_in.get("gcy_tier", 5)),
         "command": ver_in.get("command", default_cmd),
+        "verifier_relpath": vrel,
         "skip_lean_command": ver_in.get("skip_lean_command", skip_cmd),
         "skip_lean_supported": bool(inspected["skip_lean_supported"]),
         "python_dependencies": ver_in.get("python_dependencies", inspected["python_dependencies"]),

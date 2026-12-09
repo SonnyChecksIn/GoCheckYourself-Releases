@@ -1,0 +1,6 @@
+GcyIspNegControl.lean:15:2: error: Type mismatch
+  Solution.onL2
+has type
+  Statement.OnL2
+but is expected to have type
+  GcyStrongerNoClosed

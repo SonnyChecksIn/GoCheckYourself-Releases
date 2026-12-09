@@ -45,7 +45,7 @@ MD5_RE = re.compile(r"^[0-9a-f]{32}$")
 DOI_RE = re.compile(r"^10\.5281/zenodo\.[0-9]+$")
 HTTPS_RE = re.compile(r"^https://[^\s\"'<>]+$")
 SLUG_RE = re.compile(r"^gcy-[a-z0-9-]+$")
-SEMVER_RE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+$")
+SEMVER_RE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$")
 DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 UTC_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$")
 VALID_EVIDENCE_TAGS = {"PROVED", "COMPUTED", "CONDITIONAL", "CITED", "CONJECTURED", "OPEN"}
@@ -160,6 +160,46 @@ LOCAL_PATH_RE = re.compile(
     re.I,
 )
 
+# Private-identity patterns: hard errors EVERYWHERE (including immutable sealed payloads).
+# The only allow-listed token is the exact cited-author surname below.
+IDENTITY_RE = re.compile(
+    r"(?:"
+    + "|".join(
+        [
+            _join(("jo", "shua")),
+            r"\b" + _join(("ba", "uer")) + r"\b",
+            _join(("is", "wt")) + r"\.ca",
+            _join(("@", "gm", "ail")),
+            _join(("/ho", "me/", "son", "ny")),
+            _join(("/m", "nt/", "d")) + r"(?![A-Za-z0-9_])",
+            r"[Dd]:\\+" + _join(("Jo", "bs")),
+        ]
+    )
+    + r")",
+    re.I,
+)
+IDENTITY_ALLOWLIST = (_join(("Ba", "uer", "schmidt")),)
+LEGACY_PATH = REPO_ROOT / "registry" / "legacy-hygiene.json"
+
+
+def identity_hits(text: str) -> list[tuple[int, str]]:
+    hits: list[tuple[int, str]] = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        for word in IDENTITY_ALLOWLIST:
+            line = line.replace(word, "")
+        for m in IDENTITY_RE.finditer(line):
+            hits.append((lineno, m.group(0)))
+    return hits
+
+
+def line_hits(text: str, rx: "re.Pattern[str]", rule: str) -> list[dict[str, Any]]:
+    out: list[dict[str, Any]] = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        for _ in rx.finditer(line):
+            out.append({"line": lineno, "rule": rule})
+    return out
+
+
 EXTERNAL_ASSET_RE = re.compile(
     r"(?:<(?:script|img|iframe|audio|video)\b[^>]+https?://|"
     r"<link\b[^>]+rel=['\"]stylesheet['\"][^>]+https?://|"
@@ -256,6 +296,8 @@ def check_no_junk(failures: list[str]) -> int:
         if p.name in ("__pycache__", ".DS_Store", "Thumbs.db", "desktop.ini"):
             failures.append(f"JUNK_ARTIFACT: {rel}")
             junk_hits += 1
+        elif p.is_file() and p.suffix.lower() == ".zip" and rel.startswith("releases/") and len(rel.split("/")) >= 4:
+            continue  # nested zips inside an immutable Zenodo bundle are mirrored as bytes
         elif p.is_file() and p.suffix.lower() in (".pyc", ".pyo", ".olean", ".ilean", ".zip", ".tar"):
             failures.append(f"DISALLOWED_BINARY_OR_CACHE: {rel}")
             junk_hits += 1
@@ -443,7 +485,7 @@ def validate_registry_and_mirrors(failures: list[str]) -> list[dict[str, Any]]:
     return releases
 
 
-def check_hygiene(failures: list[str]) -> dict[str, int]:
+def check_hygiene(failures: list[str], legacy: list[dict[str, Any]]) -> dict[str, int]:
     counts = {
         "files_scanned": 0,
         "repo_authored_files": 0,
@@ -478,45 +520,71 @@ def check_hygiene(failures: list[str]) -> dict[str, int]:
         else:
             counts["repo_authored_files"] += 1
 
-        if not is_license:
-            r_hits = RESTRICTED_WORDS_RE.findall(text)
-            if r_hits:
-                if is_sealed_payload:
-                    counts["sealed_payload_scholarly_or_scanner_refs"] += len(r_hits)
-                else:
+        for lineno, tok in identity_hits(text):
+            failures.append(f"PRIVATE_IDENTITY in {rel}:{lineno}: {tok!r}")
+
+        if rel == "registry/legacy-hygiene.json":
+            continue  # records paths of immutable bytes; only the identity hard-check applies
+        if is_sealed_payload:
+            slug_name = rel_parts[1]
+            file_in = "/".join(rel_parts[2:])
+            rules = [
+                ("VENDOR_NAME", VENDOR_NAMES_RE),
+                ("PRIVATE_METHOD", PRIVATE_METHOD_RE),
+                ("PII_OR_EMAIL", PII_RE),
+                ("LOCAL_PATH", LOCAL_PATH_RE),
+                ("HYPE_WORD", HYPE_WORDS_RE),
+            ]
+            if not is_license:
+                rules.insert(0, ("RESTRICTED_WORD", RESTRICTED_WORDS_RE))
+            for rule, rx in rules:
+                for h in line_hits(text, rx, rule):
+                    legacy.append({"slug": slug_name, "file": file_in, "line": h["line"], "rule": rule})
+                    counts["sealed_payload_scholarly_or_scanner_refs"] += 1
+            continue_after_sealed = True
+        else:
+            continue_after_sealed = False
+
+        # Generated pages quote public Zenodo titles and summaries verbatim. Vendor names,
+        # restricted words and hype words there are recorded as warnings; PII, private-method
+        # and local-path rules stay hard errors, and the identity check above applies everywhere.
+        is_generated_meta = (
+            rel in ("README.md", "registry/releases.json")
+            or rel.startswith("docs/")
+            or (rel.startswith("releases/") and rel.endswith("/ZENODO-MIRROR.json"))
+        )
+        if not continue_after_sealed and is_generated_meta:
+            for rule, rx in (("VENDOR_NAME", VENDOR_NAMES_RE), ("RESTRICTED_WORD", RESTRICTED_WORDS_RE), ("HYPE_WORD", HYPE_WORDS_RE)):
+                for h in line_hits(text, rx, rule):
+                    legacy.append({"slug": "_generated_metadata", "file": rel, "line": h["line"], "rule": rule})
+            for key, rx, label in (
+                ("private_method", PRIVATE_METHOD_RE, "PRIVATE_METHOD"),
+                ("pii", PII_RE, "PII_OR_EMAIL"),
+                ("local_paths", LOCAL_PATH_RE, "LOCAL_PATH"),
+            ):
+                hits = rx.findall(text)
+                if hits:
+                    counts[key] += len(hits)
+                    failures.append(f"{label} in {rel}: {hits[:6]}")
+            continue_after_sealed = True
+
+        if not continue_after_sealed:
+            if not is_license:
+                r_hits = RESTRICTED_WORDS_RE.findall(text)
+                if r_hits:
                     counts["restricted_words"] += len(r_hits)
                     failures.append(f"RESTRICTED_WORD in {rel}: {r_hits[:6]}")
-
-        h_hits = HYPE_WORDS_RE.findall(text)
-        if h_hits:
-            if is_sealed_payload:
-                counts["sealed_payload_scholarly_or_scanner_refs"] += len(h_hits)
-            else:
-                counts["hype_words"] += len(h_hits)
-                failures.append(f"HYPE_WORD in {rel}: {h_hits[:6]}")
-
-        v_hits = VENDOR_NAMES_RE.findall(text)
-        if v_hits:
-            if is_sealed_payload:
-                counts["sealed_payload_scholarly_or_scanner_refs"] += len(v_hits)
-            else:
-                counts["vendor_names"] += len(v_hits)
-                failures.append(f"VENDOR_NAME in {rel}: {v_hits[:6]}")
-
-        pm_hits = PRIVATE_METHOD_RE.findall(text)
-        if pm_hits:
-            counts["private_method"] += len(pm_hits)
-            failures.append(f"PRIVATE_METHOD in {rel}: {pm_hits[:6]}")
-
-        pii_hits = PII_RE.findall(text)
-        if pii_hits:
-            counts["pii"] += len(pii_hits)
-            failures.append(f"PII_OR_EMAIL in {rel}: {pii_hits[:6]}")
-
-        lp_hits = LOCAL_PATH_RE.findall(text)
-        if lp_hits:
-            counts["local_paths"] += len(lp_hits)
-            failures.append(f"LOCAL_PATH in {rel}: {lp_hits[:6]}")
+            for key, rx, label in (
+                ("hype_words", HYPE_WORDS_RE, "HYPE_WORD"),
+                ("vendor_names", VENDOR_NAMES_RE, "VENDOR_NAME"),
+                ("private_method", PRIVATE_METHOD_RE, "PRIVATE_METHOD"),
+                ("pii", PII_RE, "PII_OR_EMAIL"),
+                ("local_paths", LOCAL_PATH_RE, "LOCAL_PATH"),
+            ):
+                hits = rx.findall(text)
+                if hits:
+                    counts[key] += len(hits)
+                    failures.append(f"{label} in {rel}: {hits[:6]}")
 
         if rel.startswith("docs/"):
             ext_hits = EXTERNAL_ASSET_RE.findall(text)
@@ -597,7 +665,18 @@ def main() -> int:
     ast_asserts = check_ast_asserts(failures)
     junk_hits = check_no_junk(failures)
     releases = validate_registry_and_mirrors(failures)
-    hygiene = check_hygiene(failures)
+    legacy: list[dict[str, Any]] = []
+    hygiene = check_hygiene(failures, legacy)
+    legacy.sort(key=lambda d: (d["slug"], d["file"], d["line"], d["rule"]))
+    legacy_doc = {"schema_version": "gcy-legacy-hygiene-v1", "count": len(legacy), "warnings": legacy}
+    legacy_text = json.dumps(legacy_doc, indent=0, ensure_ascii=False, separators=(",", ":")).replace("},{", "},\n{") + "\n"
+    if "--write-legacy" in sys.argv:
+        LEGACY_PATH.write_text(legacy_text, encoding="utf-8", newline="\n")
+    elif not LEGACY_PATH.is_file() or LEGACY_PATH.read_text(encoding="utf-8") != legacy_text:
+        failures.append("LEGACY_HYGIENE_REGISTRY_STALE: registry/legacy-hygiene.json differs from recomputed warnings (run audit_repo.py --write-legacy)")
+    by_rule: dict[str, int] = {}
+    for w in legacy:
+        by_rule[w["rule"]] = by_rule.get(w["rule"], 0) + 1
     html_pages, links_checked = check_docs_html_and_links(releases, failures)
 
     print("GCY-1 / GCY-2 REPOSITORY AUDIT SUMMARY")
@@ -615,6 +694,7 @@ def main() -> int:
     print(f"  SEALED_PAYLOAD_INFO_REFS        = {hygiene['sealed_payload_scholarly_or_scanner_refs']}")
     print(f"  DOCS_HTML_PAGES_VALID           = {html_pages}")
     print(f"  DOCS_LOCAL_LINKS_CHECKED        = {links_checked}")
+    print(f"  LEGACY_HYGIENE_WARNINGS         = {len(legacy)} {dict(sorted(by_rule.items()))}")
     print(f"  TOTAL_ERRORS                    = {len(failures)}")
 
     if failures:

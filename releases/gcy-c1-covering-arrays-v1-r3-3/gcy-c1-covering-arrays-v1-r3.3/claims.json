@@ -1,0 +1,1139 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-c1-covering-arrays-v1-r3.3",
+  "version": "1.2.3",
+  "release_state": "RELEASE",
+  "publication_authorized": true,
+  "external_specialist_review": "N/A",
+  "verification_scope": {
+    "lean_invoked": false
+  },
+  "required_files": [
+    "README.md",
+    "MANUSCRIPT.md",
+    "CITATION.cff",
+    "REVIEW-ALLOWLIST.md",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE-CC-BY-4.0.txt",
+    "claims.json",
+    "SHA256SUMS.txt",
+    "verify.py",
+    "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+    "paper/gcy-c1-covering-arrays-v1-r3.3.pdf",
+    "paper/gcy-c1-covering-arrays-v1-r3.3.log",
+    "data/INCUMBENT-LEDGER.json",
+    "data/CA_195_4_14_3.OBSTRUCTION.json",
+    "data/CA_195_4_14_3.txt",
+    "data/CA_195_4_14_3.MANIFEST.json",
+    "data/CA_214_4_15_3.txt",
+    "data/CA_214_4_15_3.MANIFEST.json",
+    "data/CA_477_5_12_3.txt",
+    "data/CA_477_5_12_3.MANIFEST.json",
+    "data/CA_94_5_17_2.txt",
+    "data/CA_94_5_17_2.MANIFEST.json",
+    "data/CA_324_3_34_5.txt",
+    "data/CA_324_3_34_5.MANIFEST.json",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "scripts/verify_ca.py",
+    "scripts/verify_bundle.py"
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract"
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "MANUSCRIPT.md",
+        "mode": "full"
+      },
+      {
+        "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+        "mode": "full"
+      }
+    ]
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "**Five Verified Covering Array Upper-Bound Improvements**",
+      "reason": "Document subtitle with array count",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "GCY Standard (`version 1.2.3`)",
+      "reason": "Package semantic version metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version Note:** `v1.2.3`: verification hardening.",
+      "reason": "Package patch version note metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**License:** CC-BY-4.0",
+      "reason": "Creative Commons license version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "on all 5 arrays + 11-column projection",
+      "reason": "Count of covering arrays and projection dimension in Stage 1 summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "declared fault set",
+      "reason": "Declared planted fault universe scope in Stage 1",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "conditional on authenticating the archive digest beforehand",
+      "reason": "External archive digest authentication precondition in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "distinct from an OS-enforced read-only filesystem or mount such as `mount -o ro`; discretionary permissions set via `chmod -R a-w` are reversible by the file owner or root and are not equivalent to an OS-enforced read-only mount.",
+      "reason": "Stage 5 snapshot equality vs OS read-only mount and chmod distinction in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`14/14` isolated domain planted bundle-level negative controls",
+      "reason": "Count of isolated domain negative controls verified in Stage 4",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`20/20` R2 non-vacuity kill tests via `gcy_receipts.run_kill_test` (`5` domain + `15` `B13-R7`/`B13-R9`/`B13-R10`/`B13-R11`/`B13-R12`/`B13-R13` guards",
+      "reason": "Stage 4 R2 kill-test count and guard scope summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "clean Python 3 interpreter (`Python >= 3.10`",
+      "reason": "B13-R13 clean interpreter version range in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "archive SHA-256 obtained from a trusted channel (Zenodo record or sidecar for `gcy-c1-covering-arrays-v1-r3.3.zip` on Zenodo or `gocheckyourself.org`)",
+      "reason": "B13-R13 external trusted-channel archive SHA-256 trust-root statement in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Startup hooks (such as `.pth` files, `sitecustomize.py`, and `usercustomize.py`) are only excluded when `-S` is given (with `-I`).",
+      "reason": "B13-R13 startup hook exclusion boundary statement in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Startup hooks (`.pth`, `sitecustomize.py`, `usercustomize.py`) are only excluded when `-S` is given (with `-I`); exit `3` means wrong interpreter or flags and names the clean retry command.",
+      "reason": "B13-R13 startup hook and exit-3 boundary statement in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "At entry, missing `-I` or `-S` prints `INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter` and exits `3` (wrong interpreter or flags, naming the clean retry).",
+      "reason": "B13-R13 entry flag exit-3 refusal statement in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "refusing preset `GCY_TRUSTED_START=1` with exit `1`",
+      "reason": "Defense-in-depth preset-guard exit code reference in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`PINNED_FILE_SHA256` and `PINNED_DIRS` tables inside `verify.py`",
+      "reason": "Trust-root byte-pin and directory-pin tables reference in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "refuse direct execution pre-import (exit 2)",
+      "reason": "Subordinate inner script exit code reference in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "checks `sys.flags.isolated == 1 and sys.flags.no_site == 1` before any import beyond `sys`/`os` — exiting `3` with `INCOMPATIBLE_ENVIRONMENT` otherwise — retains `_trusted_start()` as defense in depth to re-exec under `-I -S -B` with a `PYTHON*`-free environment and preset-guard exit `1`",
+      "reason": "Entry check and trusted-start summary in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "single-link regular-file enforcement `st_nlink == 1`",
+      "reason": "Regular-file link-count enforcement reference in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in README",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "`PINNED_FILE_SHA256` byte pins",
+      "reason": "Trust-root check summary reference in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`MANIFEST.json` / `INCUMBENT-LEDGER.json` parity",
+      "reason": "Stage 1 manifest and ledger parity reference",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "authenticated by that external archive SHA-256, not by in-package pins",
+      "reason": "External archive SHA-256 authentication of verify.py and SHA256SUMS.txt in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "entry-flag exit-3 control",
+      "reason": "Stage 4 entry-flag exit-3 control label in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "structured release metadata `release_state: \"RELEASE\"` (`publication_authorized: true`, release date `2026-12-08`)",
+      "reason": "Stage 3 release date metadata reference in README",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "# Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction",
+      "reason": "Manuscript title with array count",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "GCY Standard, version `1.2.3`",
+      "reason": "Package semantic version metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**Version Note:** `v1.2.3`: verification hardening.",
+      "reason": "Package patch version note metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**License:** CC-BY-4.0",
+      "reason": "Creative Commons license version",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Summary of Verified Improvements (`COMPUTED` vs `CITED`)",
+      "reason": "Section 1 heading evidence tags",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Verified Upper Bound `N` (`COMPUTED`) | Timestamped Cited Incumbent `N_curr` (`CITED`) | Margin | Pinned Table `N_old` (`CITED`) | Column Combinations Checked | Required Interactions | Array SHA-256 |",
+      "reason": "Table column headers and SHA-256 label",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Upstream Attribution & Credit (`CITED`)",
+      "reason": "Section 2 heading evidence tag",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Table Maintainers (`CITED`)",
+      "reason": "Subsection heading evidence tag",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "`ca-tools`, CC BY 4.0",
+      "reason": "Upstream CC BY 4.0 license version",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Certificate on `CA_195_4_13_3.txt` (`COMPUTED`)",
+      "reason": "Section 3 heading evidence tag",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "`G_col = <x -> x+1, x -> 3x mod 13>`",
+      "reason": "Cyclic group action generator notation mod 13",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "symbol shift `s -> s + 1 (mod 3)`",
+      "reason": "Symbol shift generator notation mod 3",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Explicit Scope and `OPEN` Wall",
+      "reason": "Section 4 heading status tag",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Offline Verification (`COMPUTED`)",
+      "reason": "Section 5 heading evidence tag",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "declared planted negative controls rejected (`automated + 14/14 isolated domain controls + 20/20 R2 non-vacuity kill tests` across `B13-R7`/`B13-R9`/`B13-R10`/`B13-R11`/`B13-R12`/`B13-R13`)",
+      "reason": "Declared planted fault suite rejection scope note in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "hardlink (`st_nlink == 1`) and symlink/non-regular object rejection in `verify.py` (sole authenticated entrypoint; subordinate scripts refuse direct execution pre-import with exit 2)",
+      "reason": "Section 5 B13-R9/R10 hardlink and single-entrypoint note",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "archive SHA-256 obtained from a trusted channel (Zenodo record or sidecar; authenticate `gcy-c1-covering-arrays-v1-r3.3.zip` against that trusted archive SHA-256",
+      "reason": "External trusted-channel archive SHA-256 authentication guidance in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "clean Python 3 interpreter (`Python >= 3.10`",
+      "reason": "B13-R13 clean interpreter version range in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Startup hooks (such as `.pth` files, `sitecustomize.py`, and `usercustomize.py`) are only excluded when `-S` is given (with `-I`).",
+      "reason": "B13-R13 startup hook exclusion boundary statement in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "At entry, missing `-I` or `-S` prints `INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter` and exits `3` (wrong interpreter or flags, naming the clean retry).",
+      "reason": "B13-R13 entry flag exit-3 refusal statement in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "refusing preset `GCY_TRUSTED_START=1` with exit `1`",
+      "reason": "Defense-in-depth preset-guard exit code reference in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "entry flag check (exit `3` on missing `-I`/`-S`)",
+      "reason": "Entry flag exit-3 check reference in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "cannot authenticate themselves and are not authenticated by in-package pins",
+      "reason": "External archive SHA-256 authentication of verify.py and SHA256SUMS.txt in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "distinct from an OS-enforced read-only filesystem or mount such as `mount -o ro`; discretionary permissions set via `chmod -R a-w` are reversible by the file owner or root and are not equivalent to an OS-enforced read-only mount.",
+      "reason": "Section 5 snapshot equality vs OS read-only mount and chmod distinction",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "\\hbadness=10000",
+      "reason": "LaTeX preamble underfull hbox threshold parameter",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "pdftitle={Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction}",
+      "reason": "PDF metadata title with array count",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "\\title[Five verified covering-array bounds]{Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction}",
+      "reason": "LaTeX document title with array count",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "\\thanks{Version 1.2.3 (verification hardening). Archive: \\texttt{gcy-c1-covering-arrays-v1-r3.3.zip}.}",
+      "reason": "LaTeX version note metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "\\section{Verified Array Bounds and Upstream Credit (\\texttt{COMPUTED} / \\texttt{CITED})}",
+      "reason": "LaTeX Section 1 heading evidence tags",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "\\caption{Verified covering-array upper bounds (\\texttt{COMPUTED}) versus timestamped cited incumbents (\\texttt{CITED}, re-checked \\texttt{2026-12-07T12:27:36Z}; not independently confirmed as current world records).}",
+      "reason": "LaTeX table caption evidence tags and re-check date",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "{@{}l r r r r r >{\\raggedright\\arraybackslash}p{2.05in}@{}}",
+      "reason": "LaTeX tabular column alignment specification",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "Upstream Base / Incumbent Credit (\\texttt{CITED})",
+      "reason": "LaTeX table column header evidence tag",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "Table maintenance by Christopher P.~B.~Smolen (\\texttt{ca-tools}, CC~BY~4.0), building on Charles J.~Colbourn's tables and Ulrike Gr\\\"omping's \\texttt{CAs} package (\\texttt{CITED}). External upstream files are \\texttt{CITED} in \\texttt{data/INCUMBENT-LEDGER.json} and not redistributed; zero generator code is bundled.",
+      "reason": "Upstream table maintainer credit and CC BY 4.0 license",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "\\section{Non-Equivariant 14th-Column Extension Proof and Inclusion-Minimal 8-Hyperedge Obstruction (\\texttt{COMPUTED})}",
+      "reason": "LaTeX Section 2 heading evidence tag",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "Table~\\ref{tab:ca5} summarizes the verified upper bounds (\\texttt{COMPUTED}) and cited upstream incumbents (\\texttt{CITED}).",
+      "reason": "LaTeX Section 1 table pointer evidence tags",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "$N$ (\\texttt{COMPUTED}) & $N_{\\mathrm{curr}}$ (\\texttt{CITED})",
+      "reason": "LaTeX table column header evidence tags",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "obtain the archive SHA-256 from a trusted channel (Zenodo record or sidecar), because \\texttt{verify.py} cannot authenticate itself; startup hooks (\\texttt{.pth}, \\texttt{sitecustomize.py}, \\texttt{usercustomize.py}) are excluded solely when \\texttt{-S} is given with \\texttt{-I}; missing \\texttt{-I} or \\texttt{-S} exits~\\texttt{3} (\\texttt{INCOMPATIBLE\\_ENVIRONMENT}) naming the clean retry.",
+      "reason": "B13-R13 trust-root, startup-hook, and exit-3 boundary statement in LaTeX",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "match": "distinct from an OS-enforced read-only mount",
+      "reason": "LaTeX endpoint snapshot vs OS read-only mount distinction",
+      "occurrences": 1
+    }
+  ],
+  "allowed_free_prose": [],
+  "receipts": {
+    "covering_arrays": {
+      "expected_ids": [
+        "CA_195_4_14_3",
+        "CA_214_4_15_3",
+        "CA_477_5_12_3",
+        "CA_94_5_17_2",
+        "CA_324_3_34_5"
+      ]
+    },
+    "projections": {
+      "expected_ids": [
+        "CA_477_5_11_3_proj"
+      ]
+    },
+    "planted_faults_per_array": {
+      "expected_ids": [
+        "CA_195_4_14_3|flip+row_drop",
+        "CA_214_4_15_3|flip+row_drop",
+        "CA_477_5_12_3|flip+row_drop",
+        "CA_94_5_17_2|flip+row_drop",
+        "CA_324_3_34_5|flip+row_drop"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "C1-RELEASE-STATUS",
+      "status": "COMPUTED",
+      "statement": "Release version (`release_state=RELEASE`, `publication_authorized=true`, release date `2026-12-08`); five arrays, projection bound, and 8-hyperedge obstruction verified offline.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*Status:\\*\\* Release version \\(`2026-12-08`; `publication_authorized=true`\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "GCY constructed five verified covering-array upper-bound witnesses improving on all five timestamped cited incumbents: `CA\\(195; 4, 14, 3\\)` \\(`-5`\\), `CA\\(214; 4, 15, 3\\)` \\(`-5`\\), `CA\\(477; 5, 12, 3\\)` \\(`-6`, also yielding `CAN\\(5, 11, 3\\) <= 477` by column projection\\), `CA\\(94; 5, 17, 2\\)` \\(`-4`\\), and `CA\\(324; 3, 34, 5\\)` \\(`-1`\\), with full upstream credit to Craig Vander Galien, Scott Swingle, José Torres-Jiménez, Idelfonso Izquierdo-Márquez, Christopher P\\. B\\. Smolen, Mickaël Bergeron, Charles J\\. Colbourn, and Ulrike Grömping\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Release Status:\\*\\* Release version \\(`2026-12-08`; `publication_authorized=true`\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "date-released: \"2026-12-08\""
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\\\date\\{8 December 2026\\}"
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "GCY constructed five verified covering-array upper-bound witnesses \\(\\\\texttt\\{COMPUTED\\}\\) improving on five timestamped upstream incumbents in \\\\texttt\\{ca-tools\\} \\(\\\\texttt\\{CITED\\}; not independently confirmed as current world records\\), alongside the column-projection upper bound \\$\\\\mathrm\\{CAN\\}\\(5, 11, 3\\) \\\\le 477\\$ \\(\\\\texttt\\{(?P<status>[A-Z-]+)\\}\\)\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/INCUMBENT-LEDGER.json",
+        "data_checks": [
+          {
+            "path": "timestamped_recheck_utc",
+            "equals": "2026-12-07T12:27:36Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-CA195",
+      "status": "COMPUTED",
+      "statement": "CA(195; 4, 14, 3) construction verified in data/CA_195_4_14_3.txt (N=195, 1001 column combinations, 81081 interactions).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`CA\\(195; 4, 14, 3\\)`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `CA\\(195; 4, 14, 3\\)` \\| `195` \\| `200` \\([^|]+\\) \\| `-5` \\| `231` \\| `1,001` \\| `81,081` \\| `e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210` \\|"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "1\\. \\*\\*`CA\\(195; 4, 14, 3\\)` and `CA\\(214; 4, 15, 3\\)` — Craig Vander Galien \\(`PR #167`, `PR #176`\\):\\*\\*\\n\\s+- Columns `0\\.\\.12` of `data/CA_195_4_14_3\\.txt` preserve Craig Vander Galien's `CA_195_4_13_3\\.txt` \\(`PR #167`, merged `2026-12-05T21:13:52Z`, CC BY 4\\.0\\) \\*\\*entry-for-entry\\*\\* \\(canonical 13-column projection SHA-256 `1e0dc9f35b17fa7a70833d562663a92cbcc034b7b8d89882154c11b4a345f5da`; raw upstream file not redistributed; projection verification matches the pinned canonical digest; it is not an independent comparison with the original upstream file\\)\\.\\n\\s+- Craig Vander Galien also established the cited `N_curr = 200` \\(`CA_200_4_14_3\\.txt`\\) and `N_curr = 219` \\(`CA_219_4_16_3\\.txt`, spanning `k=16` and inherited at `k=15` by column projection\\) incumbents in `PR #176` \\(`2026-12-06T06:57:32Z`\\)\\.\\n\\s+- GCY constructed `CA\\(195; 4, 14, 3\\)` by solving the non-equivariant 14th-column extension on `CA_195_4_13_3\\.txt`, and constructed `CA\\(214; 4, 15, 3\\)` by chaining from `CA\\(195; 4, 14, 3\\)` with row-deletion tabu repair\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\$\\\\mathrm\\{CA\\}\\(195; 4, 14, 3\\)\\$ & 195 & 200 & \\$-5\\$ & 1,001 & 81,081 & [^\\n]+\\\\\\\\"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ca195_n",
+          "direction": "==",
+          "endpoint": "195",
+          "data_file": "data/CA_195_4_14_3.MANIFEST.json",
+          "data_path": "N",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(195; 4, 14, 3\\)` \\| `(?P<val>\\d+)` \\|"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_195_4_14_3.MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "sha256",
+            "equals": "e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210"
+          },
+          {
+            "path": "current_best_known.margin",
+            "equals": 5
+          },
+          {
+            "path": "prior_best_known.N_old",
+            "equals": 231
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-CA214",
+      "status": "COMPUTED",
+      "statement": "CA(214; 4, 15, 3) construction verified in data/CA_214_4_15_3.txt (N=214, 1365 column combinations, 110565 interactions).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`CA\\(214; 4, 15, 3\\)`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `CA\\(214; 4, 15, 3\\)` \\| `214` \\| `219` \\([^|]+\\) \\| `-5` \\| `231` \\| `1,365` \\| `110,565` \\| `2c9c4d75935413119fe48cb0f7821e04d65c34ca06203e49734e07fb73ed8438` \\|"
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\$\\\\mathrm\\{CA\\}\\(214; 4, 15, 3\\)\\$ & 214 & 219 & \\$-5\\$ & 1,365 & 110,565 & [^\\n]+\\\\\\\\"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ca214_n",
+          "direction": "==",
+          "endpoint": "214",
+          "data_file": "data/CA_214_4_15_3.MANIFEST.json",
+          "data_path": "N",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(214; 4, 15, 3\\)` \\| `(?P<val>\\d+)` \\|"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_214_4_15_3.MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "sha256",
+            "equals": "2c9c4d75935413119fe48cb0f7821e04d65c34ca06203e49734e07fb73ed8438"
+          },
+          {
+            "path": "current_best_known.margin",
+            "equals": 5
+          },
+          {
+            "path": "prior_best_known.N_old",
+            "equals": 231
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-CA477",
+      "status": "COMPUTED",
+      "statement": "CA(477; 5, 12, 3) construction verified in data/CA_477_5_12_3.txt (N=477, 792 column combinations, 192456 interactions).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`CA\\(477; 5, 12, 3\\)`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `CA\\(477; 5, 12, 3\\)` \\| `477` \\| `483` \\([^|]+\\) \\| `-6` \\| `483` \\| `792` \\| `192,456` \\| `e6daed281223a4fa0ab588bde0573e82f754335d4681c854b3a0f023fac48e8e` \\|"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "2\\. \\*\\*`CA\\(477; 5, 12, 3\\)` — Scott Swingle \\(`PR #169`\\) & Torres-Jiménez / Izquierdo-Márquez:\\*\\*\\n\\s+- GCY constructed `CA\\(477; 5, 12, 3\\)` by row-deletion tabu repair of Scott Swingle's `CA_483_5_12_3\\.txt` \\(`PR #169`, merged `2026-12-05T23:36:29Z`; prior `CITED` bound `483` by Torres-Jiménez and Izquierdo-Márquez\\), which also establishes `CAN\\(5, 11, 3\\) <= 477` by column projection \\(`k=11` lowered from `483` to `477`\\)\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\$\\\\mathrm\\{CA\\}\\(477; 5, 12, 3\\)\\$ & 477 & 483 & \\$-6\\$ & 792 & 192,456 & [^\\n]+\\\\\\\\"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ca477_n",
+          "direction": "==",
+          "endpoint": "477",
+          "data_file": "data/CA_477_5_12_3.MANIFEST.json",
+          "data_path": "N",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(477; 5, 12, 3\\)` \\| `(?P<val>\\d+)` \\|"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_477_5_12_3.MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "sha256",
+            "equals": "e6daed281223a4fa0ab588bde0573e82f754335d4681c854b3a0f023fac48e8e"
+          },
+          {
+            "path": "current_best_known.margin",
+            "equals": 6
+          },
+          {
+            "path": "prior_best_known.N_old",
+            "equals": 483
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-CAN5113-PROJECTION",
+      "status": "COMPUTED",
+      "statement": "By 11-column projection of data/CA_477_5_12_3.txt (462 column combinations, 112266 interactions), CAN(5, 11, 3) <= 477, improving by 6 rows on the timestamped cited incumbent 483 (CITED).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`CA\\(477; 5, 11, 3\\)` checked on `r\\[:11\\]` establishing `CAN\\(5, 11, 3\\) <= 477`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Projection Consequence \\(`(?P<status>[A-Z-]+)` vs `CITED`\\):\\*\\* Projecting `data/CA_477_5_12_3\\.txt` onto columns `0\\.\\.10` \\(`r\\[:11\\]`, explicitly checked in `scripts/verify_bundle\\.py`, and valid for any single-column deletion.*?\\) yields a verified `CA\\(477; 5, 11, 3\\)` \\(`462` column combinations, `112,266` interactions\\), establishing the upper bound `CAN\\(5, 11, 3\\) <= 477` \\(`COMPUTED`\\), a `6`-row improvement over the timestamped cited incumbent `483` \\(`CITED`, inherited at `k=11` from `k=12` in `ca-tools`; not independently confirmed as a current world record\\)\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\\\textbf\\{Projection Consequence \\(\\$\\\\mathrm\\{CAN\\}\\(5, 11, 3\\) \\\\le 477\\$, \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\):\\}[^\\n]+"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "can5113_ub",
+          "direction": "<=",
+          "endpoint": "477",
+          "data_file": "data/CA_477_5_12_3.MANIFEST.json",
+          "data_path": "projection_consequence.N",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "establishing the upper bound `CAN\\(5, 11, 3\\) (?P<op><=) (?P<val>\\d+)`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_477_5_12_3.MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "projection_consequence.N",
+            "equals": 477
+          },
+          {
+            "path": "projection_consequence.k",
+            "equals": 11
+          },
+          {
+            "path": "projection_consequence.column_combinations_checked",
+            "equals": 462
+          },
+          {
+            "path": "projection_consequence.required_interactions",
+            "equals": 112266
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-CA94",
+      "status": "COMPUTED",
+      "statement": "CA(94; 5, 17, 2) construction verified in data/CA_94_5_17_2.txt (N=94, 6188 column combinations, 198016 interactions).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`CA\\(94; 5, 17, 2\\)`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `CA\\(94; 5, 17, 2\\)` \\| `94` \\| `98` \\([^|]+\\) \\| `-4` \\| `98` \\| `6,188` \\| `198,016` \\| `c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143` \\|"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "3\\. \\*\\*`CA\\(94; 5, 17, 2\\)` — Christopher P\\. B\\. Smolen:\\*\\*\\n\\s+- GCY constructed `CA\\(94; 5, 17, 2\\)` by extending and reducing Christopher P\\. B\\. Smolen's `CA_84_5_16_2\\.txt`, improving on his incumbent `CA_98_5_17_2\\.txt` \\(`98` rows\\)\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\$\\\\mathrm\\{CA\\}\\(94; 5, 17, 2\\)\\$ & 94 & 98 & \\$-4\\$ & 6,188 & 198,016 & [^\\n]+\\\\\\\\"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ca94_n",
+          "direction": "==",
+          "endpoint": "94",
+          "data_file": "data/CA_94_5_17_2.MANIFEST.json",
+          "data_path": "N",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(94; 5, 17, 2\\)` \\| `(?P<val>\\d+)` \\|"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_94_5_17_2.MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "sha256",
+            "equals": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143"
+          },
+          {
+            "path": "current_best_known.margin",
+            "equals": 4
+          },
+          {
+            "path": "prior_best_known.N_old",
+            "equals": 98
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-CA324",
+      "status": "COMPUTED",
+      "statement": "CA(324; 3, 34, 5) construction verified in data/CA_324_3_34_5.txt (N=324, 5984 column combinations, 748000 interactions).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`CA\\(324; 3, 34, 5\\)`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `CA\\(324; 3, 34, 5\\)` \\| `324` \\| `325` \\([^|]+\\) \\| `-1` \\| `325` \\| `5,984` \\| `748,000` \\| `8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677` \\|"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "4\\. \\*\\*`CA\\(324; 3, 34, 5\\)` — Mickaël Bergeron:\\*\\*\\n\\s+- GCY constructed `CA\\(324; 3, 34, 5\\)` by projecting and reducing Mickaël Bergeron's `CA_325_3_36_5\\.txt` \\(`325` rows, inherited at `k=34` by column projection\\)\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "\\$\\\\mathrm\\{CA\\}\\(324; 3, 34, 5\\)\\$ & 324 & 325 & \\$-1\\$ & 5,984 & 748,000 & [^\\n]+\\\\\\\\"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ca324_n",
+          "direction": "==",
+          "endpoint": "324",
+          "data_file": "data/CA_324_3_34_5.MANIFEST.json",
+          "data_path": "N",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(324; 3, 34, 5\\)` \\| `(?P<val>\\d+)` \\|"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_324_3_34_5.MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "sha256",
+            "equals": "8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677"
+          },
+          {
+            "path": "current_best_known.margin",
+            "equals": 1
+          },
+          {
+            "path": "prior_best_known.N_old",
+            "equals": 325
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-INCUMBENT-COMPARISON",
+      "status": "CITED",
+      "statement": "Timestamped cited ca-tools incumbents (pinned 2026-12-06T06:01:33Z table + PRs through #176 at 2026-12-06T06:57:32Z, re-checked 2026-12-07T12:27:36Z): N_curr = 200 (-5 vs 195), 219 (-5 vs 214), 483 (-6 vs 477), 98 (-4 vs 94), and 325 (-1 vs 324); pinned table N_old = 231, 231, 483, 98, 325.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "GCY constructed five verified covering-array upper-bound witnesses in `data/` \\(our upper bounds `COMPUTED`\\), audited against timestamped upstream incumbents \\(`CITED`; not independently confirmed as current world records\\) from a pinned snapshot of `chrispbsmolen/ca-tools`.*?`2026-12-06T06:01:33Z`.*?`PR #176` \\(`2026-12-06T06:57:32Z`\\).*?`2026-12-07T12:27:36Z`, recorded in `data/INCUMBENT-LEDGER\\.json`\\. Upstream `ca-tools` array files are `CITED` and not redistributed; zero search or solver code is included in this archive\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "GCY constructed five verified covering-array upper-bound witnesses \\(\\\\texttt\\{COMPUTED\\}\\) audited against both the pinned \\\\texttt\\{chrispbsmolen/ca-tools\\} table snapshot \\(\\\\texttt\\{ca\\\\_table\\.csv\\.gz\\}\\) and cited \\\\texttt\\{ca-tools\\} pull requests through \\\\texttt\\{PR \\\\#176\\}, re-checked at \\\\texttt\\{2026-12-07T12:27:36Z\\} \\(\\\\texttt\\{(?P<status>[A-Z-]+)\\}; not independently confirmed as current world records\\):.*?inherited from \\$k=36\\$\\)\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ca195_curr",
+          "direction": "==",
+          "endpoint": "200",
+          "data_file": "data/CA_195_4_14_3.MANIFEST.json",
+          "data_path": "current_best_known.N_curr",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(195; 4, 14, 3\\)` \\| `195` \\| `(?P<val>\\d+)`"
+            }
+          ]
+        },
+        {
+          "id": "ca214_curr",
+          "direction": "==",
+          "endpoint": "219",
+          "data_file": "data/CA_214_4_15_3.MANIFEST.json",
+          "data_path": "current_best_known.N_curr",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(214; 4, 15, 3\\)` \\| `214` \\| `(?P<val>\\d+)`"
+            }
+          ]
+        },
+        {
+          "id": "ca477_curr",
+          "direction": "==",
+          "endpoint": "483",
+          "data_file": "data/CA_477_5_12_3.MANIFEST.json",
+          "data_path": "current_best_known.N_curr",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(477; 5, 12, 3\\)` \\| `477` \\| `(?P<val>\\d+)`"
+            }
+          ]
+        },
+        {
+          "id": "ca94_curr",
+          "direction": "==",
+          "endpoint": "98",
+          "data_file": "data/CA_94_5_17_2.MANIFEST.json",
+          "data_path": "current_best_known.N_curr",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(94; 5, 17, 2\\)` \\| `94` \\| `(?P<val>\\d+)`"
+            }
+          ]
+        },
+        {
+          "id": "ca324_curr",
+          "direction": "==",
+          "endpoint": "325",
+          "data_file": "data/CA_324_3_34_5.MANIFEST.json",
+          "data_path": "current_best_known.N_curr",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\| `CA\\(324; 3, 34, 5\\)` \\| `324` \\| `(?P<val>\\d+)`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/INCUMBENT-LEDGER.json",
+        "data_checks": [
+          {
+            "path": "pinned_table_retrieved_utc",
+            "equals": "2026-12-06T06:01:33Z"
+          },
+          {
+            "path": "timestamped_recheck_utc",
+            "equals": "2026-12-07T12:27:36Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-195-OBSTRUCTION",
+      "status": "COMPUTED",
+      "statement": "CA_195_4_13_3 entry-for-entry base (pinned canonical 13-col projection SHA-256 1e0dc9f35b17fa7a70833d562663a92cbcc034b7b8d89882154c11b4a345f5da; upstream PR #167 identity CITED, not independently compared to original file) has 194 distinct hyperedges, 39 row-mult-3, 1989 row-mult-6 (78 with orbit-mult-3), and 117 orbit-mult-3 interactions, 0/243 orbit-constant, 0/729 global-equivariant, and exactly 54 sub-orbit-constant extensions (9 S_3 classes).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Within the `3\\^15 = 14,348,907` sub-orbit-constant assignment class .*?, exactly `54` valid extensions exist \\(`9` classes under `S_3` symbol relabeling\\); none is globally equivariant\\. The unrestricted 14th-column assignment space has size `3\\^195`, and unrestricted extensions are not implied to lie in the sub-orbit-constant class\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "exact `CA\\(195; 4, 13, 3\\)` entry-for-entry projection SHA-256 check.*?exact enforcement of `194` distinct hyperedges.*?`39` interactions of exact row multiplicity `3` .* `1,989` total interactions of row multiplicity `6` of which `78` have orbit multiplicity `3`.*?`117` .* `54` valid sub-orbit-constant extensions / `9` `S_3`-classes, plus verification that column 14 of `CA_195_4_14_3\\.txt` realizes one of the `54` valid sub-orbit-constant solutions"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Columns `0\\.\\.12` of `data/CA_195_4_14_3\\.txt` preserve Craig Vander Galien's `CA_195_4_13_3\\.txt`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- The `195` rows partition into `15` `G_col`-orbits of size `13`, grouped into `5` triples \\(the five `39`-row orbits of `PR #167`: `\\(0,14,8\\)`, `\\(1,7,11\\)`, `\\(2,5,13\\)`, `\\(3,6,12\\)`, `\\(4,10,9\\)`\\)\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "all `286 \\* 27 = 7,722` `\\(3-col, 3-pat\\)` interactions .*? exactly `194` distinct hyperedges, exactly `39` interactions have exact row multiplicity `3` .*? `1,989` interactions with row multiplicity `6`, exactly `78` have orbit multiplicity `3`.*?`117`.*?`0 / 243`.*?`0 / 729`.*?\\*\\*`54`\\*\\* valid sub-orbit-constant 14th-column extensions \\(\\*\\*`9`\\*\\* up to free `S_3` symbol relabeling\\), none globally equivariant, and `data/CA_195_4_14_3\\.txt` realizes one"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Equivariance & Symmetry Class Definitions:\\*\\*.*?unrestricted extensions are not implied to lie in the sub-orbit-constant class\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "Within the \\$3\\^\\{15\\} = 14\\{,\\}348\\{,\\}907\\$ sub-orbit-constant assignment class \\(distinct from the \\$3\\^\\{195\\}\\$ unrestricted space\\), exactly \\\\texttt\\{54\\} valid extensions exist \\(\\\\texttt\\{9\\} classes under \\$S_3\\$ symbol relabeling\\); none is globally equivariant \\(\\\\texttt\\{(?P<status>[A-Z-]+)\\}\\)\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "Replaying \\$G_\\{\\\\mathrm\\{col\\}\\} = .*?Optimal run counts \\$\\\\mathrm\\{CAN\\}\\(t,k,v\\)\\$ remain \\\\texttt\\{OPEN\\}\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "row_mult_3_count",
+          "direction": "==",
+          "endpoint": "39",
+          "data_file": "data/CA_195_4_14_3.OBSTRUCTION.json",
+          "data_path": "row_mult_3_count",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "exactly `(?P<val>\\d+)` interactions have exact row multiplicity `3`"
+            }
+          ]
+        },
+        {
+          "id": "sub_orbit_valid_count",
+          "direction": "==",
+          "endpoint": "54",
+          "data_file": "data/CA_195_4_14_3.OBSTRUCTION.json",
+          "data_path": "sub_orbit_valid_count",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "certifies \\*\\*`(?P<val>\\d+)`\\*\\* valid sub-orbit-constant 14th-column extensions"
+            }
+          ]
+        },
+        {
+          "id": "sub_orbit_s3_class_count",
+          "direction": "==",
+          "endpoint": "9",
+          "data_file": "data/CA_195_4_14_3.OBSTRUCTION.json",
+          "data_path": "sub_orbit_s3_class_count",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "extensions \\(\\*\\*`(?P<val>\\d+)`\\*\\* up to free `S_3`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_195_4_14_3.OBSTRUCTION.json",
+        "data_checks": [
+          {
+            "path": "orbit_constant_valid_count",
+            "equals": 0
+          },
+          {
+            "path": "global_equivariant_valid_count",
+            "equals": 0
+          },
+          {
+            "path": "sub_orbit_valid_count",
+            "equals": 54
+          },
+          {
+            "path": "sub_orbit_s3_class_count",
+            "equals": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-195-HYPERGRAPH-CERT",
+      "status": "COMPUTED",
+      "statement": "Inclusion-minimal 8-hyperedge obstruction certificate over the 15 sub-orbits of CA_195_4_13_3 excludes all 729 global-(G_col x Z_3)-equivariant 14th-column extensions (deletion survivors 36, 12, 72, 18, 18, 12, 6, 6; minimum cardinality OPEN).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Independently of those five arrays, GCY identified and certified an explicit 8-hyperedge inclusion-minimal equivariant obstruction certificate on Craig Vander Galien's preserved `CA\\(195; 4, 13, 3\\)` base \\(verified against pinned canonical 13-column projection SHA-256 `1e0dc9f35b17fa7a70833d562663a92cbcc034b7b8d89882154c11b4a345f5da`; upstream `PR #167` identity `CITED`, raw upstream file not redistributed\\)\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "## Independent Combinatorial Result: 8-Hyperedge Inclusion-Minimal Equivariant Obstruction Certificate\\n- \\*\\*Standalone Result \\(`(?P<status>[A-Z-]+)`\\):\\*\\*.*?`8`-hyperedge subhypergraph over the `15` `G_col`-orbits.*?excludes all `729` global-`\\(G_col x Z_3\\)`-equivariant 14th-column extensions.*?Deleting any single edge from this `8`-hyperedge certificate leaves `36, 12, 72, 18, 18, 12, 6, 6` surviving equivariant assignments, certifying \\*\\*inclusion-minimality\\*\\* \\(`COMPUTED`\\), while minimum cardinality \\(`< 8` hyperedges among `194` distinct hyperedges\\) remains `OPEN`\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "### Standalone Combinatorial Result: Inclusion-Minimal 8-Hyperedge Obstruction Certificate \\(`(?P<status>[A-Z-]+)`\\)\\n\\n.*?\\*\\*Inclusion-Minimal Hypergraph Obstruction Certificate.*?\\*\\*`8`-hyperedge obstruction certificate\\*\\*.*?excludes all `729` global-`\\(G_col x Z_3\\)`-equivariant assignments\\. Deleting any single edge from the `8`-hyperedge certificate leaves `36, 12, 72, 18, 18, 12, 6, 6` surviving equivariant assignments, certifying \\*\\*inclusion-minimality\\*\\* \\(`COMPUTED`\\), while minimum cardinality \\(`< 8` hyperedges among `194` distinct hyperedges\\) remains `OPEN`\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "Every array passes exhaustive pure-stdlib \\$t\\$-tuple verification and declared planted single-flip and single-row-drop negative controls \\(\\\\texttt\\{(?P<status>[A-Z-]+)\\}\\)\\. Independently, GCY identified and certified an inclusion-minimal 8-hyperedge obstruction certificate on Craig Vander Galien's base \\$\\\\mathrm\\{CA\\}\\(195; 4, 13, 3\\)\\$.*?orbit multiplicity~\\\\texttt\\{3\\}\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "obstruction_hyperedges",
+          "direction": "==",
+          "endpoint": "8",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>8)`-hyperedge subhypergraph over the `15` `G_col`-orbits"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/CA_195_4_14_3.OBSTRUCTION.json",
+        "data_checks": [
+          {
+            "path": "global_equivariant_valid_count",
+            "equals": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "C1-OPEN-OPTIMALITY",
+      "status": "OPEN",
+      "statement": "Optimality CAN(t, k, v) = N and lower bounds remain OPEN for all parameter sets.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*Scope:\\*\\* This deposit provides explicit covering-array witnesses and exact finite verification receipts for the five `\\(N; t, k, v\\)` parameter sets above, the `CAN\\(5, 11, 3\\) <= 477` projection bound, and the `CA_195_4_13_3` sub-orbit obstruction and inclusion-minimality analysis\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*(?P<status>[A-Z-]+):\\*\\* This deposit does not establish optimality \\(`CAN\\(t, k, v\\) = N`\\), lower bounds for any parameter set, or minimum cardinality \\(`< 8` hyperedges\\) of the equivariant obstruction; whether smaller run counts or smaller obstruction subhypergraphs exist remains `OPEN`\\. External `ca-tools` files are `CITED` and not redistributed\\."
+        },
+        {
+          "file": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+          "pattern": "Optimality \\(\\$\\\\mathrm\\{CAN\\}\\(t,k,v\\) = N\\$\\) remains \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/INCUMBENT-LEDGER.json",
+        "data_checks": [
+          {
+            "path": "arrays.0.upstream_files_redistributed",
+            "equals": false
+          }
+        ]
+      }
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "76a7727ade4fdd7f335cf545232cc074378cb711b33eb99e952ad79d07dd2070",
+    "CITATION.cff": "304ddd019e4428df9f4c9ffed6f60add69215a06ddb6d7cd88ce5e1ff818f7c0",
+    "MANUSCRIPT.md": "b276c90aa7aaeca192cecd3e3dd7eef04111a582f6d3efde6485d60fc041afcf",
+    "paper/gcy-c1-covering-arrays-v1-r3.3.tex": "1efd0cace84fdc8d9be34bc328be3c3a792fb931a400e2c5a3a7653252c966a8",
+    "REVIEW-ALLOWLIST.md": "1084b59f3fb18dac2cad8fe7537c36d915c911ab8f64c166248ef091fdb81bc3",
+    "FINDINGS-CLOSURE.md": "38832955e59b8437f34a39ae8187d40d345d926f5ade38b9fa178908b7935f5d"
+  }
+}

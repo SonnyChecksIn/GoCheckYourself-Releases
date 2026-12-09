@@ -1,0 +1,44 @@
+quartic_bridge_SAT.py sha256: 1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25
+quartic_bridge.py     sha256: db164cda29360a58381112a98353a88eaae1f02ec53b05ba94e6452674a7834b
+
+=== Suite A1: Non-3-colourable 4-regular K4-free graphs ===
+n=10 m= 20 seed=60003 truth=UNSAT dsatur=0.0000s | uacd=UNSAT wall=0.048s mult=1740
+n=14 m= 28 seed=64013 truth=UNSAT dsatur=0.0000s | uacd=UNSAT wall=0.055s mult=3475
+n=18 m= 36 seed=68066 truth=UNSAT dsatur=0.0002s | uacd=UNSAT wall=0.143s mult=9511
+n=22 m= 44 seed=72009 truth=UNSAT dsatur=0.0006s | uacd=UNSAT wall=0.404s mult=19184
+n=26 m= 52 seed=77222 truth=UNSAT dsatur=0.0020s | uacd=UNSAT wall=0.772s mult=30544
+n=30 m= 60 seed=80574 truth=UNSAT dsatur=0.0036s | uacd=UNSAT wall=1.706s mult=49424
+n=34 m= 68 seed=84543 truth=UNSAT dsatur=0.0089s | uacd=UNSAT wall=2.643s mult=63402
+Brinkmann n=21 m=42 truth=UNSAT dsatur=0.0008s | uacd=UNSAT wall=6.513s mult=28427
+
+=== Suite A2: Non-3-colourable 5-regular K4-free graphs ===
+n=12 m= 30 seed=92005 truth=UNSAT dsatur=0.0000s | uacd=UNSAT wall=0.041s mult=2010
+n=16 m= 40 seed=96004 truth=UNSAT dsatur=0.0001s | uacd=UNSAT wall=0.107s mult=7462
+n=20 m= 50 seed=100001 truth=UNSAT dsatur=0.0001s | uacd=UNSAT wall=0.418s mult=18323
+n=24 m= 60 seed=104000 truth=UNSAT dsatur=0.0004s | uacd=UNSAT wall=0.804s mult=30379
+n=28 m= 70 seed=328000 truth=UNSAT dsatur=0.0001s | uacd=UNSAT wall=1.812s mult=49273
+n=32 m= 80 seed=332004 truth=UNSAT dsatur=0.0008s | uacd=UNSAT wall=4.533s mult=79668
+n=36 m= 90 seed=336002 truth=UNSAT dsatur=0.0038s | uacd=TIMEOUT wall=20.000s mult=None
+n=40 m=100 seed=340000 truth=UNSAT dsatur=0.0028s | uacd=TIMEOUT wall=20.000s mult=None
+n=44 m=110 seed=344004 truth=UNSAT dsatur=0.0066s | uacd=TIMEOUT wall=20.000s mult=None
+n=48 m=120 seed=348000 truth=UNSAT dsatur=0.0051s | uacd=TIMEOUT wall=20.000s mult=None
+
+=== Suite A3: 3-colourable 4-regular graphs (SAT) ===
+n=14 m= 28 seed=701401 truth=SAT   dsatur=0.0001s | uacd=SAT wall=0.320s probes=26
+n=18 m= 36 seed=701800 truth=SAT   dsatur=0.0001s | uacd=SAT wall=2.516s probes=36
+n=22 m= 44 seed=702200 truth=SAT   dsatur=0.0005s | uacd=SAT wall=10.846s probes=44
+
+=== Suite B: FPHP-to-3COL gadget instances ===
+FPHP(2->2) n=21 m= 41 truth=SAT   dsatur=0.0001s | uacd=SAT wall=1.297s
+FPHP(3->2) n=36 m= 75 truth=UNSAT dsatur=0.0006s | uacd=UNSAT wall=3.829s
+FPHP(4->3) n=99 m=217 truth=UNSAT dsatur=0.0004s | uacd=TIMEOUT wall=20.000s
+
+=== Suite C: Tseitin parity on 4-regular graphs (ILP mode: UNSAT -> UNDECIDED) ===
+Tseitin_K44          nv= 8 vars=16 truth=UNSAT closed_rank=4124/4573 verify_closed=True | uacd=UNDECIDED wall=0.977s
+Tseitin_K55_minus_M  nv=10 vars=20 truth=UNSAT closed_rank=8405/10206 verify_closed=True | uacd=UNDECIDED wall=1.179s
+Tseitin_Bip66_4reg   nv=12 vars=24 truth=UNSAT closed_rank=14946/19875 verify_closed=True | uacd=UNDECIDED wall=4.313s
+
+=== Extended 300s-Capped Run (recorded utc=2026-12-05T22:38:51Z, timeout_cap=300s; reproducible via run_uacd_suite.py --extended-n36, flag added after 22:38:51Z; requires PVSNP_EXPERIMENTS_DIR and prints 28th record to stdout without regenerating data/uacd_demo_results.json) ===
+n=36 m= 90 seed=336002 truth=UNSAT dsatur=0.0038s | uacd=UNSAT wall=71.487s mult=194506
+
+Saved uacd_demo_results.json (archived at data/uacd_demo_results.json)

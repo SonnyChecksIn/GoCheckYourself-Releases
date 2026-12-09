@@ -1,0 +1,12 @@
+# paths normalized: host workspace prefix normalized to <WORKDIR>/
+<WORKDIR>/work/step3/C6NegControlF381.lean:12:30: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.27 = ?m.27
+but is expected to have type
+  Module.finrank ℝ ℝ = Module.finrank ℝ (ℝ × ℝ)
+in the application
+  @OAI.GeometricTopology.InvarianceOfDomain.open_eqdim ℝ (ℝ × ℝ) Real.normedAddCommGroup Prod.normedAddCommGroup
+    NormedField.toNormedSpace Prod.normedSpace (FiniteDimensional.finiteDimensional_self ℝ)
+    (Module.IsNoetherian.finite ℝ (ℝ × ℝ)) rfl
+NEG_CONTROL_RC=1

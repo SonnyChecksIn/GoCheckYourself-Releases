@@ -1,0 +1,154 @@
+{
+ "label": "COMPUTED",
+ "object": "exceptional denominators E^n(K) and residue sets S_e for Klein hypersurfaces Y_m^n (Pastrana-Villaflor arXiv:2611.29763 definitions)",
+ "n": 8,
+ "N": 10,
+ "E_bound": 10000000,
+ "completeness": "every e in [3, 10000000] and every residue m mod e was searched by src/klein_exc.c; rows with e > 10000000 may exist (OPEN)",
+ "engine": "src/klein_exc.c (gcc -O2)",
+ "engine_stats": "n=8 E=10000000 cand=136986718 nonD=89189692 quick=188 full=60 denominators=13 residues=60",
+ "num_denominators": 13,
+ "num_residue_classes": 60,
+ "max_e": 2046,
+ "exceptional_character_count_rule": "for a given m: #exceptional characters of Y_m^n = sum of phi(e) over rows with (m mod e) in S",
+ "rows": [
+  {
+   "e": 33,
+   "S": [
+    8,
+    14,
+    20,
+    29
+   ],
+   "phi_e": 20
+  },
+  {
+   "e": 55,
+   "S": [
+    5,
+    10,
+    15,
+    50
+   ],
+   "phi_e": 40
+  },
+  {
+   "e": 62,
+   "S": [
+    16,
+    24,
+    28,
+    30
+   ],
+   "phi_e": 30
+  },
+  {
+   "e": 66,
+   "S": [
+    8,
+    14,
+    20,
+    62
+   ],
+   "phi_e": 20
+  },
+  {
+   "e": 110,
+   "S": [
+    10,
+    20,
+    30,
+    40,
+    42,
+    50,
+    52,
+    60,
+    62,
+    70,
+    80,
+    102
+   ],
+   "phi_e": 40
+  },
+  {
+   "e": 124,
+   "S": [
+    30,
+    78,
+    86,
+    90
+   ],
+   "phi_e": 60
+  },
+  {
+   "e": 186,
+   "S": [
+    86,
+    92,
+    140,
+    152
+   ],
+   "phi_e": 60
+  },
+  {
+   "e": 220,
+   "S": [
+    30,
+    130,
+    150,
+    190
+   ],
+   "phi_e": 80
+  },
+  {
+   "e": 330,
+   "S": [
+    20,
+    80,
+    140,
+    260
+   ],
+   "phi_e": 80
+  },
+  {
+   "e": 363,
+   "S": [
+    41,
+    95,
+    113,
+    119
+   ],
+   "phi_e": 220
+  },
+  {
+   "e": 682,
+   "S": [
+    214,
+    334,
+    340,
+    512
+   ],
+   "phi_e": 300
+  },
+  {
+   "e": 726,
+   "S": [
+    404,
+    458,
+    476,
+    482
+   ],
+   "phi_e": 220
+  },
+  {
+   "e": 2046,
+   "S": [
+    512,
+    896,
+    1016,
+    1022
+   ],
+   "phi_e": 600
+  }
+ ]
+}

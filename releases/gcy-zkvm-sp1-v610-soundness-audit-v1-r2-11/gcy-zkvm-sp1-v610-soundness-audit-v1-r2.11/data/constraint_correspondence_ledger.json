@@ -1,0 +1,183 @@
+{
+  "schema_version": "gcy-sp1-correspondence-v1",
+  "upstream": {
+    "repo": "https://github.com/succinctlabs/sp1",
+    "version": "6.10.0",
+    "commit": "92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e",
+    "license": "MIT OR Apache-2.0",
+    "upstream_files_redistributed": false,
+    "extraction_boundary": "CITED upstream Rust paths/lines from read-only checkout; mathematical translation lives in scripts/*.py. Automated Rust-to-Python equivalence and upstream .rs SHA-256 digests remain OPEN because upstream .rs files are not redistributed in this deposit.",
+    "reproducible_correspondence_procedure": [
+      "1. Clone https://github.com/succinctlabs/sp1.git and run: git checkout 92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e (verify git rev-parse HEAD matches commit 92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e).",
+      "2. For each target entry below, open the cited 1-based line ranges under crates/core/machine/src/<path> (and crates/primitives/src/lib.rs:28, slop/crates/koala-bear/src/lib.rs:2 for SP1Field modulus p = 2130706433).",
+      "3. Optionally record SHA-256 digests of the checked .rs files locally, and compare each constraint_mapping[].constraint_id expression and external caller contract line-by-line against the listed constraint_mapping[].python_fn in scripts/*.py and receipt ID in data/*.json.",
+      "4. Confirm the omitted-constraint SAT witness in data/sat_control_witnesses.json (or gadget_spec.py / divrem_spec.py) violates the corresponding Rust AIR gate."
+    ]
+  },
+  "targets": [
+    {
+      "target": "LtChip",
+      "upstream_rust": [
+        "crates/core/machine/src/alu/lt/mod.rs:212-346",
+        "crates/core/machine/src/operations/slt.rs:89-151,200-269",
+        "crates/core/machine/src/operations/u16_compare.rs:48-72",
+        "crates/core/machine/src/operations/msb.rs:51-74"
+      ],
+      "python_model_files": ["scripts/gadget_spec.py", "scripts/smt_scan.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["ALUTypeReader u16 limbs b,c", "ByteOpcode::Range(_, 16)"],
+      "constraint_mapping": [
+        {"constraint_id": "u16_compare_range16", "rust_ref": "operations/u16_compare.rs:60-71", "python_fn": "check_witness_python / emit_constraints", "control_receipt": "step_A3_planted_negative_controls.u16_compare_range16"},
+        {"constraint_id": "prefix_eq_limb_3", "rust_ref": "operations/slt.rs:231-241", "python_fn": "check_witness_python / emit_constraints", "control_receipt": "step_A3_planted_negative_controls.prefix_eq_limb_3"},
+        {"constraint_id": "b_msb_range16", "rust_ref": "operations/msb.rs:63-73", "python_fn": "check_witness_python / emit_constraints", "control_receipt": "step_A3_planted_negative_controls.b_msb_range16"},
+        {"constraint_id": "not_eq_inv_check", "rust_ref": "operations/slt.rs:255-257", "python_fn": "check_witness_python / emit_constraints", "control_receipt": "step_A3_planted_negative_controls.not_eq_inv_check"}
+      ]
+    },
+    {
+      "target": "MulOperation",
+      "upstream_rust": [
+        "crates/core/machine/src/operations/mul.rs:170-337",
+        "crates/core/machine/src/operations/u16_operation.rs:40-67",
+        "crates/core/machine/src/operations/msb.rs:51-74"
+      ],
+      "python_model_files": ["scripts/divrem_spec.py", "scripts/divrem_scan.py"],
+      "smt_logic": "QF_LIA (2-stage decoupled dual)",
+      "external_caller_contracts": ["RTypeReader/Memory u16 limbs", "ByteOpcode::U8Range / Range(_, 16) / MSB"],
+      "constraint_mapping": [
+        {"constraint_id": "bhi_u8", "rust_ref": "operations/u16_operation.rs:40-67", "python_fn": "build_mul_stage1_smt", "control_receipt": "mul_stage1_neg_drop_bhi_u8"},
+        {"constraint_id": "b_msb", "rust_ref": "operations/msb.rs:51-74", "python_fn": "build_mul_stage1_smt", "control_receipt": "mul_stage1_neg_drop_b_msb"},
+        {"constraint_id": "k_0_u16", "rust_ref": "operations/mul.rs:250-320", "python_fn": "build_mul_stage2_smt", "control_receipt": "mul_stage2_neg_drop_k0_u16"},
+        {"constraint_id": "p_0_u8", "rust_ref": "operations/mul.rs:250-320", "python_fn": "build_mul_stage2_smt", "control_receipt": "mul_stage2_neg_drop_p0_u8"}
+      ]
+    },
+    {
+      "target": "DivRemChip",
+      "upstream_rust": [
+        "crates/core/machine/src/alu/divrem/mod.rs:597-1313",
+        "crates/core/machine/src/operations/add.rs:45-70",
+        "crates/core/machine/src/operations/slt.rs:200-269",
+        "crates/core/machine/src/operations/is_zero_word.rs:64-100",
+        "crates/core/machine/src/operations/is_equal_word.rs:53-79"
+      ],
+      "python_model_files": ["scripts/divrem_spec.py", "scripts/divrem_scan.py"],
+      "smt_logic": "QF_LIA (16 spec divisors, 7 dual divisors x symbolic 64-bit b)",
+      "external_caller_contracts": ["RTypeReader + Memory u16 limbs b,c", "ByteOpcode::U8Range / Range(_, 16) / MSB", "c*q modeled over Z"],
+      "constraint_mapping": [
+        {"constraint_id": "rem_lt", "rust_ref": "alu/divrem/mod.rs:1050-1120", "python_fn": "build_divrem_smt_fixed_c", "control_receipt": "neg_drop_rem_lt"},
+        {"constraint_id": "div_by_zero", "rust_ref": "alu/divrem/mod.rs:880-950", "python_fn": "build_divrem_smt_fixed_c", "control_receipt": "neg_drop_div_by_zero"},
+        {"constraint_id": "overflow_pin", "rust_ref": "alu/divrem/mod.rs:780-860", "python_fn": "build_divrem_smt_fixed_c", "control_receipt": "neg_drop_overflow_pin"},
+        {"constraint_id": "rem_sign_neg", "rust_ref": "alu/divrem/mod.rs:1000-1050", "python_fn": "build_divrem_smt_fixed_c", "control_receipt": "neg_drop_rem_sign_neg"},
+        {"constraint_id": "abs_add_zero", "rust_ref": "alu/divrem/mod.rs:720-780", "python_fn": "build_divrem_smt_fixed_c", "control_receipt": "neg_drop_abs_add_zero"}
+      ]
+    },
+    {
+      "target": "LoadByteChip",
+      "upstream_rust": [
+        "crates/core/machine/src/memory/instructions/load/load_byte.rs:259-427",
+        "crates/core/machine/src/operations/address.rs:56-111",
+        "crates/core/machine/src/operations/addrs_add.rs:50-77"
+      ],
+      "python_model_files": ["scripts/mem_chips_scan.py", "scripts/poly_eval_all.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["ITypeReader + Memory u16 limbs", "ByteOpcode::Range(_, 13) / U8Range / MSB"],
+      "constraint_mapping": [
+        {"constraint_id": "byte_u8", "rust_ref": "memory/instructions/load/load_byte.rs:320-355", "python_fn": "check_load_byte / check_load_byte_poly", "control_receipt": "LoadByteChip neg drop byte_u8"},
+        {"constraint_id": "msb_range", "rust_ref": "memory/instructions/load/load_byte.rs:375-410", "python_fn": "check_load_byte", "control_receipt": "LoadByteChip neg drop msb_range"},
+        {"constraint_id": "addr_align_range13", "rust_ref": "operations/address.rs:90-111", "python_fn": "emit_address_op", "control_receipt": "LoadByteChip neg drop addr_align_range13"}
+      ]
+    },
+    {
+      "target": "LoadHalfChip",
+      "upstream_rust": [
+        "crates/core/machine/src/memory/instructions/load/load_half.rs:239-397",
+        "crates/core/machine/src/operations/address.rs:56-111",
+        "crates/core/machine/src/operations/msb.rs:51-74"
+      ],
+      "python_model_files": ["scripts/mem_chips_scan.py", "scripts/poly_eval_all.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["ITypeReader + Memory u16 limbs", "ByteOpcode::Range(_, 16) / Range(_, 13)"],
+      "constraint_mapping": [
+        {"constraint_id": "half_select", "rust_ref": "memory/instructions/load/load_half.rs:300-340", "python_fn": "check_load_half", "control_receipt": "LoadHalfChip neg drop half_select"},
+        {"constraint_id": "msb_range", "rust_ref": "memory/instructions/load/load_half.rs:345-380", "python_fn": "check_load_half / check_load_half_poly", "control_receipt": "LoadHalfChip neg drop msb_range"},
+        {"constraint_id": "addr_align_range13", "rust_ref": "operations/address.rs:90-111", "python_fn": "emit_address_op", "control_receipt": "LoadHalfChip neg drop addr_align_range13"}
+      ]
+    },
+    {
+      "target": "StoreByteChip",
+      "upstream_rust": [
+        "crates/core/machine/src/memory/instructions/store/store_byte.rs:251-419",
+        "crates/core/machine/src/operations/address.rs:56-111"
+      ],
+      "python_model_files": ["scripts/mem_chips_scan.py", "scripts/poly_eval_all.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["ITypeReaderImmutable + Memory u16 limbs", "ByteOpcode::U8Range / Range(_, 13)"],
+      "constraint_mapping": [
+        {"constraint_id": "reg_u8", "rust_ref": "memory/instructions/store/store_byte.rs:311-325", "python_fn": "check_store_byte / check_store_byte_poly", "control_receipt": "StoreByteChip neg drop reg_u8"},
+        {"constraint_id": "mem_u8", "rust_ref": "memory/instructions/store/store_byte.rs:326-345", "python_fn": "check_store_byte", "control_receipt": "StoreByteChip neg drop mem_u8"},
+        {"constraint_id": "addr_align_range13", "rust_ref": "operations/address.rs:90-111", "python_fn": "emit_address_op", "control_receipt": "StoreByteChip neg drop addr_align_range13"}
+      ]
+    },
+    {
+      "target": "StoreHalfChip",
+      "upstream_rust": [
+        "crates/core/machine/src/memory/instructions/store/store_half.rs:219-355",
+        "crates/core/machine/src/operations/address.rs:56-111"
+      ],
+      "python_model_files": ["scripts/mem_chips_scan.py", "scripts/poly_eval_all.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["ITypeReaderImmutable + Memory u16 limbs", "ByteOpcode::Range(_, 13)"],
+      "constraint_mapping": [
+        {"constraint_id": "store_eq", "rust_ref": "memory/instructions/store/store_half.rs:285-330", "python_fn": "check_store_half / check_store_half_poly", "control_receipt": "StoreHalfChip neg drop store_eq"},
+        {"constraint_id": "addr_align_range13", "rust_ref": "operations/address.rs:90-111", "python_fn": "emit_address_op", "control_receipt": "StoreHalfChip neg drop addr_align_range13"}
+      ]
+    },
+    {
+      "target": "AddwOperation / SubwOperation / SubOperation",
+      "upstream_rust": [
+        "crates/core/machine/src/operations/addw.rs:42-74",
+        "crates/core/machine/src/operations/subw.rs:45-75",
+        "crates/core/machine/src/operations/sub.rs:45-68"
+      ],
+      "python_model_files": ["scripts/ops_field_scan.py", "scripts/poly_eval_all.py", "scripts/verify_poly_controls.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["Caller passes u16 limbs a,b", "ByteOpcode::Range(_, 16)"],
+      "constraint_mapping": [
+        {"constraint_id": "carry_bool", "rust_ref": "operations/addw.rs:55-68; subw.rs:55-68; sub.rs:52-64", "python_fn": "check_addw / check_subw / check_sub", "control_receipt": "AddwOperation/SubwOperation/SubOperation neg drop carry_bool"},
+        {"constraint_id": "msb_range", "rust_ref": "operations/addw.rs:70-74", "python_fn": "check_addw / eval_addw_poly", "control_receipt": "AddwOperation neg drop msb_range"}
+      ]
+    },
+    {
+      "target": "SyscallAddrOperation / SP1FieldWordRangeChecker",
+      "upstream_rust": [
+        "crates/core/machine/src/operations/syscall_addr.rs:50-91",
+        "crates/core/machine/src/operations/sp1_field_word.rs:48-84"
+      ],
+      "python_model_files": ["scripts/ops_field_scan.py", "scripts/poly_eval_all.py"],
+      "smt_logic": "QF_LIA",
+      "external_caller_contracts": ["Caller passes u16 limbs", "ByteOpcode::Range(_, 13) / Range(_, 16)"],
+      "constraint_mapping": [
+        {"constraint_id": "range13", "rust_ref": "operations/syscall_addr.rs:75-91", "python_fn": "check_syscall_addr", "control_receipt": "SyscallAddrOp neg drop range13"},
+        {"constraint_id": "stack_guard", "rust_ref": "operations/syscall_addr.rs:60-72", "python_fn": "check_syscall_addr / check_syscall_addr_poly", "control_receipt": "SyscallAddrOp neg drop stack_guard"},
+        {"constraint_id": "zero_low", "rust_ref": "operations/sp1_field_word.rs:68-80", "python_fn": "check_sp1_field_word / check_sp1_field_word_poly", "control_receipt": "SP1FieldWord neg drop zero_low"},
+        {"constraint_id": "upper_zero", "rust_ref": "operations/sp1_field_word.rs:55-65", "python_fn": "check_sp1_field_word", "control_receipt": "SP1FieldWord neg drop upper_zero"}
+      ]
+    },
+    {
+      "target": "FieldLtCols / EvalFieldOp / FieldSqrtCols",
+      "upstream_rust": [
+        "crates/core/machine/src/operations/field/range.rs:64-139",
+        "crates/core/machine/src/operations/field/field_op.rs:482-522",
+        "crates/core/machine/src/operations/field/util_air.rs:6-27",
+        "crates/core/machine/src/operations/field/field_sqrt.rs:97-138"
+      ],
+      "python_model_files": ["scripts/ops_field_scan.py", "scripts/poly_eval_all.py", "scripts/verify_poly_controls.py"],
+      "smt_logic": "QF_LIA (FieldLtCols, EvalFieldOp) + QF_BV (FieldSqrtCols at M=65519)",
+      "external_caller_contracts": ["FieldLtCols requires caller slice_range_check_u8 on lhs", "EvalFieldOp requires u16 witness limbs", "FieldSqrtCols assumes a < M and M odd prime"],
+      "constraint_mapping": [
+        {"constraint_id": "ltu_byte", "rust_ref": "operations/field/range.rs:90-135", "python_fn": "check_field_lt", "control_receipt": "FieldLtCols_32B neg drop ltu_byte"},
+        {"constraint_id": "witness_u16", "rust_ref": "operations/field/util_air.rs:6-27", "python_fn": "check_eval_field_op / check_eval_field_op_poly", "control_receipt": "EvalFieldOp neg drop witness_u16"},
+        {"constraint_id": "lsb_eq / range_lt_M / and_lsb", "rust_ref": "operations/field/field_sqrt.rs:105-138", "python_fn": "check_field_sqrt_concrete", "control_receipt": "FieldSqrtCols neg drop lsb_eq / range_lt_M / and_lsb"}
+      ]
+    }
+  ]
+}

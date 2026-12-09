@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Explicit Coupling Constants in Shen's Anisotropic Lattice Yang-Mills Decay Theorems"
+# GCY-SUMMARY:citation_abstract:START
+abstract: |
+  [CLAIM:P90-THM1-N3] (PROVED): Theorem 1' (n = 3, rho = 52): robust coupling threshold b*(3) >= 1/416 (lattice only; written proof + COMPUTED certificate + CITED Shen transfer).
+  [CLAIM:P90-THM1-N3-CROSSCHECK] (COMPUTED): General-n n = 3 cross-check certificate (rho = 5191/100): stronger certified b*(3) >= 25/10382.
+  [CLAIM:P90-THM2-N4] (PROVED): Theorem 2' (n = 4, rho = 3557/20): robust coupling threshold b*(4) >= 5/7114 (lattice only; written proof + COMPUTED certificate + CITED Shen transfer).
+  [CLAIM:P90-THM2-N5] (PROVED): Theorem 2' (n = 5, rho = 50509/100): robust coupling threshold b*(5) >= 25/101018 (lattice only; written proof + COMPUTED certificate + CITED Shen transfer).
+  [CLAIM:P90-THM2-N6] (PROVED): Theorem 2' (n = 6, rho = 25578/25): robust coupling threshold b*(6) >= 25/204624 (lattice only; written proof + COMPUTED certificate + CITED Shen transfer).
+  [CLAIM:P90-THM3-STAGGERED] (PROVED): Theorem 3' (staggered 3D, rho = 1430, Dl = 48, Delta_B = 271, C_3 ~ 9.010666): delta >= 1/11440 (lattice only; written proof + COMPUTED certificate + CITED Shen transfer).
+  [CLAIM:P90-SHEN-RECONSTRUCTION] (CONJECTURED): Higher-dimensional Shen constants D_4, D_5, D_6 are CONJECTURED reconstructions matching Shen quoted b*(4) ~ 2.87e-11 (arXiv:2611.39042, CITED).
+  [CLAIM:P90-OPEN-CONTINUUM] (OPEN): gcy-p90-ym-aniso-explicit-bstar-v1-r3.2: continuum limit, isotropic lattice model, weak coupling, and Lean 4 core inside this zip remain OPEN.
+# GCY-SUMMARY:citation_abstract:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.1.12"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "lattice Yang-Mills"
+  - "anisotropic couplings"
+  - "exponential decay of correlations"
+  - "explicit constants"
+  - "lattice animals"
+references:
+  - type: article
+    title: "Anisotropic lattice Yang-Mills: mass gap at semi-strong couplings"
+    authors: [{family-names: "Shen", given-names: "Hao"}]
+    identifiers: [{type: other, value: "arXiv:2611.39042"}]
+  - type: article
+    title: "A stochastic analysis approach to lattice Yang-Mills at strong coupling"
+    authors: [{family-names: "Shen", given-names: "Hao"}, {family-names: "Zhu", given-names: "Rongchan"}, {family-names: "Zhu", given-names: "Xiangchan"}]
+    doi: "10.1007/s00220-022-04609-1"
+  - type: article
+    title: "Rigorous solution of strongly coupled SO(N) lattice gauge theory in the large N limit"
+    authors: [{family-names: "Chatterjee", given-names: "Sourav"}]
+    doi: "10.1007/s00220-019-03353-3"
+  - type: article
+    title: "Gauge field theories on a lattice"
+    authors: [{family-names: "Osterwalder", given-names: "Konrad"}, {family-names: "Seiler", given-names: "Erhard"}]
+    doi: "10.1016/0003-4916(78)90039-8"
+  - type: article
+    title: "Cell growth problems"
+    authors: [{family-names: "Klarner", given-names: "David A."}]
+    doi: "10.4153/CJM-1967-080-4"

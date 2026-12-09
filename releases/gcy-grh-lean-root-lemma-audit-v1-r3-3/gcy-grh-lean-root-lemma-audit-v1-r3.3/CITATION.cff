@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Independent audit and attributed standalone extraction of TwistingData.root_lemma from lsernau/grh-lean and Zhang-Zagier 82a transfer boundary"
+# GCY-SUMMARY:citation_abstract:START
+abstract: |
+  [CLAIM:GRH-STEPANOV-COUNT] (KERNEL-CHECKED): Separately documented reusable component H1Aux.stepanov_count (deterministic 54-line slice in lean/H1AuxStepanovSlice.lean) holds a historical KERNEL-CHECKED receipt on Lean v4.34.1 (Mathlib d13f23b7) with strictly [propext, Classical.choice, Quot.sound] for arbitrary local commutative rings (reconstructed bundled source; unarchived historical temporary wrapper; fresh slice replay OPEN; nontrivial finite residue field bound, vacuous when infinite).
+  [CLAIM:GRH-UNIT-SEPARATED-THEOREM] (PROVED): Mathematical proof in package establishes sum E_i <= deg Phi for unit-separated roots over any commutative unital ring and E = 0 over infinite residue fields (14,336 multiplicity-one E_i=1 finite-ring checks COMPUTED; Lean formalization OPEN).
+  [CLAIM:GRH-ROOT-LEMMA-OPEN] (OPEN): Standalone v4.34.1 porting of TwistingData.root_lemma (sorryAx) and full v4.35.0 grh-compact compilation remain OPEN.
+  [CLAIM:GRH-TRANSFER-BOUNDARY] (DIAGNOSTIC): No direct transfer identified between non-Archimedean TwistingData.root_lemma and Archimedean Zhang-Zagier 82a 1/4 logarithmic-capacity barrier (KEEP-LEMMA-PARK-TRANSFER, NO_DIRECT_TRANSFER_IDENTIFIED).
+# GCY-SUMMARY:citation_abstract:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.2.3"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "GRH"
+  - "Lean 4"
+  - "Stepanov"
+  - "Frobenius twist"
+  - "Zhang-Zagier"
+  - "logarithmic capacity"
+  - "formal verification"
+preferred-citation:
+  type: report
+  title: "Independent audit and attributed standalone extraction of TwistingData.root_lemma from lsernau/grh-lean and Zhang-Zagier 82a transfer boundary"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "DRAFT RC bundle gcy-grh-lean-root-lemma-audit-v1-r3.3 (https://gocheckyourself.org). Upstream lsernau/grh-lean (72fead10) under Apache-2.0."

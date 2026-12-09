@@ -1,0 +1,168 @@
+=== GCY CLEAN-ROOM WSL2 REPLAY START 2026-12-06T03:19:44Z ===
+error: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.
+LEAN_VERSION=
+error: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.
+LAKE_VERSION=
+=== STAGE 1: lake build (2026-12-06T03:20:22Z) ===
+LAKE_BUILD_RC=0
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2
+CONE_OPAQUE_CORE=String.Internal.append
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Lean.opaqueId
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2
+CONE_OPAQUE_CORE=StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2
+CONE_OPAQUE_CORE=NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8
+CONE_STATS total=55855 ax=3 (core_mathlib=3 upstream=0) op=43 (core_mathlib=43 upstream=0) thm=42468 def=10981 ind=992 ctor=1088 rec=276 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+Build completed successfully (8941 jobs).
+=== STAGE 2: wrapper #print axioms + ConstantInfo BFS census (2026-12-06T03:21:44Z) ===
+WRAPPER_RC=0
+'Solution.onL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.not_ISP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.hilbert_space_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IspMinimal.exists_no_invariant_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IspMinimal.theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcyAudit.gcy_onL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcyAudit.gcy_not_ISP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcyAudit.gcy_hilbert_space_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+CONE_AXIOM_CORE=propext
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2
+CONE_AXIOM_CORE=Classical.choice
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2
+CONE_AXIOM_CORE=Quot.sound
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2348678026._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2
+CONE_OPAQUE_CORE=String.Internal.append
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Lean.opaqueId
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2
+CONE_OPAQUE_CORE=StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2
+CONE_OPAQUE_CORE=NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8
+CONE_STATS total=55855 ax=3 (core_mathlib=3 upstream=0) op=43 (core_mathlib=43 upstream=0) thm=42468 def=10981 ind=992 ctor=1088 rec=276 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+=== STAGE 3: planted negative control (must fail with exit 1) (2026-12-06T03:21:52Z) ===
+NEG_CONTROL_RC=1
+GcyIspNegControl.lean:15:2: error: Type mismatch
+  Solution.onL2
+has type
+  Statement.OnL2
+but is expected to have type
+  GcyStrongerNoClosed
+=== STAGE 4: lake env leanchecker (2026-12-06T03:21:55Z) ===
+LEANCHECKER_STATEMENT_RC=0 LEANCHECKER_SOLUTION_RC=0 LEANCHECKER_WRAPPER_RC=0
+=== STAGE 5: lean4export (2026-12-06T03:22:08Z) ===
+LEAN4EXPORT_RC=0 WALL_S=16 BYTES=394382141 LINES=7338917 SHA256=e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3
+=== STAGE 6: nanoda_bin (2026-12-06T03:22:24Z) ===
+NANODA_RC=0 WALL_S=27
+theorem Solution.onL2 : Statement.OnL2 := _
+
+theorem Solution.not_ISP : Not Statement.ISP := _
+
+theorem Solution.hilbert_space_form : Statement.HilbertSpaceForm := _
+
+theorem GcyAudit.gcy_onL2 : GcyAudit.GcyOnL2 := _
+
+theorem GcyAudit.gcy_not_ISP : Not GcyAudit.GcyISP := _
+
+theorem GcyAudit.gcy_hilbert_space_form : GcyAudit.GcyHilbertSpaceForm := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 56579 declarations with no errors
+=== STAGE 7: nanoda_bin planted negative control (2026-12-06T03:22:51Z) ===
+NANODA_PLANTED_REJECT_RC=1
+Error: export file declares unpermitted axiom "Classical.choice"
+
+run with `-h` or `--help` for help
+=== STAGE 8: lean4lean --fresh (2026-12-06T03:22:51Z) ===
+LEAN4LEAN_RC=0 WALL_S=1983
+GcyIspWrapper:thmDecl Algebra.Generators.CotangentSpace.fst_compEquiv: lean4lean took 1221
+GcyIspWrapper:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1124
+GcyIspWrapper:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 1722
+GcyIspWrapper:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 1742
+GcyIspWrapper:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.embedding_valueGroupOrderIso: lean4lean took 1722
+GcyIspWrapper:thmDecl SheafOfModules.instHasColimitsOfShapeOfPresheafOfModulesObjFunctorOppositeRingCatIsSheaf: lean4lean took 1080
+GcyIspWrapper:thmDecl Submodule.pow_induction_on_left': lean4lean took 1069
+GcyIspWrapper:thmDecl CliffordAlgebra.GradedAlgebra.lift_ι_eq: lean4lean took 3166
+GcyIspWrapper:thmDecl PresheafOfModules.freeObj._proof_2: lean4lean took 42862
+GcyIspWrapper:thmDecl _private.Mathlib.Combinatorics.SimpleGraph.Regularity.Chunk.0.SzemerediRegularity.edgeDensity_star_not_uniform._proof_1_10: lean4lean took 1723
+GcyIspWrapper:thmDecl ExteriorAlgebra.liftAlternatingEquiv._proof_1: lean4lean took 1802
+GcyIspWrapper:thmDecl AlgebraicGeometry.compactSpace_of_universallyClosed: lean4lean took 1137
+GcyIspWrapper:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1362
+GcyIspWrapper:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1220
+GcyIspWrapper:thmDecl PiTensorProduct.ofDirectSumEquiv_tprod_lof: lean4lean took 1436
+GcyIspWrapper:thmDecl Ideal.powQuotSuccInclusion_apply_coe: lean4lean took 1051
+GcyIspWrapper:thmDecl fromModuleCatToModuleCatLinearEquivtoModuleCatObj._proof_5: lean4lean took 1075
+GcyIspWrapper:thmDecl MatrixModCat.unitIso._proof_2: lean4lean took 1913
+GcyIspWrapper:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.goCache._mutual.eq_def: lean4lean took 1092
+GcyIspWrapper:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.goCache_Inv_of_Inv._mutual: lean4lean took 2185
+GcyIspWrapper:thmDecl Unitary.conjStarAlgEquiv_unitaryLinearIsometryEquiv: lean4lean took 2070
+GcyIspWrapper:thmDecl CommRingCat.preservesLimit_parallelPair_tensorProd_iff_tensorEqualizer_bijective: lean4lean took 1233
+GcyIspWrapper:thmDecl Polynomial.iterate_derivative_derivative_mul_X: lean4lean took 26755
+GcyIspWrapper:thmDecl PiTensorProduct.ofDirectSumEquiv_symm_lof_tprod: lean4lean took 1418
+GcyIspWrapper:thmDecl _private.Mathlib.AlgebraicGeometry.EllipticCurve.Affine.AddSubMap.0.WeierstrassCurve.Affine.Point.sym2x_add_sub_eq_addSubMap_sym2x._proof_1_8: lean4lean took 3949
+GcyIspWrapper:thmDecl PadicInt.coe_adicCompletionIntegersEquiv_apply: lean4lean took 22259
+GcyIspWrapper:thmDecl LinearMap.lTensor_tensor: lean4lean took 1161
+GcyIspWrapper:thmDecl SheafOfModules.pushforwardCongr_symm: lean4lean took 2235
+GcyIspWrapper:thmDecl AddCommGrpCat.Colimits.Quot.desc_quotQuotUliftAddEquiv: lean4lean took 1023
+GcyIspWrapper:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.coe_valueGroupEquiv: lean4lean took 1421
+GcyIspWrapper:thmDecl Unitary.conjStarAlgAut_symm_unitaryLinearIsometryEquiv: lean4lean took 1774
+checked 785092 declarations
+=== REPLAY SUMMARY 2026-12-06T03:55:54Z ===
+RC_BUILD=0 RC_WRAPPER=0 RC_NEG=1 RC_LC_STMT=0 RC_LC_SOL=0 RC_LC_WRAP=0 RC_EXP=0 RC_NANODA=0 RC_NANODA_NEG=1 RC_L4L=0

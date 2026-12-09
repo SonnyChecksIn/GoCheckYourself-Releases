@@ -1,0 +1,322 @@
+{
+ "label": "COMPUTED (derived from data/exceptional_n*.json)",
+ "table": [
+  {
+   "n": 2,
+   "E_bound": 10000000,
+   "denominators": 4,
+   "residue_classes": 10,
+   "max_e": 120,
+   "inherited_from_smaller_n": 0,
+   "new_at_this_n": 4,
+   "L2_family_in_range": [
+    30
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "n": 4,
+   "E_bound": 10000000,
+   "denominators": 11,
+   "residue_classes": 30,
+   "max_e": 210,
+   "inherited_from_smaller_n": 0,
+   "new_at_this_n": 11,
+   "L2_family_in_range": [
+    14,
+    126
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "n": 6,
+   "E_bound": 10000000,
+   "denominators": 8,
+   "residue_classes": 26,
+   "max_e": 510,
+   "inherited_from_smaller_n": 4,
+   "new_at_this_n": 4,
+   "L2_family_in_range": [
+    30,
+    510
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "n": 8,
+   "E_bound": 10000000,
+   "denominators": 13,
+   "residue_classes": 60,
+   "max_e": 2046,
+   "inherited_from_smaller_n": 0,
+   "new_at_this_n": 13,
+   "L2_family_in_range": [
+    62,
+    2046
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "n": 10,
+   "E_bound": 10000000,
+   "denominators": 38,
+   "residue_classes": 192,
+   "max_e": 8190,
+   "inherited_from_smaller_n": 15,
+   "new_at_this_n": 23,
+   "L2_family_in_range": [
+    14,
+    30,
+    126,
+    8190
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5,
+    7,
+    13
+   ]
+  },
+  {
+   "n": 12,
+   "E_bound": 10000000,
+   "denominators": 7,
+   "residue_classes": 42,
+   "max_e": 32766,
+   "inherited_from_smaller_n": 0,
+   "new_at_this_n": 7,
+   "L2_family_in_range": [
+    254,
+    32766
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3
+   ]
+  },
+  {
+   "n": 14,
+   "E_bound": 10000000,
+   "denominators": 19,
+   "residue_classes": 122,
+   "max_e": 131070,
+   "inherited_from_smaller_n": 8,
+   "new_at_this_n": 11,
+   "L2_family_in_range": [
+    30,
+    510,
+    131070
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5,
+    17
+   ]
+  },
+  {
+   "n": 16,
+   "E_bound": 10000000,
+   "denominators": 46,
+   "residue_classes": 252,
+   "max_e": 524286,
+   "inherited_from_smaller_n": 11,
+   "new_at_this_n": 35,
+   "L2_family_in_range": [
+    14,
+    126,
+    1022,
+    524286
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    7,
+    19
+   ]
+  },
+  {
+   "n": 18,
+   "E_bound": 10000000,
+   "denominators": 59,
+   "residue_classes": 470,
+   "max_e": 2097150,
+   "inherited_from_smaller_n": 17,
+   "new_at_this_n": 42,
+   "L2_family_in_range": [
+    30,
+    62,
+    2046,
+    2097150
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5,
+    11
+   ]
+  },
+  {
+   "n": 20,
+   "E_bound": 10000000,
+   "denominators": 22,
+   "residue_classes": 240,
+   "max_e": 8388606,
+   "inherited_from_smaller_n": 0,
+   "new_at_this_n": 22,
+   "L2_family_in_range": [
+    4094,
+    8388606
+   ],
+   "L2_family_beyond_bound": [],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    23
+   ]
+  },
+  {
+   "n": 22,
+   "E_bound": 10000000,
+   "denominators": 108,
+   "residue_classes": 736,
+   "max_e": 6710886,
+   "inherited_from_smaller_n": 42,
+   "new_at_this_n": 66,
+   "L2_family_in_range": [
+    14,
+    30,
+    126,
+    510,
+    8190
+   ],
+   "L2_family_beyond_bound": [
+    33554430
+   ],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5,
+    7,
+    13
+   ]
+  },
+  {
+   "n": 24,
+   "E_bound": 10000000,
+   "denominators": 5,
+   "residue_classes": 60,
+   "max_e": 4782966,
+   "inherited_from_smaller_n": 0,
+   "new_at_this_n": 5,
+   "L2_family_in_range": [
+    16382
+   ],
+   "L2_family_beyond_bound": [
+    134217726
+   ],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3
+   ]
+  },
+  {
+   "n": 26,
+   "E_bound": 10000000,
+   "denominators": 62,
+   "residue_classes": 676,
+   "max_e": 6170930,
+   "inherited_from_smaller_n": 11,
+   "new_at_this_n": 51,
+   "L2_family_in_range": [
+    30,
+    254,
+    32766
+   ],
+   "L2_family_beyond_bound": [
+    536870910
+   ],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5,
+    29
+   ]
+  },
+  {
+   "n": 28,
+   "E_bound": 10000000,
+   "denominators": 138,
+   "residue_classes": 1362,
+   "max_e": 9896238,
+   "inherited_from_smaller_n": 24,
+   "new_at_this_n": 114,
+   "L2_family_in_range": [
+    14,
+    62,
+    126,
+    2046,
+    65534
+   ],
+   "L2_family_beyond_bound": [
+    2147483646
+   ],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    7,
+    11,
+    31
+   ]
+  },
+  {
+   "n": 30,
+   "E_bound": 10000000,
+   "denominators": 24,
+   "residue_classes": 234,
+   "max_e": 6684774,
+   "inherited_from_smaller_n": 19,
+   "new_at_this_n": 5,
+   "L2_family_in_range": [
+    30,
+    510,
+    131070
+   ],
+   "L2_family_beyond_bound": [
+    8589934590
+   ],
+   "primes_p_with_(p-1)|n+2": [
+    2,
+    3,
+    5,
+    17
+   ]
+  }
+ ]
+}

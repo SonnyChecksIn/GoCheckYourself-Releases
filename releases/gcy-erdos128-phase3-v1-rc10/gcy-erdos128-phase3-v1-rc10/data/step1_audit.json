@@ -1,0 +1,20 @@
+{
+  "hosts": 410,
+  "all_negative": true,
+  "tightest_idx": 61,
+  "tightest_code": 14712832,
+  "tightest_hostTotal8S8": "-17467285841280182342287693270161726336",
+  "tightest_bits": 124,
+  "tightest_rational": "-15162574515000158283235844852570943/700000000000000000000000000000000000000000",
+  "most_neg_idx": 380,
+  "most_neg_code": 218271960,
+  "most_neg_hostTotal8S8": "-114913513892029287957642281795589266039168",
+  "max_abs_bits": 137,
+  "scale": {
+    "SCALE_D": 1000000000000,
+    "SCALE_V": 1000000000000,
+    "W_BLOCK": 20000,
+    "W_CONS": 1000000000000000000000000,
+    "W_LOC": 1
+  }
+}

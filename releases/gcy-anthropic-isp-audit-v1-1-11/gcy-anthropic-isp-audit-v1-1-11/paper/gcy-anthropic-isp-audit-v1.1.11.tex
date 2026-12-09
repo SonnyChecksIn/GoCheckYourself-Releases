@@ -1,0 +1,125 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={Clean-Room Three-Kernel Audit of Anthropic's isp-hilbert-spaces Formalization},
+  pdfcreator={Sonny},
+  pdfsubject={Lean 4 formal verification audit of invariant subspace counterexample on l2}
+}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\code}[1]{\nolinkurl{#1}}
+
+\title[Clean-room audit of \code{isp-hilbert-spaces}]{Clean-room three-kernel audit of Anthropic's \code{isp-hilbert-spaces} formalization on $\ell^2$}
+
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\thanks{Independent clean-room audit by Go Check Yourself, 8~Dec~2026 (v1.1.11: verification hardening). Upstream formalization and companion manuscript by Anthropic, PBC (\code{anthropics/formal-math}, commit \code{6bb031d7}, Apache License~2.0). Companion archive: \code{gcy-anthropic-isp-audit-v1.1.11.zip}.}
+
+\date{8 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+This note documents a clean-room statement inspection, transitive dependency-cone census, and multi-kernel replay of Anthropic's \code{isp-hilbert-spaces} formalization in \code{anthropics/formal-math} (commit \code{6bb031d7ecd6f25331359cd20e5d4333f389da9b}, Lean~\code{v4.34.1}, Apache License~2.0). Unfolding every Lean binder confirms (\texttt{REVIEWED}) that \code{Statement.OnL2}, \code{Statement.ISP}, and \code{Statement.HilbertSpaceForm} formalize a bounded linear operator on separable infinite-dimensional complex Hilbert space ($\ell^2(\mathbb{N},\mathbb{C})$ and arbitrary separable infinite-dimensional complex Hilbert spaces $H$) whose only norm-closed invariant subspaces are $\{0\}$ and $H$---not merely a Banach space. Built in isolation from source files alone with an independent declarative \code{lakefile.toml} and a wrapper (\code{GcyAudit}) whose restated target propositions (\code{GcyOnL2}, \code{GcyISP}, \code{GcyHilbertSpaceForm}) use zero upstream symbols and unify directly with \code{Solution.*}, the proof compiles cleanly (\texttt{8,941} jobs, \texttt{exit 0}), draws on \texttt{55,855} reachable constants with strictly \texttt{[propext, Classical.\allowbreak choice, Quot.\allowbreak sound]}, \texttt{0} upstream axioms, \texttt{0} upstream opaques, \texttt{0} \code{sorryAx}, \texttt{0} \code{Lean.ofReduceBool}, and \texttt{0} \code{Lean.trustCompiler}, and passes three distinct kernel implementations (\code{leanchecker}, \code{nanoda}, \code{lean4lean}): \code{leanchecker} (\texttt{exit 0} across \code{Statement}, \code{Solution}, \code{GcyIspWrapper}), \code{nanoda_bin} (\texttt{56,579} exported cone declarations, \texttt{exit 0}; planted missing-axiom control \texttt{exit 1}), and \code{lean4lean --fresh} (\texttt{785,092} declarations across the full imported environment, \texttt{exit 0}). Execution (\texttt{COMPUTED}) rejects \code{GcyIspNegControl.lean} (\texttt{exit 1}) when \code{IsClosed} is omitted, and a standalone pure-Mathlib file (\code{GcyIspNonClosedNegation.lean}, zero upstream imports) compiles (\texttt{exit 0}, \texttt{COMPUTED}) the general Banach-space lemma \code{span_range_not_top} and refutes (\texttt{PROVED}) the false non-closed $\ell^2$ variant via \code{not_GcyStrongerNoClosed} and the Baire Category Theorem, while offline verifier \code{verify.py} confirms \texttt{26/26} sealed files (\texttt{0} AST \texttt{assert}s) and rejects planted negative test cases.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction, Attribution, and Scope}
+
+On 2~December~2026, Anthropic, PBC released \code{isp-hilbert-spaces} inside \code{anthropics/formal-math} (\code{HEAD} commit \code{6bb031d7ecd6f25331359cd20e5d4333f389da9b}, Apache License~2.0), presenting a companion paper and Lean~\code{v4.34.1} formalization of a bounded linear operator on $\ell^2(\mathbb{N}, \mathbb{C})$ possessing no nontrivial closed invariant subspace. Two immediate audit questions arise: (i)~whether the Lean theorem statements genuinely quantify over separable infinite-dimensional complex Hilbert spaces and closed subspaces rather than weakening to Banach spaces or finite dimensions; and (ii)~whether the formalization builds cleanly in isolation on its exact pinned toolchain and Mathlib dependencies without executing upstream build scripts, and passes distinct Lean kernel implementations. Verdict (\texttt{PROVED} / \texttt{COMPUTED} / \texttt{REVIEWED} / \texttt{CONDITIONAL}): this clean-room audit confirms that Anthropic, PBC's Lean~\code{v4.34.1} formalization genuinely constructs a bounded linear operator on separable infinite-dimensional complex Hilbert space ($\ell^2(\mathbb{N}, \mathbb{C})$) with no nontrivial closed invariant subspace---not merely on a Banach space---and compiles and type-checks cleanly from source across three kernel checkers (\code{leanchecker}, \code{nanoda_bin} on \texttt{56,579} declarations, \code{lean4lean --fresh} on \texttt{785,092} declarations) using strictly \texttt{[propext, Classical.choice, Quot.sound]}, while a standalone Baire Category Theorem proof (\code{GcyNegProof.not_GcyStrongerNoClosed}) refutes the non-closed variant and \code{verify.py} passes all offline negative test cases.
+
+Every claim in this deposit is labelled by evidence status: \texttt{PROVED} (kernel-checked in Lean or elementary proof), \texttt{COMPUTED} (deterministic offline scanner, replay log, or planted negative control), \texttt{REVIEWED} (line-by-line code and literature comparison), \texttt{CITED} (upstream metadata or literature), \texttt{CONDITIONAL} (logically contingent on stated correspondence and soundness hypotheses), or \texttt{OPEN} (remaining boundaries). This deposit credits Anthropic, PBC as author of \code{isp-hilbert-spaces}, the Mathlib4 contributors listed in upstream \code{NOTICE} (Patrick Massot, Johannes H\"olzl, Jeremy Avigad, Leonardo de Moura, Mario Carneiro, Kim Morrison, Scott Carnahan, and Heather Macbeth), C\u{a}t\u{a}lin Badea~\cite{Badea26} for the human-readable exposition, Ren\'e-Louis Baire (1899) for the Baire Category Theorem used in \code{GcyIspNonClosedNegation.lean}, and classical work by C.~J.~Read~\cite{Read85} and Per~H.~Enflo~\cite{Enflo87}. This deposit archives only the audit documentation, pure-Mathlib wrapper/controls, captured replay logs, claim/stage manifests, and offline verifier (\code{verify.py}); it does not redistribute \code{anthropics/formal-math}, \code{verify.py} checks sealed hashes, structured receipts, and captured logs offline rather than re-running Lean locally, and the audit did not perform a line-by-line human mathematical refereeing of \code{Minimal/*.lean} or \code{paper.pdf} (relying instead on the three-kernel machine checks and static quarantine scan). Moreover, \code{paper/gcy-anthropic-isp-audit-v1.1.11.pdf} is a 5-page compiled PDF presentation of this \code{.tex} source (checked for existence, \texttt{\%PDF-}/\texttt{\%\%EOF} markers, root page-tree \code{/Count} (\texttt{5} pages), \code{SHA256SUMS.txt} digest, and \code{gcy-claims-v2.5} pre-release stamp absence, while full semantic rendering sits outside \code{verify.py}'s automated boundary). It does not port Anthropic's operator construction to another proof assistant (e.g.\ Rocq or Isabelle/HOL), and journal refereeing of Anthropic's companion manuscript (\code{paper.pdf}) remains \texttt{OPEN}. Version note: \code{v1.1.11: verification hardening.}
+
+\section{Source Pin and Static Quarantine Scan (\texorpdfstring{\texttt{COMPUTED}}{COMPUTED})}
+
+All source hashes were recorded from a read-only checkout (\code{INTAKE-SUMMARY.json}, scanned \code{2026-12-06T03:18:13Z}; remote \code{HEAD} confirmed unchanged at \code{2026-12-06T04:18:58Z}). Across the \texttt{15} non-\code{Challenge} \code{.lean} files (\texttt{16} total \code{.lean} files, \texttt{3,753} lines), a comment-stripped static scan records \texttt{0} occurrences of \code{sorry}, \code{axiom}, \code{opaque}, \code{partial}, \code{native_decide}, \code{unsafe}, \code{implemented_by}, \code{extern}, \code{set_option}, \code{Lean.ofReduceBool}, and \code{Lean.trustCompiler}. Table~\ref{tab:pins} summarizes the pinned provenance.
+
+\begin{table}[ht]
+\centering
+\caption{Pinned upstream hashes and toolchain parameters (\texttt{COMPUTED}).}
+\label{tab:pins}
+\scriptsize
+\begin{tabular}{@{}l l@{}}
+\toprule
+Artifact / Parameter & Pinned Value \\
+\midrule
+Repository & \code{https://github.com/anthropics/formal-math} \\
+\code{HEAD} commit & \code{6bb031d7ecd6f25331359cd20e5d4333f389da9b} \\
+Subtree (\code{isp-hilbert-spaces}) & \code{44ffef49469941ade0c2606751868c3fbeee84c9} \\
+\code{lean-toolchain} & \code{leanprover/lean4:v4.34.1} \\
+\code{mathlib} revision & \code{d13f23b723b8a846827a245b89c10fc7d3f11612} \\
+Manifest match & All \texttt{9} package SHAs matched (\code{MATCH_ALL_REVS = True}) \\
+\code{nanoda_lib} pin & \code{0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929} \\
+\code{paper.pdf} SHA-256 & \code{57bb73fb883701080af9beae9872bea6fed070ccf6ca69501d5713c4f51e0b5f} \\
+\code{Statement.lean} SHA-256 & \code{d605c443484b76988378ffee38e144337673365b63bb1a11206dc29880e6bb11} \\
+\code{Solution.lean} SHA-256 & \code{b8e734951c9376337f3f45f4f8915156eaaa0abd9423c7206e52a2574f367674} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Statement Unfolding and Pure-Mathlib Parity (\texorpdfstring{\texttt{REVIEWED}}{REVIEWED} / \texorpdfstring{\texttt{PROVED}}{PROVED})}
+
+In \code{Statement.lean}, \code{Statement.OnL2} defines \code{L2} as Mathlib's $\ell^2(\mathbb{N}, \mathbb{C})$ space \texttt{lp (fun \_ : $\mathbb{N}$ => $\mathbb{C}$) 2} with \code{NormedAddCommGroup}, \code{InnerProductSpace} over $\mathbb{C}$, and \code{CompleteSpace} instances (\code{Minimal/Main.lean} further proves \code{SeparableSpace} and infinite-dimensionality $\neg\,\mathrm{FiniteDimensional}\ \mathbb{C}\ \ell^2$), and asserts a bounded linear operator $T : L^2 \to_L[\mathbb{C}] L^2$ such that every \code{M : Submodule} over $\mathbb{C}$ satisfying \code{IsClosed (M : Set L2)} and $\forall x \in M,\; T x \in M$ obeys $M = \bot \lor M = \top$. \code{Statement.ISP} and \code{Statement.HilbertSpaceForm} state the corresponding negation and existential statement over arbitrary \code{(H : Type)} carrying \code{InnerProductSpace}, \code{CompleteSpace}, \texttt{TopologicalSpace.SeparableSpace H}, and $\neg\,\mathrm{FiniteDimensional}\ \mathbb{C}\ H$.
+
+Because \code{(H : Type)} pins \code{H} to \code{Type 0}, \code{Solution.not_ISP} refutes the \code{Type 0} quantification; lifting via \code{ULift.\{u, 0\} L2} to any higher universe \code{Type u} is noted as an informal mathematical consequence (\texttt{REVIEWED}), with no separate universe-polymorphic Lean theorem compiled in the exported modules.
+
+To verify zero definition drift, \code{GcyIspWrapper.lean} defines \texttt{GcyAudit.\allowbreak GcyOnL2}, \texttt{GcyAudit.\allowbreak GcyISP}, and \texttt{GcyAudit.\allowbreak GcyHilbertSpaceForm} directly over Mathlib with zero symbols from \code{Statement}, \code{Solution}, or \code{IspMinimal}, and proves \code{gcy_onL2}, \code{gcy_not_ISP}, and \code{gcy_hilbert_space_form} directly from \code{Solution.onL2}, \code{Solution.not_ISP}, and \code{Solution.hilbert_space_form}. Upstream \code{DEVIATIONS.md} (inspected at intake, not redistributed here; \texttt{CITED}) documents internal proof-route differences between \code{paper.tex} and \code{Minimal/*.lean} (such as restricting to $K_N$ rather than explicit $\hat{A}$ operators on $\ell^2$); none alter the exported theorem statements.
+
+\section{Three-Kernel Clean-Room Replay (\texorpdfstring{\texttt{COMPUTED}}{COMPUTED}), Controls, and General Banach Lemma (\texorpdfstring{\texttt{PROVED}}{PROVED} / \texorpdfstring{\texttt{COMPUTED}}{COMPUTED})}
+
+Instead of running upstream \code{lakefile.toml}, CI scripts, or \code{Challenge.lean}, the clean-room replay workflow (documented as non-executable external steps in \code{REPRODUCE.md}; captured historical master log \code{logs/wsl_replay.log}) compiled \code{Statement}, \code{Minimal}, \code{Solution}, and \code{GcyIspWrapper} under a clean declarative \code{lakefile.toml} with \code{autoImplicit = false}, and ran \code{GcyIspNegControl} plus the three kernel checkers. In \code{v1.1.3}, \code{lean/GcyIspNonClosedNegation.lean} (zero upstream imports) had been compiled standalone with \code{lake env lean} (\code{logs/nonclosed_negation.log}, historical executed proof SHA-256 \code{c82be5986b0342988df0f2b3078b6a68cf9be5c4f1007447fe8a3802655bf690} prior to the \code{v1.1.3} line-80 comment clarification updating the release hash to \code{e7614ce0a77fb9c599ad4bd6d60473bae4ac7d83be3b901dbbed18518f132a65}, both pinned in \code{STAGE-RECEIPTS.json}); \code{REPRODUCE.md} documents external Stages~1--9 using a fresh \code{mktemp -d} workspace and pre-build commit/hash verification against \code{data/INTAKE-SUMMARY.json} (no executable shell script is shipped), while keeping the captured \code{2026-12-06} replay logs intact. Table~\ref{tab:replay} details all replay checks and offline verification receipts.
+
+\begin{table}[ht]
+\centering
+\caption{Clean-room replay receipts, cone census, and negative controls (\texttt{COMPUTED}).}
+\label{tab:replay}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.28\textwidth} >{\raggedright\arraybackslash}p{0.35\textwidth} >{\raggedright\arraybackslash}p{0.32\textwidth} @{}}
+\toprule
+Check & Scope & Outcome \\
+\midrule
+\code{lake build} & \code{Statement}, \code{Minimal}, \code{Solution}, \code{GcyIspWrapper} & \texttt{exit 0} (\texttt{8,941} jobs) \\
+\texttt{\#print axioms} & All \texttt{8} target/wrapper theorems & Strictly \code{[propext, Classical.choice, Quot.sound]} \\
+BFS \code{ConstantInfo} census & Transitive cone of \texttt{6} root theorems & \texttt{55,855} constants; \texttt{3} core ax.; \texttt{43} core op.; \texttt{0} upst.\ ax./op.; \texttt{0 sorryAx} \\
+C++ \code{leanchecker} & \code{Statement}, \code{Solution}, \code{GcyIspWrapper} & \texttt{exit 0} on all three modules \\
+\code{lean4export} v3.1.0 & All \texttt{6} target and wrapper theorems & \texttt{7,338,917} lines (\texttt{394,382,141} B), \texttt{exit 0} \\
+Rust \code{nanoda_bin} (\code{0da9f98f}) & Exported cone (\texttt{56,579} decls); standard axioms & \texttt{56,579} decls, \texttt{0} errors, \texttt{exit 0} \\
+\code{nanoda_bin} control & Export with \code{Classical.choice} omitted & Rejected (\texttt{exit 1}) \\
+Lean \code{lean4lean --fresh} & \code{GcyIspWrapper} + Mathlib environment & \texttt{785,092} decls, \texttt{exit 0} (\texttt{1,983\,s}) \\
+\code{GcyIspNegControl} & Drops \code{IsClosed} (\code{GcyStrongerNoClosed}) & Rejected by Lean (\texttt{exit 1}) \\
+\code{GcyIspNonClosedNegation} (standalone) & \code{span_range_not_top} and \code{not_GcyStrongerNoClosed} & \texttt{exit 0}, \code{[propext, Classical.choice, Quot.sound]} \\
+Offline \code{verify.py} & \texttt{26/26} sealed files, \code{0} AST \texttt{assert}s, \code{claims.json}, negative test cases & \texttt{PASS}, \texttt{exit 0} (endpoint tree snapshot) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In \code{lean/GcyIspNonClosedNegation.lean}, the compiled lemma \code{GcyNegProof.span_range_not_top} establishes (\texttt{PROVED} via \code{lake env lean} as a dependency of \code{not_GcyStrongerNoClosed}) that for any infinite-dimensional complex Banach space \code{(E : Type)} and any sequence \code{f : Nat -> E}, \code{Submodule.span C (Set.range f) != top}. As a classical consequence (Baire~\cite{Baire99}; formalization credit only for the compiled lemma and the $\ell^2$ theorem \code{not_GcyStrongerNoClosed}), every bounded linear operator on an infinite-dimensional complex Banach space has a nonzero proper algebraic invariant subspace; no separate general-$E$ operator theorem was compiled.
+
+Whereas the BFS census (\texttt{55,855} constants: \texttt{3} axioms, \texttt{43} opaques classified by \code{isUpstreamName} namespace-prefix heuristic, \texttt{42,468} theorems, \texttt{10,981} defs, \texttt{992} inductives, \texttt{1,088} constructors, \texttt{276} recursors, \texttt{4} quotients) and \code{nanoda_bin} (\texttt{56,579} exported declarations) inspect the transitive dependency cone of the \texttt{6} target/wrapper theorems, \code{lean4lean --fresh} re-checks the entire imported \code{GcyIspWrapper} + Mathlib environment (\texttt{785,092} declarations) from scratch. This audit verified the repository across \textbf{three distinct kernel implementations (\code{leanchecker}, \code{nanoda}, \code{lean4lean})}. Optional additional checkers \code{con-leche} and \code{con-ron} (reported as passing in Anthropic's \code{paper.tex}, \texttt{CITED}) were not installed on the local replay host (\texttt{OPEN}).
+
+\section{Literature Context, Reconciliation, and Open Boundaries (\texorpdfstring{\texttt{CITED}}{CITED} / \texorpdfstring{\texttt{CONDITIONAL}}{CONDITIONAL} / \texorpdfstring{\texttt{OPEN}}{OPEN})}
+
+Read~\cite{Read85} (on $\ell^1$) and Enflo~\cite{Enflo87} resolved the Banach-space invariant subspace problem negatively while leaving separable Hilbert space open. Conversely, Per~H.~Enflo~\cite{Enflo23} (\code{arXiv:2305.15442v2}, 6~Apr~2024; v1 24~May~2023; \texttt{CITED}) claims in Abstract and p.~1 that \emph{``every bounded linear operator $T$ on a Hilbert space $H$ has a closed non-trivial invariant subspace''} (using complex scalars $\mathbb{C}$, separable infinite-dimensional $H$, and norm-closed subspaces), and Charles~W.~Neville~\cite{Neville23} (\code{arXiv:2307.08176v2}, 21~Jul~2023; v1 17~Jul~2023; \texttt{CITED}) states in Theorem~13.1 (p.~14) that \emph{``The invariant subspace conjecture holds for separable Hilbert spaces''} (defined on p.~1 over complex separable Hilbert spaces of infinite dimension for every bounded linear operator and closed nonzero subspaces of codimension $> 1$, implying $M \neq \top$). Reconciling all four axes---complex scalars $\mathbb{C}$, separable infinite-dimensional Hilbert space, arbitrary bounded linear operators, and norm-closed nontrivial subspaces---shows that Anthropic's formalized theorem and both 2023 preprints are logically incompatible over $\mathbb{C}$, conditional on faithful statement correspondence, authentic replay evidence, and the soundness of the formal verification environment (Lean's type theory/axioms, the three kernel checkers, and Mathlib's definitions). C\u{a}t\u{a}lin Badea~\cite{Badea26} gives an independent exposition of the coupled-block construction.
+
+Open boundaries: (1)~this deposit does not port Anthropic's operator construction to another proof assistant (e.g.\ Rocq or Isabelle/HOL) (\texttt{OPEN}), though the Lean~\code{4.34.1} proof term is already verified outside Lean's C++ kernel by Rust \code{nanoda_bin} (\texttt{56,579} declarations) and Lean-in-Lean \code{lean4lean --fresh} (\texttt{785,092} declarations) against pure-Mathlib wrapper statements; (2)~journal refereeing of \code{paper.pdf} remains \texttt{OPEN}; (3)~optional additional checkers \code{con-leche} and \code{con-ron} (\texttt{CITED} in \code{paper.tex}) were not installed on the local replay host (\texttt{OPEN}); and (4)~the compiled PDF rendering \code{paper/gcy-anthropic-isp-audit-v1.1.11.pdf} is scanned by \code{gcy-claims-v2.5} for pre-release stamps while full semantic rendering sits outside \code{verify.py}'s automated boundary (requiring final human PDF inspection).
+
+\newpage\begin{thebibliography}{9}
+\bibitem{Baire99} R.-L.~Baire, \emph{Sur les fonctions de variables r\'eelles}, 1899 (Baire Category Theorem).
+\bibitem{Read85} C.~J.~Read, \emph{A solution to the invariant subspace problem on the space $\ell_1$}, Bull.\ London Math.\ Soc.\ \textbf{17} (1985), no.~4, 305--317.
+\bibitem{Enflo87} P.~Enflo, \emph{On the invariant subspace problem for Banach spaces}, Acta Math.\ \textbf{158} (1987), 213--313.
+\bibitem{Enflo23} P.~H.~Enflo, \emph{On the invariant subspace problem in Hilbert spaces}, preprint \code{arXiv:2305.15442v2} (6~Apr~2024; v1 24~May~2023).
+\bibitem{Neville23} C.~W.~Neville, \emph{A Proof of the Invariant Subspace Conjecture for Separable Hilbert Spaces}, preprint \code{arXiv:2307.08176v2} (21~Jul~2023; v1 17~Jul~2023).
+\bibitem{Badea26} C.~Badea, \emph{A Hilbert space operator without non-trivial closed invariant subspaces: The coupled-block construction explained}, Hexagon \code{hexagon:2612.00458v1} (Dec 2026).
+\end{thebibliography}
+
+\end{document}

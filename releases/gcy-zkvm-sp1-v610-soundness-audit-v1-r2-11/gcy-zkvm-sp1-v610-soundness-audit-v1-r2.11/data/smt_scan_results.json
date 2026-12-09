@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "repo": "https://github.com/succinctlabs/sp1",
+    "commit": "92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e",
+    "version": "6.10.0",
+    "field": "KoalaBear",
+    "p": 2130706433,
+    "chip": "LtChip / LtOperationSigned / LtOperationUnsigned / U16CompareOperation / U16MSBOperation"
+  },
+  "checks": {
+    "python_reference_cases": {
+      "passed": 7,
+      "total": 7
+    },
+    "step_A1_valid_trace_sat": {
+      "status": "sat",
+      "elapsed_s": 0.0286,
+      "bit": 1,
+      "python_verified": true
+    },
+    "step_A2_mutated_output_unsat": {
+      "status": "unsat",
+      "elapsed_s": 0.0255
+    },
+    "step_A3_planted_negative_controls": {
+      "u16_compare_range16": {
+        "status": "sat",
+        "elapsed_s": 0.0568,
+        "b": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "c": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "is_slt": 0,
+        "w1_bit": 0,
+        "w2_bit": 1,
+        "both_pass_reduced_python_check": true
+      },
+      "prefix_eq_limb_3": {
+        "status": "sat",
+        "elapsed_s": 0.0563,
+        "b": [
+          1,
+          32514,
+          1,
+          32767
+        ],
+        "c": [
+          1,
+          32513,
+          1,
+          32768
+        ],
+        "is_slt": 0,
+        "w1_bit": 1,
+        "w2_bit": 0,
+        "both_pass_reduced_python_check": true
+      },
+      "b_msb_range16": {
+        "status": "sat",
+        "elapsed_s": 0.0865,
+        "b": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "c": [
+          2,
+          65535,
+          0,
+          0
+        ],
+        "is_slt": 1,
+        "w1_bit": 0,
+        "w2_bit": 1,
+        "both_pass_reduced_python_check": true
+      },
+      "not_eq_inv_check": {
+        "status": "sat",
+        "elapsed_s": 0.1074,
+        "b": [
+          65534,
+          1,
+          1,
+          65534
+        ],
+        "c": [
+          65535,
+          1,
+          1,
+          65534
+        ],
+        "is_slt": 1,
+        "w1_bit": 1,
+        "w2_bit": 0,
+        "both_pass_reduced_python_check": true
+      }
+    },
+    "step_B0_selector_exclusivity": {
+      "status": "unsat",
+      "elapsed_s": 0.027
+    },
+    "step_B1_true_system_dual_witness": {
+      "status": "unsat",
+      "elapsed_s": 0.126
+    },
+    "step_B2_spec_equivalence": {
+      "status": "unsat",
+      "elapsed_s": 0.1651
+    },
+    "step_B3_probe_padding_row_is_real_0": {
+      "status": "sat",
+      "elapsed_s": 0.0264,
+      "w1_bit": 1,
+      "w2_bit": 0,
+      "both_pass_python": true,
+      "note": "Expected: on padding rows (is_real=0), ALUTypeReader memory/program send multiplicity is 0."
+    },
+    "step_B3_probe_no_u16_input_assumption": {
+      "status": "unsat",
+      "elapsed_s": 0.2543
+    },
+    "step_B3c_non_u16_input_accepted_by_chip_alone": {
+      "status": "sat",
+      "elapsed_s": 0.0237,
+      "witness": {
+        "b": [
+          0,
+          0,
+          0,
+          1065385986
+        ],
+        "c": [
+          0,
+          0,
+          0,
+          1065385985
+        ],
+        "is_slt": 1,
+        "is_sltu": 0,
+        "b_msb": 1,
+        "c_msb": 1,
+        "u16_flags": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "not_eq_inv": 1,
+        "comparison_limbs": [
+          1065353218,
+          1065353217
+        ],
+        "bit": 0
+      },
+      "passes_python_without_u16_inputs": true
+    }
+  }
+}

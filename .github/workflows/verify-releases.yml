@@ -34,6 +34,9 @@ jobs:
       - name: Run zero-defect repository audit
         run: python -B -O -I scripts/audit_repo.py
 
+      - name: Identity kill test (planted private identity must fail the audit)
+        run: python -B -O -I scripts/test_audit_identity.py
+
   verify-release:
     name: Verify ${{ matrix.release }} (Python 3.12 + Lean 4.34.1)
     needs: hygiene-and-schema

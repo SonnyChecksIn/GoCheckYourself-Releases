@@ -1,0 +1,190 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={A Rank Obstruction for Pseudo-Solutions of Low-Degree Unsolvable Systems},
+  pdfcreator={Sonny},
+  pdfsubject={Proof complexity rank obstruction for AC0[p]-Frege pseudo-solutions}
+}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\ml}{\mathrm{ml}}
+\newcommand{\PHP}{\mathcal{PHP}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Rank Obstruction for Pseudo-Solutions]{A Rank Obstruction for Pseudo-Solutions of Low-Degree Unsolvable Systems}
+\author{Sonny}
+\address{Go Check Yourself (\url{https://gocheckyourself.org})}
+\thanks{Bundle \code{gcy-p92-krajicek-rank-obstruction-v1-r3.3}, version 1.2.3 (verification hardening: sole supported invocation \texttt{python3 -B -O -I -S verify.py} on a clean interpreter, entry-flag exit~3 enforcement, and environment-independent startup-hook controls). Primary-source disclosure: all [K24] and [K26] consequences are conditional on \texttt{CITED} quotations taken via text extraction from arXiv e-prints \code{2301.10617v3} and \code{2609.35927v2}; verbatim reconciliation against the LaTeX sources and the published \emph{Proc. AMS} 152 (2024) text remains \texttt{OPEN}. License: CC-BY-4.0.}
+\date{8 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Kraj\'{\i}\v{c}ek [K24] reduced lower bounds for $\mathrm{AC}^0[p]$-Frege refutations of a polynomial system over $\F_p$ to the existence of a \emph{pseudo-solution}: a set of degree-$d$ designs on which every shallow search tree querying values of low-degree polynomials fails, with noticeable probability, to find a conflict pair. In [K26] he reduced this further, for the negation of the pigeonhole principle, to a property of such search trees. All [K24] and [K26] consequences below are conditional on \texttt{CITED} quotations extracted from arXiv \code{2301.10617v3} and \code{2609.35927v2}; verbatim LaTeX and published \emph{Proc. AMS} 152 (2024) text reconciliation remains \texttt{OPEN}. We rule out pseudo-solutions at the parameters of [K24, Thm.~3.2] for every prime $p$ and all $d \ge 2$, answer [K24, Problem~3.5] negatively for all primes $p \ge 11$ (base-2 logarithms; $p \ge 17$ with natural logarithms), and prove the existence (by averaging, not efficient uniform construction) of $(d,\lfloor d\log k\rfloor)$-trees over $\neg\PHP_n$ with error $k^{-\Omega(d)}$ relevant to [K26, Thm.~6.1]. Specifically, under the hypothesis $H(d)$ that the axioms of degree $\le d$ have no common $0/1$ root (with $d \ge 2$), every degree-$d$ design has a multiplication-defect matrix of rank at least $2$ over $\F_2$ and at least $1$ over $\F_p$ for odd $p$; the uniform odd-characteristic bound is sharp, witnessed over $\F_3$. A random linear form times a random polynomial of degree $\le d-1$ then exposes a conflict pair with constant probability, and two adaptive queries suffice to check it. Repeating the test gives, for every probability distribution $\mu$ on designs, a deterministic tree $T_\mu$ (which may depend on $\mu$; quantifier order $\forall\mu\,\exists T_\mu$, existence by averaging, not efficient uniform construction) of height $2(K-1)$ that misses with probability at most $f_p^K$, where $f_2 = 5/8$ and $f_p = (2p-1)/p^2$ for odd $p$ (and, when all degree-1 moments $a_i\in\{0,1\}$, design-specific bound $f(\omega)\le 1/p+(1-1/p)p^{-|I|}$ via $R\ge |I|$). Separately, Lemma~\ref{lem:oddwitness} gives a general rank-$1$ witness over $\F_p$ for every odd prime $p$, and Lemma~\ref{lem:nonzero} and Remark~\ref{rem:localminor} establish the exact nonzero-sampling formula $1 - \frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)}$ specializing to $(p^{r-1}-1)/(p^r-1)$ on a known $r\times r$ minor, while sub-linear localization of an unknown minor remains \texttt{OPEN}. Consequences (\texttt{PROVED}, conditional on the \texttt{CITED} statements as quoted): (i)~at the parameters of [K24, Thm.~3.2], pseudo-solutions do not exist for every prime $p$; (ii)~[K24, Problem~3.5] has a negative answer for every prime $p \ge 11$ (base-2 logarithms; $p \ge 17$ with natural logarithms), remaining \texttt{OPEN} by this method for $p \in \{2,3,5,7\}$ (respectively $p \le 13$); (iii)~for [K26, Thm.~6.1] with $2 \le d \le n/2$ and $e' = \lfloor d \log k \rfloor$, for every $k(n) \ge n^3/2$ there is a $(d,e')$-tree of uniform path length $e'$ over $\neg\PHP_n$ finding a pair in $D^\rho \times R^\rho$ except with probability at most $k^{-c'_p(d-2)}$ (and at most $k^{-c_p d}$ when $k \ge 4(n+1)^4$, non-trivial already at $d=2$; an analogous $k^{-c_p d}$ bound holds via [K26, Lemma~4.4] for $k=2^{n^\delta}$); hence by [K26, Lemma~5.2], any reading of hypothesis~(3) that requires the bound to hold for this tree (or for every tree produced via [K26, Lemma~4.4] at $k = 2^{n^\delta}$) fails whenever $d \to \infty$ (and at every $2 \le d \le n/2$ against $\Omega(1)$ for $k \ge 4(n+1)^4$ or $k = 2^{n^\delta}$). Separately, under a literal ``every tree'' reading, hypothesis~(3) already fails for trivial trees querying constants, so the intended quantifier requires author confirmation. This note does not bear on whether $\mathrm{AC}^0[p]$-Frege lower bounds hold; it examines one sufficient condition for them.
+\end{abstract}
+
+\maketitle\enlargethispage{4pt}
+
+\section{Introduction and Scope}
+
+Kraj\'{\i}\v{c}ek's Extended Nullstellensatz paper [K24] gives a sufficient condition for $\mathrm{AC}^0[p]$-Frege lower bounds: if an unsolvable system $\mathcal F$ has a $(d,\,h+\log S,\,S^{-1})$-pseudo-solution, then it has no ENS or UENS refutation of degree $d$ with $S$ extension polynomials and accuracy $h$ satisfying $e^{h/p}\ge 2S^2$ [K24, Thm.~3.2] (\texttt{CITED}). He asks for families admitting pseudo-solutions at polylogarithmic parameters [K24, Problem~3.5] (\texttt{CITED}). In [K26] he specialises the route to $\neg\PHP_n$, noting that ``It appears rather difficult to analyze directly how hard it is to find by a tree a conflict pair for maps from $\Omega(n,d)$'', and that ``It appears possible that the hypothesis in the theorem holds for $k(n)=2^{n^\delta}$, for sufficiently small $\delta>0$, even with the bound in (3) being $\Omega(1)$'' [K26, \S4 and end of \S6] (\texttt{CITED}).
+
+Crediting Kraj\'{\i}\v{c}ek's framework [K24, K26] and the tensor (multiplication) test from Hadamard-code PCPs [ALMSS98, AB09], GCY proves the existence (by averaging over the distribution, not an efficient uniform construction) of deterministic adaptive search trees $T_\mu$ that find conflict pairs for any distribution $\mu$ on designs under hypothesis $H(d)$ (a proved consequence of the extension property in [K24, Thm.~3.2] when $d \ge 2$). GCY proved the defect-matrix rank-$2$ floor over $\F_2$ and rank-$1$ floor over odd $\F_p$ (Lemma~\ref{lem:rank}, closing $p=2$ against [K24, Thm.~3.2]), Theorem~\ref{thm:A} (excluding pseudo-solutions at [K24, Thm.~3.2] parameters for every prime $p$), Corollary~\ref{cor:B} (negative answer to [K24, Problem~3.5] for $p \ge 11$ base~2, $p \ge 17$ base~$e$), and Proposition~\ref{prop:Cprime} ($k^{-\Omega(d)}$-error trees over $\neg\PHP_n$ via binary-search extraction).
+
+\textbf{Scope:} Theorem~\ref{thm:tree} (existence by averaging, not efficient uniform construction; $\forall\mu\,\exists T_\mu$) holds for every $H(d)$ system ($d \ge 2$). Consequences are proved at the parameters of [K24, Thm.~3.2], [K24, Problem~3.5] ($p \ge 11$ base~2; $p \ge 17$ base~$e$), and [K26, Thm.~6.1] ($2 \le d \le n/2$, $e' = \lfloor d \log k \rfloor$, under the stated $k(n)$ bounds and quantifier readings). The obstruction is not claimed for [K26, Thm.~3.3] with arbitrary $O$-constants (Remark~\ref{rem:scope}). It is an obstruction to one sufficient condition, not a lower bound and not evidence against $\mathrm{AC}^0[p]$-Frege lower bounds. Quotations below were taken via text extraction from arXiv \code{2301.10617v3} and \code{2609.35927v2} and remain to be checked verbatim against the LaTeX source and the published \emph{Proc. AMS} text.
+
+\section{Definitions and Hypothesis $H(d)$}
+
+Fix a prime $p$ and variables $\bar x = (x_1,\dots,x_n)$. Let $\F_p^{\le d}[\bar x]$ denote polynomials of degree $\le d$ (the full polynomial space, not only multilinear polynomials). A system $\mathcal F_n$ contains $x_i^2-x_i$ for every $i$, obeys Kraj\'{\i}\v{c}ek's size and degree condition (2) with $\max_{f\in\mathcal F_n}\deg f \le c$, and has no solution in $\F_p$ [K24, \S3] (\texttt{CITED}). All logarithms are base~2 [K24] (\texttt{CITED}).
+
+\begin{itemize}
+\item \textbf{Design [K24, \S3] (\texttt{CITED}):} A degree-$d$ $\mathcal F_n$-design is a map $\omega:\F_p^{\le d}[\bar x]\to\F_p$ satisfying: (1)~$\omega(a)=a$ for all $a\in\F_p$; (2)~$\omega(g)+\omega(h)=\omega(g+h)$ for all $g,h\in\F_p^{\le d}[\bar x]$; (3)~$\omega(fg)=0$ whenever $f\in\mathcal F_n$, $g\in\F_p^{\le d}[\bar x]$, and $\deg(fg)\le d$.
+\item \textbf{Trees and conflict pairs [K24, \S3] (\texttt{CITED}):} An $\F_p^{\le d}[\bar x]$-tree $T$ is a finite $p$-ary tree whose inner nodes query $g=?$ for $g\in\F_p^{\le d}[\bar x]$ with $p$ outgoing edges $g=a$ ($a\in\F_p$), and whose leaves carry pairs of polynomials. A $(d,e)$-tree has height $\le e$. A pair $(g,g')$ is a conflict pair for $\omega$ if $\deg(gg')\le d$ and $\omega(g)\omega(g')\ne \omega(gg')$.
+\item \textbf{Pseudo-solution [K24, Def.~3.1] (\texttt{CITED}):} A $(d,e,\gamma)$-pseudo-solution of $\mathcal F_n$ is a nonempty finite set $\Omega$ of degree-$d$ $\mathcal F_n$-designs such that for every $(d,e)$-tree $T$, $\Pr_{\omega\in\Omega}[T(\omega)\text{ is not a conflict pair for }\omega]\ge\gamma$.
+\item \textbf{Hypothesis $H(d)$:} For $d \ge 2$, the axioms of $\mathcal F$ of degree $\le d$ have no common root in $\{0,1\}^n$.
+\end{itemize}
+
+\begin{proposition}[Automatic $H(d)$ in Theorem 3.2; \texttt{PROVED} given \texttt{CITED} {[K24, \S2]}]
+In the setting of [K24, Thm.~3.2] with $d \ge 2$ and $e^{h/p} \ge 2S^2$, hypothesis $H(d)$ holds. Moreover, $H(d)$ is necessary: if some axiom has degree $>d$, evaluation at a $0/1$ root of degree-$\le d$ axioms yields a design with zero conflict pairs (\texttt{COMPUTED} for eight width-3 clauses on 3 variables at $d=2$).
+\end{proposition}
+\begin{proof}
+Since $e^{h/p} \ge 2S^2 > S = |\mathcal E|$, both ENS [K24, Lemma~2.2] and UENS [K24, Lemma~2.4] satisfy the extension property: every $a \in \{0,1\}^n$ extends to an assignment $b\in\F_p$ of extension variables annihilating $\mathcal E \cup \mathcal R(\mathcal E)$. If a common $0/1$ root $a$ of degree-$\le d$ axioms of $\mathcal F$ existed, evaluating a degree-$d$ refutation $L = \sum_f h_f f$ at $(a,b)$ would yield $1=0$ because every nonzero term $h_f f$ with $\deg(h_f f)\le d$ uses only axioms $f$ of degree $\le d$. (The ECCC TR23-007 and \emph{Proc. AMS} texts were not checked for alternate formulations.) For [K24, Problem~3.5], $H(d)$ holds once $d=(\log n)^r \ge c$ by the standing unsolvability assumption.
+\end{proof}
+
+\section{The Multiplication-Defect Matrix and Two-Query Test}
+
+Fix a degree-$d$ design $\omega$ ($d\ge 2$) and put $a_i := \omega(x_i)$. Let $\mathcal M$ be the set of squarefree monomials of degree $1,\dots,d-1$, and define the $n\times |\mathcal M|$ matrix
+\[
+B(i,m) := \omega(x_i m) - a_i\,\omega(m), \qquad 1\le i\le n,\ m\in\mathcal M.
+\]
+For squarefree $x_I = \prod_{i\in I} x_i$, write $a^I := \prod_{i\in I} a_i$.
+
+\begin{lemma}[Boolean reduction; \texttt{PROVED}]
+If $\omega$ is a degree-$d$ design for a system containing all $x_i^2 - x_i$, then $\omega(\mu)=\omega(\ml(\mu))$ for every monomial $\mu$ of degree $\le d$.
+\end{lemma}
+\begin{proof}
+If $\mu=x_i^2\mu'$ with $\deg\mu'\le d-2$, then $\deg((x_i^2-x_i)\mu')\le d$, so $\omega(x_i^2\mu')=\omega(x_i\mu')$ by design condition~(3). Induct on $\deg\mu - \deg\ml(\mu)$.
+\end{proof}
+
+\begin{lemma}[Rank floor; \texttt{PROVED}]\label{lem:rank}
+Assume $H(d)$ and $d \ge 2$. Then $\operatorname{rank}_{\F_p} B \ge 1$. If every $a_i \in \{0,1\}$ (in particular for $p=2$), then $\operatorname{rank}_{\F_p} B \ge 2$.
+\end{lemma}
+\begin{proof}
+If some $a_i \notin \{0,1\}$ (odd $p$ only), column $m=x_i \in \mathcal M$ gives $B(i,x_i) = \omega(x_i^2)-a_i^2 = a_i-a_i^2 \ne 0$. Otherwise all $a_i \in \{0,1\}$. If $\omega(x_J)=a^J$ held for every squarefree $x_J$ with $|J|\le d$, Boolean reduction, linearity, and $\omega(1)=1$ would make $\omega$ coincide with evaluation at $a\in\{0,1\}^n$ on $\F_p^{\le d}[\bar x]$, contradicting $H(d)$. Let $I$ be inclusion-minimal with $|I|\le d$ and $\delta := \omega(x_I)-a^I \ne 0$. Since $\omega(1)=1$ and $\omega(x_i)=a_i$, $|I|\ge 2$. Taking rows $i\in I$ and columns $x_{I\setminus j}\in\mathcal M$ ($j\in I$): for $i=j$, $B(i,x_{I\setminus i}) = \omega(x_I)-a_i\omega(x_{I\setminus i})=\delta$ by minimality; for $i\ne j$, $x_i x_{I\setminus j} = x_i^2 x_{I\setminus\{i,j\}}$ reduces to $x_{I\setminus j}$ by Boolean reduction, so $B(i,x_{I\setminus j})=(1-a_i)a^{I\setminus j}=0$ since $a_i$ divides $a^{I\setminus j}$ and $a_i(1-a_i)=0$. Thus this $|I|\times|I|$ minor equals $\delta\,\mathrm{Id}$, giving $\operatorname{rank} B \ge |I| \ge 2$.
+\end{proof}
+
+\begin{example}[Sharpness of uniform odd-characteristic bound, witnessed over $\F_3$; \texttt{PROVED} and \texttt{COMPUTED}]
+Over $\F_3$ with variables $x,y$, $d=2$, and single axiom $f=1+y+2xy$ (plus $x^2-x$, $y^2-y$), $f$ takes values $1,2,1,1$ on $\{0,1\}^2$, so $H(2)$ holds. There are $9$ designs: $(a,b)=(2,1)$ yields $\omega(xy)=2$ and $B=\bigl(\begin{smallmatrix}1&0\\0&0\end{smallmatrix}\bigr)$ of rank~$1$ and survival probability $5/9$; similarly, $(a,b)=(2,2)$ yields $\omega(xy)=0$, $I=\{x,y\}$ with discrepancy $2\pmod 3$, $B=\bigl(\begin{smallmatrix}1&2\\2&1\end{smallmatrix}\bigr)$ of rank~$1$, and exact survival $5/9 > 11/27$, showing necessity of Boolean degree-1 moments in Corollary~\ref{cor:designspec}; all three rank-$1$ designs have some $a_i\notin\{0,1\}$, while all Boolean designs have rank~$2$. This witnesses sharpness over $\F_3$.
+\end{example}
+
+Lemma~\ref{lem:oddwitness} extends this sharpness construction to every odd prime $p$.
+
+\begin{lemma}[General odd-prime rank-one witness; \texttt{PROVED}, \texttt{COMPUTED} for $3\le p\le 19$]\label{lem:oddwitness}
+For every odd prime $p$ and every $a \in \{2,\dots,p-1\}$, take variables $x,y$, $d=2$, and the axiom $f(x,y)=xy-(a+1)y+1$ (plus $x^2-x$, $y^2-y$) over $\F_p$. Then $H(2)$ holds, and the design $\omega(x)=a$, $\omega(y)=1$, $\omega(xy)=a$ satisfies $\omega(f)=0$ and has defect matrix $B = \bigl(\begin{smallmatrix}a(1-a) & 0\\ 0 & 0\end{smallmatrix}\bigr)$ of rank~$1$ ($p-2$ explicit system/design witness pairs per odd prime as $a$ varies).
+\end{lemma}
+\begin{proof}
+On $\{0,1\}^2$, $f$ evaluates to $1,1,-a,1-a \not\equiv 0 \pmod p$ since $a\in\{2,\dots,p-1\}$, so $H(2)$ holds. Substituting $\omega(x)=a$, $\omega(y)=1$, $\omega(xy)=a$ gives $\omega(f)=a-(a+1)+1=0$, $\omega(xy)-ab=0$, $b-b^2=0$, and $a-a^2=a(1-a)\not\equiv 0\pmod p$. Verified in exact arithmetic for $p\in\{3,5,7,11,13,17,19\}$ in \code{scripts/verify_bundle.py} Stage~3.
+\end{proof}
+
+\begin{lemma}[Two-query tensor test; \texttt{PROVED}]
+Let $u\in\F_p^n$ and $v\in\F_p^{\mathcal M}$ be independent uniform, and put $g=\sum_i u_i x_i$, $h=\sum_{m\in\mathcal M} v_m m$ ($\deg(gh)\le d$). Then $\omega(gh)-\omega(g)\omega(h)=u^\top B v$ and
+\[
+\Pr_{u,v}\bigl[u^\top B v = 0\bigr] = \frac{1}{p} + \left(1-\frac{1}{p}\right)p^{-R}, \qquad R = \operatorname{rank} B.
+\]
+Under $H(d)$, $(g,h)$ misses being a conflict pair with probability at most $f_2=5/8$ ($p=2$, $R\ge 2$) or $f_p=(2p-1)/p^2$ ($p$ odd, $R\ge 1$). Furthermore, two adaptive queries decide $(g,h)$: query $g$ to receive $a=\omega(g)$, then query $q_a := gh - ah$ (degree $\le d$) to receive $b=\omega(gh)-a\omega(h)$; $b\ne 0$ iff $(g,h)$ is a conflict pair.
+\end{lemma}
+
+\begin{lemma}[Exact nonzero-sampling survival; \texttt{PROVED}, \texttt{COMPUTED}]\label{lem:nonzero}
+Let $B \in \F_p^{n\times m}$ have rank $r \ge 1$. When $u\in\F_p^n\setminus\{0\}$ and $v\in\F_p^m\setminus\{0\}$ are uniform nonzero,
+\[
+\Pr_{u\ne 0,\,v\ne 0}\bigl[u^\top B v = 0\bigr] = 1 - \frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)},
+\]
+specializing on a square full-rank $r\times r$ matrix ($n=m=r$) to $(p^{r-1}-1)/(p^r-1)$ ($0$ for $r=1$, $1/3$ for $p=2,r=2$, $1/4$ for $p=3,r=2$).
+\end{lemma}
+\begin{proof}
+Among the $p^n-1$ nonzero vectors $u$, $u^\top B = 0$ cuts out a subspace of dimension $n-r$, leaving $p^n-p^{n-r}$ vectors $u$ with $w:=u^\top B \ne 0$; for each such $w$, $\ker(v\mapsto w^\top v)$ has size $p^{m-1}$, leaving $p^m-p^{m-1}$ nonzero $v$ with $w^\top v\ne 0$. Verified by exact enumeration in \code{scripts/verify_bundle.py} Stage~1.
+\end{proof}
+
+\begin{remark}[Local minor test vs \texttt{OPEN} localization; \texttt{PROVED}]\label{rem:localminor}
+Restricting nonzero sampling to a fixed $r\times r$ invertible minor of $B$ yields exact miss probability $(p^{r-1}-1)/(p^r-1)$ ($0$ on a $1\times 1$ minor). Because the invertible minor varies with an unknown design $\omega$, the distribution-dependent deterministic trees $T_\mu$ ($\forall\mu\,\exists T_\mu$, Theorem~\ref{thm:tree}) still sample globally; whether sub-linear minor localization across unknown distributions can improve Theorem~\ref{thm:A} or Corollary~\ref{cor:B} remains \texttt{OPEN}.
+\end{remark}
+
+\begin{corollary}[Design-specific survival bound; \texttt{PROVED}]\label{cor:designspec}
+If $\omega$ has Boolean degree-1 moments ($a_i \in \{0,1\}$ for all $i$) and $I$ is an inclusion-minimal discrepant monomial ($\omega(x_I) - a^I \ne 0$), then Lemma~\ref{lem:rank} gives $R = \operatorname{rank} B \ge |I|$, so
+\[
+f(\omega) \le \frac{1}{p} + \left(1-\frac{1}{p}\right)p^{-|I|}.
+\]
+\end{corollary}
+
+\begin{theorem}[Distribution-dependent deterministic tree bound ($\forall\mu\,\exists T_\mu$); \texttt{PROVED}]\label{thm:tree}
+Let $\mathcal F$ satisfy $H(d)$ ($d\ge 2$). For every probability distribution $\mu$ on degree-$d$ $\mathcal F$-designs and every integer $K \ge 1$, there is a deterministic $(d, 2(K-1))$-tree $T_\mu$ (which may depend on $\mu$; existence by averaging, not efficient uniform construction) of uniform path length $2(K-1)$ such that
+\[
+\Pr_{\omega\sim\mu}\bigl[T_\mu(\omega)\text{ is not a conflict pair for }\omega\bigr] \le f_p^K.
+\]
+\end{theorem}
+\begin{proof}
+Run $K-1$ independent two-query tests $(g_t,h_t)$ in sequence (always executing all $K-1$ tests so path length is $2(K-1)$), labelling a leaf by the smallest $t \le K-1$ that returned $b\ne 0$, or $(g_K,h_K)$ otherwise. For fixed $\omega$, all $K$ tests miss with probability $\le f_p^K$; averaging over $\omega\sim\mu$ yields a deterministic choice of coefficients (and hence a deterministic tree $T_\mu$ depending on $\mu$) achieving $\le f_p^K$.
+\end{proof}
+
+\section{Consequences for Kraj\'{\i}\v{c}ek's Route}
+
+\begin{theorem}[Parameters of {[K24, Thm.~3.2]}; \texttt{PROVED}, arithmetic \texttt{COMPUTED}]\label{thm:A}
+Let $p$ be prime, $d\ge 2$, and let $\mathcal F$ satisfy $H(d)$. For every integer $S\ge 1$ and real $h$ with $e^{h/p}\ge 2S^2$, $\mathcal F$ has no $(d, h+\log S, S^{-1})$-pseudo-solution. For $d\le 1$, no conflict pairs exist and every nonempty finite set of degree-$\le 1$ designs is a $(d,e,1)$-pseudo-solution.
+\end{theorem}
+\begin{proof}
+Choose $K$ minimal with $f_p^K < 1/S$. Then $2(K-1) \le \frac{2}{\log_2(1/f_p)}\log_2 S$, while $h+\log_2 S \ge (2p\ln 2 + 1)\log_2 S + p\ln 2$. At $p=2$, $2/\log_2(8/5) \le 2.9496 < 3.7725 \le 4\ln 2 + 1$; for odd $p\ge 3$, $2/\log_2(9/5) \approx 2.36 \le 6\ln 2 + 1 \approx 5.16$, and the left side decreases while the right side increases in $p$. Exact rational bounds in \code{scripts/verify_bundle.py} Stage~4 confirm the inequality for all primes $p < 120$, $S \le 4999$, and $S=2^t$ ($t\le 196$; $155{,}490$ exact cases, \texttt{COMPUTED}).
+\end{proof}
+
+\begin{remark}[Scope and rank-$2$ necessity; \texttt{PROVED} / \texttt{COMPUTED}]\label{rem:scope}
+[K26, Thm.~3.3] asks for a $((\log k)^{O(\ell)}, O(\log k), k^{-O(1)})$-pseudo-solution with unspecified constants; Theorem~\ref{thm:A} excludes it only at the parameters inherited from [K24, Thm.~3.2] (height $\ge (2p\ln 2+1)\log S$). Over $\F_2$, rank~$\ge 1$ alone would give survival $3/4$ and slope $2/\log_2(4/3) \approx 4.819 > 3.773 > 4\ln 2 + 1$, failing at $S=2^3$; the rank-$2$ floor is essential at $p=2$.
+\end{remark}
+
+\begin{corollary}[{[K24, Problem~3.5]}; \texttt{PROVED}, thresholds \texttt{COMPUTED}]\label{cor:B}
+Let $p \ge 11$ be prime (base-2 logarithms), or $p \ge 17$ (natural logarithms). Conditional on the \texttt{CITED} formulation and definitions of [K24] (under Kraj\'{\i}\v{c}ek's standing assumption that $\mathcal F_n$ is unsolvable and satisfies (2) with constant $c$), for any $r\ge 1$ and $(\log n)^r \ge \max(2,c)$, $\mathcal F_n$ has no $((\log n)^r, r\log n, n^{-r})$-pseudo-solution. For $p\in\{2,3,5,7\}$ (base-2) and $p\le 13$ (natural log), Problem~3.5 remains \texttt{OPEN} by this method, and sub-linear minor localization across unknown design distributions (Remark~\ref{rem:localminor}) also remains \texttt{OPEN}.
+\end{corollary}
+\begin{proof}
+With $d=(\log n)^r$, $e=r\log n$, and $K=\lfloor e/2\rfloor + 1$, $2(K-1)\le e$ and $f_p^K < f_p^{e/2} \le n^{-r}$ iff $\log_2(1/f_p)\ge 2$, i.e.\ $p^2-8p+4 \ge 0$, which holds for primes $p\ge 11$ ($1/f_7 = 49/13 < 4$). With natural logarithms, $1/f_p \ge e^2 \approx 7.389$ holds for primes $p\ge 17$ ($1/f_{13}=6.76 < e^2$).
+\end{proof}
+
+\begin{proposition}[{[K26, Thm.~6.1]} via direct binary-search extraction; \texttt{PROVED} conditional on \texttt{CITED} {[K26, Cor.~4.2, Def.~4.3, Lemma~5.2]} and the cited definition of restrictions, and on \texttt{CITED} {[K26, Lemma~4.4]} for the parenthetical]\label{prop:Cprime}
+Let $2 \le d \le n/2$, $N = n(n+1)$, $X = 2\lceil\log_2 N\rceil$, $e' = \lfloor d\log k\rfloor \ge X$, and $K = \lfloor (e'-X)/2\rfloor + 1$. For $\Omega(n,d)$ over $\neg\PHP_n$, there is a $(d,e')$-tree $T'$ of uniform path length $e'$ whose leaves are pairs $(i,j)$ with $\Pr_\omega[T'\text{ errs}]\le f_p^K$ and $\Pr_{\rho,P}[\chi(P,\rho)=1]\le f_p^K$. In particular, for $n\ge 4$ and $k\ge n^3/2$, $f_p^K \le k^{-c'_p(d-2)}$ with $c'_p = \tfrac{1}{2}\log(1/f_p)$; for $k\ge 4(n+1)^4$, $f_p^K \le k^{-c_p d}$ with $c_p = \tfrac{1}{4}\log(1/f_p)$. (An analogous bound via [K26, Lemma~4.4] holds for $k=2^{n^\delta}$ when $C\log n + 1 \le n^\delta/2$.)
+\end{proposition}
+\begin{proof}
+Fix $\omega=(\rho,L)\in\Omega(n,d)$ and $h$ ($\deg h \le d-1$), and put $D_h(g) := \omega(gh)-\omega(g)\omega(h)$ for linear $g$. If $(i,j)\notin D^\rho\times R^\rho$, $x_{ij}^\rho$ is a constant $c\in\{0,1\}$, so $D_h(x_{ij})=0$. Given a conflict pair $(g,h)$ from Theorem~\ref{thm:tree}, binary search halves the support $U$ of $g$ in $\lceil\log_2|U|\rceil \le \lceil\log_2 N\rceil$ two-query rounds ($\le X$ queries) to locate $(i,j)\in D^\rho\times R^\rho$ with $D_h(x_{ij})\ne 0$, padding remaining depth to $e'$ with $0=?$ queries ($\omega(0)=0$). Lemma~5.2 gives $\Pr_{\rho,P}[\chi=1]\le \Pr_\omega[T'\text{ errs}]\le f_p^K$. Integer checks confirm $\lceil\log_2 N\rceil \le 3\log_2 n - 1 \le \log_2 k$ for $4\le n\le 2\cdot 10^5$ (\texttt{COMPUTED}), yielding the exponents.
+\end{proof}
+
+\begin{remark}[Quantifier in {[K26, Thm.~6.1(3)]}; \texttt{PROVED} from \texttt{CITED} definitions]
+If hypothesis~(3) of [K26, Thm.~6.1] is required for every $(d,e')$-tree of uniform depth $e'$, then it already fails on the complete $p$-ary tree $T_1$ querying the constant $1$ at every inner node: every path except all-``$1=1$'' sets $1\in\mathrm{Span}(W(P)^\rho)$, giving $\Pr_{\rho,P}[\chi=1]\le p^{-e'}$. (A related row-sum observation at $p=2$ appears in \code{TomzxCode/p-np}, \code{GOAL.md}.) Hence the intended quantifier in~(3) requires confirmation from the author. Note, however, that $T_1$ errs on $\Omega(n,d)$ with probability $1 - O(d^2/n^2)$, whereas Proposition~\ref{prop:Cprime} proves the existence (by averaging) of trees with error $\Pr_\omega[T'\text{ errs}] \le k^{-\Omega(d)}$; thus Proposition~\ref{prop:Cprime} (and the $[K26,\text{Lemma}~4.4]$ variant at $k=2^{n^\delta}$) directly obstructs the low-error trees produced by a contrapositive refutation via [K26, Thm.~3.3], independently of trivial-tree readings.
+\end{remark}
+
+\section{Verification Summary (\texttt{COMPUTED})}
+
+Running \texttt{python3 -B -O -I -S verify.py} from the unpacked bundle root (after verifying the archive SHA-256 digest obtained from a trusted channel---the Zenodo record or sidecar---because root cannot authenticate itself) executes pure-stdlib exact $\F_p$ and rational verification with endpoint tree snapshot invariance (identical paths, directories, and file hashes before and after the run; transient writes during the run are not monitored) and zero \code{assert} statements: (0)~trust-root digest pinning and canonical unique SHA-256 manifest parity across all payload files; (1)~Lemma~4.1 enumeration on random matrices over $\F_2,\F_3,\F_5$ and Lemma~4.1a nonzero-sampling checks; (2)~core finite full-monomial design-space solutions, Lemma~3.2 rank floors, and two-query survival identities across random 2-CNFs, $\PHP^3_2$, and $K_5$ matching ($11$ cases: $9$ exhaustive, $2$ sampled at $60$ tuples each; $176$ designs total, $10$ exact survival enumerations); (3)~Example~3.3 ($9$ designs, $3$ of rank~$1$, including the $(2,2)$ rank-$1$ regression control with $B=\bigl(\begin{smallmatrix}1&2\\2&1\end{smallmatrix}\bigr)$ and survival $5/9 > 11/27$), Lemma~3.3a odd-prime witness pairs ($3\le p\le 19$), and the width-3 $H(2)$-failure control; (4)~exact rational checks for Theorem~\ref{thm:A} ($155{,}490$ cases), Remark~\ref{rem:scope}, Corollary~\ref{cor:B}, and Proposition~\ref{prop:Cprime}; (5)~closed-schema, supplementary-output, PDF structure, and canonical \code{claims.json} parity across Markdown, metadata, and \LaTeX{} source plus hygiene; and (6)~30 planted negative controls with non-vacuity kill tests, all rejected. Startup hooks (\code{sitecustomize.py}, \code{usercustomize.py}, and \code{.pth} files) are only excluded when \texttt{-S} is given with \texttt{-I}; exit~3 means wrong interpreter or flags and names the exact retry command.
+
+\begin{thebibliography}{9}
+\bibitem[AB09]{AB09} S.~Arora and B.~Barak, \emph{Computational Complexity: A Modern Approach}, Cambridge Univ. Press, 2009, Ch.~11.
+\bibitem[ALMSS98]{ALMSS98} S.~Arora, C.~Lund, R.~Motwani, M.~Sudan, and M.~Szegedy, \emph{Proof verification and the hardness of approximation problems}, J.~ACM 45 (1998).
+\bibitem[BIKPP96]{BIKPP96} P.~Beame, R.~Impagliazzo, J.~Kraj\'{\i}\v{c}ek, T.~Pitassi, and P.~Pudl\'ak, \emph{Lower bounds on Hilbert's Nullstellensatz and propositional proofs}, Proc. LMS 73 (1996).
+\bibitem[BIKPRS97]{BIKPRS97} S.~Buss, R.~Impagliazzo, J.~Kraj\'{\i}\v{c}ek, P.~Pudl\'ak, A.~Razborov, and J.~Sgall, \emph{Proof complexity in algebraic systems and bounded depth Frege systems with modular counting}, Comput. Complexity 6 (1996/97).
+\bibitem[K24]{K24} J.~Kraj\'{\i}\v{c}ek, \emph{Extended Nullstellensatz proof systems}, arXiv:2301.10617v3 (2023); Proc. Amer. Math. Soc. 152 (2024), DOI 10.1090/proc/16709.
+\bibitem[K26]{K26} J.~Kraj\'{\i}\v{c}ek, \emph{Pseudo-solutions of polynomial systems and the lower bound problem for $\mathrm{AC}^0[p]$-Frege systems}, arXiv:2609.35927v2 (2026).
+\end{thebibliography}
+
+\end{document}

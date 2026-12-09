@@ -1,0 +1,20 @@
+theorem OAI.GeometricTopology.InvarianceOfDomain.open_eqdim.{u_1 u_2} :
+  forall {X : Type u_1} {J : Type u_2}
+    [inst._@.OAI.GeometricTopology.InvarianceOfDomain.Embeddings.3473766394._hygCtx._hyg.7 : NormedAddCommGroup X]
+    [inst._@.OAI.GeometricTopology.InvarianceOfDomain.Embeddings.3473766394._hygCtx._hyg.10 : NormedAddCommGroup J]
+    [inst._@.OAI.GeometricTopology.InvarianceOfDomain.Embeddings.3473766394._hygCtx._hyg.13 : NormedSpace Real X]
+    [inst._@.OAI.GeometricTopology.InvarianceOfDomain.Embeddings.3473766394._hygCtx._hyg.19 : NormedSpace Real J]
+    [inst._@.OAI.GeometricTopology.InvarianceOfDomain.Embeddings.3473766394._hygCtx._hyg.25 : FiniteDimensional Real X]
+    [inst._@.OAI.GeometricTopology.InvarianceOfDomain.Embeddings.3473766394._hygCtx._hyg.31 : FiniteDimensional Real J],
+  Eq (Module.finrank Real X) (Module.finrank Real J) → (forall {W : Set X} {f : X → J},
+  ContinuousOn f W → Set.InjOn f W → IsOpen W → IsOpen (Set.image f W)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 26120 declarations with no errors
+NANODA_RC=0

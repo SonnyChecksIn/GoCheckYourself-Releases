@@ -1,0 +1,16 @@
+name = "ym8_e220_bridge"
+version = "0.1.0"
+defaultTargets = ["Ym8E220Bridge"]
+
+[leanOptions]
+maxRecDepth = 200000
+maxHeartbeats = 0
+
+[[lean_lib]]
+name = "Ym8E220Bridge"
+roots = [
+  "HodgeChecker",
+  "CertsE220",
+  "BridgeProofs",
+  "VerifyAll"
+]

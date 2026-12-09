@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and credit all upstream authors."
+title: "NIST FIPS 206 (Draft FN-DSA / Falcon) Fixed-Point FFT, Falcon Tree, and Renyi Divergence Conditional Analytical Model and Integer Certificate"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:FNDSA-DRAFT-CITED] (CITED): NIST FIPS 206 (FN-DSA / Falcon v1.2) remains in draft/development status (snapshot checked 2026-12-04); no offline FIPS 206 binary64 revision is bundled, so binary64/fpr KAT attribution relies on Falcon v1.2 and cited literature, distinct from Zenodo 10.5281/zenodo.24867511.
+  [CLAIM:FNDSA-512-B64-FORMAL] (PROVED-FORMAL): In Certs512.lean and its pure-stdlib integer mirror, checkSchemeParams fndsa512, b64_lt_002_bits (alpha = 16491, < 0.02 bits), b58_lt_1_bit (alpha = 257), b57_fails_1_bit, and ldl_contraction_ok hold as exact 2^96 integer theorems.
+  [CLAIM:FNDSA-512-B64-ARB] (COMPUTED): In 256-bit flint.arb (data/fndsa_verified.json), FN-DSA-512 evaluates to b_min = 58 (delta_sec_bits_upper <= 0.994867303950599), b = 57 (<= 1.985879134579626), and b = 64 (delta_sec_bits_upper <= 0.015575 / <= 0.015574451870720 bits, 6-bit margin, floor(beta^2) = 34034726).
+  [CLAIM:FNDSA-512-B64-MODEL] (CONDITIONAL): Conditional on the worst-case analytical Renyi model (Q_s = 2^64, ||B||_GS <= 1.17*sqrt(q), sigma in [sigma_min, 1.8205], |L10_root| <= 1, exact post-product / q), 64.64 fixed-point FN-DSA-512 satisfies the encoded security-loss bound under the stated model (<= 0.015575 bits, < 0.02 bits).
+  [CLAIM:FNDSA-1024-B64-FORMAL] (PROVED-FORMAL): In Certs1024.lean and its pure-stdlib integer mirror, checkSchemeParams fndsa1024, b64_lt_006_bits (alpha = 10291, < 0.06 bits), b60_lt_1_bit (alpha = 643), b59_fails_1_bit, and ldl_contraction_ok hold as exact 2^96 integer theorems.
+  [CLAIM:FNDSA-1024-B64-ARB] (COMPUTED): In 256-bit flint.arb (data/fndsa_verified.json), FN-DSA-1024 evaluates to b_min = 60 (delta_sec_bits_upper <= 0.796369908816142), b = 59 (<= 1.591502177053563), and b = 64 (delta_sec_bits_upper <= 0.049810 / <= 0.049809378302339 bits, 4-bit margin, floor(beta^2) = 70265242).
+  [CLAIM:FNDSA-1024-B64-MODEL] (CONDITIONAL): Conditional on the worst-case analytical Renyi model (Q_s = 2^64, ||B||_GS <= 1.17*sqrt(q), sigma in [sigma_min, 1.8205], |L10_root| <= 1, exact post-product / q), 64.64 fixed-point FN-DSA-1024 satisfies the encoded security-loss bound under the stated model (<= 0.049810 bits, < 0.06 bits).
+  [CLAIM:FNDSA-B32-DISCRETE-FORMAL] (PROVED-FORMAL): In FndsaSpec.lean, Certs512.lean, and Certs1024.lean, checkSingleUlpExceedsLam (b = 32) and b32_single_ulp_discrete_chain hold as exact 2^96 integer inequalities given their positivity and net-rate hypotheses.
+  [CLAIM:FNDSA-B32-DISCRETE-ARB] (COMPUTED): In 256-bit flint.arb, the b = 32 single-ULP discrete-Gaussian expression evaluates to M * D_2 >= 445.75 > 128 (FN-DSA-512) and >= 891.50 > 256 (FN-DSA-1024), while the upper-bound gate evaluates to <= 228359.25 and <= 285592.73 bits.
+  [CLAIM:FNDSA-B32-DISCRETE-MODEL] (CONDITIONAL): Conditional on the hypothetical M = 2n * 2^64 independent single-ULP 2^-32 repeated-perturbation model (sigma in [sigma_min, 1.8205], uniform Poisson theta correction), M * D_2 > lambda holds analytically without exhibiting an actual transcript attack.
+  [CLAIM:FNDSA-B48-B53-GATES] (CONDITIONAL): Under the worst-case upper-bound formula, b = 48 (<= 131.3953 / <= 259.9059) and fixed-point b = 53 (<= 29.9235 / <= 91.8759) fail the upper-bound gate across all alpha > 1 without exhibiting a concrete attack.
+  [CLAIM:FNDSA-OPEN-WALL] (OPEN): Formal refinement from implementations/probability spaces to the integer checker, unconditioned keygen bounds, pre-truncated 1/q, and concrete attacks remain OPEN.
+  [CLAIM:FNDSA-INTEGER-CORE-FORMAL] (PROVED-FORMAL): Standalone zero-Mathlib Lean 4.34.1 integer checker (FndsaSpec.lean 5 algebraic integer lemmas including Nat.mul_assoc renyi_budget_decomposition, FndsaChecker.lean, Certs512.lean, Certs1024.lean) provides a reusable exact-arithmetic certificate core verifying 26/26 designated scheme-specific 2^96 theorems (30 total including ldl_contraction_ok and conjunction all_ok) independently of Arb.
+  [CLAIM:FNDSA-INTEGRITY-REPLAY] (COMPUTED): Pure-Python stdlib replay verifies 20/20 sealed files in SHA256SUMS.txt (endpoint tree snapshot invariance, AST_ASSERTS=0), 28/28 lean_constants, 30 precision entries with explicit delta_sec_bits_midpoint and delta_sec_bits_upper (validation against stored Arb endpoints, not regeneration), and gcy-claims-v2.5 manifest parity.
+# GCY-SUMMARY:citation_abs:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.1.11"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "NIST FIPS 206"
+  - "FN-DSA"
+  - "Falcon"
+  - "Renyi divergence"
+  - "fixed-point arithmetic"
+  - "Lean 4"
+  - "formal verification"
+references:
+  - type: dataset
+    title: "Certified Zero-Float Audit of NIST FIPS 203 ML-KEM-512 and Falcon / Draft FIPS 206 FN-DSA-512 (v2)"
+    authors: [{name: "Sonny"}]
+    doi: "10.5281/zenodo.24867511"
+  - type: conference-paper
+    title: "Sharper bounds in lattice-based cryptography using the Renyi divergence"
+    authors: [{family-names: "Prest", given-names: "Thomas"}]
+    year: 2017
+    url: "https://eprint.iacr.org/2017/480"
+  - type: report
+    title: "Falcon: Fast-Fourier Lattice-based Compact Signatures over NTRU (v1.2)"
+    authors:
+      - {family-names: "Fouque", given-names: "Pierre-Alain"}
+      - {family-names: "Hoffstein", given-names: "Jeffrey"}
+      - {family-names: "Kirchner", given-names: "Paul"}
+      - {family-names: "Lyubashevsky", given-names: "Vadim"}
+      - {family-names: "Pornin", given-names: "Thomas"}
+      - {family-names: "Prest", given-names: "Thomas"}
+      - {family-names: "Ricosset", given-names: "Thomas"}
+      - {family-names: "Seiler", given-names: "Gregor"}
+      - {family-names: "Whyte", given-names: "William"}
+      - {family-names: "Zhang", given-names: "Zhenfei"}
+    year: 2020
+    url: "https://falcon-sign.info/"
+  - type: standard
+    title: "NIST FIPS 206 (Draft): Module-Lattice-Based / Fast-Fourier Lattice-Based Digital Signature Standard (FN-DSA)"
+    authors: [{name: "National Institute of Standards and Technology"}]
+    url: "https://csrc.nist.gov/pqc-standardization"

@@ -1,0 +1,13 @@
+# Live Lean v4.34.1 replay receipt for H1Aux.stepanov_count
+utc_timestamp: 2026-12-07T03:58:41Z
+lean_version: Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib_rev: d13f23b723b8a846827a245b89c10fc7d3f11612
+source_file: lean/H1AuxLemma.lean
+source_lines: 1248
+source_sha256: bfdc99651981b82de532ec3ab867fa7a3515106457889b6710f4a37afd4ce511
+extracted_slice: lines 1-24 and 91-120 verbatim + #print axioms H1Aux.stepanov_count (linter.style.haveILetI=false)
+slice_sha256: 4795473595b654dd09cc331d97fdf6d540104def44eb802a8af5a1429f679519
+exit_code: 0
+--- compiler output ---
+'H1Aux.stepanov_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- end compiler output ---

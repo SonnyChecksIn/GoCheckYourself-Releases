@@ -1,0 +1,106 @@
+{
+  "recorded_at_utc": "2026-12-07T12:43:01Z",
+  "host_label": "gcy-z13",
+  "os": "Linux 7.0.0-44-generic x86_64",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source_tree": {
+    "file_count": 156,
+    "lean_file_count": 154,
+    "total_lines": 91056,
+    "total_bytes": 56923522,
+    "max_file_lines": 4455,
+    "parity_manifest": "data/z13_source_sha256.txt"
+  },
+  "lean4export": {
+    "binary_version": "lean4export 3.1.0 (format 3.1.0)",
+    "binary_sha256": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d",
+    "command": "lake env leanexport Erdos128.Phase3Wrapper -- Erdos128.erdos_128_sparse_half_253_10000 Erdos128.phase3_certificate_valid Erdos128.host410_all_neg",
+    "omitted_from_archive": true,
+    "regeneration_guide": "REPRODUCE.md",
+    "lines": 3997924,
+    "bytes": 202926745,
+    "sha256": "c9a262824267c20a11c1f4bf00216d7798eccbbdc81bf533b2d03acc27fefac2",
+    "exit_code": 0,
+    "wall_seconds": 6.41,
+    "max_rss_kb": 1260720,
+    "target_matches": {
+      "Erdos128.erdos_128_sparse_half_253_10000": 3,
+      "Erdos128.phase3_certificate_valid": 1,
+      "Erdos128.host410_all_neg": 2,
+      "sorryAx": 0
+    }
+  },
+  "checkers": [
+    {
+      "name": "lean_lake_build",
+      "command": "lake build Erdos128.HostShard00..40 && lake build Erdos128 Erdos128Phase3",
+      "binary_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "wall_time": "1:42-2:08/batch + 0.83 s",
+      "max_rss_kb": 6629068,
+      "notes": "All 41 shards + Phase3Wrapper built with -DwarningAsError=true; Phase3Wrapper Max RSS 503,320 KB"
+    },
+    {
+      "name": "leanchecker",
+      "command": "lake env leanchecker --fresh Erdos128.Phase3Wrapper",
+      "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "wall_time": "1:29:04",
+      "user_cpu_seconds": 5281.91,
+      "max_rss_kb": 2888560,
+      "notes": "Full transitive .olean replay (Phase3Wrapper)"
+    },
+    {
+      "name": "lean4lean",
+      "command": "lake env lean4lean --fresh Erdos128.Phase3Wrapper",
+      "binary_sha256": "acbcb1573597b5b14adcd1c61ac77f7e58dde750de5a684768b426260f1509fb",
+      "source_commit": "digama0/lean4lean@23fd0341e823a332ce5df21a1897c8afcbf34471",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "wall_time": "1:46:13",
+      "user_cpu_seconds": 6305.67,
+      "max_rss_kb": 2910400,
+      "declarations_checked": 89464,
+      "stdout_excerpt": "checked 89464 declarations"
+    },
+    {
+      "name": "nanoda_bin",
+      "command": "nanoda_bin receipts/nanoda_config.json",
+      "binary_sha256": "7260a0e8147db607bbc65ded87151c93959c4b7be3686fdbcd934592c62b5a4f",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "wall_time": "13:16.84",
+      "user_cpu_seconds": 6070.08,
+      "max_rss_kb": 8644880,
+      "declarations_checked": 25351,
+      "stdout_excerpt": "Checked 25351 declarations"
+    },
+    {
+      "name": "con-leche",
+      "command": "con-leche --verified --jobs=6 /tmp/phase3_export.ndjson",
+      "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "wall_time": "30:10.67",
+      "user_cpu_seconds": 10729.53,
+      "max_rss_kb": 14705288,
+      "declarations_checked": 24885,
+      "stdout_excerpt": "accepted 24885 declarations (--verified)"
+    },
+    {
+      "name": "con-ron",
+      "command": "con-ron --verified --jobs=6 /tmp/phase3_export.ndjson",
+      "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "wall_time": "28:36.22",
+      "user_cpu_seconds": 9923.45,
+      "max_rss_kb": 20810344,
+      "declarations_checked": 24885,
+      "stdout_excerpt": "accepted 24885 declarations (--verified)"
+    }
+  ]
+}

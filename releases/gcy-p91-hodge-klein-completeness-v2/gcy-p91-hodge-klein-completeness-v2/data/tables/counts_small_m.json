@@ -1,0 +1,1981 @@
+{
+ "label": "COMPUTED",
+ "rule": "exceptional denominators of Y_m^n are the rows e with e | d(m) and m mod e in S_e; complete because d(m) <= E_bound; count = sum phi(e)",
+ "entries": [
+  {
+   "n": 10,
+   "m": 3,
+   "d": 1365,
+   "exceptional_denominators": [
+    21,
+    39,
+    105
+   ],
+   "num_exceptional_characters": 84
+  },
+  {
+   "n": 10,
+   "m": 4,
+   "d": 132860,
+   "exceptional_denominators": [
+    14,
+    20,
+    70,
+    140
+   ],
+   "num_exceptional_characters": 86
+  },
+  {
+   "n": 10,
+   "m": 5,
+   "d": 3355443,
+   "exceptional_denominators": [
+    39
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 12,
+   "m": 3,
+   "d": 5461,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "d": 1195742,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 14,
+   "m": 3,
+   "d": 21845,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 16,
+   "m": 3,
+   "d": 87381,
+   "exceptional_denominators": [
+    21
+   ],
+   "num_exceptional_characters": 12
+  },
+  {
+   "n": 18,
+   "m": 3,
+   "d": 349525,
+   "exceptional_denominators": [
+    55
+   ],
+   "num_exceptional_characters": 40
+  },
+  {
+   "n": 2,
+   "m": 3,
+   "d": 5,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 4,
+   "d": 20,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 5,
+   "d": 51,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 6,
+   "d": 104,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 7,
+   "d": 185,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 8,
+   "d": 300,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 9,
+   "d": 455,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 10,
+   "d": 656,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 11,
+   "d": 909,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 12,
+   "d": 1220,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 13,
+   "d": 1595,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 14,
+   "d": 2040,
+   "exceptional_denominators": [
+    30,
+    60,
+    120
+   ],
+   "num_exceptional_characters": 56
+  },
+  {
+   "n": 2,
+   "m": 15,
+   "d": 2561,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 16,
+   "d": 3164,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 17,
+   "d": 3855,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 18,
+   "d": 4640,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 19,
+   "d": 5525,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 20,
+   "d": 6516,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 21,
+   "d": 7619,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 22,
+   "d": 8840,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 23,
+   "d": 10185,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 24,
+   "d": 11660,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 25,
+   "d": 13271,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 26,
+   "d": 15024,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 27,
+   "d": 16925,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 28,
+   "d": 18980,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 29,
+   "d": 21195,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 30,
+   "d": 23576,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 31,
+   "d": 26129,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 32,
+   "d": 28860,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 33,
+   "d": 31775,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 34,
+   "d": 34880,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 35,
+   "d": 38181,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 36,
+   "d": 41684,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 37,
+   "d": 45395,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 38,
+   "d": 49320,
+   "exceptional_denominators": [
+    30,
+    60,
+    120
+   ],
+   "num_exceptional_characters": 56
+  },
+  {
+   "n": 2,
+   "m": 39,
+   "d": 53465,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 40,
+   "d": 57836,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 41,
+   "d": 62439,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 42,
+   "d": 67280,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 43,
+   "d": 72365,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 44,
+   "d": 77700,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 45,
+   "d": 83291,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 46,
+   "d": 89144,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 47,
+   "d": 95265,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 48,
+   "d": 101660,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 49,
+   "d": 108335,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 50,
+   "d": 115296,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 51,
+   "d": 122549,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 52,
+   "d": 130100,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 53,
+   "d": 137955,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 54,
+   "d": 146120,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 55,
+   "d": 154601,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 56,
+   "d": 163404,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 57,
+   "d": 172535,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 58,
+   "d": 182000,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 59,
+   "d": 191805,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 60,
+   "d": 201956,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 61,
+   "d": 212459,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 62,
+   "d": 223320,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 63,
+   "d": 234545,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 64,
+   "d": 246140,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 65,
+   "d": 258111,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 66,
+   "d": 270464,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 67,
+   "d": 283205,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 68,
+   "d": 296340,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 69,
+   "d": 309875,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 70,
+   "d": 323816,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 71,
+   "d": 338169,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 72,
+   "d": 352940,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 73,
+   "d": 368135,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 74,
+   "d": 383760,
+   "exceptional_denominators": [
+    30,
+    60
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 2,
+   "m": 75,
+   "d": 399821,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 76,
+   "d": 416324,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 77,
+   "d": 433275,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 78,
+   "d": 450680,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 79,
+   "d": 468545,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 80,
+   "d": 486876,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 81,
+   "d": 505679,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 82,
+   "d": 524960,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 83,
+   "d": 544725,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 84,
+   "d": 564980,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 85,
+   "d": 585731,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 86,
+   "d": 606984,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 87,
+   "d": 628745,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 88,
+   "d": 651020,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 89,
+   "d": 673815,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 90,
+   "d": 697136,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 91,
+   "d": 720989,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 92,
+   "d": 745380,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 93,
+   "d": 770315,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 94,
+   "d": 795800,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 95,
+   "d": 821841,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 96,
+   "d": 848444,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 97,
+   "d": 875615,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 98,
+   "d": 903360,
+   "exceptional_denominators": [
+    30,
+    60
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 2,
+   "m": 99,
+   "d": 931685,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 100,
+   "d": 960596,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 101,
+   "d": 990099,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 102,
+   "d": 1020200,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 103,
+   "d": 1050905,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 104,
+   "d": 1082220,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 105,
+   "d": 1114151,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 106,
+   "d": 1146704,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 107,
+   "d": 1179885,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 108,
+   "d": 1213700,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 109,
+   "d": 1248155,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 110,
+   "d": 1283256,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 111,
+   "d": 1319009,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 112,
+   "d": 1355420,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 113,
+   "d": 1392495,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 114,
+   "d": 1430240,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 115,
+   "d": 1468661,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 116,
+   "d": 1507764,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 117,
+   "d": 1547555,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 118,
+   "d": 1588040,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 119,
+   "d": 1629225,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 120,
+   "d": 1671116,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 121,
+   "d": 1713719,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 122,
+   "d": 1757040,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 123,
+   "d": 1801085,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 124,
+   "d": 1845860,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 125,
+   "d": 1891371,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 126,
+   "d": 1937624,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 127,
+   "d": 1984625,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 128,
+   "d": 2032380,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 129,
+   "d": 2080895,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 130,
+   "d": 2130176,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 131,
+   "d": 2180229,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 132,
+   "d": 2231060,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 133,
+   "d": 2282675,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 134,
+   "d": 2335080,
+   "exceptional_denominators": [
+    30,
+    60,
+    120
+   ],
+   "num_exceptional_characters": 56
+  },
+  {
+   "n": 2,
+   "m": 135,
+   "d": 2388281,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 136,
+   "d": 2442284,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 137,
+   "d": 2497095,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 138,
+   "d": 2552720,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 139,
+   "d": 2609165,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 140,
+   "d": 2666436,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 141,
+   "d": 2724539,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 142,
+   "d": 2783480,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 143,
+   "d": 2843265,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 144,
+   "d": 2903900,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 145,
+   "d": 2965391,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 146,
+   "d": 3027744,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 147,
+   "d": 3090965,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 148,
+   "d": 3155060,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 149,
+   "d": 3220035,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 150,
+   "d": 3285896,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 151,
+   "d": 3352649,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 152,
+   "d": 3420300,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 153,
+   "d": 3488855,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 154,
+   "d": 3558320,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 155,
+   "d": 3628701,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 156,
+   "d": 3700004,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 157,
+   "d": 3772235,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 158,
+   "d": 3845400,
+   "exceptional_denominators": [
+    30,
+    60,
+    120
+   ],
+   "num_exceptional_characters": 56
+  },
+  {
+   "n": 2,
+   "m": 159,
+   "d": 3919505,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 160,
+   "d": 3994556,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 161,
+   "d": 4070559,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 162,
+   "d": 4147520,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 163,
+   "d": 4225445,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 164,
+   "d": 4304340,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 165,
+   "d": 4384211,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 166,
+   "d": 4465064,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 167,
+   "d": 4546905,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 168,
+   "d": 4629740,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 169,
+   "d": 4713575,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 170,
+   "d": 4798416,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 171,
+   "d": 4884269,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 172,
+   "d": 4971140,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 173,
+   "d": 5059035,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 174,
+   "d": 5147960,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 175,
+   "d": 5237921,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 176,
+   "d": 5328924,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 177,
+   "d": 5420975,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 178,
+   "d": 5514080,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 179,
+   "d": 5608245,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 180,
+   "d": 5703476,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 181,
+   "d": 5799779,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 182,
+   "d": 5897160,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 183,
+   "d": 5995625,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 184,
+   "d": 6095180,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 185,
+   "d": 6195831,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 186,
+   "d": 6297584,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 187,
+   "d": 6400445,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 188,
+   "d": 6504420,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 2,
+   "m": 189,
+   "d": 6609515,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 190,
+   "d": 6715736,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 191,
+   "d": 6823089,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 192,
+   "d": 6931580,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 193,
+   "d": 7041215,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 194,
+   "d": 7152000,
+   "exceptional_denominators": [
+    30,
+    60
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 2,
+   "m": 195,
+   "d": 7263941,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 196,
+   "d": 7377044,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 197,
+   "d": 7491315,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 198,
+   "d": 7606760,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 199,
+   "d": 7723385,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 200,
+   "d": 7841196,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 201,
+   "d": 7960199,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 202,
+   "d": 8080400,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 203,
+   "d": 8201805,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 204,
+   "d": 8324420,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 205,
+   "d": 8448251,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 206,
+   "d": 8573304,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 207,
+   "d": 8699585,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 208,
+   "d": 8827100,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 2,
+   "m": 209,
+   "d": 8955855,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 210,
+   "d": 9085856,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 211,
+   "d": 9217109,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 212,
+   "d": 9349620,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 213,
+   "d": 9483395,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 214,
+   "d": 9618440,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 215,
+   "d": 9754761,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 2,
+   "m": 216,
+   "d": 9892364,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 20,
+   "m": 3,
+   "d": 1398101,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 22,
+   "m": 3,
+   "d": 5592405,
+   "exceptional_denominators": [
+    21,
+    39,
+    105
+   ],
+   "num_exceptional_characters": 84
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "d": 21,
+   "exceptional_denominators": [
+    21
+   ],
+   "num_exceptional_characters": 12
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "d": 182,
+   "exceptional_denominators": [
+    14
+   ],
+   "num_exceptional_characters": 6
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "d": 819,
+   "exceptional_denominators": [
+    39
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 4,
+   "m": 6,
+   "d": 2604,
+   "exceptional_denominators": [
+    14,
+    28,
+    42,
+    84
+   ],
+   "num_exceptional_characters": 54
+  },
+  {
+   "n": 4,
+   "m": 7,
+   "d": 6665,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 8,
+   "d": 14706,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 9,
+   "d": 29127,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 10,
+   "d": 53144,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 11,
+   "d": 90909,
+   "exceptional_denominators": [
+    39
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 4,
+   "m": 12,
+   "d": 147630,
+   "exceptional_denominators": [
+    21,
+    42
+   ],
+   "num_exceptional_characters": 24
+  },
+  {
+   "n": 4,
+   "m": 13,
+   "d": 229691,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 14,
+   "d": 344772,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 15,
+   "d": 501969,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 16,
+   "d": 711914,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 17,
+   "d": 986895,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 18,
+   "d": 1340976,
+   "exceptional_denominators": [
+    14,
+    28,
+    42,
+    78,
+    84,
+    156,
+    168
+   ],
+   "num_exceptional_characters": 174
+  },
+  {
+   "n": 4,
+   "m": 19,
+   "d": 1790117,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 20,
+   "d": 2352294,
+   "exceptional_denominators": [
+    14,
+    42
+   ],
+   "num_exceptional_characters": 18
+  },
+  {
+   "n": 4,
+   "m": 21,
+   "d": 3047619,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 22,
+   "d": 3898460,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 23,
+   "d": 4929561,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 24,
+   "d": 6168162,
+   "exceptional_denominators": [
+    21,
+    42,
+    78
+   ],
+   "num_exceptional_characters": 48
+  },
+  {
+   "n": 4,
+   "m": 25,
+   "d": 7644119,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 4,
+   "m": 26,
+   "d": 9390024,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 3,
+   "d": 85,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 4,
+   "d": 1640,
+   "exceptional_denominators": [
+    20
+   ],
+   "num_exceptional_characters": 8
+  },
+  {
+   "n": 6,
+   "m": 5,
+   "d": 13107,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 6,
+   "d": 65104,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 7,
+   "d": 239945,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "d": 720600,
+   "exceptional_denominators": [
+    20,
+    30,
+    60
+   ],
+   "num_exceptional_characters": 32
+  },
+  {
+   "n": 6,
+   "m": 9,
+   "d": 1864135,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 10,
+   "d": 4304672,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 6,
+   "m": 11,
+   "d": 9090909,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "d": 341,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 8,
+   "m": 4,
+   "d": 14762,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 8,
+   "m": 5,
+   "d": 209715,
+   "exceptional_denominators": [
+    55
+   ],
+   "num_exceptional_characters": 40
+  },
+  {
+   "n": 8,
+   "m": 6,
+   "d": 1627604,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  },
+  {
+   "n": 8,
+   "m": 7,
+   "d": 8638025,
+   "exceptional_denominators": [],
+   "num_exceptional_characters": 0
+  }
+ ]
+}

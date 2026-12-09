@@ -1,0 +1,162 @@
+{
+  "phase1_manifest": {
+    "lean-toolchain": {
+      "bytes": 25,
+      "sha256_p1": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "sha256_p3": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "match": true
+    },
+    "Erdos128/Core.lean": {
+      "bytes": 29832,
+      "sha256_p1": "bdb2d5667000613b9d70ade6ac19d2bb7ae83d9a8542748414fdc11fe38b92a3",
+      "sha256_p3": "bdb2d5667000613b9d70ade6ac19d2bb7ae83d9a8542748414fdc11fe38b92a3",
+      "match": true
+    },
+    "Erdos128/RoleSums.lean": {
+      "bytes": 83201,
+      "sha256_p1": "916ca7a1d0645bdc95c0014e795d64170de01c6e538540f1155f87ee67a660c7",
+      "sha256_p3": "916ca7a1d0645bdc95c0014e795d64170de01c6e538540f1155f87ee67a660c7",
+      "match": true
+    },
+    "Erdos128/SamplingBridge.lean": {
+      "bytes": 99419,
+      "sha256_p1": "0e6441b71fb18af0b3727889629aac013fec09ac009b60babdc71bf14587c04a",
+      "sha256_p3": "0e6441b71fb18af0b3727889629aac013fec09ac009b60babdc71bf14587c04a",
+      "match": true
+    },
+    "Erdos128/Pipage.lean": {
+      "bytes": 34585,
+      "sha256_p1": "57a7e2b4ecb6fba45e9db7d71b9cbaf72985bdaba197c8d06c162cd9112d1772",
+      "sha256_p3": "57a7e2b4ecb6fba45e9db7d71b9cbaf72985bdaba197c8d06c162cd9112d1772",
+      "match": true
+    },
+    "Erdos128/Phase1Wrapper.lean": {
+      "bytes": 6803,
+      "sha256_p1": "9548cca1b4ae47da2a91df77e2bd74fa089d7914689f0daf43fc405493ce52b5",
+      "sha256_p3": "9548cca1b4ae47da2a91df77e2bd74fa089d7914689f0daf43fc405493ce52b5",
+      "match": true
+    }
+  },
+  "phase2_manifest": {
+    "lean-toolchain": {
+      "bytes": 25,
+      "sha256_p2": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "sha256_p3": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "match": true
+    },
+    "Erdos128.lean": {
+      "bytes": 557,
+      "sha256_p2": "e5779f8e39ec9eb8d9861fcbec3533d2934f4c4e1f04a45d3472527a2dc3b975",
+      "sha256_p3": "e5779f8e39ec9eb8d9861fcbec3533d2934f4c4e1f04a45d3472527a2dc3b975",
+      "match": true
+    },
+    "Erdos128/Core.lean": {
+      "bytes": 29832,
+      "sha256_p2": "bdb2d5667000613b9d70ade6ac19d2bb7ae83d9a8542748414fdc11fe38b92a3",
+      "sha256_p3": "bdb2d5667000613b9d70ade6ac19d2bb7ae83d9a8542748414fdc11fe38b92a3",
+      "match": true
+    },
+    "Erdos128/RoleSums.lean": {
+      "bytes": 83201,
+      "sha256_p2": "916ca7a1d0645bdc95c0014e795d64170de01c6e538540f1155f87ee67a660c7",
+      "sha256_p3": "916ca7a1d0645bdc95c0014e795d64170de01c6e538540f1155f87ee67a660c7",
+      "match": true
+    },
+    "Erdos128/SamplingBridge.lean": {
+      "bytes": 99419,
+      "sha256_p2": "0e6441b71fb18af0b3727889629aac013fec09ac009b60babdc71bf14587c04a",
+      "sha256_p3": "0e6441b71fb18af0b3727889629aac013fec09ac009b60babdc71bf14587c04a",
+      "match": true
+    },
+    "Erdos128/Pipage.lean": {
+      "bytes": 34585,
+      "sha256_p2": "57a7e2b4ecb6fba45e9db7d71b9cbaf72985bdaba197c8d06c162cd9112d1772",
+      "sha256_p3": "57a7e2b4ecb6fba45e9db7d71b9cbaf72985bdaba197c8d06c162cd9112d1772",
+      "match": true
+    },
+    "Erdos128/Phase1Wrapper.lean": {
+      "bytes": 6803,
+      "sha256_p2": "9548cca1b4ae47da2a91df77e2bd74fa089d7914689f0daf43fc405493ce52b5",
+      "sha256_p3": "9548cca1b4ae47da2a91df77e2bd74fa089d7914689f0daf43fc405493ce52b5",
+      "match": true
+    },
+    "Erdos128/HostIso.lean": {
+      "bytes": 52961,
+      "sha256_p2": "1e871bc413b18a9ada4de7674a1c6efcd3d3bfefbef60914210edca7a2c0531b",
+      "sha256_p3": "1e871bc413b18a9ada4de7674a1c6efcd3d3bfefbef60914210edca7a2c0531b",
+      "match": true
+    },
+    "Erdos128/CensusCore.lean": {
+      "bytes": 27315,
+      "sha256_p2": "010e1d4177dca7715d826db54715f16247a933020cd3b265dee0152cc0f6ba7c",
+      "sha256_p3": "010e1d4177dca7715d826db54715f16247a933020cd3b265dee0152cc0f6ba7c",
+      "match": true
+    },
+    "Erdos128/CensusCodes.lean": {
+      "bytes": 28236,
+      "sha256_p2": "fc46e2f5ab7fa733a4ea5108f66a2713a4cd5822921c6437a98bf2a8f73c1214",
+      "sha256_p3": "fc46e2f5ab7fa733a4ea5108f66a2713a4cd5822921c6437a98bf2a8f73c1214",
+      "match": true
+    },
+    "Erdos128/CensusStep0to5.lean": {
+      "bytes": 21437,
+      "sha256_p2": "a4a5cf4316e7c920e3df1ac34a9ca466196689f92224226e5dfd1f58165ddccb",
+      "sha256_p3": "a4a5cf4316e7c920e3df1ac34a9ca466196689f92224226e5dfd1f58165ddccb",
+      "match": true
+    },
+    "Erdos128/CensusStep6.lean": {
+      "bytes": 70023,
+      "sha256_p2": "05f77fddf82e10140a26a255d51504b4e53d8314d65ae9e77c7f67a0d112b7ae",
+      "sha256_p3": "05f77fddf82e10140a26a255d51504b4e53d8314d65ae9e77c7f67a0d112b7ae",
+      "match": true
+    },
+    "Erdos128/CensusStep7a.lean": {
+      "bytes": 85199,
+      "sha256_p2": "46364619dc6f2a3c8ecb757d2e1a8e8441924e05cbf0feba84d080413c6ae4f6",
+      "sha256_p3": "46364619dc6f2a3c8ecb757d2e1a8e8441924e05cbf0feba84d080413c6ae4f6",
+      "match": true
+    },
+    "Erdos128/CensusStep7b.lean": {
+      "bytes": 81007,
+      "sha256_p2": "fb3819f700a06513a71430e2e054f603cf9036419c321420d875913d072d0f4b",
+      "sha256_p3": "fb3819f700a06513a71430e2e054f603cf9036419c321420d875913d072d0f4b",
+      "match": true
+    },
+    "Erdos128/CensusStep7c.lean": {
+      "bytes": 86387,
+      "sha256_p2": "a402aeb329969ea814106a64dd488081fc6e9a13c0eb98cdf0f544e0bcbbc323",
+      "sha256_p3": "a402aeb329969ea814106a64dd488081fc6e9a13c0eb98cdf0f544e0bcbbc323",
+      "match": true
+    },
+    "Erdos128/CensusStep7d.lean": {
+      "bytes": 76895,
+      "sha256_p2": "c5241e30cf666ca78a2ad00ab097ccff478385abc7b626bc858f816f91646af1",
+      "sha256_p3": "c5241e30cf666ca78a2ad00ab097ccff478385abc7b626bc858f816f91646af1",
+      "match": true
+    },
+    "Erdos128/Census.lean": {
+      "bytes": 4722,
+      "sha256_p2": "d6c83dc9816a0b187f8a0d7a555342f74bd602592b3352c40092b6de42ea75b5",
+      "sha256_p3": "d6c83dc9816a0b187f8a0d7a555342f74bd602592b3352c40092b6de42ea75b5",
+      "match": true
+    },
+    "Erdos128/Phase2Wrapper.lean": {
+      "bytes": 3807,
+      "sha256_p2": "862d90c8147f1bc838f5fed2fcca76da0418e5fbf0fac9cf6974ee00e9ac27ca",
+      "sha256_p3": "862d90c8147f1bc838f5fed2fcca76da0418e5fbf0fac9cf6974ee00e9ac27ca",
+      "match": true
+    },
+    "PlantedDropHost409.lean": {
+      "bytes": 446,
+      "sha256_p2": "bf9ec64b3a108b0f2bf06bf5e6c9ec1baab45fb91d28922bb87544a94ab9fe32",
+      "sha256_p3": "bf9ec64b3a108b0f2bf06bf5e6c9ec1baab45fb91d28922bb87544a94ab9fe32",
+      "match": true
+    },
+    "PlantedBadPerm.lean": {
+      "bytes": 916,
+      "sha256_p2": "c76ba44507c4430592da837ad90a5f27b5ecdd0ed58792893e8549467c456bd1",
+      "sha256_p3": "c76ba44507c4430592da837ad90a5f27b5ecdd0ed58792893e8549467c456bd1",
+      "match": true
+    }
+  }
+}

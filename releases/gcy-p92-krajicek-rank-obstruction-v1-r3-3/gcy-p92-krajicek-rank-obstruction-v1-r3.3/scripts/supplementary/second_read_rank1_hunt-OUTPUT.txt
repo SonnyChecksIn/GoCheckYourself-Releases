@@ -1,0 +1,4 @@
+Run 2026-12-03. Script: second_read_rank1_hunt.py
+tried 11 with designs 2 rank-1 hits 2
+[{(0, 0, 0): 1, (0, 0, 1): 2, (0, 1, 0): 2, (1, 0, 1): 2, (1, 1, 0): 1}, {(0, 0, 0): 2, (0, 0, 1): 2, (0, 1, 1): 1, (1, 0, 1): 1}] {'name': 'rand F3 deg<=2', 'p': 3, 'd': 2, 'n': 3, 'status': 'ok', 'dim': 4, 'mode': 'all', 'ndesigns': 81, 'hist': {1: 1, 2: 40, 3: 40}, 'minrank': 1, 'min_rank_boolean_a': 2, 'min_rank_nonboolean_a': 1, 'survival': [(1, '5/9', '5/9', True), (2, '11/27', '11/27', True), (2, '11/27', '11/27', True)]}
+[{(0, 0): 1, (0, 1): 1, (1, 1): 2}] {'name': 'rand F3 deg<=2', 'p': 3, 'd': 2, 'n': 2, 'status': 'ok', 'dim': 2, 'mode': 'all', 'ndesigns': 9, 'hist': {1: 3, 2: 6}, 'minrank': 1, 'min_rank_boolean_a': 2, 'min_rank_nonboolean_a': 1, 'survival': [(1, '5/9', '5/9', True), (1, '5/9', '5/9', True), (2, '11/27', '11/27', True)]}

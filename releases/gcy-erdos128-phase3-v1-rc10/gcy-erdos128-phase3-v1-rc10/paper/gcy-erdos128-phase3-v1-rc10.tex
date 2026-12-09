@@ -1,0 +1,70 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={Zero-Mathlib Lean 4.36.0 Verification of the 253/10000 Sparse-Half Bound},
+  pdfcreator={Sonny},
+  pdfsubject={Erdos Problem 128 sparse-half upper bound 253/10000 and multi-kernel replay}
+}
+\setlength{\emergencystretch}{3em}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title[Unconditional 253/10000 Sparse-Half Bound in Lean 4]{Zero-Mathlib Lean~4.36.0 verification of the $253/10000$ sparse-half bound for finite triangle-free graphs}
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\thanks{Draft Release Candidate (\code{gcy-erdos128-phase3-v1-rc10}, version~\code{1.0.0-rc10}, 8~Dec~2026). Does not resolve the sharp $1/50$ Erd\H{o}s--Rousseau conjecture (\texttt{OPEN}).}
+\date{8 December 2026 (Draft RC)}
+
+\begin{document}
+
+\begin{abstract}
+We document and package an unconditional zero-Mathlib Lean~\code{v4.36.0} formalization (\code{Init} only, \code{-DwarningAsError=true}; complete source inventory \texttt{154}~\code{.lean} files, \texttt{91,056}~lines, max~\texttt{4,455}~lines) proving \code{Erdos128.erdos\_128\_sparse\_half\_253\_10000} (\texttt{PROVED}): every finite triangle-free simple graph on $n$ vertices contains a subset $S$ of $\lfloor n/2 \rfloor$ vertices spanning at most $\frac{253}{10000}n^2 = 0.0253\,n^2$ edges ($10000 \cdot \mathrm{orderedAdjPairs} \le 506\,n^2$). This bound lies below the accepted $27/1024 \approx 0.026367$ (Razborov~2022)~\cite{Raz22} without external max-cut or graphon hypotheses, while the sharp Erd\H{o}s Problem~\#128 conjecture $1/50 = 0.0200$ remains strictly \texttt{OPEN}. Exhaustive $8$-vertex host coverage is proved in full by \code{exists\_iso\_canonHost8} and \code{hostTotal8S8\_iso\_invariant}. Transitive replay of \code{Erdos128.Phase3Wrapper} passed (\code{EXIT=0}, \texttt{COMPUTED}) across full-tree \code{lake build} (\texttt{154} files), transitive \code{.olean} \code{leanchecker --fresh}, \code{lean4lean --fresh} (\texttt{89,464} declarations checked), and the exported-cone subset (\texttt{nanoda\_bin}: \texttt{25,351} declarations; \code{con-leche --verified} / \code{con-ron --verified}: \texttt{24,885} declarations each) on monolithic \code{lean4export} SHA-256 \nolinkurl{c9a262824267c20a} (\texttt{202,926,745}~bytes, excluded from the compact archive with external reproduction instructions in \code{REPRODUCE.md}). Strictly \texttt{[propext, Classical.choice, Quot.sound]} axioms appear in \code{\#print axioms}, and \texttt{4/4} planted Lean negative controls fail closed (\code{EXIT=1}); the \code{252} mutation strengthens the bound, and its failure proves neither optimality nor impossibility.
+\end{abstract}
+
+\maketitle
+
+\section{Main Theorem, Coverage Proof, and Literature Standing (\texorpdfstring{\texttt{PROVED}}{PROVED} / \texorpdfstring{\texttt{CITED}}{CITED} / \texorpdfstring{\texttt{OPEN}}{OPEN})}
+
+Let $G$ be a finite triangle-free simple graph on $n$ vertices represented by \code{adj : Fin n -> Fin n -> Bool} satisfying irreflexivity, symmetry, and triangle-freeness. Theorem \code{Erdos128.erdos\_128\_sparse\_half\_253\_10000} (\code{Phase3Wrapper.lean}) establishes the existence of \code{S : Fin n -> Bool} of cardinality $\lfloor n/2 \rfloor$ obeying $10000 \cdot \mathrm{orderedAdjPairs}(n,\mathrm{adj},S) \le 506\,n^2$, i.e., $e(G[S]) \le \frac{253}{10000}n^2 = 0.0253\,n^2$ (\texttt{PROVED}). Because \code{canonHost8} uses \code{canonCodes8.getD 0 idx.val}, \code{Fin 410} indexing alone does not establish coverage; exhaustive $8$-vertex coverage is proved in full by \code{Erdos128.exists\_iso\_canonHost8} and \code{Erdos128.hostTotal8S8\_iso\_invariant} (built inside \code{Erdos128}, while host uniqueness is checked offline and not required for soundness), closing all \texttt{410} canonical hosts (upstream-recorded tightest extremum host~\texttt{\#61} with code~\texttt{14712832}; negativity across all \texttt{410} hosts suffices for soundness).
+
+In relation to the literature (\texttt{CITED}, zero priority or record claims made): A.~A.~Razborov, ``More about sparse halves in triangle-free graphs'', \emph{Sb.\ Math.} \textbf{213} (2022) 109--128, DOI~\code{10.1070/SM9615}~\cite{Raz22}, established $27/1024 = 0.0263671875$; Anuta~\cite{Anu26} formalized $261/10000$ ($522\,n^2$), implied directly by \code{Phase1Wrapper.anuta\_261\_of\_253}; Wiseman~\cite{Wis26} formalized $1/39 \approx 0.025641$, dominated arithmetically via \code{wiseman\_39\_arithmetic\_dominance} ($253/10000 < 1/39$). Unchecked secondary reports are omitted. A thin Mathlib \code{SimpleGraph} glue wrapper, the sharp $1/50 = 0.0200$ conjecture, and level-8/9 ceiling predictions in the bundled \code{data/PREDICTIONS-SEALED-ERDOS128-LEVELS.md} (plus \code{.ots} proof, SHA-256 \nolinkurl{f31346cb17baf010}, OTS \code{1918Z}: level-8 \code{0.025291}, level-9 \code{0.0245}, zero claims made here) remain \texttt{OPEN}.
+
+\section{Multi-Kernel Receipts and Planted Controls (\texorpdfstring{\texttt{COMPUTED}}{COMPUTED})}
+
+Table~\ref{tab:checkers} summarizes the verified \code{v4.36.0} checker runs on \code{gcy-z13}, explicitly distinguishing the full \texttt{154}-file source inventory (\texttt{91,056} lines) from each checker's transitive declaration coverage. Exported NDJSON (\texttt{3,997,924} lines, \texttt{202,926,745}~bytes, SHA-256 \nolinkurl{c9a262824267c20a11c1f4bf00216d7798eccbbdc81bf533b2d03acc27fefac2}) is excluded from the zip and reproduced externally via the plain-text commands documented in \code{REPRODUCE.md}. Four planted Lean fault modules (\code{PlantedDropHost409}, \code{PlantedBadPerm}, \code{PlantedBadBound252}, \code{PlantedDropHost61}) each fail closed with \code{EXIT=1}. The \code{252} mutation strengthens the bound; its failure proves neither optimality nor impossibility.
+
+\begin{table}[ht]
+\centering
+\caption{Independent checker replay receipts for \code{Erdos128.Phase3Wrapper}.}
+\label{tab:checkers}
+\footnotesize
+\begin{tabular}{@{}p{3.8cm} c r r >{\raggedright\arraybackslash}p{4.3cm}@{}}
+\toprule
+Checker & Exit & Wall Time & Max RSS (KB) & Scope / Declarations Verified \\
+\midrule
+\code{lake build} (\code{41} shards) & \code{0} & \code{1:42--2:08}/b & \code{6,629,068} & \texttt{154} source files (\code{-DwarningAsError=true}) \\
+\code{leanchecker --fresh} & \code{0} & \code{1:29:04} & \code{2,888,560} & Transitive \code{.olean} replay \\
+\code{lean4lean --fresh} & \code{0} & \code{1:46:13} & \code{2,910,400} & \texttt{89,464} transitive decls \\
+\code{nanoda\_bin} & \code{0} & \code{13:16.84} & \code{8,644,880} & \texttt{25,351} exported decls (\code{c9a26282...}) \\
+\code{con-leche --verified} & \code{0} & \code{30:10.67} & \code{14,705,288} & \texttt{24,885} exported decls (\code{--jobs=6}) \\
+\code{con-ron --verified} & \code{0} & \code{28:36.22} & \code{20,810,344} & \texttt{24,885} exported decls (\code{--jobs=6}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+{\raggedright
+\begin{thebibliography}{9}
+\bibitem{Raz22} A.~A.~Razborov, ``More about sparse halves in triangle-free graphs'', \emph{Sb.\ Math.} \textbf{213} (2022) 109--128, DOI~\code{10.1070/SM9615}.
+\bibitem{Anu26} C.~G.~Anuta, \emph{erdos-128-sparse-halves-lean4} (\code{PALOMAR-2026-11-26-000048-v1}), 2026.
+\bibitem{Wis26} C.~Wiseman, \emph{erdos\_128\_constant\_39} (\code{PALOMAR-2026-12-04-000057-v1}), 2026.
+\end{thebibliography}
+}
+
+\end{document}

@@ -119,6 +119,7 @@
       "properties": {
         "gcy_tier": { "type": "integer", "minimum": 1, "maximum": 5 },
         "command": { "type": "string", "minLength": 1 },
+        "verifier_relpath": { "type": "string" },
         "skip_lean_command": { "type": ["string", "null"] },
         "skip_lean_supported": { "type": "boolean" },
         "exact_stdlib_command": { "type": ["string", "null"] },
@@ -174,7 +175,7 @@
       ],
       "properties": {
         "slug": { "type": "string", "pattern": "^gcy-[a-z0-9-]+$" },
-        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$" },
         "standard": { "type": "string", "enum": ["GCY-1", "GCY-2"] },
         "title": { "type": "string", "minLength": 5 },
         "short_title": { "type": "string", "minLength": 3 },
@@ -305,7 +306,7 @@
       "properties": {
         "schema_version": { "type": "string", "const": "gcy-zenodo-mirror-v1" },
         "slug": { "type": "string", "pattern": "^gcy-[a-z0-9-]+$" },
-        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$" },
         "standard": { "type": "string", "enum": ["GCY-1", "GCY-2"] },
         "title": { "type": "string", "minLength": 5 },
         "author": { "type": "string", "const": "Sonny" },

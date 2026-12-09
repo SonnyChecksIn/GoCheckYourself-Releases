@@ -1,0 +1,106 @@
+{
+  "schema_version": "gcy-resolution-intake-manifest-v1",
+  "audit_timestamp_utc": "2026-12-07T12:28:03Z",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lakefile_package": "Desingularization",
+  "lakefile_version": "0.1.0",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "default_targets": [
+    "Desingularization",
+    "LargeCharacteristic",
+    "Together",
+    "WeakFactorizationAndEmbedded",
+    "WeakFactorisation",
+    "FunctorialOverPerfectFields",
+    "FunctorialOverIntegers",
+    "Foliation",
+    "ResolutionCharZero"
+  ],
+  "total_intake_files": 13,
+  "total_intake_bytes": 65237561,
+  "extracted_regular_files": 38412,
+  "extracted_dir_entries": 0,
+  "symlinks_or_hardlinks": 0,
+  "path_traversal_entries": 0,
+  "cross_tarball_collisions": 0,
+  "files": [
+    {
+      "file": "Resolution_part1of8.tar.gz",
+      "bytes": 6735067,
+      "sha256": "0630df91a482292e0b3256b2e2f8918236bc727d9082c3c0c80caab65b356689",
+      "extracted_regular_files": 4329
+    },
+    {
+      "file": "Resolution_part2of8.tar.gz",
+      "bytes": 6924159,
+      "sha256": "ac5ecf88d66ea21945f5cb007d5afea09ba87d2bb85688c07e271daec0eb04d1",
+      "extracted_regular_files": 4151
+    },
+    {
+      "file": "Resolution_part3of8.tar.gz",
+      "bytes": 7150756,
+      "sha256": "8fcb9f15e7a4a922e1d6ca13345cf37657799cf398e6ab9f3b9109fd2616ba72",
+      "extracted_regular_files": 4806
+    },
+    {
+      "file": "Resolution_part4of8.tar.gz",
+      "bytes": 7657884,
+      "sha256": "2fb9c566411cdf97834b25e45ea5800370ffc0e27121037824f550cab7ed979c",
+      "extracted_regular_files": 5695
+    },
+    {
+      "file": "Resolution_part5of8.tar.gz",
+      "bytes": 6920376,
+      "sha256": "afe224d154327502725afb7c3203bf86e93274b006aa57b6dd52464b52f1dd47",
+      "extracted_regular_files": 4721
+    },
+    {
+      "file": "Resolution_part6of8.tar.gz",
+      "bytes": 7927690,
+      "sha256": "fe515e20768032a7bc573df19fa3f96f2811d1bdc5f29ac51e5bf715247e9b9b",
+      "extracted_regular_files": 5885
+    },
+    {
+      "file": "Resolution_part7of8.tar.gz",
+      "bytes": 8630586,
+      "sha256": "ed596fbfdfc92c1bde6db15127dfdb59492fd4c7f0def67651a8cd0871550820",
+      "extracted_regular_files": 5433
+    },
+    {
+      "file": "Resolution_part8of8.tar.gz",
+      "bytes": 8286435,
+      "sha256": "357b239560323a23f5a705731541ea0e04aa8d109c70128a89d2fd986e04c8cb",
+      "extracted_regular_files": 3392
+    },
+    {
+      "file": "overview.pdf",
+      "bytes": 974630,
+      "sha256": "4e1dd19a2ce5eab286dbed5aaf40ba3220b0e389c10ae1087ed776d5331ed74c",
+      "extracted_regular_files": 0
+    },
+    {
+      "file": "res-local-uniformization.pdf",
+      "bytes": 691957,
+      "sha256": "377fae97fa425d569c4577fd79fbf9fc3bcf8de42dd81bc8489a5128ed3511e2",
+      "extracted_regular_files": 0
+    },
+    {
+      "file": "res-varieties.pdf",
+      "bytes": 1494842,
+      "sha256": "136f595e8f1f504c98f36b010a1ed87f1837bc6c75acb9635bd61f034adc8c2c",
+      "extracted_regular_files": 0
+    },
+    {
+      "file": "res-quasi-excellent.pdf",
+      "bytes": 618144,
+      "sha256": "771d2ed7694c13b9aa9ffe559155e627d1fd848f6f7329e1835ae1eb378c743c",
+      "extracted_regular_files": 0
+    },
+    {
+      "file": "res-F-finite.pdf",
+      "bytes": 1225035,
+      "sha256": "f9bd255938fb63338a6c133aba31beba323e190b8088a56bd208b7e2122b86b9",
+      "extracted_regular_files": 0
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.0in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdfauthor={Sonny},pdftitle={Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction}}
+\setlength{\emergencystretch}{2em}
+\hbadness=10000
+\raggedbottom
+
+\title[Five verified covering-array bounds]{Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction}
+
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\email{Sonny@gocheckyourself.org}
+\thanks{Version 1.2.3 (verification hardening). Archive: \texttt{gcy-c1-covering-arrays-v1-r3.3.zip}.}
+
+\date{8 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+GCY constructed five verified covering-array upper-bound witnesses (\texttt{COMPUTED}) audited against both the pinned \texttt{chrispbsmolen/ca-tools} table snapshot (\texttt{ca\_table.csv.gz}) and cited \texttt{ca-tools} pull requests through \texttt{PR \#176}, re-checked at \texttt{2026-12-07T12:27:36Z} (\texttt{CITED}; not independently confirmed as current world records): $\mathrm{CA}(195; 4, 14, 3)$ ($-5$ vs.\ \texttt{PR \#176} $200$), $\mathrm{CA}(214; 4, 15, 3)$ ($-5$ vs.\ \texttt{PR \#176} $219$, inherited from $k=16$), $\mathrm{CA}(477; 5, 12, 3)$ ($-6$ vs.\ $483$, also establishing $\mathrm{CAN}(5, 11, 3) \le 477$ by column projection), $\mathrm{CA}(94; 5, 17, 2)$ ($-4$ vs.\ $98$), and $\mathrm{CA}(324; 3, 34, 5)$ ($-1$ vs.\ $325$, inherited from $k=36$). Every array passes exhaustive pure-stdlib $t$-tuple verification and declared planted single-flip and single-row-drop negative controls (\texttt{COMPUTED}). Independently, GCY identified and certified an inclusion-minimal 8-hyperedge obstruction certificate on Craig Vander Galien's base $\mathrm{CA}(195; 4, 13, 3)$ (\texttt{PR \#167} \texttt{CITED}; cols $0\dots 12$ match pinned canonical digest), showing \texttt{0/243} orbit-constant and \texttt{0/729} global-$(G_{\mathrm{col}} \times \mathbb{Z}_3)$-equivariant 14th-column extensions across \texttt{194} distinct hyperedges (deleting any edge leaves \texttt{36, 12, 72, 18, 18, 12, 6, 6} survivors; minimum cardinality \texttt{OPEN}), with \texttt{39} strength-3 interactions of exact row multiplicity~\texttt{3} on Orbit triple~4, \texttt{78} of the \texttt{1,989} row-multiplicity-6 interactions having orbit multiplicity~\texttt{3}, and \texttt{117} \texttt{(triple, pat3)} pairs of orbit multiplicity~\texttt{3}. Within the $3^{15} = 14{,}348{,}907$ sub-orbit-constant assignment class (distinct from the $3^{195}$ unrestricted space), exactly \texttt{54} valid extensions exist (\texttt{9} classes under $S_3$ symbol relabeling); none is globally equivariant (\texttt{COMPUTED}). Optimality ($\mathrm{CAN}(t,k,v) = N$) remains \texttt{OPEN}.
+\end{abstract}
+
+\maketitle
+
+\section{Verified Array Bounds and Upstream Credit (\texttt{COMPUTED} / \texttt{CITED})}
+
+GCY constructed five verified covering-array upper-bound witnesses (\texttt{COMPUTED}) improving on five timestamped upstream incumbents in \texttt{ca-tools} (\texttt{CITED}; not independently confirmed as current world records), alongside the column-projection upper bound $\mathrm{CAN}(5, 11, 3) \le 477$ (\texttt{COMPUTED}). Table~\ref{tab:ca5} summarizes the verified upper bounds (\texttt{COMPUTED}) and cited upstream incumbents (\texttt{CITED}).
+
+\begin{table}[ht]
+\centering
+\caption{Verified covering-array upper bounds (\texttt{COMPUTED}) versus timestamped cited incumbents (\texttt{CITED}, re-checked \texttt{2026-12-07T12:27:36Z}; not independently confirmed as current world records).}
+\label{tab:ca5}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l r r r r r >{\raggedright\arraybackslash}p{2.05in}@{}}
+\toprule
+Array & $N$ (\texttt{COMPUTED}) & $N_{\mathrm{curr}}$ (\texttt{CITED}) & Margin & Combs & Interactions & Upstream Base / Incumbent Credit (\texttt{CITED}) \\
+\midrule
+$\mathrm{CA}(195; 4, 14, 3)$ & 195 & 200 & $-5$ & 1,001 & 81,081 & Craig Vander Galien (\texttt{PR \#167} base, \texttt{PR \#176} $N=200$) \\
+$\mathrm{CA}(214; 4, 15, 3)$ & 214 & 219 & $-5$ & 1,365 & 110,565 & Chained from $\mathrm{CA}(195;4,14,3)$; beats \texttt{PR \#176} $N=219$ ($k=16$) \\
+$\mathrm{CA}(477; 5, 12, 3)$ & 477 & 483 & $-6$ & 792 & 192,456 & Scott Swingle (\texttt{PR \#169}); Torres-Jim\'enez--Izquierdo-M\'arquez \\
+$\mathrm{CA}(94; 5, 17, 2)$ & 94 & 98 & $-4$ & 6,188 & 198,016 & Christopher P.~B.~Smolen (\texttt{CA\_84\_5\_16\_2} seed; $N=98$) \\
+$\mathrm{CA}(324; 3, 34, 5)$ & 324 & 325 & $-1$ & 5,984 & 748,000 & Micka\"el Bergeron (\texttt{CA\_325\_3\_36\_5}, $k=36$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Projection Consequence ($\mathrm{CAN}(5, 11, 3) \le 477$, \texttt{COMPUTED}):} Projecting \texttt{CA\_477\_5\_12\_3.txt} onto columns $0\dots 10$ (\texttt{r[:11]}, explicitly verified in \texttt{verify\_bundle.py}, and valid for any 1-column deletion) yields $\mathrm{CA}(477; 5, 11, 3)$ (\texttt{462} column combinations, \texttt{112,266} interactions), establishing $\mathrm{CAN}(5, 11, 3) \le 477$ (\texttt{COMPUTED}) and improving by $6$ rows on the timestamped cited incumbent $483$ (\texttt{CITED}; not independently confirmed as a current world record).
+
+Table maintenance by Christopher P.~B.~Smolen (\texttt{ca-tools}, CC~BY~4.0), building on Charles J.~Colbourn's tables and Ulrike Gr\"omping's \texttt{CAs} package (\texttt{CITED}). External upstream files are \texttt{CITED} in \texttt{data/INCUMBENT-LEDGER.json} and not redistributed; zero generator code is bundled.
+
+\section{Non-Equivariant 14th-Column Extension Proof and Inclusion-Minimal 8-Hyperedge Obstruction (\texttt{COMPUTED})}
+
+Replaying $G_{\mathrm{col}} = \langle x \mapsto x+1,\, x \mapsto 3x \bmod 13\rangle$ and $\mathbb{Z}_3$ shift $s \mapsto s+1 \pmod 3$ on columns $0\dots 12$ of \texttt{data/CA\_195\_4\_14\_3.txt} (projection verification matches the pinned canonical digest; it is not an independent comparison with the original upstream file) partitions the 195 rows into 15 $G_{\mathrm{col}}$-orbits of size~13 (5 triples), generating \texttt{194} distinct hyperedges, with 39 \texttt{(3-col, 3-pat)} interactions of exact row multiplicity~3 on Orbit triple~4, 78 of the 1,989 row-multiplicity-6 interactions having orbit multiplicity~3 (39 on $(4,9,10)$ and 39 on $(3,6,12)$), and 117 \texttt{(triple, pat3)} pairs of orbit multiplicity~3. In the sub-orbit-constant class ($3^{15}$ assignments constant on each $G_{\mathrm{col}}$-orbit), the global-$(G_{\mathrm{col}} \times \mathbb{Z}_3)$-equivariant class ($729 = 3 \cdot 3^5$) assigns $(a_i, a_i + \delta, a_i + 2\delta) \bmod 3$ across the 5 triples for base $a_i \in \mathbb{Z}_3$ and common shift $\delta \in \{0,1,2\}$ (with orbit-constant $243 = 3^5$ as $\delta=0$). Exhaustive search yields \texttt{0/243} orbit-constant and \texttt{0/729} global-equivariant extensions, certified independently by an inclusion-minimal 8-hyperedge obstruction certificate over the 15 sub-orbits (\texttt{data/CA\_195\_4\_14\_3.OBSTRUCTION.json}; deleting each edge leaves \texttt{36, 12, 72, 18, 18, 12, 6, 6} survivors; minimum cardinality remains \texttt{OPEN}). Within the $3^{15}$ sub-orbit-constant class (distinct from the $3^{195}$ unrestricted space), complete constraint-pruned enumeration certifies exactly \texttt{54} valid extensions (\texttt{9} classes under $S_3$ symbol relabeling), none globally equivariant, and \texttt{data/CA\_195\_4\_14\_3.txt} realizes one. Optimal run counts $\mathrm{CAN}(t,k,v)$ remain \texttt{OPEN}. Offline verification (B13-R13): obtain the archive SHA-256 from a trusted channel (Zenodo record or sidecar), because \texttt{verify.py} cannot authenticate itself; startup hooks (\texttt{.pth}, \texttt{sitecustomize.py}, \texttt{usercustomize.py}) are excluded solely when \texttt{-S} is given with \texttt{-I}; missing \texttt{-I} or \texttt{-S} exits~\texttt{3} (\texttt{INCOMPATIBLE\_ENVIRONMENT}) naming the clean retry. Run \texttt{python3 -B -O -I -S verify.py} on a clean interpreter (exit~\texttt{0} and terminal line \texttt{ALL\_STAGES\_PASSED}); \texttt{verify.py} retains \texttt{\_trusted\_start()}, checks \texttt{sys.path} sanitization, \texttt{SHA256SUMS.txt} grammar, byte pins, symlink/non-regular rejection, exact inventory, strict JSON/receipts, registered claim/evidence/prose consistency on \texttt{.tex} via \texttt{gcy\_claims.py} (not arbitrary mathematical semantics), PDF header/EOF/page-count/log/hash (visual PDF layout lies outside automated checks), isolated negative controls, and identical before/after endpoint snapshots (distinct from an OS-enforced read-only mount).
+
+\end{document}

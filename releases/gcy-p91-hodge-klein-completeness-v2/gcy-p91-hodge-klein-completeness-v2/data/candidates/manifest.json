@@ -1,0 +1,42 @@
+{
+ "label": "COMPUTED",
+ "description": "Candidate (e,u) pairs left by Lemma C (MANUSCRIPT Sec. 4-5): every e that can be exceptional for dimension n = N-2 has a unit u with (e,u) in this list. One pair per line 'e u', sorted. Built by src/bound.py (Python, exact) + src/dfs.c (C); for N = 4, 6, 8 the pure-Python DFS of src/bound.py gives the identical set.",
+ "lists": {
+  "4": {
+   "n": 2,
+   "N": 4,
+   "pairs": 2690,
+   "distinct_e": 105,
+   "max_e": 65520,
+   "sha256_uncompressed": "6c91ceeb96fa4e822e591dead973b933045c885f2f4f4773a7dc47db2f77a796",
+   "dfs_lines": 2690
+  },
+  "6": {
+   "n": 4,
+   "N": 6,
+   "pairs": 200474,
+   "distinct_e": 451,
+   "max_e": 53529840,
+   "sha256_uncompressed": "13644fa829914b03248aedd233e3a4dc847bf0b3362c7e3aed9b425e8636e4b7",
+   "dfs_lines": 200474
+  },
+  "8": {
+   "n": 6,
+   "N": 8,
+   "pairs": 54790,
+   "distinct_e": 315,
+   "max_e": 66406080,
+   "sha256_uncompressed": "8e072cb3e44df836dd211aa644519a4bd83e796467b2bdc5679d30ce64f324f5",
+   "dfs_lines": 54790
+  },
+  "10": {
+   "n": 8,
+   "N": 10,
+   "pairs": 1328854,
+   "distinct_e": 491,
+   "max_e": 570623341200,
+   "sha256_uncompressed": "b23c1104879ecf5379325cbdf6cb4dc670b9e09a86df6951c05732eda3258603",
+   "dfs_lines": 1328854
+  }
+ }
+}

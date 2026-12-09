@@ -1,0 +1,61 @@
+theorem OAI.LinearAlgebra.SpectralBooks.square_exponent.{u_1} (F : Type u_1) :
+  forall [inst._@.OAI.LinearAlgebra.SpectralBooks.ExactExponent.2822451637._hygCtx._hyg.3 : Field F],
+  Eq (OAI.LinearAlgebra.SpectralBooks.formalOmega F (OfNat.ofNat 1) (OfNat.ofNat 1) (OfNat.ofNat 1))
+    (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 4)) :=
+  _
+
+theorem OAI.LinearAlgebra.SpectralBooks.dual_exponent.{u_1} (F : Type u_1) :
+  forall [inst._@.OAI.LinearAlgebra.SpectralBooks.ExactExponent.2421701042._hygCtx._hyg.3 : Field F],
+  Eq (OAI.LinearAlgebra.SpectralBooks.formalAlpha F) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)) :=
+  _
+
+theorem OAI.LinearAlgebra.SpectralBooks.rectangular_exponent.{u_1} (F : Type u_1) :
+  forall [inst._@.OAI.LinearAlgebra.SpectralBooks.ExactExponent.1441370266._hygCtx._hyg.3 : Field F] (a b c : Real),
+  Eq (OAI.LinearAlgebra.SpectralBooks.formalOmega F a b c)
+    (let A : Real := Max.max a (OfNat.ofNat 0);
+    let B : Real := Max.max b (OfNat.ofNat 0);
+    let C : Real := Max.max c (OfNat.ofNat 0);
+    let x : Real := Max.max A (Max.max B C);
+    let z : Real := Min.min A (Min.min B C);
+    let y : Real := HSub.hSub (HSub.hSub (HAdd.hAdd (HAdd.hAdd A B) C) x) z;
+    HAdd.hAdd (HAdd.hAdd x y)
+      (HDiv.hDiv
+        (HPow.hPow (Max.max (HSub.hSub (HMul.hMul (HAdd.hAdd x y) z) (HMul.hMul x y)) (OfNat.ofNat 0)) (OfNat.ofNat 2))
+        (HMul.hMul (HMul.hMul (HMul.hMul (OfNat.ofNat 4) x) y) z))) :=
+  _
+
+theorem OAI.LinearAlgebra.MatrixExponent.BatchDescent.manyList_full (F : Type 0) :
+  forall [inst._@.OAI.LinearAlgebra.MatrixExponent.BatchDescent.Hard.1367779074._hygCtx._hyg.3 : Field F]
+    [inst._@.OAI.LinearAlgebra.MatrixExponent.BatchDescent.Hard.1367779074._hygCtx._hyg.6 : Finite F],
+  Exists
+    (fun (η : Real) =>
+    And (LT.lt (OfNat.ofNat 0) η)
+      (Filter.Eventually
+        (fun (w : Nat) =>
+        forall (t m : Nat),
+        LE.le (OfNat.ofNat 1) t → LE.le (Nat.cast t)
+            (HPow.hPow (OfNat.ofNat 2) (HPow.hPow (Nat.cast w) (HAdd.hAdd (OfNat.ofNat 1) η))) →
+        OAI.LinearAlgebra.MatrixExponent.Realizes F w t m → LT.lt
+          (HMul.hMul (HMul.hMul (Nat.cast t) (Nat.cast (OAI.LinearAlgebra.MatrixExponent.listBits w)))
+            (HPow.hPow (Nat.cast w) η)) (Nat.cast m)) Filter.atTop)) :=
+  _
+
+theorem OAI.LinearAlgebra.MatrixExponent.BatchDescent.manyList (F : Type 0) :
+  forall [inst._@.OAI.LinearAlgebra.MatrixExponent.BatchDescent.Hard.3539791289._hygCtx._hyg.3 : Field F]
+    [inst._@.OAI.LinearAlgebra.MatrixExponent.BatchDescent.Hard.3539791289._hygCtx._hyg.6 : Finite F],
+  OAI.LinearAlgebra.MatrixExponent.ManyList (OAI.LinearAlgebra.MatrixExponent.Realizes F) :=
+  _
+
+theorem OAI.LinearAlgebra.MatrixExponent.BatchDescent.hard (F : Type 0) :
+  forall [inst._@.OAI.LinearAlgebra.MatrixExponent.BatchDescent.Hard.1077455222._hygCtx._hyg.3 : Field F]
+    [inst._@.OAI.LinearAlgebra.MatrixExponent.BatchDescent.Hard.1077455222._hygCtx._hyg.6 : Finite F],
+  OAI.LinearAlgebra.MatrixExponent.Tagged.Hard F :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 95910 declarations with no errors

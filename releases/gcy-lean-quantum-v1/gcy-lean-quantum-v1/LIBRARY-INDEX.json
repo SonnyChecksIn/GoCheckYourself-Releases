@@ -1,0 +1,3176 @@
+{
+  "schema_version": "gcy-tier2-lean-library-index-v1",
+  "library_id": "gcy-lean-quantum-v1",
+  "title": "Open Quantum Walks, Multi-Exit Routing Algebra, and Compactness Bridge (Bucket A)",
+  "domain": "Quantum Physics and Open Quantum Networks",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "status": "Staged offline — pending Zenodo release",
+  "generated_utc": "2026-11-29T02:12:40Z",
+  "families": [
+    "QUANT-3",
+    "QUANT-2"
+  ],
+  "toolchain": "Lean 4.34.1 + Mathlib d13f23b723b8 (c2-closure/combination-lock archival snapshot built on v4.34.0-rc2 / Mathlib 85e3a25e006c; 6 modules compile standalone zero-Mathlib Lean 4.34.1)",
+  "upstream_lean_toolchain": "leanprover/lean4:v4.34.1 (and v4.34.0-rc2)",
+  "upstream_mathlib_commit": "d13f23b723b8 (and 85e3a25e006c for c2-closure/combination-lock)",
+  "companion_tier1_reports": [
+    "gcy-p69-quantum-network-routing-v1 (10.5281/zenodo.24632528)"
+  ],
+  "related_live_deposits": [
+    "gcy-p20-quantum-erasure-recovery-v1 (10.5281/zenodo.24631812)",
+    "paper-21 (portal report; Zenodo deposit pending)"
+  ],
+  "heavy_supplement_note": "The 6 machine-generated T2 integer matrix-entry chunk files (76 generated chunk lemmas, 2.46 MB raw) and earlier uncompiled source drafts are excluded from this clean structural library. Strictly Bucket A public mathematics only: zero patent-flagged router designs, zero signed/gated/three-trim hardware constructions, and zero private research notes.",
+  "shoulders_of_giants": [
+    "P. L. Knight, M. B. Plenio, F. Caruso, A. W. Chin, A. Datta, S. F. Huelga (noise-assisted and dark-subspace open quantum transport)",
+    "G. Lindblad (1976) and V. Gorini, A. Kossakowski, E. C. G. Sudarshan (1976), quantum dynamical semigroups",
+    "Lean 4 and Mathlib community contributors"
+  ],
+  "summary": {
+    "lean_file_count": 29,
+    "total_structural_theorem_occurrences": 411,
+    "unique_structural_theorems_qsig": 402,
+    "unique_structural_theorems_ssig": 392,
+    "zero_mathlib_files": 6,
+    "live_compiled_zero_mathlib_files": 6,
+    "live_compiled_zero_mathlib_theorems": 57,
+    "archival_mathlib_files": 23,
+    "sorry_count": 0,
+    "admit_count": 0,
+    "custom_axiom_count": 0,
+    "native_decide_count": 0
+  },
+  "live_compile_groups": [
+    {
+      "group": "QUANT-2 C2Closure Integer Certificates (Zero-Mathlib)",
+      "modules": [
+        {
+          "rel_path": "lean/C2Closure/IntegerCore.lean",
+          "module_name": "IntegerCore"
+        },
+        {
+          "rel_path": "lean/C2Closure/N8IntegerCertificates.lean",
+          "module_name": "N8IntegerCertificates"
+        }
+      ]
+    },
+    {
+      "group": "QUANT-2 T2Evolution Compact Checker (Zero-Mathlib)",
+      "modules": [
+        {
+          "rel_path": "lean/T2Evolution/Stage2a/CompactChecker.lean",
+          "module_name": "CompactChecker"
+        },
+        {
+          "rel_path": "lean/T2Evolution/Stage2a/CheckedAccess.lean",
+          "module_name": "CheckedAccess"
+        },
+        {
+          "rel_path": "lean/T2Evolution/Stage2a/ArithmeticFixtures.lean",
+          "module_name": "ArithmeticFixtures"
+        },
+        {
+          "rel_path": "lean/T2Evolution/Stage2a/CoreBaseline.lean",
+          "module_name": "CoreBaseline"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rel_path": "lean/C2Closure/C2Cases.lean",
+      "family_id": "QUANT-2",
+      "sha256": "4b1df7a10a28d04afb309be47dbf5beef59460a6013b93228bd00bcef01f6c7a",
+      "bytes": 61366,
+      "lines": 1137,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "C2Dynamics",
+        "N8Semantics"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 135,
+      "theorems": [
+        {
+          "kind": "lemma",
+          "name": "c2_source_unit",
+          "qualified_name": "C2Closure.c2_source_unit",
+          "sig_sha256": "68fbfabbc31becef"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_2_3_symmetric",
+          "qualified_name": "C2Closure.twisted_2_3_symmetric",
+          "sig_sha256": "b0219867b840cb4b"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_3_capture",
+          "qualified_name": "C2Closure.twisted_2_3_capture",
+          "sig_sha256": "749fd8c8fbcf42db"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_3_projection_link",
+          "qualified_name": "C2Closure.twisted_2_3_projection_link",
+          "sig_sha256": "682bfc6d72c3ca40"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_2_4_symmetric",
+          "qualified_name": "C2Closure.twisted_2_4_symmetric",
+          "sig_sha256": "af49518361447bc8"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_4_capture",
+          "qualified_name": "C2Closure.twisted_2_4_capture",
+          "sig_sha256": "c0fbbb9a99a232ae"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_4_projection_link",
+          "qualified_name": "C2Closure.twisted_2_4_projection_link",
+          "sig_sha256": "0cec94dc10e91af5"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_2_6_symmetric",
+          "qualified_name": "C2Closure.twisted_2_6_symmetric",
+          "sig_sha256": "8fc357880dbea48d"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_6_capture",
+          "qualified_name": "C2Closure.twisted_2_6_capture",
+          "sig_sha256": "5885b9cc9cceedba"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_6_projection_link",
+          "qualified_name": "C2Closure.twisted_2_6_projection_link",
+          "sig_sha256": "203bb164bb0970fe"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_2_7_symmetric",
+          "qualified_name": "C2Closure.twisted_2_7_symmetric",
+          "sig_sha256": "d7d41e45bb4548d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_7_capture",
+          "qualified_name": "C2Closure.twisted_2_7_capture",
+          "sig_sha256": "b60e708a7e1ca8c7"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_7_projection_link",
+          "qualified_name": "C2Closure.twisted_2_7_projection_link",
+          "sig_sha256": "205b94048cb907d8"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_2_8_symmetric",
+          "qualified_name": "C2Closure.twisted_2_8_symmetric",
+          "sig_sha256": "0a1820daf22db234"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_8_capture",
+          "qualified_name": "C2Closure.twisted_2_8_capture",
+          "sig_sha256": "57be68e766cb70e2"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_8_projection_link",
+          "qualified_name": "C2Closure.twisted_2_8_projection_link",
+          "sig_sha256": "11f5523339afcda7"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_2_symmetric",
+          "qualified_name": "C2Closure.twisted_2_symmetric",
+          "sig_sha256": "360bc1ded306b269"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_capture",
+          "qualified_name": "C2Closure.twisted_2_capture",
+          "sig_sha256": "02ee37a2dab42600"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_2_projection_link",
+          "qualified_name": "C2Closure.twisted_2_projection_link",
+          "sig_sha256": "0b225d5e774e148c"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_3_4_symmetric",
+          "qualified_name": "C2Closure.twisted_3_4_symmetric",
+          "sig_sha256": "d9327c9e60b252f2"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_4_capture",
+          "qualified_name": "C2Closure.twisted_3_4_capture",
+          "sig_sha256": "8b2ace1e5b2359d0"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_4_projection_link",
+          "qualified_name": "C2Closure.twisted_3_4_projection_link",
+          "sig_sha256": "7c60204fab7e03f2"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_3_6_symmetric",
+          "qualified_name": "C2Closure.twisted_3_6_symmetric",
+          "sig_sha256": "745b15a410461fd1"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_6_capture",
+          "qualified_name": "C2Closure.twisted_3_6_capture",
+          "sig_sha256": "1dad5e573a48812e"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_6_projection_link",
+          "qualified_name": "C2Closure.twisted_3_6_projection_link",
+          "sig_sha256": "ce3bb73123c4ff55"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_3_7_symmetric",
+          "qualified_name": "C2Closure.twisted_3_7_symmetric",
+          "sig_sha256": "e2e6e7ff590e0e9a"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_7_capture",
+          "qualified_name": "C2Closure.twisted_3_7_capture",
+          "sig_sha256": "e48fefd48a0244bf"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_7_projection_link",
+          "qualified_name": "C2Closure.twisted_3_7_projection_link",
+          "sig_sha256": "bc18982300639e4a"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_3_8_symmetric",
+          "qualified_name": "C2Closure.twisted_3_8_symmetric",
+          "sig_sha256": "fe79036448f69aa3"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_8_capture",
+          "qualified_name": "C2Closure.twisted_3_8_capture",
+          "sig_sha256": "e8cdfde860df1ee9"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_8_projection_link",
+          "qualified_name": "C2Closure.twisted_3_8_projection_link",
+          "sig_sha256": "3bf5d713cb52d5fe"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_3_symmetric",
+          "qualified_name": "C2Closure.twisted_3_symmetric",
+          "sig_sha256": "458a7952f86450dc"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_capture",
+          "qualified_name": "C2Closure.twisted_3_capture",
+          "sig_sha256": "2961a9e94adcfe8c"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_3_projection_link",
+          "qualified_name": "C2Closure.twisted_3_projection_link",
+          "sig_sha256": "0f646912fbefbae4"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_4_6_symmetric",
+          "qualified_name": "C2Closure.twisted_4_6_symmetric",
+          "sig_sha256": "2ce759b31726c2e6"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_6_capture",
+          "qualified_name": "C2Closure.twisted_4_6_capture",
+          "sig_sha256": "2e61adabf55adce0"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_6_projection_link",
+          "qualified_name": "C2Closure.twisted_4_6_projection_link",
+          "sig_sha256": "553bcac833bdc768"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_4_7_symmetric",
+          "qualified_name": "C2Closure.twisted_4_7_symmetric",
+          "sig_sha256": "c0f3ac1cbaf83eef"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_7_capture",
+          "qualified_name": "C2Closure.twisted_4_7_capture",
+          "sig_sha256": "a36a0c023b2498cc"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_7_projection_link",
+          "qualified_name": "C2Closure.twisted_4_7_projection_link",
+          "sig_sha256": "302247c1df122385"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_4_8_symmetric",
+          "qualified_name": "C2Closure.twisted_4_8_symmetric",
+          "sig_sha256": "bfea312830534ae9"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_8_capture",
+          "qualified_name": "C2Closure.twisted_4_8_capture",
+          "sig_sha256": "39b95d48a1315dfa"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_8_projection_link",
+          "qualified_name": "C2Closure.twisted_4_8_projection_link",
+          "sig_sha256": "a4fae113596e393b"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_4_symmetric",
+          "qualified_name": "C2Closure.twisted_4_symmetric",
+          "sig_sha256": "ba19dc2ee07e7381"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_capture",
+          "qualified_name": "C2Closure.twisted_4_capture",
+          "sig_sha256": "cc4ecc0ada728662"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_4_projection_link",
+          "qualified_name": "C2Closure.twisted_4_projection_link",
+          "sig_sha256": "fc03ad80d9627525"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_6_7_symmetric",
+          "qualified_name": "C2Closure.twisted_6_7_symmetric",
+          "sig_sha256": "4a273aceb596c997"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_6_7_capture",
+          "qualified_name": "C2Closure.twisted_6_7_capture",
+          "sig_sha256": "999bb39de7e75e75"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_6_7_projection_link",
+          "qualified_name": "C2Closure.twisted_6_7_projection_link",
+          "sig_sha256": "349cc9b1d409fd95"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_6_8_symmetric",
+          "qualified_name": "C2Closure.twisted_6_8_symmetric",
+          "sig_sha256": "5192d6a56fae7918"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_6_8_capture",
+          "qualified_name": "C2Closure.twisted_6_8_capture",
+          "sig_sha256": "6d3ebbcc853579c7"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_6_8_projection_link",
+          "qualified_name": "C2Closure.twisted_6_8_projection_link",
+          "sig_sha256": "a865a8a371b03b1f"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_6_symmetric",
+          "qualified_name": "C2Closure.twisted_6_symmetric",
+          "sig_sha256": "91abfc572182f182"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_6_capture",
+          "qualified_name": "C2Closure.twisted_6_capture",
+          "sig_sha256": "1add9ef06baa7647"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_6_projection_link",
+          "qualified_name": "C2Closure.twisted_6_projection_link",
+          "sig_sha256": "b1b41c2ec4d3a31b"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_7_8_symmetric",
+          "qualified_name": "C2Closure.twisted_7_8_symmetric",
+          "sig_sha256": "ae8b22c035da196c"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_7_8_capture",
+          "qualified_name": "C2Closure.twisted_7_8_capture",
+          "sig_sha256": "09afb9060e5c43ad"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_7_8_projection_link",
+          "qualified_name": "C2Closure.twisted_7_8_projection_link",
+          "sig_sha256": "4745b72ff60fb26d"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_7_symmetric",
+          "qualified_name": "C2Closure.twisted_7_symmetric",
+          "sig_sha256": "4f42651adde84109"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_7_capture",
+          "qualified_name": "C2Closure.twisted_7_capture",
+          "sig_sha256": "ae103473e33e9d02"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_7_projection_link",
+          "qualified_name": "C2Closure.twisted_7_projection_link",
+          "sig_sha256": "24ef489b267bbe86"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_8_symmetric",
+          "qualified_name": "C2Closure.twisted_8_symmetric",
+          "sig_sha256": "3434c790fc2ffffb"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_8_capture",
+          "qualified_name": "C2Closure.twisted_8_capture",
+          "sig_sha256": "8efedfbf1018b6dd"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_8_projection_link",
+          "qualified_name": "C2Closure.twisted_8_projection_link",
+          "sig_sha256": "d04cc2f928f423d2"
+        },
+        {
+          "kind": "lemma",
+          "name": "twisted_intact_symmetric",
+          "qualified_name": "C2Closure.twisted_intact_symmetric",
+          "sig_sha256": "2eb0b9efbee5a7ab"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_intact_capture",
+          "qualified_name": "C2Closure.twisted_intact_capture",
+          "sig_sha256": "587e3b5b44f6dece"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_intact_projection_link",
+          "qualified_name": "C2Closure.twisted_intact_projection_link",
+          "sig_sha256": "b5fcf3b2d83be179"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_2_3_symmetric",
+          "qualified_name": "C2Closure.untwisted_2_3_symmetric",
+          "sig_sha256": "62f90457732c9035"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_3_capture",
+          "qualified_name": "C2Closure.untwisted_2_3_capture",
+          "sig_sha256": "6746009741592752"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_3_projection_link",
+          "qualified_name": "C2Closure.untwisted_2_3_projection_link",
+          "sig_sha256": "2f91555283596ffe"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_2_4_symmetric",
+          "qualified_name": "C2Closure.untwisted_2_4_symmetric",
+          "sig_sha256": "2e8c3960ea1cbc25"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_4_capture",
+          "qualified_name": "C2Closure.untwisted_2_4_capture",
+          "sig_sha256": "4431dcf2a340142e"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_4_projection_link",
+          "qualified_name": "C2Closure.untwisted_2_4_projection_link",
+          "sig_sha256": "28662ac451d77fd4"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_2_6_symmetric",
+          "qualified_name": "C2Closure.untwisted_2_6_symmetric",
+          "sig_sha256": "431266fe242ee804"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_6_capture",
+          "qualified_name": "C2Closure.untwisted_2_6_capture",
+          "sig_sha256": "6978b0dd56544f47"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_6_projection_link",
+          "qualified_name": "C2Closure.untwisted_2_6_projection_link",
+          "sig_sha256": "f6d1dadf59d75ad6"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_2_7_symmetric",
+          "qualified_name": "C2Closure.untwisted_2_7_symmetric",
+          "sig_sha256": "3c4ef98fff03bff6"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_7_capture",
+          "qualified_name": "C2Closure.untwisted_2_7_capture",
+          "sig_sha256": "b90e35482da488e0"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_7_projection_link",
+          "qualified_name": "C2Closure.untwisted_2_7_projection_link",
+          "sig_sha256": "1871349d09ac824e"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_2_8_symmetric",
+          "qualified_name": "C2Closure.untwisted_2_8_symmetric",
+          "sig_sha256": "35d22fa817a1792c"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_8_capture",
+          "qualified_name": "C2Closure.untwisted_2_8_capture",
+          "sig_sha256": "7e43c5bcbdb4e45e"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_8_projection_link",
+          "qualified_name": "C2Closure.untwisted_2_8_projection_link",
+          "sig_sha256": "7802eb04a29c7bb4"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_2_symmetric",
+          "qualified_name": "C2Closure.untwisted_2_symmetric",
+          "sig_sha256": "ed2d53aea301cfcc"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_capture",
+          "qualified_name": "C2Closure.untwisted_2_capture",
+          "sig_sha256": "a4c43bd5dde2378c"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_2_projection_link",
+          "qualified_name": "C2Closure.untwisted_2_projection_link",
+          "sig_sha256": "012dcf84fcfa5339"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_3_4_symmetric",
+          "qualified_name": "C2Closure.untwisted_3_4_symmetric",
+          "sig_sha256": "3ab7f0250687e555"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_4_capture",
+          "qualified_name": "C2Closure.untwisted_3_4_capture",
+          "sig_sha256": "74b1ede31eab149e"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_4_projection_link",
+          "qualified_name": "C2Closure.untwisted_3_4_projection_link",
+          "sig_sha256": "7f16c8b0de3cb5fd"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_3_6_symmetric",
+          "qualified_name": "C2Closure.untwisted_3_6_symmetric",
+          "sig_sha256": "09d3b4ee1430d3e3"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_6_capture",
+          "qualified_name": "C2Closure.untwisted_3_6_capture",
+          "sig_sha256": "5fbc1833db3bad6d"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_6_projection_link",
+          "qualified_name": "C2Closure.untwisted_3_6_projection_link",
+          "sig_sha256": "29280fc23243cede"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_3_7_symmetric",
+          "qualified_name": "C2Closure.untwisted_3_7_symmetric",
+          "sig_sha256": "75088aaee43c4d15"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_7_capture",
+          "qualified_name": "C2Closure.untwisted_3_7_capture",
+          "sig_sha256": "ea3df8cbc2b285fc"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_7_projection_link",
+          "qualified_name": "C2Closure.untwisted_3_7_projection_link",
+          "sig_sha256": "82fca12a7f187c57"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_3_8_symmetric",
+          "qualified_name": "C2Closure.untwisted_3_8_symmetric",
+          "sig_sha256": "2b4f9e8ddfb2b1b1"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_8_capture",
+          "qualified_name": "C2Closure.untwisted_3_8_capture",
+          "sig_sha256": "c5ef91a85cd0c57c"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_8_projection_link",
+          "qualified_name": "C2Closure.untwisted_3_8_projection_link",
+          "sig_sha256": "b1c794d356f14c43"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_3_symmetric",
+          "qualified_name": "C2Closure.untwisted_3_symmetric",
+          "sig_sha256": "ded2f2471b0a7251"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_capture",
+          "qualified_name": "C2Closure.untwisted_3_capture",
+          "sig_sha256": "f39ce15a6a7e4a1b"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_3_projection_link",
+          "qualified_name": "C2Closure.untwisted_3_projection_link",
+          "sig_sha256": "483a22e9c56eb2f9"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_4_6_symmetric",
+          "qualified_name": "C2Closure.untwisted_4_6_symmetric",
+          "sig_sha256": "d8411674b087779d"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_6_capture",
+          "qualified_name": "C2Closure.untwisted_4_6_capture",
+          "sig_sha256": "3713a4d0011c1bc4"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_6_projection_link",
+          "qualified_name": "C2Closure.untwisted_4_6_projection_link",
+          "sig_sha256": "d27b32bd5ead8c62"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_4_7_symmetric",
+          "qualified_name": "C2Closure.untwisted_4_7_symmetric",
+          "sig_sha256": "e6369f7f29c30f9f"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_7_capture",
+          "qualified_name": "C2Closure.untwisted_4_7_capture",
+          "sig_sha256": "9e5d7611c5f7089a"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_7_projection_link",
+          "qualified_name": "C2Closure.untwisted_4_7_projection_link",
+          "sig_sha256": "d8292e8461cc9b10"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_4_8_symmetric",
+          "qualified_name": "C2Closure.untwisted_4_8_symmetric",
+          "sig_sha256": "c23b640d39b8eca1"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_8_capture",
+          "qualified_name": "C2Closure.untwisted_4_8_capture",
+          "sig_sha256": "cd249e014d666db3"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_8_projection_link",
+          "qualified_name": "C2Closure.untwisted_4_8_projection_link",
+          "sig_sha256": "812e24ec120bac8f"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_4_symmetric",
+          "qualified_name": "C2Closure.untwisted_4_symmetric",
+          "sig_sha256": "ca5810a0f30041b1"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_capture",
+          "qualified_name": "C2Closure.untwisted_4_capture",
+          "sig_sha256": "d53ed5d2e1f9d060"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_4_projection_link",
+          "qualified_name": "C2Closure.untwisted_4_projection_link",
+          "sig_sha256": "32d16a6f8b97a9e3"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_6_7_symmetric",
+          "qualified_name": "C2Closure.untwisted_6_7_symmetric",
+          "sig_sha256": "f13634991cf3cf43"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_6_7_capture",
+          "qualified_name": "C2Closure.untwisted_6_7_capture",
+          "sig_sha256": "1136701a1c0b81aa"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_6_7_projection_link",
+          "qualified_name": "C2Closure.untwisted_6_7_projection_link",
+          "sig_sha256": "667abcadbd47eee2"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_6_8_symmetric",
+          "qualified_name": "C2Closure.untwisted_6_8_symmetric",
+          "sig_sha256": "af8891c1ddf0622b"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_6_8_capture",
+          "qualified_name": "C2Closure.untwisted_6_8_capture",
+          "sig_sha256": "6894c12f71e8e9d8"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_6_8_projection_link",
+          "qualified_name": "C2Closure.untwisted_6_8_projection_link",
+          "sig_sha256": "e764d398eef9f1cb"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_6_symmetric",
+          "qualified_name": "C2Closure.untwisted_6_symmetric",
+          "sig_sha256": "a5ea99a51898af1b"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_6_capture",
+          "qualified_name": "C2Closure.untwisted_6_capture",
+          "sig_sha256": "d0343e1fe4d96c0f"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_6_projection_link",
+          "qualified_name": "C2Closure.untwisted_6_projection_link",
+          "sig_sha256": "1a6f063042c8ab23"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_7_8_symmetric",
+          "qualified_name": "C2Closure.untwisted_7_8_symmetric",
+          "sig_sha256": "daf9c5d4bdf124e9"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_7_8_capture",
+          "qualified_name": "C2Closure.untwisted_7_8_capture",
+          "sig_sha256": "1dd006c80535083b"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_7_8_projection_link",
+          "qualified_name": "C2Closure.untwisted_7_8_projection_link",
+          "sig_sha256": "80fc2f4a133f8055"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_7_symmetric",
+          "qualified_name": "C2Closure.untwisted_7_symmetric",
+          "sig_sha256": "c371592450a98df2"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_7_capture",
+          "qualified_name": "C2Closure.untwisted_7_capture",
+          "sig_sha256": "2ccca97389ef06e1"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_7_projection_link",
+          "qualified_name": "C2Closure.untwisted_7_projection_link",
+          "sig_sha256": "b4c2eb26bd2a5580"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_8_symmetric",
+          "qualified_name": "C2Closure.untwisted_8_symmetric",
+          "sig_sha256": "1cd546e23b7996bf"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_8_capture",
+          "qualified_name": "C2Closure.untwisted_8_capture",
+          "sig_sha256": "2e5efb0150d9e755"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_8_projection_link",
+          "qualified_name": "C2Closure.untwisted_8_projection_link",
+          "sig_sha256": "71cc06fbc732e6fc"
+        },
+        {
+          "kind": "lemma",
+          "name": "untwisted_intact_symmetric",
+          "qualified_name": "C2Closure.untwisted_intact_symmetric",
+          "sig_sha256": "bd8b91dd493f7896"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_intact_capture",
+          "qualified_name": "C2Closure.untwisted_intact_capture",
+          "sig_sha256": "f2cc83a65674900a"
+        },
+        {
+          "kind": "theorem",
+          "name": "untwisted_intact_projection_link",
+          "qualified_name": "C2Closure.untwisted_intact_projection_link",
+          "sig_sha256": "a65b3d69ff946776"
+        },
+        {
+          "kind": "theorem",
+          "name": "twisted_intact_not_full",
+          "qualified_name": "C2Closure.twisted_intact_not_full",
+          "sig_sha256": "96720344560840c4"
+        },
+        {
+          "kind": "theorem",
+          "name": "c2_primary_capture",
+          "qualified_name": "C2Closure.c2_primary_capture",
+          "sig_sha256": "5e8c40660ec6fe9e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/C2Closure.lean",
+      "family_id": "QUANT-2",
+      "sha256": "7f923a5753be8121e78eba1e4062a32b189931da6afb400a3942cc5157cb6975",
+      "bytes": 291,
+      "lines": 8,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "C2Cases"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/C2Closure/C2Dynamics.lean",
+      "family_id": "QUANT-2",
+      "sha256": "9be0d7af1957f9bc5090e62fb1b87cc9ce353a80e947f5a9a9bb85308f43c681",
+      "bytes": 3123,
+      "lines": 74,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "C2Projection"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "lemma",
+          "name": "operator_eC",
+          "qualified_name": "C2Closure.operator_eC",
+          "sig_sha256": "e4d7d0a6691e5621"
+        },
+        {
+          "kind": "lemma",
+          "name": "operator_symmetric",
+          "qualified_name": "C2Closure.operator_symmetric",
+          "sig_sha256": "dc05742677edb45e"
+        },
+        {
+          "kind": "lemma",
+          "name": "operator_powers",
+          "qualified_name": "C2Closure.operator_powers",
+          "sig_sha256": "2d047182f1cf1e9b"
+        },
+        {
+          "kind": "theorem",
+          "name": "receiver_columns_eq_walkSpace",
+          "qualified_name": "C2Closure.receiver_columns_eq_walkSpace",
+          "sig_sha256": "eab6f0e05fa60f07"
+        },
+        {
+          "kind": "theorem",
+          "name": "capture_from_real_certificate",
+          "qualified_name": "C2Closure.capture_from_real_certificate",
+          "sig_sha256": "1dd4cc887618672c"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/C2Projection.lean",
+      "family_id": "QUANT-2",
+      "sha256": "5bdd525f69c248fcd98614223d1762dc3cc27970c382d38b2d78aefa8b8e55af",
+      "bytes": 4515,
+      "lines": 109,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "BridgeProof.FirstPowers",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.Matrix.Hermitian",
+        "WalkCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "lemma",
+          "name": "inner_eR",
+          "qualified_name": "C2Closure.inner_eR",
+          "sig_sha256": "5034e90be958a56b"
+        },
+        {
+          "kind": "lemma",
+          "name": "inner_eC",
+          "qualified_name": "C2Closure.inner_eC",
+          "sig_sha256": "cedd4494060ea943"
+        },
+        {
+          "kind": "lemma",
+          "name": "norm_sq_eR",
+          "qualified_name": "C2Closure.norm_sq_eR",
+          "sig_sha256": "eaaac41170ae395a"
+        },
+        {
+          "kind": "lemma",
+          "name": "norm_sq_eC",
+          "qualified_name": "C2Closure.norm_sq_eC",
+          "sig_sha256": "10dd5d3ce83e1960"
+        },
+        {
+          "kind": "lemma",
+          "name": "eR_mulVec",
+          "qualified_name": "C2Closure.eR_mulVec",
+          "sig_sha256": "6133e0f6c3454dca"
+        },
+        {
+          "kind": "lemma",
+          "name": "eC_mulVec",
+          "qualified_name": "C2Closure.eC_mulVec",
+          "sig_sha256": "d236d11ec086a477"
+        },
+        {
+          "kind": "lemma",
+          "name": "projection_real",
+          "qualified_name": "C2Closure.projection_real",
+          "sig_sha256": "7fccad4d6718c835"
+        },
+        {
+          "kind": "lemma",
+          "name": "projection_complex",
+          "qualified_name": "C2Closure.projection_complex",
+          "sig_sha256": "38a473e3eb6164da"
+        },
+        {
+          "kind": "theorem",
+          "name": "real_to_complex_projection",
+          "qualified_name": "C2Closure.real_to_complex_projection",
+          "sig_sha256": "27b5618fe4c6b1b4"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/FiniteCore.lean",
+      "family_id": "QUANT-2",
+      "sha256": "a26ecb2d64b8f102a4fa47ef70fea78f2698e3164851c0eac69f8c0f64a4a8e7",
+      "bytes": 2856,
+      "lines": 73,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "integer_to_real_projection",
+          "qualified_name": "FiniteLadder.integer_to_real_projection",
+          "sig_sha256": "cb2005ec08e66e17"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/FirstPowers.lean",
+      "family_id": "QUANT-2",
+      "sha256": "96a3286f4d6ec43870d31bd1fa130efe1f8fe46c7e6951d5ef3d163eb5302d46",
+      "bytes": 2158,
+      "lines": 56,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "BridgeProof.Bridge",
+        "Mathlib.LinearAlgebra.Charpoly.Basic"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "walkSpace_eq_first_powers",
+          "qualified_name": "BridgeProof.walkSpace_eq_first_powers",
+          "sig_sha256": "9de9fee87c04fd99"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/IntegerCore.lean",
+      "family_id": "QUANT-2",
+      "sha256": "ab6da153000cef109ad5fccac4cb05509d822464d1e6c7153537337783632340",
+      "bytes": 1728,
+      "lines": 30,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/C2Closure/N8IntegerCertificates.lean",
+      "family_id": "QUANT-2",
+      "sha256": "0b413fef1fe17c97285cb022129eab943766826a09c329b674bb922572b6fa87",
+      "bytes": 56237,
+      "lines": 312,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "IntegerCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 44,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_2_3.checked",
+          "sig_sha256": "b11614a377711003"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_2_4.checked",
+          "sig_sha256": "9a1ba52bede7b4c1"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_2_6.checked",
+          "sig_sha256": "02a3b5655db2d911"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_2_7.checked",
+          "sig_sha256": "bd7949ea09d6ebc4"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_2_8.checked",
+          "sig_sha256": "9c526943c0393fff"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_2.checked",
+          "sig_sha256": "9de31593a305df5a"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_3_4.checked",
+          "sig_sha256": "1fc9d80b1e9cb4da"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_3_6.checked",
+          "sig_sha256": "bab2a2fafd13df8a"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_3_7.checked",
+          "sig_sha256": "d7c99aa9c0d5a3ed"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_3_8.checked",
+          "sig_sha256": "bd60120bc912ba31"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_3.checked",
+          "sig_sha256": "110e0f254cad5e07"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_4_6.checked",
+          "sig_sha256": "325670c6a226355a"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_4_7.checked",
+          "sig_sha256": "f50e5b83164b6818"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_4_8.checked",
+          "sig_sha256": "5bc9e79a022e0d69"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_4.checked",
+          "sig_sha256": "69f714b3156b0e0b"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_6_7.checked",
+          "sig_sha256": "4775d8c0f2ccd6b6"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_6_8.checked",
+          "sig_sha256": "03afe24d9f25a994"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_6.checked",
+          "sig_sha256": "6abd2d8620060d23"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_7_8.checked",
+          "sig_sha256": "c93c5d79303a0097"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_7.checked",
+          "sig_sha256": "eced053f741a07aa"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_8.checked",
+          "sig_sha256": "28124ed8fa83622d"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_twisted_intact.checked",
+          "sig_sha256": "a6b738d13041fbf2"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_2_3.checked",
+          "sig_sha256": "0845101e195cbf3d"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_2_4.checked",
+          "sig_sha256": "0225dec51de53f57"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_2_6.checked",
+          "sig_sha256": "ec5411f1a99bf1d1"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_2_7.checked",
+          "sig_sha256": "d2e285ddf256b1b0"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_2_8.checked",
+          "sig_sha256": "1655122152b1a099"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_2.checked",
+          "sig_sha256": "32de71a5ff72bf2a"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_3_4.checked",
+          "sig_sha256": "b5aadd19b3bac3d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_3_6.checked",
+          "sig_sha256": "7987237b04219921"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_3_7.checked",
+          "sig_sha256": "04c1d36e52b19fa8"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_3_8.checked",
+          "sig_sha256": "d03ad53d59c818b3"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_3.checked",
+          "sig_sha256": "59002ae44c134997"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_4_6.checked",
+          "sig_sha256": "3f24623046958e61"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_4_7.checked",
+          "sig_sha256": "e405a29d55243d27"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_4_8.checked",
+          "sig_sha256": "f672dfc83b4189a9"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_4.checked",
+          "sig_sha256": "f4119c6d00ce31ce"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_6_7.checked",
+          "sig_sha256": "14cf2e99d8fc73a2"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_6_8.checked",
+          "sig_sha256": "5bae425d04b42fbb"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_6.checked",
+          "sig_sha256": "4db8f0fe1f08ba91"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_7_8.checked",
+          "sig_sha256": "f211461a165c66bf"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_7.checked",
+          "sig_sha256": "54fd8b681384635b"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_8.checked",
+          "sig_sha256": "2d3b11d91dab1b54"
+        },
+        {
+          "kind": "theorem",
+          "name": "checked",
+          "qualified_name": "n8_untwisted_intact.checked",
+          "sig_sha256": "8733c4d6e40b6a08"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/N8Semantics.lean",
+      "family_id": "QUANT-2",
+      "sha256": "f299827e58f6eb74985f8e3b2778c9a1ba4275b8d2b59194cf28c3158016d080",
+      "bytes": 31368,
+      "lines": 360,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "N8IntegerCertificates",
+        "WalkCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 88,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_2_3.typed",
+          "sig_sha256": "bb66325312fb5c64"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_2_3.result",
+          "sig_sha256": "54eaf5f41d34e9ca"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_2_4.typed",
+          "sig_sha256": "3240b717003f4a3b"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_2_4.result",
+          "sig_sha256": "aaec741d0c57211a"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_2_6.typed",
+          "sig_sha256": "ff5c540d711a5283"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_2_6.result",
+          "sig_sha256": "2029c6ce437a396a"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_2_7.typed",
+          "sig_sha256": "e0ed53d919c5c0fd"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_2_7.result",
+          "sig_sha256": "9e797a43997486c0"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_2_8.typed",
+          "sig_sha256": "ed3750e79e22168f"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_2_8.result",
+          "sig_sha256": "69dc1d47d7c1bba4"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_2.typed",
+          "sig_sha256": "3786c11e9fa7533c"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_2.result",
+          "sig_sha256": "0ca850a3ba252544"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_3_4.typed",
+          "sig_sha256": "1027cec44bf9fda3"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_3_4.result",
+          "sig_sha256": "e2423e7dba57305b"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_3_6.typed",
+          "sig_sha256": "298f7cedab4329bf"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_3_6.result",
+          "sig_sha256": "376bb7b680670957"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_3_7.typed",
+          "sig_sha256": "6bff35bf85e1826d"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_3_7.result",
+          "sig_sha256": "3d2d45aafbd377de"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_3_8.typed",
+          "sig_sha256": "5c329a852dcb5c2d"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_3_8.result",
+          "sig_sha256": "b86c3c91c1f923ff"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_3.typed",
+          "sig_sha256": "76e90e518095dd3a"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_3.result",
+          "sig_sha256": "3d5664f8479bc01a"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_4_6.typed",
+          "sig_sha256": "d8751531539022f2"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_4_6.result",
+          "sig_sha256": "3358eba27e2b5845"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_4_7.typed",
+          "sig_sha256": "55ae1a09316ff0d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_4_7.result",
+          "sig_sha256": "8314d20f052671a0"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_4_8.typed",
+          "sig_sha256": "485f525072983935"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_4_8.result",
+          "sig_sha256": "b85ee5ac4a7b4857"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_4.typed",
+          "sig_sha256": "6e37b2568a157c31"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_4.result",
+          "sig_sha256": "44b179ef7ae8e3e5"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_6_7.typed",
+          "sig_sha256": "d10d8e973fb2acde"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_6_7.result",
+          "sig_sha256": "1a0e2f041025a8a2"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_6_8.typed",
+          "sig_sha256": "66ac8efd027e7e6f"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_6_8.result",
+          "sig_sha256": "c7b11a1acf4decd7"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_6.typed",
+          "sig_sha256": "b61774423caa608f"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_6.result",
+          "sig_sha256": "47fb211e330a4cbd"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_7_8.typed",
+          "sig_sha256": "183d43fc4514e50a"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_7_8.result",
+          "sig_sha256": "54c0d960aca5c51f"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_7.typed",
+          "sig_sha256": "666d22648602edcf"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_7.result",
+          "sig_sha256": "c81bb2f3cb1611cb"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_8.typed",
+          "sig_sha256": "4067fae0695e5b7f"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_8.result",
+          "sig_sha256": "2b8d99c1b3fba8a6"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_twisted_intact.typed",
+          "sig_sha256": "073b73c5e5eb524e"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_twisted_intact.result",
+          "sig_sha256": "a873a73b032e7cf8"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_2_3.typed",
+          "sig_sha256": "d1cd6be74e04172b"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_2_3.result",
+          "sig_sha256": "92589336e84559a3"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_2_4.typed",
+          "sig_sha256": "5e6bfe6d2b7f72af"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_2_4.result",
+          "sig_sha256": "f4fa0c4cc90ef299"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_2_6.typed",
+          "sig_sha256": "a62d1d0965ee39f8"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_2_6.result",
+          "sig_sha256": "10a1210704f5c50d"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_2_7.typed",
+          "sig_sha256": "39a23698bc27b092"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_2_7.result",
+          "sig_sha256": "8de437145387174e"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_2_8.typed",
+          "sig_sha256": "5583c2e7dc66ea63"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_2_8.result",
+          "sig_sha256": "b8080cc5031af9e3"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_2.typed",
+          "sig_sha256": "4bdf63b3f1954e5d"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_2.result",
+          "sig_sha256": "382f7877167d8628"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_3_4.typed",
+          "sig_sha256": "c802e3ab1927d60a"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_3_4.result",
+          "sig_sha256": "12f784ab753bad1b"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_3_6.typed",
+          "sig_sha256": "cf42ce07909c40b4"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_3_6.result",
+          "sig_sha256": "614fa4f69615abe7"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_3_7.typed",
+          "sig_sha256": "7478f9571c273161"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_3_7.result",
+          "sig_sha256": "d109b77a346c2ea3"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_3_8.typed",
+          "sig_sha256": "417ee76c72940b38"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_3_8.result",
+          "sig_sha256": "2d2a599e5065f455"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_3.typed",
+          "sig_sha256": "7da935dffc560318"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_3.result",
+          "sig_sha256": "e04ea930f5e40298"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_4_6.typed",
+          "sig_sha256": "16f43401b463a7b0"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_4_6.result",
+          "sig_sha256": "81b217f3dd03bd11"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_4_7.typed",
+          "sig_sha256": "b483cc71f5ac5f7e"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_4_7.result",
+          "sig_sha256": "0b4251dc029909ec"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_4_8.typed",
+          "sig_sha256": "064c0d85e0e1250a"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_4_8.result",
+          "sig_sha256": "cceea8355d810211"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_4.typed",
+          "sig_sha256": "ba89efb528469e38"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_4.result",
+          "sig_sha256": "fb76b6ba7c218a79"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_6_7.typed",
+          "sig_sha256": "2db1ec9c4de1bd5b"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_6_7.result",
+          "sig_sha256": "93e8ec1a534d6961"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_6_8.typed",
+          "sig_sha256": "1115f94b08c8a5a3"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_6_8.result",
+          "sig_sha256": "ce2996cc0ba98a60"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_6.typed",
+          "sig_sha256": "dc14c9c81164aad6"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_6.result",
+          "sig_sha256": "6f815c9a1d1445ec"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_7_8.typed",
+          "sig_sha256": "244efa29426ee04f"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_7_8.result",
+          "sig_sha256": "4a755c701be6a73d"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_7.typed",
+          "sig_sha256": "62489a287b816a92"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_7.result",
+          "sig_sha256": "12466daab6db1150"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_8.typed",
+          "sig_sha256": "491dfd9078f6a4e8"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_8.result",
+          "sig_sha256": "143bb144e33ef5a9"
+        },
+        {
+          "kind": "theorem",
+          "name": "typed",
+          "qualified_name": "ContinuationCases.case_untwisted_intact.typed",
+          "sig_sha256": "dd2265711b31fda7"
+        },
+        {
+          "kind": "theorem",
+          "name": "result",
+          "qualified_name": "ContinuationCases.case_untwisted_intact.result",
+          "sig_sha256": "efff10c5d635c37e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/C2Closure/WalkCore.lean",
+      "family_id": "QUANT-2",
+      "sha256": "079ab2782c81995bd6642173900d017dc517a812fe447199d27e55eff24ba9b6",
+      "bytes": 2534,
+      "lines": 69,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FiniteCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "walk_table_real",
+          "qualified_name": "FiniteLadder.walk_table_real",
+          "sig_sha256": "7eff8c732edbd439"
+        },
+        {
+          "kind": "theorem",
+          "name": "columns_are_walks",
+          "qualified_name": "FiniteLadder.columns_are_walks",
+          "sig_sha256": "4c9d1594f4bba77b"
+        },
+        {
+          "kind": "theorem",
+          "name": "projection_of_receiver_walks",
+          "qualified_name": "FiniteLadder.projection_of_receiver_walks",
+          "sig_sha256": "c32cdc9f8fa03eb9"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/CombinationLock/BridgeProof.lean",
+      "family_id": "QUANT-2",
+      "sha256": "1501606299f9461b70a6ed4b6243d4f4f3941bbb9c52627f83be2bf3ca5bec6a",
+      "bytes": 92,
+      "lines": 3,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "BridgeProof.Bridge",
+        "BridgeProof.CombinationLock",
+        "BridgeProof.FirstPowers"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/CombinationLock/CombinationLock.lean",
+      "family_id": "QUANT-2",
+      "sha256": "039b8d2ab342381568360769078d7ab0771ccd94f82b23d5af16b61ee6e617dc",
+      "bytes": 11193,
+      "lines": 226,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "BridgeProof.Bridge"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 13,
+      "theorems": [
+        {
+          "kind": "lemma",
+          "name": "mem_dark_of_inner_pow",
+          "qualified_name": "BridgeProof.mem_dark_of_inner_pow",
+          "sig_sha256": "3c824bc4bc9336ed"
+        },
+        {
+          "kind": "lemma",
+          "name": "mem_dark_of_walk_orth",
+          "qualified_name": "BridgeProof.mem_dark_of_walk_orth",
+          "sig_sha256": "182e75ac438f49a8"
+        },
+        {
+          "kind": "theorem",
+          "name": "release_law",
+          "qualified_name": "BridgeProof.release_law",
+          "sig_sha256": "3bde16cf697c9fda"
+        },
+        {
+          "kind": "theorem",
+          "name": "release_eq_walk_part",
+          "qualified_name": "BridgeProof.release_eq_walk_part",
+          "sig_sha256": "a78a2329c32cf22c"
+        },
+        {
+          "kind": "theorem",
+          "name": "support_stays_dark",
+          "qualified_name": "BridgeProof.support_stays_dark",
+          "sig_sha256": "22199bad996425c0"
+        },
+        {
+          "kind": "lemma",
+          "name": "eigen_pow",
+          "qualified_name": "BridgeProof.eigen_pow",
+          "sig_sha256": "2aea9c51dcba0e0d"
+        },
+        {
+          "kind": "theorem",
+          "name": "eigen_support_stays_dark",
+          "qualified_name": "BridgeProof.eigen_support_stays_dark",
+          "sig_sha256": "f3eac129aa7698e4"
+        },
+        {
+          "kind": "theorem",
+          "name": "kick_criterion",
+          "qualified_name": "BridgeProof.kick_criterion",
+          "sig_sha256": "86f10a00b59629c7"
+        },
+        {
+          "kind": "theorem",
+          "name": "odd_is_dark",
+          "qualified_name": "BridgeProof.odd_is_dark",
+          "sig_sha256": "b6126de484d85d3c"
+        },
+        {
+          "kind": "theorem",
+          "name": "mirror_cut_opens_nothing",
+          "qualified_name": "BridgeProof.mirror_cut_opens_nothing",
+          "sig_sha256": "d9fbbddb2d194bf8"
+        },
+        {
+          "kind": "theorem",
+          "name": "full_key_of_dark_in_walk",
+          "qualified_name": "BridgeProof.full_key_of_dark_in_walk",
+          "sig_sha256": "e317f510c1a18e44"
+        },
+        {
+          "kind": "theorem",
+          "name": "dark_in_walk_of_full_key",
+          "qualified_name": "BridgeProof.dark_in_walk_of_full_key",
+          "sig_sha256": "56b6a04ce700cd29"
+        },
+        {
+          "kind": "theorem",
+          "name": "write_bound",
+          "qualified_name": "BridgeProof.write_bound",
+          "sig_sha256": "eb2d1eb9bc44a8c9"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Routing/Bridge.lean",
+      "family_id": "QUANT-3",
+      "sha256": "0470a99a6258cd0ac40154d66bd1013497fba571ebf6fa0a56e5171637c7bc5a",
+      "bytes": 22835,
+      "lines": 496,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Analysis.InnerProductSpace.Calculus",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Basic",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Submodule",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Analysis.RCLike.Lemmas",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Order.Filter.AtTopBot.Floor"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 31,
+      "theorems": [
+        {
+          "kind": "lemma",
+          "name": "exp_add_comm",
+          "qualified_name": "BridgeProof.exp_add_comm",
+          "sig_sha256": "99ef15e436cb10af"
+        },
+        {
+          "kind": "lemma",
+          "name": "sinkOp_apply",
+          "qualified_name": "BridgeProof.sinkOp_apply",
+          "sig_sha256": "8767b92bbdf1540d"
+        },
+        {
+          "kind": "lemma",
+          "name": "gen_apply",
+          "qualified_name": "BridgeProof.gen_apply",
+          "sig_sha256": "9419603f13440834"
+        },
+        {
+          "kind": "lemma",
+          "name": "w_mem_walk",
+          "qualified_name": "BridgeProof.w_mem_walk",
+          "sig_sha256": "5fec45da73031cbb"
+        },
+        {
+          "kind": "lemma",
+          "name": "walk_invariant",
+          "qualified_name": "BridgeProof.walk_invariant",
+          "sig_sha256": "a6f00f0496416e55"
+        },
+        {
+          "kind": "lemma",
+          "name": "dark_invariant",
+          "qualified_name": "BridgeProof.dark_invariant",
+          "sig_sha256": "f2ee64eb2a008d79"
+        },
+        {
+          "kind": "lemma",
+          "name": "dark_inner_w",
+          "qualified_name": "BridgeProof.dark_inner_w",
+          "sig_sha256": "0d78a85ed839e54b"
+        },
+        {
+          "kind": "lemma",
+          "name": "walk_gen_invariant",
+          "qualified_name": "BridgeProof.walk_gen_invariant",
+          "sig_sha256": "8a671d7febb46abd"
+        },
+        {
+          "kind": "lemma",
+          "name": "gen_on_dark",
+          "qualified_name": "BridgeProof.gen_on_dark",
+          "sig_sha256": "a7cd2574043eb3aa"
+        },
+        {
+          "kind": "lemma",
+          "name": "dark_gen_invariant",
+          "qualified_name": "BridgeProof.dark_gen_invariant",
+          "sig_sha256": "ddf8a5e95516e1de"
+        },
+        {
+          "kind": "theorem",
+          "name": "darkSpace_largest",
+          "qualified_name": "BridgeProof.darkSpace_largest",
+          "sig_sha256": "785e6ecf4a6e5791"
+        },
+        {
+          "kind": "lemma",
+          "name": "pow_symm",
+          "qualified_name": "BridgeProof.pow_symm",
+          "sig_sha256": "4efbeb188bc35aae"
+        },
+        {
+          "kind": "lemma",
+          "name": "dark_of_gen_orth",
+          "qualified_name": "BridgeProof.dark_of_gen_orth",
+          "sig_sha256": "b8412b2b8359981d"
+        },
+        {
+          "kind": "lemma",
+          "name": "walk_eq_dark_orth",
+          "qualified_name": "BridgeProof.walk_eq_dark_orth",
+          "sig_sha256": "c9d61fe582be971b"
+        },
+        {
+          "kind": "lemma",
+          "name": "proj_comm",
+          "qualified_name": "BridgeProof.proj_comm",
+          "sig_sha256": "9454c950b2d43072"
+        },
+        {
+          "kind": "lemma",
+          "name": "proj_flow",
+          "qualified_name": "BridgeProof.proj_flow",
+          "sig_sha256": "90abb375d5e7aa07"
+        },
+        {
+          "kind": "lemma",
+          "name": "flow_hasDerivAt",
+          "qualified_name": "BridgeProof.flow_hasDerivAt",
+          "sig_sha256": "a0604764a59a8139"
+        },
+        {
+          "kind": "lemma",
+          "name": "flow_hasDerivAt_right",
+          "qualified_name": "BridgeProof.flow_hasDerivAt_right",
+          "sig_sha256": "459078d1b0f1db24"
+        },
+        {
+          "kind": "lemma",
+          "name": "re_inner_gen",
+          "qualified_name": "BridgeProof.re_inner_gen",
+          "sig_sha256": "cee25bb017f4ba9b"
+        },
+        {
+          "kind": "lemma",
+          "name": "normsq_hasDerivAt",
+          "qualified_name": "BridgeProof.normsq_hasDerivAt",
+          "sig_sha256": "b6280e999c8480e1"
+        },
+        {
+          "kind": "lemma",
+          "name": "flow_antitone",
+          "qualified_name": "BridgeProof.flow_antitone",
+          "sig_sha256": "19c774cdcc676487"
+        },
+        {
+          "kind": "lemma",
+          "name": "flow_zero",
+          "qualified_name": "BridgeProof.flow_zero",
+          "sig_sha256": "2cd0a722419fd072"
+        },
+        {
+          "kind": "lemma",
+          "name": "dark_norm_const",
+          "qualified_name": "BridgeProof.dark_norm_const",
+          "sig_sha256": "53a55b6a2fe6d73b"
+        },
+        {
+          "kind": "lemma",
+          "name": "walk_flow",
+          "qualified_name": "BridgeProof.walk_flow",
+          "sig_sha256": "29f2152e6bdb7582"
+        },
+        {
+          "kind": "lemma",
+          "name": "strict_contraction",
+          "qualified_name": "BridgeProof.strict_contraction",
+          "sig_sha256": "5591e7d3e03b4e21"
+        },
+        {
+          "kind": "lemma",
+          "name": "uniform_contraction",
+          "qualified_name": "BridgeProof.uniform_contraction",
+          "sig_sha256": "2010897052b12478"
+        },
+        {
+          "kind": "lemma",
+          "name": "walk_decay",
+          "qualified_name": "BridgeProof.walk_decay",
+          "sig_sha256": "6ba96e0fdc3027e8"
+        },
+        {
+          "kind": "theorem",
+          "name": "norm_sq_tendsto_dark",
+          "qualified_name": "BridgeProof.norm_sq_tendsto_dark",
+          "sig_sha256": "be03e400d617c73d"
+        },
+        {
+          "kind": "theorem",
+          "name": "capture_tendsto",
+          "qualified_name": "BridgeProof.capture_tendsto",
+          "sig_sha256": "20fcdda215f8d490"
+        },
+        {
+          "kind": "theorem",
+          "name": "capture_eq_walk_projection",
+          "qualified_name": "BridgeProof.capture_eq_walk_projection",
+          "sig_sha256": "689acfeffaeb3074"
+        },
+        {
+          "kind": "theorem",
+          "name": "capture_le",
+          "qualified_name": "BridgeProof.capture_le",
+          "sig_sha256": "dc54ed69cb27b17a"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Routing/ExactRouting.lean",
+      "family_id": "QUANT-3",
+      "sha256": "70f09ca0f60fd69a6493b4f913e5542d72797c07470a18487b26f194995f072f",
+      "bytes": 16330,
+      "lines": 383,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Polynomial.AlgebraMap",
+        "Mathlib.Algebra.Polynomial.Div",
+        "Mathlib.Analysis.InnerProductSpace.Basic",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.LinearAlgebra.Charpoly.Basic",
+        "Mathlib.Tactic"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 15,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "mem_invisible",
+          "qualified_name": "ExactRouting.mem_invisible",
+          "sig_sha256": "7309847f4f5b43fe"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_invisibleUpTo",
+          "qualified_name": "ExactRouting.mem_invisibleUpTo",
+          "sig_sha256": "b1b4ccc10840a759"
+        },
+        {
+          "kind": "theorem",
+          "name": "invisible_le_invisibleUpTo",
+          "qualified_name": "ExactRouting.invisible_le_invisibleUpTo",
+          "sig_sha256": "a094436a687e5c11"
+        },
+        {
+          "kind": "theorem",
+          "name": "invisible_le_ker",
+          "qualified_name": "ExactRouting.invisible_le_ker",
+          "sig_sha256": "f851faeeac455f44"
+        },
+        {
+          "kind": "theorem",
+          "name": "invisible_mapsTo",
+          "qualified_name": "ExactRouting.invisible_mapsTo",
+          "sig_sha256": "c42ecdcab1fa775b"
+        },
+        {
+          "kind": "theorem",
+          "name": "le_invisible_of_invariant",
+          "qualified_name": "ExactRouting.le_invisible_of_invariant",
+          "sig_sha256": "bfab2c73984f2751"
+        },
+        {
+          "kind": "theorem",
+          "name": "invisible_add_damping",
+          "qualified_name": "ExactRouting.invisible_add_damping",
+          "sig_sha256": "897f499372372e99"
+        },
+        {
+          "kind": "theorem",
+          "name": "invisibleUpTo_finrank_eq",
+          "qualified_name": "ExactRouting.invisibleUpTo_finrank_eq",
+          "sig_sha256": "776214d92ee0964d"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_wrongPortKernel",
+          "qualified_name": "ExactRouting.mem_wrongPortKernel",
+          "sig_sha256": "221c646b1b7547e7"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_routingSpace",
+          "qualified_name": "ExactRouting.mem_routingSpace",
+          "sig_sha256": "14ead61def6c339e"
+        },
+        {
+          "kind": "theorem",
+          "name": "column_iff",
+          "qualified_name": "ExactRouting.column_iff",
+          "sig_sha256": "f8a58b93301f6e9f"
+        },
+        {
+          "kind": "theorem",
+          "name": "captureIsIdentity_iff",
+          "qualified_name": "ExactRouting.captureIsIdentity_iff",
+          "sig_sha256": "09dd8fe256e6f0f2"
+        },
+        {
+          "kind": "theorem",
+          "name": "exists_route_iff",
+          "qualified_name": "ExactRouting.exists_route_iff",
+          "sig_sha256": "7009f4a9930ad847"
+        },
+        {
+          "kind": "theorem",
+          "name": "routingSpace_inf_eq_bot",
+          "qualified_name": "ExactRouting.routingSpace_inf_eq_bot",
+          "sig_sha256": "0d0c48ab6833531d"
+        },
+        {
+          "kind": "theorem",
+          "name": "planted_shortcut_fails",
+          "qualified_name": "ExactRouting.planted_shortcut_fails",
+          "sig_sha256": "180a562a2e3d96be"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Routing/RoutingAlgebra.lean",
+      "family_id": "QUANT-3",
+      "sha256": "b822eeb103ace1976e32c5571cb3cdfab0450121ba9d81e8478a4108a0c215b4",
+      "bytes": 2369,
+      "lines": 63,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "routes_iff_diagonal_and_no_cross",
+          "qualified_name": "Routing.routes_iff_diagonal_and_no_cross",
+          "sig_sha256": "dd46622630bbee5d"
+        },
+        {
+          "kind": "theorem",
+          "name": "full_from_balance",
+          "qualified_name": "Routing.full_from_balance",
+          "sig_sha256": "f2c8077a3260f244"
+        },
+        {
+          "kind": "theorem",
+          "name": "route_from_balance",
+          "qualified_name": "Routing.route_from_balance",
+          "sig_sha256": "43e31128c9fc7808"
+        },
+        {
+          "kind": "theorem",
+          "name": "passive_symmetric_copy_bound",
+          "qualified_name": "Routing.passive_symmetric_copy_bound",
+          "sig_sha256": "e24f4501306dc981"
+        },
+        {
+          "kind": "theorem",
+          "name": "nonorthogonal_overlap_obstruction",
+          "qualified_name": "Routing.nonorthogonal_overlap_obstruction",
+          "sig_sha256": "df595919fe1ef2d1"
+        },
+        {
+          "kind": "theorem",
+          "name": "disconnected_example",
+          "qualified_name": "Routing.disconnected_example",
+          "sig_sha256": "bfa664a5a3cb7d23"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Routing/RoutingReview.lean",
+      "family_id": "QUANT-3",
+      "sha256": "896144bfa4b092a2d35a171ecbb9ee1f90552fe4b1b53571f1131865c8ac65ca",
+      "bytes": 6125,
+      "lines": 151,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ExactRouting"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "mem_jointInvisible",
+          "qualified_name": "ExactRouting.mem_jointInvisible",
+          "sig_sha256": "0d75b48d510390e2"
+        },
+        {
+          "kind": "theorem",
+          "name": "jointInvisible_mapsTo",
+          "qualified_name": "ExactRouting.jointInvisible_mapsTo",
+          "sig_sha256": "d5f0765efc9b68a7"
+        },
+        {
+          "kind": "theorem",
+          "name": "le_jointInvisible_of_invariant",
+          "qualified_name": "ExactRouting.le_jointInvisible_of_invariant",
+          "sig_sha256": "30b6cbfb95fb0627"
+        },
+        {
+          "kind": "theorem",
+          "name": "jointInvisible_add_feedback",
+          "qualified_name": "ExactRouting.jointInvisible_add_feedback",
+          "sig_sha256": "c0d6f83a0c277cfe"
+        },
+        {
+          "kind": "theorem",
+          "name": "jointInvisible_add_port_damping",
+          "qualified_name": "ExactRouting.jointInvisible_add_port_damping",
+          "sig_sha256": "03cbdf518b5e4b2d"
+        },
+        {
+          "kind": "theorem",
+          "name": "captureIsIdentity_iff_finite_moments",
+          "qualified_name": "ExactRouting.captureIsIdentity_iff_finite_moments",
+          "sig_sha256": "9769901559a0d898"
+        },
+        {
+          "kind": "theorem",
+          "name": "routingSpace_orthogonal_of_output_balance",
+          "qualified_name": "ExactRouting.routingSpace_orthogonal_of_output_balance",
+          "sig_sha256": "7663cb908a881c08"
+        },
+        {
+          "kind": "theorem",
+          "name": "same_cell_release",
+          "qualified_name": "DiamondReview.same_cell_release",
+          "sig_sha256": "d1d6370e97be53ab"
+        },
+        {
+          "kind": "theorem",
+          "name": "forward_release",
+          "qualified_name": "DiamondReview.forward_release",
+          "sig_sha256": "da77baf1acab2000"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage1/AnalyticFeasibility.lean",
+      "family_id": "QUANT-2",
+      "sha256": "acfc0aeff01153629bff6e8899023f667348a5de8e9533dbe2bea9e3cfd01ad3",
+      "bytes": 4146,
+      "lines": 108,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.InnerProductSpace.Calculus",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Data.Matrix.Block",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 7,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "realify_norm_sq",
+          "qualified_name": "T2Stage1.realify_norm_sq",
+          "sig_sha256": "0d02ed0e6d6cacdb"
+        },
+        {
+          "kind": "theorem",
+          "name": "blockOperator_apply",
+          "qualified_name": "T2Stage1.blockOperator_apply",
+          "sig_sha256": "b208d7c710b3b088"
+        },
+        {
+          "kind": "theorem",
+          "name": "realify_generator",
+          "qualified_name": "T2Stage1.realify_generator",
+          "sig_sha256": "7ad2528977506fce"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_deriv",
+          "qualified_name": "T2Stage1.evolution_deriv",
+          "sig_sha256": "03fd72ae0154cbb3"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_zero",
+          "qualified_name": "T2Stage1.evolution_zero",
+          "sig_sha256": "0d6816f28819361b"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_norm_sq_deriv",
+          "qualified_name": "T2Stage1.evolution_norm_sq_deriv",
+          "sig_sha256": "afe8cf94a1bd0497"
+        },
+        {
+          "kind": "theorem",
+          "name": "contractive_of_dissipative",
+          "qualified_name": "T2Stage1.contractive_of_dissipative",
+          "sig_sha256": "57f7e2c5803a1e82"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage1/EvolutionFeasibility.lean",
+      "family_id": "QUANT-2",
+      "sha256": "d99ac8fa8b400e3a4aebf97593a9b81314c81863e35c915921afebf14e58f6a8",
+      "bytes": 3055,
+      "lines": 69,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.InnerProductSpace.Calculus",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "RepresentationFeasibility"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "evolution_deriv",
+          "qualified_name": "T2Stage1Evolution.evolution_deriv",
+          "sig_sha256": "03fd72ae0154cbb3"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_zero",
+          "qualified_name": "T2Stage1Evolution.evolution_zero",
+          "sig_sha256": "0d6816f28819361b"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_norm_sq_deriv",
+          "qualified_name": "T2Stage1Evolution.evolution_norm_sq_deriv",
+          "sig_sha256": "afe8cf94a1bd0497"
+        },
+        {
+          "kind": "theorem",
+          "name": "contractive_of_dissipative",
+          "qualified_name": "T2Stage1Evolution.contractive_of_dissipative",
+          "sig_sha256": "57f7e2c5803a1e82"
+        },
+        {
+          "kind": "theorem",
+          "name": "euclidean_contractive_of_dissipative",
+          "qualified_name": "T2Stage1Evolution.euclidean_contractive_of_dissipative",
+          "sig_sha256": "86e42ea5e96ce392"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage1/RepresentationFeasibility.lean",
+      "family_id": "QUANT-2",
+      "sha256": "a551eeae488895592dd6599e442e372c8a87627138f9948b7ce1486508447da6",
+      "bytes": 2583,
+      "lines": 65,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Data.Matrix.Block",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "realify_norm_sq",
+          "qualified_name": "T2Stage1Representation.realify_norm_sq",
+          "sig_sha256": "0d02ed0e6d6cacdb"
+        },
+        {
+          "kind": "theorem",
+          "name": "blockOperator_apply",
+          "qualified_name": "T2Stage1Representation.blockOperator_apply",
+          "sig_sha256": "57b095d081ca1c2b"
+        },
+        {
+          "kind": "theorem",
+          "name": "realify_generator",
+          "qualified_name": "T2Stage1Representation.realify_generator",
+          "sig_sha256": "7ad2528977506fce"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/ArithmeticBaseline.lean",
+      "family_id": "QUANT-2",
+      "sha256": "d457a72f489c1c3516e3eeb4253a6b506699ed78f0b810e20fc37a085d26d756",
+      "bytes": 104,
+      "lines": 3,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Data.Int.Basic",
+        "Mathlib.Data.List.Basic"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/ArithmeticFixtures.lean",
+      "family_id": "QUANT-2",
+      "sha256": "ec92ac939f630624d40d18d18b5c067a4549fbee0860035c4ecbc6a4d5d3e81c",
+      "bytes": 634,
+      "lines": 23,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "CompactChecker"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "C01",
+          "qualified_name": "ArithmeticFixtures.C01",
+          "sig_sha256": "1cb4408c37bdd909"
+        },
+        {
+          "kind": "theorem",
+          "name": "C02",
+          "qualified_name": "ArithmeticFixtures.C02",
+          "sig_sha256": "ed3e3905468080c9"
+        },
+        {
+          "kind": "theorem",
+          "name": "C03",
+          "qualified_name": "ArithmeticFixtures.C03",
+          "sig_sha256": "3aa96b43aa71b610"
+        },
+        {
+          "kind": "theorem",
+          "name": "C04",
+          "qualified_name": "ArithmeticFixtures.C04",
+          "sig_sha256": "f995832158f6c2a5"
+        },
+        {
+          "kind": "theorem",
+          "name": "C05",
+          "qualified_name": "ArithmeticFixtures.C05",
+          "sig_sha256": "b9a0c6c8db24588b"
+        },
+        {
+          "kind": "theorem",
+          "name": "C06",
+          "qualified_name": "ArithmeticFixtures.C06",
+          "sig_sha256": "eb233e6a4200dbb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/CheckedAccess.lean",
+      "family_id": "QUANT-2",
+      "sha256": "3b66f3c75300e5957acbd4c85318cf355ebe6915f24a1d4744b575112dfe8b2f",
+      "bytes": 679,
+      "lines": 15,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "CompactChecker"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "entry_is_actual_element",
+          "qualified_name": "T2Compact.entry_is_actual_element",
+          "sig_sha256": "a19ee66754d4d3e4"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/CompactChecker.lean",
+      "family_id": "QUANT-2",
+      "sha256": "e8d55d2a2e181209bbad96980129fb6c1b93c84053633330ef0da02dcc2663ef",
+      "bytes": 4028,
+      "lines": 68,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Init"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "shape_sound",
+          "qualified_name": "T2Compact.shape_sound",
+          "sig_sha256": "e99aac647bc492d6"
+        },
+        {
+          "kind": "theorem",
+          "name": "residual_sound",
+          "qualified_name": "T2Compact.residual_sound",
+          "sig_sha256": "f8d2e456101943d0"
+        },
+        {
+          "kind": "theorem",
+          "name": "initial_sound",
+          "qualified_name": "T2Compact.initial_sound",
+          "sig_sha256": "88997e947be4ba85"
+        },
+        {
+          "kind": "theorem",
+          "name": "square_sound",
+          "qualified_name": "T2Compact.square_sound",
+          "sig_sha256": "49f3b6df1e06ca7b"
+        },
+        {
+          "kind": "theorem",
+          "name": "taylor_sound",
+          "qualified_name": "T2Compact.taylor_sound",
+          "sig_sha256": "f8152775b4da238e"
+        },
+        {
+          "kind": "theorem",
+          "name": "header_sound",
+          "qualified_name": "T2Compact.header_sound",
+          "sig_sha256": "f888d68adcf34f6b"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/ConcreteDissipation.lean",
+      "family_id": "QUANT-2",
+      "sha256": "16c52f18a6c8a6c05698703b317b66865f15deb1422b948d965860ffe9ecb29f",
+      "bytes": 4278,
+      "lines": 85,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "EvolutionCore",
+        "RepresentationFeasibility"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "adjacency_symmetric",
+          "qualified_name": "T2Concrete.adjacency_symmetric",
+          "sig_sha256": "26ae1c97aa443bb0"
+        },
+        {
+          "kind": "theorem",
+          "name": "bilinear_symmetric",
+          "qualified_name": "T2Concrete.bilinear_symmetric",
+          "sig_sha256": "29736169f621443d"
+        },
+        {
+          "kind": "theorem",
+          "name": "block_inl",
+          "qualified_name": "T2Concrete.block_inl",
+          "sig_sha256": "f6d81127dc7af72e"
+        },
+        {
+          "kind": "theorem",
+          "name": "block_inr",
+          "qualified_name": "T2Concrete.block_inr",
+          "sig_sha256": "0784eebee729787d"
+        },
+        {
+          "kind": "theorem",
+          "name": "receiver_dissipation",
+          "qualified_name": "T2Concrete.receiver_dissipation",
+          "sig_sha256": "4e49aa1c48f59ef3"
+        },
+        {
+          "kind": "theorem",
+          "name": "concrete_dissipation",
+          "qualified_name": "T2Concrete.concrete_dissipation",
+          "sig_sha256": "a189232e8aabaf23"
+        },
+        {
+          "kind": "theorem",
+          "name": "concrete_contractive",
+          "qualified_name": "T2Concrete.concrete_contractive",
+          "sig_sha256": "4f6f6df2ffbdaa1a"
+        },
+        {
+          "kind": "theorem",
+          "name": "concrete_norm_sq_derivative",
+          "qualified_name": "T2Concrete.concrete_norm_sq_derivative",
+          "sig_sha256": "7dd5f4e76d7ad938"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/ConcreteLoss.lean",
+      "family_id": "QUANT-2",
+      "sha256": "9ab64029181ff0fcff007123b9f96e1c5562cae5e5746d55d1ea07b5e8d42b45",
+      "bytes": 3184,
+      "lines": 69,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "RepresentationFeasibility"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "adjacency_symmetric",
+          "qualified_name": "T2Concrete.adjacency_symmetric",
+          "sig_sha256": "26ae1c97aa443bb0"
+        },
+        {
+          "kind": "theorem",
+          "name": "bilinear_symmetric",
+          "qualified_name": "T2Concrete.bilinear_symmetric",
+          "sig_sha256": "29736169f621443d"
+        },
+        {
+          "kind": "theorem",
+          "name": "block_inl",
+          "qualified_name": "T2Concrete.block_inl",
+          "sig_sha256": "f6d81127dc7af72e"
+        },
+        {
+          "kind": "theorem",
+          "name": "block_inr",
+          "qualified_name": "T2Concrete.block_inr",
+          "sig_sha256": "0784eebee729787d"
+        },
+        {
+          "kind": "theorem",
+          "name": "receiver_dissipation",
+          "qualified_name": "T2Concrete.receiver_dissipation",
+          "sig_sha256": "4e49aa1c48f59ef3"
+        },
+        {
+          "kind": "theorem",
+          "name": "concrete_dissipation",
+          "qualified_name": "T2Concrete.concrete_dissipation",
+          "sig_sha256": "a189232e8aabaf23"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/CoreBaseline.lean",
+      "family_id": "QUANT-2",
+      "sha256": "9586faf1753d029160eb9ef0a4c79ccccae0ba88198904e976af5c7f59b442a5",
+      "bytes": 99,
+      "lines": 2,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Init"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/EvolutionCore.lean",
+      "family_id": "QUANT-2",
+      "sha256": "6e28d84eeb3a694a28cac9794c893460c2c132bf5487b0819f223f616e9ecffc",
+      "bytes": 2672,
+      "lines": 65,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.InnerProductSpace.Calculus",
+        "Mathlib.Analysis.SpecialFunctions.Exponential"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "evolution_deriv",
+          "qualified_name": "T2Evolution.evolution_deriv",
+          "sig_sha256": "03fd72ae0154cbb3"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_zero",
+          "qualified_name": "T2Evolution.evolution_zero",
+          "sig_sha256": "0d6816f28819361b"
+        },
+        {
+          "kind": "theorem",
+          "name": "evolution_norm_sq_deriv",
+          "qualified_name": "T2Evolution.evolution_norm_sq_deriv",
+          "sig_sha256": "afe8cf94a1bd0497"
+        },
+        {
+          "kind": "theorem",
+          "name": "contractive_of_dissipative",
+          "qualified_name": "T2Evolution.contractive_of_dissipative",
+          "sig_sha256": "57f7e2c5803a1e82"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/GraphBinding.lean",
+      "family_id": "QUANT-2",
+      "sha256": "5149cda967ff51ddd700fec9491a8cfb90464097bd83e2beb28897e0c1a7ea1f",
+      "bytes": 1708,
+      "lines": 13,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "ConcreteDissipation"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "graph_binding_intact",
+          "qualified_name": "T2Concrete.graph_binding_intact",
+          "sig_sha256": "eb60b1a9ee1abf69"
+        },
+        {
+          "kind": "theorem",
+          "name": "graph_binding_deleted",
+          "qualified_name": "T2Concrete.graph_binding_deleted",
+          "sig_sha256": "b133fa1c2294a38a"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/T2Evolution/Stage2a/RepresentationReplay.lean",
+      "family_id": "QUANT-2",
+      "sha256": "2ffa97951c7faa798bd3c42a0531eb299c56d7ad86b47037a68d7be79e550a27",
+      "bytes": 2666,
+      "lines": 68,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Data.Matrix.Block",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "realify_norm_sq",
+          "qualified_name": "T2Stage1Representation.realify_norm_sq",
+          "sig_sha256": "0d02ed0e6d6cacdb"
+        },
+        {
+          "kind": "theorem",
+          "name": "blockOperator_apply",
+          "qualified_name": "T2Stage1Representation.blockOperator_apply",
+          "sig_sha256": "57b095d081ca1c2b"
+        },
+        {
+          "kind": "theorem",
+          "name": "realify_generator",
+          "qualified_name": "T2Stage1Representation.realify_generator",
+          "sig_sha256": "7ad2528977506fce"
+        }
+      ]
+    }
+  ]
+}

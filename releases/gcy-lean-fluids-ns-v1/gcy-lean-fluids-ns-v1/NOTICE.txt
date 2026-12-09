@@ -1,0 +1,41 @@
+NOTICE — Tier-2 Standalone Formal Lean Library (gcy-lean-fluids-ns-v1)
+
+Licensing Summary
+-----------------
+This archive combines Sonny's original Lean 4 modules (licensed under Creative Commons
+Attribution 4.0 International, CC-BY-4.0; see LICENSE-CC-BY-4.0.txt) with one derivative
+Lean 4 module licensed under the Apache License, Version 2.0 (see LICENSE-APACHE-2.0.txt):
+
+1. Apache-2.0 Derivative File Bundled in This Archive:
+   - lean/Core/NSLemmas/ViscousEnergy.lean
+     Derived from `NavierStokes.PeriodicUniqueness` in OpenAI's public `NavierStokesAndEuler`
+     Lean repository (commit f9e8bc5b38b6e212696e8a30e3e91517af887bbd, Apache License 2.0).
+     Changes by Sonny (GCY, 2026): added an explicit viscosity parameter and retained the
+     exact spatial integration proof with no energy estimate taken as an axiom or hypothesis.
+     The upstream OpenAI `NavierStokesAndEuler` repository carries no NOTICE file of its own,
+     so there is no upstream NOTICE text to preserve beyond the Apache-2.0 license text
+     shipped verbatim in LICENSE-APACHE-2.0.txt and this modification notice (Apache-2.0 s.4).
+
+2. Sonny's Original Files (CC-BY-4.0):
+   - All other 333 `.lean` modules in this archive, README.md, LIBRARY-INDEX.json,
+     SHA256SUMS.txt, and scripts/verify_library.py are original works by Sonny licensed
+     under CC-BY-4.0 (LICENSE-CC-BY-4.0.txt).
+   - Provenance confirmation: `lean/Core/AdditiveShear.lean`,
+     `lean/Stragglers/NSLemmas/ReductionOneCell.lean`, and
+     `lean/Stragglers/NSLemmas/PotentialExtension.lean` are original proofs authored by Sonny
+     that import or cite external upstream definitions from `NavierStokesAndEuler` without
+     reproducing upstream code.
+
+3. External Third-Party Upstream Dependencies (NOT Bundled Here):
+   - OpenAI `NavierStokesAndEuler` (commit f9e8bc5b38b6e212696e8a30e3e91517af887bbd,
+     Apache-2.0; native upstream toolchain Lean v4.34.0-rc2 / Mathlib 85e3a25e006c):
+     all 609 upstream `NavierStokes/*` files (539 periodic files and 70 `R3/*` files),
+     including the 27 `NavierStokes.*` modules directly imported by bundled files (listed
+     individually in LIBRARY-INDEX.json and README.md). Three of those imported upstream
+     files (`PeriodicCandidateReplay`, `PeriodicPaperTheorem`, `R3.ComparatorBridge`) also
+     have a Lean 4.34.1 / Mathlib d13f23b723b8 compatibility port in the archival GCY
+     Navier-Stokes overlay (not bundled here and not yet separately deposited on Zenodo).
+   - Formal Conjectures project (`FormalConjectures/Millenium/NavierStokes.lean`, commit
+     8bf45ed70d48b2b2a501de9c00b26bfa38c573ee, Copyright 2026 The Formal Conjectures Authors,
+     Apache-2.0): the 2 external comparator files `FreshReference.lean` and
+     `NavierStokes/ComparatorDefinitions.lean`.

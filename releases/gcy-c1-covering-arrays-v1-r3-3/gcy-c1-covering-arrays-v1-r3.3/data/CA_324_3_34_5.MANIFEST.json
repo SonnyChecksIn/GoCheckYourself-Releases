@@ -1,0 +1,38 @@
+{
+  "name": "CA_324_3_34_5",
+  "N": 324,
+  "t": 3,
+  "k": 34,
+  "v": 5,
+  "sha256": "8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677",
+  "verified_utc": "2026-12-06T06:37:21Z",
+  "verification": {
+    "status": "COMPUTED",
+    "command": "python verify_ca.py CA_324_3_34_5.txt 3 5 --n 324 --k 34 --planted-faults",
+    "output": "VERIFIED CA(324; 3, 34, 5) sha256=8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677 tuples=5984 missing=0 | planted-faults rejected as expected: flip(3,0->1) missed 33; drop_row(3) missed 339",
+    "exit_code": 0
+  },
+  "prior_best_known": {
+    "status": "CITED",
+    "N_old": 325,
+    "margin": 1,
+    "inherited_from_k": 36,
+    "tier": "VERIFIED",
+    "source_id": "S7",
+    "source_detail": "https://github.com/MichelBacon/covering-arrays-rms-extension commit 2c4edea, arrays/CA_325_3_36_5.txt",
+    "construction": "Raaphorst-Moura-Stevens extension (Bergeron 2026): m columns added to the RMS CA(2q^3 - 1; 3, q^2 + q + 1, q), q a prime power, using L = max(q - 2, ceil(m (q - 2) / q)) layers of q^2 rows; N = 2q^3 - 1 + q^2 L for m = 1 and N = 2q^3 + q^2 L for m >= 2",
+    "pinned_table_url": "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_table.csv.gz",
+    "pinned_table_sha256": "434ec30d367944eced4adea5b0b8d915b36899f68a2180d60c47eb04cd11e88a"
+  },
+  "attribution": {
+    "author": "Sonny",
+    "seed_credit": "Derived by Sonny via projection to 34 columns and row-deletion tabu repair from Mickael Bergeron's CA_325_3_36_5.txt (ca-tools, CC BY 4.0)."
+  },
+  "current_best_known": {
+    "status": "CITED",
+    "N_curr": 325,
+    "margin": 1,
+    "source": "Mickael Bergeron (VERIFIED S7, bergeron-rms-2026-10, CA_325_3_36_5.txt, entered 2026-10-18).",
+    "checked_utc": "2026-12-07T12:27:36Z"
+  }
+}

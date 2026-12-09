@@ -1,0 +1,17 @@
+{
+ "label": "Constants stated in MANUSCRIPT.md and re-derived by scripts/verify_bundle.py",
+ "f_2": "5/8",
+ "f_p_odd": "(2p-1)/p^2",
+ "problem35_threshold_base2": 11,
+ "problem35_threshold_natural": 17,
+ "slope_tree_p2": "2.9496",
+ "slope_allowed_p2": "3.7725",
+ "slope_rank1_p2": "4.819",
+ "rank1_first_failure_S": 8,
+ "thmA_checked_range": "primes p < 120; S <= 4999 and S = 2^t, t <= 196",
+ "propC_prime_n_from": 4,
+ "sources": [
+  "arXiv:2301.10617v3 [K24]",
+  "arXiv:2609.35927v2 [K26]"
+ ]
+}

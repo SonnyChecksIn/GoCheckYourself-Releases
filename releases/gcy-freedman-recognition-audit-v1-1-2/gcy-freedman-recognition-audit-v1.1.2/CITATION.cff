@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Independent audit: a Lean proof of the 4D topological Poincare conjecture for smooth manifolds inside openai/math @ 231fff3d (Family 381)"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.1.2"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "Lean 4"
+  - "4D topological Poincare conjecture"
+  - "Freedman 1982"
+  - "formal verification"
+  - "leanchecker"
+  - "nanoda"
+  - "lean4lean"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:FREEDMAN-WRAPPER-INTERFACE] (PROVED): GcySmoothTopPoincareFour / gcy_smooth_top_poincare_4 provides a pure-Mathlib formal theorem interface over M : Type (universe 0) where T2Space (Hausdorff) is a hypothesis and second-countability is derived (second_countable_of_compact_chart).
+  [CLAIM:FREEDMAN-KERNEL-CENSUS] (COMPUTED): Recorded kernel runs check 72,489 declarations in nanoda_bin 0.4.32, 481,883 in lean4lean --fresh, 11,409,596 export lines, 71,376 constants for homeomorphic_of_homotopy, and 71,378 for gcy_smooth_top_poincare_4 under strictly [propext, Classical.choice, Quot.sound] with 0 OAI opaques.
+  [CLAIM:FREEDMAN-NON-VACUITY] (PROVED): Non-vacuity witnesses instantiate GcySmoothTopPoincareFour on S^4 (identity and antipodal), the 5 manifold typeclasses on pure-Mathlib S^2 x S^2, and OAI.Yamabe.exotic_four_sphere_exists under strictly standard axioms.
+  [CLAIM:FREEDMAN-OPEN-BOUNDARIES] (OPEN): External specialist read of GcySmoothTopPoincareFour remains OPEN; trust in Lean 4.34.1 and Mathlib d13f23b7 is required; specialist reading of the 300-file handle-calculus proof remains OPEN; and local con-leche / con-ron replay remains OPEN.
+# GCY-SUMMARY:citation_abs:END
+preferred-citation:
+  type: report
+  title: "Independent audit: a Lean proof of the 4D topological Poincare conjecture for smooth manifolds inside openai/math @ 231fff3d (Family 381)"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "GCY bundle gcy-freedman-recognition-audit-v1.1.2. v1.1.2: verification hardening; documentation and metadata consistency fixes; results unchanged."

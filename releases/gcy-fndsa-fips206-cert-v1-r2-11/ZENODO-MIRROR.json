@@ -1,0 +1,204 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-fndsa-fips206-cert-v1-r2-11",
+  "version": "1.1.11",
+  "title": "NIST FIPS 206 (Draft FN-DSA / Falcon) Fixed-Point FFT, Falcon Tree, and Renyi Divergence Conditional Analytical Model and Integer Certificate",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T01:50:51Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24988818",
+    "version_doi": "10.5281/zenodo.24988818",
+    "concept_doi": "10.5281/zenodo.24988817",
+    "record_url": "https://zenodo.org/records/24988818",
+    "doi_url": "https://doi.org/10.5281/zenodo.24988818",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24988818.svg"
+  },
+  "archive": {
+    "filename": "gcy-fndsa-fips206-cert-v1-r2.11.zip",
+    "size_bytes": 139758,
+    "sha256": "16d17eb0077b4365d8f02c598568d47a77416eda178c3aad5bfa416a42ae24cd",
+    "md5": "888243ba6cd8c3c68de0a0cc4b1caf6a",
+    "download_url": "https://zenodo.org/records/24988818/files/gcy-fndsa-fips206-cert-v1-r2.11.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-fndsa-fips206-cert-v1-r2.11",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 21,
+    "sha256sums_entries": 20,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 6,
+    "module_files": [
+      "lean/Certs1024.lean",
+      "lean/Certs512.lean",
+      "lean/FndsaChecker.lean",
+      "lean/FndsaSpec.lean",
+      "lean/PlantedFault.lean",
+      "lean/VerifyAll.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-fndsa-fips206-cert-v1-r2-11/gcy-fndsa-fips206-cert-v1-r2.11 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-fndsa-fips206-cert-v1-r2-11/gcy-fndsa-fips206-cert-v1-r2.11 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 20,
+    "total_inner_files": 21,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-fndsa-fips206-cert-v1-r2-11/gcy-fndsa-fips206-cert-v1-r2.11 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean"
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 6380,
+      "sha256": "f197420cfdc1662cdce06923f515a6ed4c9dbe39eea6eaff76eb2f1b8222c5d5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 17253,
+      "sha256": "829cfa28c5578bfa741d536e11622d4136e75cfe13836223ec04399aa0677102",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 830,
+      "sha256": "cb5e85d0b349b078d7eac0417b8876e295fcd1d9be280fbbff3fd58a02e5acba",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 18509,
+      "sha256": "0b466594913e3cbdd133e054b7804b86e2e73e0cd6d2cbd67ca08e1853b745d0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 11261,
+      "sha256": "fffa2e8db10a0ced2868917776393e999543619c15646a421ce77143e5388ecc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 2058,
+      "sha256": "7c1501c62ed06ad4df9233ead3c69433b3d40a5c675b615dd5390adeaf171c61",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1720,
+      "sha256": "5d9ee4866606869fe07f436d2b3c2769904ccd10470ef240b066ed6a1983509e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 52686,
+      "sha256": "e90de6651a40ace225e8c681aa05a65e762eb912e5697653641f4eb27b075147",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/fndsa_verified.json",
+      "size_bytes": 83721,
+      "sha256": "958bc790559f48fb2d1db54ba9f78c4f551471aac0e967fa0851783dc723ef44",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Certs1024.lean",
+      "size_bytes": 3794,
+      "sha256": "70a7d162f2ad2c3675dbbd2cce6b9cef87d317dc5dd6d42599033926f32dd894",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Certs512.lean",
+      "size_bytes": 3748,
+      "sha256": "f2266b33c58ad975f94df47468c867b94571457c45168e47ed8258ceba19ea19",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FndsaChecker.lean",
+      "size_bytes": 16309,
+      "sha256": "0f4c6ac5c603a2f0c9f06bb76e37e316613d56d9fe36c5b6f5c9e388bb5e6d39",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FndsaSpec.lean",
+      "size_bytes": 6740,
+      "sha256": "e0138774283ff2635b76b77ab6bf2db287127a9c0844e9afc6450329d8bdda0e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/PlantedFault.lean",
+      "size_bytes": 193,
+      "sha256": "dd375b54966665cb8bc54467babf62d569aafa1a865f61e2c6af56fa1979f3fb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/VerifyAll.lean",
+      "size_bytes": 1944,
+      "sha256": "10aa16b380348156ac1e263724fe1e469a4dc5e1e863b51059aef96c5c010368",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 254,
+      "sha256": "a84ba3b5ee4b7bf3bf689107961ed1719427ec81dc49df6b54a1561e495b1960",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158420,
+      "sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 93405,
+      "sha256": "aac6d3e39552f7227923dc875a0f7a0d48eb7b9408176f32445700b3a37813b3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_fndsa_cert.py",
+      "size_bytes": 26734,
+      "sha256": "3ae7dff25f27212fcfc8315127af31dd64215e6ed4591566bc226d90e8cac6cc",
+      "line_ending": "LF"
+    }
+  ]
+}

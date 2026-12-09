@@ -1,0 +1,1236 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-fndsa-fips206-cert-v1-r2.11",
+  "version": "1.1.11",
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract"
+    }
+  ],
+  "doc_coverage": {
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "MANUSCRIPT.md",
+        "mode": "full"
+      }
+    ],
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true
+  },
+  "required_files": [
+    "README.md",
+    "CITATION.cff",
+    "MANUSCRIPT.md",
+    "FINDINGS-CLOSURE.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "LICENSE-CC-BY-4.0.txt",
+    "data/fndsa_verified.json",
+    "lean/FndsaSpec.lean",
+    "lean/FndsaChecker.lean",
+    "lean/Certs512.lean",
+    "lean/Certs1024.lean",
+    "lean/VerifyAll.lean",
+    "lean/PlantedFault.lean",
+    "lean/lakefile.toml",
+    "lean/lean-toolchain",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "scripts/verify_bundle.py",
+    "scripts/verify_fndsa_cert.py"
+  ],
+  "receipts": {
+    "lean_theorems_512": {
+      "expected_ids": [
+        "params_ok",
+        "b64_lt_1_bit",
+        "b64_lt_002_bits",
+        "b58_lt_1_bit",
+        "b57_lt_2_bits",
+        "b57_fails_1_bit",
+        "b56_fails_2_bits",
+        "b53_fails_1_bit",
+        "b53_fails_20_bits",
+        "b48_fails_lam",
+        "b32_fails_lam",
+        "b32_single_ulp_fails_lam",
+        "b32_single_ulp_discrete_chain",
+        "ldl_contraction_ok",
+        "all_ok"
+      ]
+    },
+    "lean_theorems_1024": {
+      "expected_ids": [
+        "params_ok",
+        "b64_lt_1_bit",
+        "b64_lt_006_bits",
+        "b60_lt_1_bit",
+        "b59_lt_2_bits",
+        "b59_fails_1_bit",
+        "b58_fails_2_bits",
+        "b53_fails_1_bit",
+        "b53_fails_80_bits",
+        "b48_fails_lam",
+        "b32_fails_lam",
+        "b32_single_ulp_fails_lam",
+        "b32_single_ulp_discrete_chain",
+        "ldl_contraction_ok",
+        "all_ok"
+      ]
+    },
+    "precision_grid_512": {
+      "expected_ids": [
+        "32",
+        "48",
+        "53",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66"
+      ]
+    },
+    "precision_grid_1024": {
+      "expected_ids": [
+        "32",
+        "48",
+        "53",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66"
+      ]
+    }
+  },
+  "lean": {
+    "source_declarations": {
+      "lean/FndsaSpec.lean": [
+        "butterfly_parseval_identity",
+        "schur_split_contraction",
+        "ldl_contraction_lt_two",
+        "renyi_budget_decomposition",
+        "discrete_single_ulp_budget_exceeded"
+      ],
+      "lean/FndsaChecker.lean": [
+        "checkSchemeParams",
+        "computeTreeBounds",
+        "checkRenyiLossUpper",
+        "singleUlpRateBounds",
+        "checkSingleUlpExceedsLam",
+        "checkUniversalLossAtLeast"
+      ],
+      "lean/Certs512.lean": [
+        "params_ok",
+        "b64_lt_1_bit",
+        "b64_lt_002_bits",
+        "b58_lt_1_bit",
+        "b57_lt_2_bits",
+        "b57_fails_1_bit",
+        "b56_fails_2_bits",
+        "b53_fails_1_bit",
+        "b53_fails_20_bits",
+        "b48_fails_lam",
+        "b32_fails_lam",
+        "b32_single_ulp_fails_lam",
+        "b32_single_ulp_discrete_chain",
+        "ldl_contraction_ok",
+        "all_ok"
+      ],
+      "lean/Certs1024.lean": [
+        "params_ok",
+        "b64_lt_1_bit",
+        "b64_lt_006_bits",
+        "b60_lt_1_bit",
+        "b59_lt_2_bits",
+        "b59_fails_1_bit",
+        "b58_fails_2_bits",
+        "b53_fails_1_bit",
+        "b53_fails_80_bits",
+        "b48_fails_lam",
+        "b32_fails_lam",
+        "b32_single_ulp_fails_lam",
+        "b32_single_ulp_discrete_chain",
+        "ldl_contraction_ok",
+        "all_ok"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "FNDSA-DRAFT-CITED",
+      "status": "CITED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "NIST FIPS 206 (FN-DSA / Falcon v1.2) remains in draft/development status (snapshot checked 2026-12-04); no offline FIPS 206 binary64 revision is bundled, so binary64/fpr KAT attribution relies on Falcon v1.2 and cited literature, distinct from Zenodo 10.5281/zenodo.24867511.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "NIST FIPS 206 in \\*\\*draft\\*\\* status, `(?P<status>CITED)` / `CONDITIONAL`; no specific public FIPS 206 draft document pinning `binary64` is bundled offline, so the `binary64`/`fpr` KAT attribution relies on Falcon `v1\\.2` and cited ePrint literature"
+        },
+        {
+          "file": "README.md",
+          "pattern": "Distinct from `10\\.5281/zenodo\\.24867511` \\(`gcy-nist-mlkem512-fndsa512-audit-v2`\\), which audits ML-KEM-512 DFR, FN-DSA-512 NTRU keygen Eq\\. \\(3\\.28\\) bounds, and Core-SVP\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*Distinctness Note:\\*\\* Distinct from `10\\.5281/zenodo\\.24867511` \\(`gcy-nist-mlkem512-fndsa512-audit-v2`, which audits ML-KEM-512 DFR, FN-DSA-512 NTRU keygen Eq\\. \\(3\\.28\\) bounds, and Core-SVP\\)\\. This deposit evaluates fixed-point FFT, `LDL\\^\\*` tree contraction, and Prest \\(2017\\) R\u00e9nyi divergence bit-width gates across `b in \\{32, 48, 53, 55\\.\\.66\\}` for both `FN-DSA-512` and `FN-DSA-1024` under the encoded analytical model\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## 1\\. NIST FIPS 206 Draft Context & Pinned Literature Snapshots \\(`(?P<status>CITED)`\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "1\\. \\*\\*Draft Status & Upstream Specification \\(`(?P<status>CITED)`\\):\\*\\* As of December 2026 \\(NIST PQC Standardization portal snapshot checked `2026-12-04`, `https://csrc\\.nist\\.gov/pqc-standardization`; Sixth PQC Standardization Conference update, Sept 2025\\), NIST FIPS 206 \\(`FN-DSA`\\) remains in \\*\\*draft / development status\\*\\* \\(not a finalized standard\\) and derives from Falcon \\(\\*Falcon: Fast-Fourier Lattice-based Compact Signatures over NTRU\\*, `v1\\.2`, `2020`, `https://falcon-sign\\.info/`, by Fouque, Hoffstein, Kirchner, Lyubashevsky, Pornin, Prest, Ricosset, Seiler, Whyte, and Zhang, specifically `\u00a7\u00a72\\.5, 3\\.6-3\\.8` for smoothing parameter, keygen norms, and `ffSampling`\\)\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "2\\. \\*\\*IEEE-754 `binary64` vs\\. Fixed-Point \\(Qualified `(?P<status>CITED)`\\):\\*\\*"
+        }
+      ],
+      "evidence": {
+        "upstream_doi": "10.5281/zenodo.24867511",
+        "standard_url": "https://csrc.nist.gov/pqc-standardization",
+        "snapshot_checked": "2026-12-04"
+      }
+    },
+    {
+      "id": "FNDSA-512-B64-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "In Certs512.lean and its pure-stdlib integer mirror, checkSchemeParams fndsa512, b64_lt_002_bits (alpha = 16491, < 0.02 bits), b58_lt_1_bit (alpha = 257), b57_fails_1_bit, and ldl_contraction_ok hold as exact 2^96 integer theorems.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`(?P<status>PROVED-FORMAL)` `2\\^96` integer gate `< 0\\.02` bits"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-512-B64-FORMAL\\] \\((?P<status>PROVED-FORMAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "`(?P<status>PROVED-FORMAL)` `< 0\\.02` bits at `alpha = 16491` in `2\\^96` integer replay"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "Certs512.params_ok",
+          "Certs512.b64_lt_002_bits",
+          "Certs512.b58_lt_1_bit",
+          "Certs512.b57_fails_1_bit",
+          "Certs512.ldl_contraction_ok"
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-512-B64-ARB",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "In 256-bit flint.arb (data/fndsa_verified.json), FN-DSA-512 evaluates to b_min = 58 (delta_sec_bits_upper <= 0.994867303950599), b = 57 (<= 1.985879134579626), and b = 64 (delta_sec_bits_upper <= 0.015575 / <= 0.015574451870720 bits, 6-bit margin, floor(beta^2) = 34034726).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`64\\.64` satisfies the encoded security-loss bound under the stated model, evaluated in `256`-bit `flint\\.arb` \\(`(?P<status>COMPUTED)`\\) at `delta_sec_bits_upper <= 0\\.015575` bits \\(`FN-DSA-512`, `b_min = 58` within the stated finite sweep, `6`-bit fractional precision margin"
+        },
+        {
+          "file": "README.md",
+          "pattern": "across `58\\.\\.66` / `60\\.\\.66` in `flint\\.arb` \\(`COMPUTED`\\) and `\\{58, 64\\}` / `\\{60, 64\\}` in `2\\^96` integer replay \\(`PROVED-FORMAL`\\)\\."
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-512-B64-ARB\\] \\((?P<status>COMPUTED)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "`FN-DSA-512` \\(`n = 512`, `d = 9`, `lambda = 128`,[^\\n]+`floor\\(beta\\^2\\) = 34034726`\\):\\*\\* `b = 58` is the minimum verified bit width for `< 1` bit loss within the stated finite sweep[^\\n]+`(?P<status>COMPUTED)` `Delta_sec\\(58\\) <= 0\\.994867303950599` bits in `flint\\.arb`[^\\n]+`COMPUTED` `delta_sec_bits_upper <= 0\\.015574451870720` bits at selected R\u00e9nyi order `selected_alpha = 16491\\.5359366`, margin `>= 0\\.984425548129` bits below 1 bit, `6`-bit fractional precision margin"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "delta_sec_512_64",
+          "direction": "<=",
+          "endpoint": "[0.015574451870719686696 +/- 4.44e-22]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.precisions.64.delta_sec_arb",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "at `delta_sec_bits_upper (?P<op><=)\\s*(?P<val>0\\.015575)` bits \\(`FN-DSA-512`"
+            },
+            {
+              "file": "README.md",
+              "pattern": "delta_sec_bits_upper (?P<op><=)\\s*(?P<val>0\\.015575) / <= 0\\.015574451870720"
+            },
+            {
+              "file": "README.md",
+              "pattern": "FN-DSA-512 satisfies the encoded security-loss bound under the stated model \\((?P<op><=)\\s*(?P<val>0\\.015575) bits"
+            },
+            {
+              "file": "CITATION.cff",
+              "pattern": "FNDSA-512-B64-ARB[^\\n]+delta_sec_bits_upper (?P<op><=)\\s*(?P<val>0\\.015575)"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-512`[^\\n]+delta_sec_bits_upper (?P<op><=)\\s*(?P<val>[0-9.]+)` bits at selected"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_512_58",
+          "direction": "<=",
+          "endpoint": "[0.99486730395059869474 +/- 4.76e-21]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.precisions.58.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-512`[^\\n]+Delta_sec\\(58\\) (?P<op><=)\\s*(?P<val>[0-9.]+)` bits in `flint\\.arb`"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_512_57",
+          "direction": "<=",
+          "endpoint": "[1.9858791345796253183 +/- 4.25e-20]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.precisions.57.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-512`[^\\n]+passes `< 2` bits \\(`COMPUTED` `(?P<op><=)\\s*(?P<val>[0-9.]+)` bits\\)"
+            }
+          ]
+        },
+        {
+          "id": "beta2_floor_512",
+          "direction": "==",
+          "endpoint": "34034726",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.beta2_floor",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-512` \\([^\\n]+`floor\\(beta\\^2\\) (?P<op>=)\\s*(?P<val>\\d+)`\\)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-512.b_min_lt_1_bit",
+            "equals": 58
+          },
+          {
+            "path": "schemes.FN-DSA-512.b_min_lt_2_bits",
+            "equals": 57
+          },
+          {
+            "path": "schemes.FN-DSA-512.precision_margin_bits_at_64",
+            "equals": 6
+          },
+          {
+            "path": "schemes.FN-DSA-512.beta2_floor",
+            "equals": 34034726
+          },
+          {
+            "path": "schemes.FN-DSA-512.precisions.64.delta_sec_bits_upper",
+            "equals": "0.015574451870720"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-512-B64-MODEL",
+      "status": "CONDITIONAL",
+      "conditional": true,
+      "assumptions": [
+        "Q_s = 2^64 signing queries",
+        "||B||_{GS} <= 1.17 * sqrt(q)",
+        "sigma_i in [sigma_min, 1.8205]",
+        "|L10_root| <= 1",
+        "exact post-product / q"
+      ],
+      "open_boundary": "Implementation refinement and probability-space refinement remain OPEN.",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Conditional on the worst-case analytical Renyi model (Q_s = 2^64, ||B||_GS <= 1.17*sqrt(q), sigma in [sigma_min, 1.8205], |L10_root| <= 1, exact post-product / q), 64.64 fixed-point FN-DSA-512 satisfies the encoded security-loss bound under the stated model (<= 0.015575 bits, < 0.02 bits).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Under the stated worst-case R\u00e9nyi upper-bound model \\(`Q_s = 2\\^64`, exact post-product `/ q`, NIST FIPS 206 in \\*\\*draft\\*\\* status, `CITED` / `(?P<status>CONDITIONAL)`"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-512-B64-MODEL\\] \\((?P<status>CONDITIONAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "`FN-DSA-512`[^\\n]+`(?P<status>CONDITIONAL)` on the stated analytical model\\)\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-512.qs_pow",
+            "equals": 64
+          },
+          {
+            "path": "schemes.FN-DSA-512.b_min_lt_1_bit",
+            "equals": 58
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-1024-B64-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "In Certs1024.lean and its pure-stdlib integer mirror, checkSchemeParams fndsa1024, b64_lt_006_bits (alpha = 10291, < 0.06 bits), b60_lt_1_bit (alpha = 643), b59_fails_1_bit, and ldl_contraction_ok hold as exact 2^96 integer theorems.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`(?P<status>PROVED-FORMAL)` `2\\^96` integer gate `< 0\\.06` bits"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-1024-B64-FORMAL\\] \\((?P<status>PROVED-FORMAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "`(?P<status>PROVED-FORMAL)` `< 0\\.06` bits at `alpha = 10291` in `2\\^96` integer replay"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "Certs1024.params_ok",
+          "Certs1024.b64_lt_006_bits",
+          "Certs1024.b60_lt_1_bit",
+          "Certs1024.b59_fails_1_bit",
+          "Certs1024.ldl_contraction_ok"
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-1024-B64-ARB",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "In 256-bit flint.arb (data/fndsa_verified.json), FN-DSA-1024 evaluates to b_min = 60 (delta_sec_bits_upper <= 0.796369908816142), b = 59 (<= 1.591502177053563), and b = 64 (delta_sec_bits_upper <= 0.049810 / <= 0.049809378302339 bits, 4-bit margin, floor(beta^2) = 70265242).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "and `delta_sec_bits_upper <= 0\\.049810` bits \\(`FN-DSA-1024`, `b_min = 60` within the stated finite sweep, `4`-bit fractional precision margin; `PROVED-FORMAL` `2\\^96` integer gate `< 0\\.06` bits\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-1024-B64-ARB\\] \\((?P<status>COMPUTED)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "`FN-DSA-1024` \\(`n = 1024`, `d = 10`, `lambda = 256`,[^\\n]+`floor\\(beta\\^2\\) = 70265242`\\):\\*\\* `b = 60` is the minimum verified bit width for `< 1` bit loss within the stated finite sweep[^\\n]+`(?P<status>COMPUTED)` `Delta_sec\\(60\\) <= 0\\.796369908816142` bits in `flint\\.arb`[^\\n]+`COMPUTED` `delta_sec_bits_upper <= 0\\.049809378302339` bits at selected R\u00e9nyi order `selected_alpha = 10291\\.0027212`, margin `>= 0\\.950190621697` bits below 1 bit, `4`-bit fractional precision margin"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "delta_sec_1024_64",
+          "direction": "<=",
+          "endpoint": "[0.049809378302338481890 +/- 3.17e-22]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.precisions.64.delta_sec_arb",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "and `delta_sec_bits_upper (?P<op><=)\\s*(?P<val>0\\.049810)` bits \\(`FN-DSA-1024`"
+            },
+            {
+              "file": "README.md",
+              "pattern": "delta_sec_bits_upper (?P<op><=)\\s*(?P<val>0\\.049810) / <= 0\\.049809378302339"
+            },
+            {
+              "file": "README.md",
+              "pattern": "delta_sec_bits_upper <= 0\\.049810 / (?P<op><=)\\s*(?P<val>0\\.049809378302339)"
+            },
+            {
+              "file": "README.md",
+              "pattern": "FN-DSA-1024 satisfies the encoded security-loss bound under the stated model \\((?P<op><=)\\s*(?P<val>0\\.049810) bits"
+            },
+            {
+              "file": "CITATION.cff",
+              "pattern": "FNDSA-1024-B64-ARB[^\\n]+delta_sec_bits_upper (?P<op><=)\\s*(?P<val>0\\.049810)"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-1024`[^\\n]+delta_sec_bits_upper (?P<op><=)\\s*(?P<val>[0-9.]+)` bits at selected"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_1024_60",
+          "direction": "<=",
+          "endpoint": "[0.79636990881614106474 +/- 4.18e-21]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.precisions.60.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-1024`[^\\n]+Delta_sec\\(60\\) (?P<op><=)\\s*(?P<val>[0-9.]+)` bits in `flint\\.arb`"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_1024_59",
+          "direction": "<=",
+          "endpoint": "[1.5915021770535628858 +/- 4.68e-20]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.precisions.59.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-1024`[^\\n]+passes `< 2` bits \\(`COMPUTED` `(?P<op><=)\\s*(?P<val>[0-9.]+)` bits\\)"
+            }
+          ]
+        },
+        {
+          "id": "beta2_floor_1024",
+          "direction": "==",
+          "endpoint": "70265242",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.beta2_floor",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`FN-DSA-1024` \\([^\\n]+`floor\\(beta\\^2\\) (?P<op>=)\\s*(?P<val>\\d+)`\\)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-1024.b_min_lt_1_bit",
+            "equals": 60
+          },
+          {
+            "path": "schemes.FN-DSA-1024.b_min_lt_2_bits",
+            "equals": 59
+          },
+          {
+            "path": "schemes.FN-DSA-1024.precision_margin_bits_at_64",
+            "equals": 4
+          },
+          {
+            "path": "schemes.FN-DSA-1024.beta2_floor",
+            "equals": 70265242
+          },
+          {
+            "path": "schemes.FN-DSA-1024.precisions.64.delta_sec_bits_midpoint",
+            "equals": "0.049809378302338"
+          },
+          {
+            "path": "schemes.FN-DSA-1024.precisions.64.delta_sec_bits_upper",
+            "equals": "0.049809378302339"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-1024-B64-MODEL",
+      "status": "CONDITIONAL",
+      "conditional": true,
+      "assumptions": [
+        "Q_s = 2^64 signing queries",
+        "||B||_{GS} <= 1.17 * sqrt(q)",
+        "sigma_i in [sigma_min, 1.8205]",
+        "|L10_root| <= 1",
+        "exact post-product / q"
+      ],
+      "open_boundary": "Implementation refinement and probability-space refinement remain OPEN.",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Conditional on the worst-case analytical Renyi model (Q_s = 2^64, ||B||_GS <= 1.17*sqrt(q), sigma in [sigma_min, 1.8205], |L10_root| <= 1, exact post-product / q), 64.64 fixed-point FN-DSA-1024 satisfies the encoded security-loss bound under the stated model (<= 0.049810 bits, < 0.06 bits).",
+      "locations": [
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-1024-B64-MODEL\\] \\((?P<status>CONDITIONAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "`FN-DSA-1024`[^\\n]+`(?P<status>CONDITIONAL)` on the stated analytical model\\)\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-1024.qs_pow",
+            "equals": 64
+          },
+          {
+            "path": "schemes.FN-DSA-1024.b_min_lt_1_bit",
+            "equals": 60
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-B32-DISCRETE-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "In FndsaSpec.lean, Certs512.lean, and Certs1024.lean, checkSingleUlpExceedsLam (b = 32) and b32_single_ulp_discrete_chain hold as exact 2^96 integer inequalities given their positivity and net-rate hypotheses.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`(?P<status>PROVED-FORMAL)` in `2\\^96` integer model with uniform Poisson theta correction"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-B32-DISCRETE-FORMAL\\] \\((?P<status>PROVED-FORMAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "matching the `2\\^96` integer predicates `checkSingleUlpExceedsLam` and `b32_single_ulp_discrete_chain` \\(`(?P<status>PROVED-FORMAL)`\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| Single-ULP discrete-Gaussian lower bound at `b = 32`[^\\n]+`FndsaSpec\\.discrete_single_ulp_budget_exceeded` \\(`(?P<status>PROVED-FORMAL)`[^\\n]+"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "Certs512.b32_single_ulp_fails_lam",
+          "Certs512.b32_single_ulp_discrete_chain",
+          "Certs1024.b32_single_ulp_fails_lam",
+          "Certs1024.b32_single_ulp_discrete_chain"
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-B32-DISCRETE-ARB",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "In 256-bit flint.arb, the b = 32 single-ULP discrete-Gaussian expression evaluates to M * D_2 >= 445.75 > 128 (FN-DSA-512) and >= 891.50 > 256 (FN-DSA-1024), while the upper-bound gate evaluates to <= 228359.25 and <= 285592.73 bits.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Under a hypothetical repeated-perturbation model \\(`M = 2n \\* 2\\^64` single-ULP `2\\^-32` leaf shifts with `sigma in \\[sigma_min, 1\\.8205\\]`\\), `b = 32` \\(`32\\.32`\\) yields discrete-Gaussian `M \\* D_2 > lambda` \\(`>= 445\\.75 > 128` / `>= 891\\.50 > 256`, `PROVED-FORMAL` in `2\\^96` integer model with uniform Poisson theta correction / `(?P<status>COMPUTED)` in `flint\\.arb`"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-B32-DISCRETE-ARB\\] \\((?P<status>COMPUTED)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Single-ULP discrete-Gaussian lower bound at `b = 32` \\(`32\\.32`\\) \\(`PROVED-FORMAL` in `2\\^96` integer model / `(?P<status>COMPUTED)` in `flint\\.arb` / `CONDITIONAL` on repeated-perturbation aggregation\\):\\*\\* Under the hypothetical repeated-perturbation model \\(`M = 2n \\* 2\\^64` independent single-ULP `2\\^-32` leaf center shifts with `sigma in \\[sigma_min, 1\\.8205\\]`\\), subtracting the uniform Poisson-summation discrete-Gaussian second-difference theta bound \\(`<= 1\\.172112856e-9` bits for `512` and `<= 8\\.288089491e-10` bits for `1024`\\) evaluates in `flint\\.arb` \\(`COMPUTED`\\) to `M \\* D_2 >= 445\\.75 > 128` \\(`FN-DSA-512`\\) and `>= 891\\.50 > 256` \\(`FN-DSA-1024`\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "In addition, the upper-bound gate evaluates to `<= 228359\\.25` bits \\(`512`\\) and `<= 285592\\.73` bits \\(`1024`\\) at grid boundary `selected_alpha = 1\\.00000000066`, and exceeds `lambda` for all `alpha > 1` via `checkUniversalLossAtLeast`\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "ulp_d2_512_32",
+          "direction": ">=",
+          "endpoint": "[445.75182408785713290 +/- 2.48e-18]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.precisions.32.ulp_total_d2_arb",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "M \\* D_2 > lambda` \\(`(?P<op>>=)\\s*(?P<val>[0-9.]+) > 128`"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "to `M \\* D_2 (?P<op>>=)\\s*(?P<val>[0-9.]+) > 128` \\(`FN-DSA-512`\\)"
+            }
+          ]
+        },
+        {
+          "id": "ulp_d2_1024_32",
+          "direction": ">=",
+          "endpoint": "[891.50364817722968257 +/- 1.23e-18]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.precisions.32.ulp_total_d2_arb",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "> 128` / `(?P<op>>=)\\s*(?P<val>[0-9.]+) > 256`"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\(`FN-DSA-512`\\) and `(?P<op>>=)\\s*(?P<val>[0-9.]+) > 256` \\(`FN-DSA-1024`\\)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-512.precisions.32.delta_sec_lt_lam",
+            "equals": false
+          },
+          {
+            "path": "schemes.FN-DSA-1024.precisions.32.delta_sec_lt_lam",
+            "equals": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-B32-DISCRETE-MODEL",
+      "status": "CONDITIONAL",
+      "conditional": true,
+      "assumptions": [
+        "hypothetical M = 2n * 2^64 independent single-ULP 2^-32 shifts",
+        "sigma in [sigma_min, 1.8205]",
+        "uniform Poisson second-difference theta correction"
+      ],
+      "open_boundary": "Actual signing transcript perturbations and concrete attacks remain OPEN.",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Conditional on the hypothetical M = 2n * 2^64 independent single-ULP 2^-32 repeated-perturbation model (sigma in [sigma_min, 1.8205], uniform Poisson theta correction), M * D_2 > lambda holds analytically without exhibiting an actual transcript attack.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`(?P<status>CONDITIONAL)` on repeated-perturbation aggregation\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-B32-DISCRETE-MODEL\\] \\((?P<status>CONDITIONAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "This evaluates the hypothetical `M`-fold repeated-perturbation sum \\(`(?P<status>CONDITIONAL)`\\) rather than an actual signing transcript"
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-512.precisions.32.b",
+            "equals": 32
+          },
+          {
+            "path": "schemes.FN-DSA-1024.precisions.32.b",
+            "equals": 32
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-B48-B53-GATES",
+      "status": "CONDITIONAL",
+      "conditional": true,
+      "assumptions": [
+        "worst-case FFT/LDL*/Renyi upper-bound formula",
+        "Q_s = 2^64"
+      ],
+      "open_boundary": "Does not exhibit a concrete key-recovery or forging attack.",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Under the worst-case upper-bound formula, b = 48 (<= 131.3953 / <= 259.9059) and fixed-point b = 53 (<= 29.9235 / <= 91.8759) fail the upper-bound gate across all alpha > 1 without exhibiting a concrete attack.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "while `b = 48, 53` fail the worst-case upper-bound gate \\(`(?P<status>CONDITIONAL)`\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-B48-B53-GATES\\] \\((?P<status>CONDITIONAL)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Upper-bound gate failures at `b = 48, 53` \\(`(?P<status>CONDITIONAL)` on the worst-case upper-bound formula\\):\\*\\*\n     - `b = 48`: fails the `lambda` upper-bound gate for all R\u00e9nyi orders `alpha > 1`[^\\n]+`1\\.037846841e-7` / `2\\.075693682e-7` bits\\)\\.\n     - `b = 53`: fails `< 1` bit and `< 2` bits \\(and `< 20` / `< 80` bits\\) under this fixed-point `Q_s = 2\\^64` worst-case upper-bound gate for all `alpha > 1`[^\\n]+`2\\.027044612e-10` bits\\)\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "delta_sec_512_48",
+          "direction": "<=",
+          "endpoint": "[131.39529345574095316 +/- 9.38e-19]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.precisions.48.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`b = 48`:[^\\n]+upper-bound gate at `(?P<op><=)\\s*(?P<val>[0-9.]+) > 128` for `512`"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_1024_48",
+          "direction": "<=",
+          "endpoint": "[259.90582482923265220 +/- 8.71e-19]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.precisions.48.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`b = 48`:[^\\n]+and `(?P<op><=)\\s*(?P<val>[0-9.]+) > 256` for `1024`"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_512_53",
+          "direction": "<=",
+          "endpoint": "[29.923438958919411288 +/- 3.40e-19]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-512.precisions.53.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`b = 53`:[^\\n]+evaluates to `(?P<op><=)\\s*(?P<val>[0-9.]+)` bits for `512`"
+            }
+          ]
+        },
+        {
+          "id": "delta_sec_1024_53",
+          "direction": "<=",
+          "endpoint": "[91.875805704636043548 +/- 4.29e-19]",
+          "data_file": "data/fndsa_verified.json",
+          "data_path": "schemes.FN-DSA-1024.precisions.53.delta_sec_arb",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "`b = 53`:[^\\n]+and `(?P<op><=)\\s*(?P<val>[0-9.]+)` bits for `1024`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "Certs512.b48_fails_lam",
+          "Certs512.b53_fails_20_bits",
+          "Certs1024.b48_fails_lam",
+          "Certs1024.b53_fails_80_bits"
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-OPEN-WALL",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL"
+      ],
+      "statement": "Formal refinement from implementations/probability spaces to the integer checker, unconditioned keygen bounds, pre-truncated 1/q, and concrete attacks remain OPEN.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*`(?P<status>OPEN)`:\\*\\* Formal refinement in Lean from a C/fixed-point implementation[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "and does not exhibit a concrete attack \\(`(?P<status>OPEN)`\\)\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*Scope:\\*\\* This deposit evaluates worst-case R\u00e9nyi upper bounds under the stated keygen/tree/exact-`/q` model within the stated finite sweep \\(`b = 58\\.\\.66` for `FN-DSA-512`, `b = 60\\.\\.66` for `FN-DSA-1024`; `64\\.64` satisfies the encoded security-loss bound under the stated model\\)\\. At `b = 48` and `b = 53`, failure shows the R\u00e9nyi upper-bound reduction breaks under the stated model; at `b = 32` \\(`32\\.32`\\), `checkSingleUlpExceedsLam` establishes under the hypothetical `M = 2n \\* 2\\^64` repeated-perturbation model that a single `2\\^-32` shift at `sigma in \\[sigma_min, 1\\.8205\\]` yields discrete-Gaussian `M \\* D_2 > lambda` \\(`>= 445\\.75 > 128` and `>= 891\\.50 > 256`\\) after subtracting the uniform Poisson theta correction\\. This deposit does not exhibit a concrete key-recovery or forging attack\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*`(?P<status>OPEN)`:\\*\\* Formal refinement from C/fixed-point signing implementations[^\\n]+pre-truncated `1/q`"
+        }
+      ],
+      "evidence": {
+        "scope_boundary": "unconditioned keygen, pre-truncated 1/q, implementation refinement, concrete attacks"
+      }
+    },
+    {
+      "id": "FNDSA-INTEGER-CORE-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Standalone zero-Mathlib Lean 4.34.1 integer checker (FndsaSpec.lean 5 algebraic integer lemmas including Nat.mul_assoc renyi_budget_decomposition, FndsaChecker.lean, Certs512.lean, Certs1024.lean) provides a reusable exact-arithmetic certificate core verifying 26/26 designated scheme-specific 2^96 theorems (30 total including ldl_contraction_ok and conjunction all_ok) independently of Arb.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "## Standalone Exact Integer Checker \\(`(?P<status>PROVED-FORMAL)` Reusable Predicate Core\\)\n\nAs a distinct methodological contribution[^\\n]+independently of `flint\\.arb` or numerical optimization, conditional on the encoded analytical model\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*`(?P<status>PROVED-FORMAL)`:\\*\\* Exact `2\\^96`-scaled integer predicate evaluation[^\\n]+\n- \\*\\*`COMPUTED`:\\*\\* `256`-bit `flint\\.arb` interval arithmetic evaluations[^\\n]+\n- \\*\\*`CONDITIONAL`:\\*\\* Analytical cryptographic interpretation[^\\n]+at `b = 32`\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## 5\\. Standalone Exact Integer Checker & Machine Verification \\(`(?P<status>PROVED-FORMAL)` / `COMPUTED`\\)\n\n- \\*\\*Distinct Methodological Contribution \u2014 Reusable `2\\^96` Integer Certificate Core[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `eps = 1/sqrt\\(lam \\* 2\\^64\\)`, `\\|\\|B\\|\\|_\\{GS\\} <= 1\\.17 \\* sqrt\\(q\\)`, `beta = 1\\.1 \\* sqrt\\(2n\\) \\* sigma` \\| `checkSchemeParams`[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| Exact butterfly Parseval identity[^\\n]+`FndsaSpec\\.butterfly_parseval_identity` \\(`(?P<status>PROVED-FORMAL)` integer identity\\);[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| `sigma_i in \\[sigma_min, 1\\.8205\\]`, `\\|L10_root\\| <= 1`, exact post-product `/ q` \\| `FndsaSpec\\.schur_split_contraction` & `ldl_contraction_lt_two` \\(`(?P<status>PROVED-FORMAL)` integer inequalities\\);[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\| Scaled-integer R\u00e9nyi budget algebra & `Q_s = 2\\^64` composition[^\\n]+`FndsaSpec\\.renyi_budget_decomposition` \\(`(?P<status>PROVED-FORMAL)` exact scaled-integer `Nat\\.mul_assoc` algebra, not probabilistic composition\\);[^\\n]+"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "Certs512.all_ok",
+          "Certs1024.all_ok",
+          "FndsaSpec.renyi_budget_decomposition"
+        ]
+      }
+    },
+    {
+      "id": "FNDSA-INTEGRITY-REPLAY",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Pure-Python stdlib replay verifies 20/20 sealed files in SHA256SUMS.txt (endpoint tree snapshot invariance, AST_ASSERTS=0), 28/28 lean_constants, 30 precision entries with explicit delta_sec_bits_midpoint and delta_sec_bits_upper (validation against stored Arb endpoints, not regeneration), and gcy-claims-v2.5 manifest parity.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*Headline Results \\(`26/26` designated scheme-specific exact `2\\^96` integer theorems[^\\n]+`28/28` `lean_constants`\\):\\*\\*"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:FNDSA-INTEGRITY-REPLAY\\] \\((?P<status>COMPUTED)\\):"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*Pure-stdlib endpoint-snapshot integrity & claim replay \\(`(?P<status>COMPUTED)`,[^\\n]+\\):\\*\\* Verifies `20/20` sealed files against `SHA256SUMS\\.txt`[^\\n]+"
+        }
+      ],
+      "evidence": {
+        "data_file": "data/fndsa_verified.json",
+        "data_checks": [
+          {
+            "path": "schemes.FN-DSA-512.lean_constants.scale_pow",
+            "equals": 80
+          },
+          {
+            "path": "schemes.FN-DSA-1024.lean_constants.scale_pow",
+            "equals": 80
+          }
+        ]
+      }
+    }
+  ],
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.1.11` (`gcy-fndsa-fips206-cert-v1-r2.11`, GCY Standard, CC-BY-4.0, `release_state: DRAFT`)",
+      "reason": "Package version, FIPS 206 identifier, CC-BY-4.0 license, and DRAFT state metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v1.1.11`: verification hardening.",
+      "reason": "Version note summarizing v1.1.11 FN-R17-B12-5 and B13-R12 hardening",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(Pure-stdlib verification is also the default when `scripts/verify_bundle.py` is run with no flags; `--exact-stdlib` and `--skip-lean` make that mode explicit, and `--full` is mutually exclusive with `--exact-stdlib` / `--skip-lean`. This mode validates `delta_sec_bits_midpoint` and `delta_sec_bits_upper` against the stored `delta_sec_arb` endpoints in `data/fndsa_verified.json` and replays the `2^96` integer predicates; **validation against stored Arb endpoints is not regeneration** of the `256`-bit `flint.arb` sweep.)",
+      "reason": "CLI default invocation description noting zero-flag behavior and distinguishing endpoint validation from Arb regeneration",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "2. **Full 256-bit `flint.arb` + Lean `v4.34.1` (`leanchecker`) replay** (requires `python-flint` and `elan`/Lean `v4.34.1`; skipped in `--exact-stdlib --skip-lean` mode \u2014 regenerates `flint.arb` bounds, compares regenerated output to `data/fndsa_verified.json`, checks fault-specific `VerificationError` diagnostics, and verifies `16` `#print axioms` sets):",
+      "reason": "External optional CLI mode description naming flint precision, Lean toolchain version, and Arb regeneration",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "LICENSE-CC-BY-4.0.txt",
+      "reason": "License filename reference in bundle contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "recorded `256`-bit `flint.arb` + exact rational sweep data (`b in {32, 48, 53, 55..66}`",
+      "reason": "Data file inventory description listing swept bit-width grid",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "# NIST FIPS 206 (Draft `FN-DSA` / Falcon) Fixed-Point FFT, Falcon Tree, and R\u00e9nyi Divergence Conditional Analytical Model and Integer Certificate",
+      "reason": "Document title referencing draft NIST FIPS 206 and Conditional Analytical Model and Integer Certificate scope",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "`gcy-fndsa-fips206-cert-v1-r2.11` (GCY Standard, version `1.1.11`, `release_state: DRAFT`)",
+      "reason": "Bundle slug, semantic version, and DRAFT state metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "`v1.1.11`: verification hardening.",
+      "reason": "Version note summarizing v1.1.11 FN-R17-B12-5 and B13-R12 hardening",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**License:** CC-BY-4.0",
+      "reason": "License identifier metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "No specific public NIST FIPS 206 draft document revision specifying `binary64` is pinned offline in this deposit (NIST PQC Standardization portal snapshot checked `2026-12-04`); rather, Falcon `v1.2` (`2020`, Fouque et al., including Pornin's integer-emulated `fpr`) and the cited follow-up literature report IEEE-754 `binary64` floating-point arithmetic (`fpr`) for Falcon / `FN-DSA` signing Known Answer Tests (KATs), while verification uses no floating-point arithmetic. Fixed-point signing (`32.32`, `32.64`, `64.64`) is an alternative FPU-free implementation strategy studied in `ePrint 2026/1531` (`https://eprint.iacr.org/2026/1531`, De Almeida Braga, Fouque, Lachguel, Prest, CRYPTO 2026, checked `2026-12-04`), `ePrint 2026/2431` (`https://eprint.iacr.org/2026/2431`, Halmans, Kumar, G\u00fcneysu, checked `2026-12-04`), and `ePrint 2026/2902` (`https://eprint.iacr.org/2026/2902`, Hwang, checked `2026-12-04`) whose signatures pass verification while differing from `binary64` KATs; see also `ePrint 2026/3113` (`https://eprint.iacr.org/2026/3113`, Garg, Dec 2026, checked `2026-12-04`) on `53`-bit worst-case bounds, Barbosa et al. (`https://eprint.iacr.org/2025/1562`, ACM CCS 2025, checked `2026-12-04`), Howe et al. (PQCrypto 2020), Hwang (`https://ePrint.iacr.org/2024/321`, IWSEC 2024, checked `2026-12-04`), and Prest (ASIACRYPT 2017, `https://eprint.iacr.org/2017/480`, Thms. `1-2` & Lemma `3` for multiplicative R\u00e9nyi divergence composition across `Q_s` signing queries, checked `2026-12-04`). External upstream primary PDFs/HTML snapshots are cited at their pinned URLs and check dates rather than re-bundled offline.",
+      "reason": "Qualified bibliographic citation paragraph noting no offline binary64 FIPS 206 revision is pinned and citing pinned URLs, check dates, and publication years",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "## 2. Evidence Tiers & Derivation Ledger (`PROVED-FORMAL` / `COMPUTED` / `CONDITIONAL` / `OPEN`)",
+      "reason": "Section heading summarizing all four evidence tiers",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "### Derivation & Hypothesis Ledger (`CITED` / `CONDITIONAL` / `PROVED-FORMAL`)",
+      "reason": "Section subheading introducing the derivation ledger table",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "| Model Component | Source Theorem / Spec (`CITED`) | Model Hypotheses (`CONDITIONAL`) | Encoded Check / GCY Estimate (`PROVED-FORMAL` / `COMPUTED`) |",
+      "reason": "Markdown table header row for the derivation ledger",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Falcon v1.2 (2020, Fouque, Hoffstein, Kirchner, Lyubashevsky, Pornin, Prest, Ricosset, Seiler, Whyte, Zhang) `\u00a7\u00a72.5, 3.6-3.8`; Draft FIPS 206 (snapshot `2026-12-04`)",
+      "reason": "Upstream Falcon v1.2 section citation and Draft FIPS 206 snapshot date",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Hwang (`ePrint 2024/321`, `2026/2902`); De Almeida Braga et al. (`2026/1531`)",
+      "reason": "Upstream ePrint citation numbers",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Halmans et al. (`ePrint 2026/2431`)",
+      "reason": "Upstream ePrint citation number",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "## 3. Executive Findings (`PROVED-FORMAL` / `COMPUTED` / `CONDITIONAL`)",
+      "reason": "Section heading with evidence-tier tags",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "of the `256`-bit `flint.arb` upper endpoints (`delta_sec_bits_upper >= arb_hi`, distinct from the nearest-rounded display field `delta_sec_bits_midpoint` in `data/fndsa_verified.json`), and all tabulated lower bounds by **directed downward rounding** (`<= arb_lo`). R\u00e9nyi orders `selected_alpha` are numerically selected candidate orders (grid search + 48 golden-section steps)",
+      "reason": "Explanatory methodology sentence defining directed outward rounding and optimizer step count",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "1. **Sufficient Fixed-Point Precision (`PROVED-FORMAL` in `2^96` integer model / `COMPUTED` in `256`-bit `flint.arb` / `CONDITIONAL` on the analytical model):**",
+      "reason": "Subsection header summarizing evidence tiers for sufficient-precision findings",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "2. **Failure Results (`PROVED-FORMAL` / `COMPUTED` / `CONDITIONAL`):**",
+      "reason": "Subsection header summarizing evidence tiers for failure findings",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "## 4. Explicit Scope and `OPEN` Wall",
+      "reason": "Section heading for scope and OPEN boundary",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- **`256`-bit `flint.arb` + Lean `4.34.1` replay (`--full` only; mutually exclusive with `--exact-stdlib` / `--skip-lean`):** Requires external `python-flint` and `elan`/Lean `v4.34.1`; runs `scripts/verify_fndsa_cert.py` (`6/6` planted faults exit `1` with fault-specific `VerificationError` diagnostics, comparing regenerated `256`-bit Arb schemes and enclosures against `data/fndsa_verified.json`) and zero-Mathlib `lean/VerifyAll.lean` (`lake build -- -DwarningAsError=true`, `lake env leanchecker --fresh VerifyAll` exit `0`, `#print axioms` parsing `16` exact declarations for `[]` or `[propext, Quot.sound]`, and `lean/PlantedFault.lean` exit `1`).",
+      "reason": "CLI --full verification mode documentation listing flint precision, Lean version, and declaration count",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "scripts/gcy_receipts.py",
+      "reason": "Canonical receipts module filename in README contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "against the published value",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "against the published value",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "SHA-256",
+      "reason": "Standard cryptographic hash algorithm name",
+      "occurrences": 2
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "SHA-256",
+      "reason": "Standard cryptographic hash algorithm name",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "refuses direct execution with exit 2",
+      "reason": "B13-R9.4 single authenticated entrypoint exit code note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in MANUSCRIPT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Success requires exit 0 and the exact terminal receipt line `ALL_STAGES_PASSED`.",
+      "reason": "B13-R11.5 terminal receipt line requirement in README",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Success requires exit 0 and the exact terminal receipt line `ALL_STAGES_PASSED`.",
+      "reason": "B13-R11.5 terminal receipt line requirement in MANUSCRIPT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive",
+      "reason": "B13-R13 trusted channel archive digest note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "exit `0`",
+      "reason": "B13-R12 exit status 0 criterion",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "omitting `-I` or `-S` exits `3`",
+      "reason": "B13-R13 fail-closed exit 3 policy in Threat Model",
+      "occurrences": 1
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "309d1fd3de91807af879422eebfc0a7b41a083020d0080af5d1c3b189b674abb",
+    "CITATION.cff": "c867d9547bd8472b8ad9e59bc69c72e366eeb685722c8bde7e642262f01f76e1",
+    "MANUSCRIPT.md": "0b466594913e3cbdd133e054b7804b86e2e73e0cd6d2cbd67ca08e1853b745d0",
+    "FINDINGS-CLOSURE.md": "829cfa28c5578bfa741d536e11622d4136e75cfe13836223ec04399aa0677102",
+    "REVIEW-ALLOWLIST.md": "7c1501c62ed06ad4df9233ead3c69433b3d40a5c675b615dd5390adeaf171c61"
+  },
+  "text_files": [
+    "README.md",
+    "CITATION.cff",
+    "MANUSCRIPT.md",
+    "REVIEW-ALLOWLIST.md",
+    "FINDINGS-CLOSURE.md"
+  ],
+  "toolchain": {
+    "python_version": "3.14.10",
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  },
+  "verification_scope": {
+    "lean_invoked": false,
+    "skip_lean": true,
+    "arb_invoked": false,
+    "historical_lean_verified": true,
+    "historical_arb_verified": true,
+    "stdlib_replay": true
+  }
+}

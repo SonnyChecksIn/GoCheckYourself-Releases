@@ -1,0 +1,56 @@
+theorem GcyCircuitUpperBound.empty_boolCircuit_zero :
+  IsEmpty (GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits (OfNat.ofNat 0))) :=
+  _
+
+theorem GcyCircuitUpperBound.exists_boolCircuit_computesDistinctness (w : Nat) (hw : LE.le (OfNat.ofNat 1) w) :
+  Exists
+    (fun (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w)) =>
+    GcyCircuitBridge.ComputesDistinctness w c) :=
+  _
+
+theorem GcyCircuitUpperBound.exists_boolCircuit_computesDistinctness_poly (w : Nat) (hw : LE.le (OfNat.ofNat 1) w) :
+  Exists
+    (fun (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w)) =>
+    And (GcyCircuitBridge.ComputesDistinctness w c)
+      (LE.le (GcyCircuitBridge.BoolCircuit.size c)
+        (HMul.hMul (OfNat.ofNat 4) (HPow.hPow (OAI.LinearAlgebra.MatrixExponent.listBits w) (OfNat.ofNat 2))))) :=
+  _
+
+theorem GcyCircuitUpperBound.eventually_exists_boolCircuit_computesDistinctness :
+  Filter.Eventually
+    (fun (w : Nat) =>
+    Exists
+      (fun (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w)) =>
+      GcyCircuitBridge.ComputesDistinctness w c)) Filter.atTop :=
+  _
+
+theorem GcyCircuitUpperBound.nonvacuous_boolean_element_distinctness_lower_bound :
+  Exists
+    (fun (η : Real) =>
+    And (LT.lt (OfNat.ofNat 0) η)
+      (Filter.Eventually
+        (fun (w : Nat) =>
+        And
+          (Exists
+            (fun (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w)) =>
+            And (GcyCircuitBridge.ComputesDistinctness w c)
+              (LE.le (GcyCircuitBridge.BoolCircuit.size c)
+                (HMul.hMul (OfNat.ofNat 4) (HPow.hPow (OAI.LinearAlgebra.MatrixExponent.listBits w) (OfNat.ofNat 2))))))
+          (forall (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w)),
+          GcyCircuitBridge.ComputesDistinctness w c → LT.lt
+            (HDiv.hDiv
+              (HSub.hSub
+                (HMul.hMul (Nat.cast (OAI.LinearAlgebra.MatrixExponent.listBits w)) (HPow.hPow (Nat.cast w) η))
+                (HMul.hMul (OfNat.ofNat 3) (Nat.cast (OAI.LinearAlgebra.MatrixExponent.listBits w)))) (OfNat.ofNat 4))
+            (Nat.cast (GcyCircuitBridge.BoolCircuit.size c)))) Filter.atTop)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 45676 declarations with no errors
+NANODA_UB_RC=0
+COMPLETED_UTC=2026-12-05T20:32:16Z

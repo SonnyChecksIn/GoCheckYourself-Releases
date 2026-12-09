@@ -1,0 +1,249 @@
+{
+  "scanned_utc": "2026-12-06T03:18:13Z",
+  "repo_url": "https://github.com/anthropics/formal-math",
+  "incoming_repo": "<local intake>",
+  "head_sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "tree_sha": "2855a2c756dd3a374c3056cd2355fe550c1045d7",
+  "isp_subtree_sha": "44ffef49469941ade0c2606751868c3fbeee84c9",
+  "head_commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b|2026-12-02 10:16:55 -0800|2026-12-02 10:16:55 -0800|Merge pull request #72 from anthropics/isp-hilbert-spaces",
+  "merge_diff_shortstat": "29 files changed, 4486 insertions(+)",
+  "merge_diff_numstat_lines": [
+    "6\t0\t.github/pins/isp-hilbert-spaces.env",
+    "1\t0\tREADME.md",
+    "3\t0\tisp-hilbert-spaces/.gitignore",
+    "24\t0\tisp-hilbert-spaces/Challenge.lean",
+    "116\t0\tisp-hilbert-spaces/DEVIATIONS.md",
+    "201\t0\tisp-hilbert-spaces/LICENSE",
+    "6\t0\tisp-hilbert-spaces/Minimal.lean",
+    "474\t0\tisp-hilbert-spaces/Minimal/Blocks.lean",
+    "218\t0\tisp-hilbert-spaces/Minimal/Construction.lean",
+    "355\t0\tisp-hilbert-spaces/Minimal/Lemma1.lean",
+    "85\t0\tisp-hilbert-spaces/Minimal/Lemma2.lean",
+    "133\t0\tisp-hilbert-spaces/Minimal/Lemma2Reach.lean",
+    "441\t0\tisp-hilbert-spaces/Minimal/Lemma2Setup.lean",
+    "382\t0\tisp-hilbert-spaces/Minimal/Lemma2Split.lean",
+    "600\t0\tisp-hilbert-spaces/Minimal/Limit.lean",
+    "81\t0\tisp-hilbert-spaces/Minimal/Main.lean",
+    "363\t0\tisp-hilbert-spaces/Minimal/Slots.lean",
+    "508\t0\tisp-hilbert-spaces/Minimal/Tower.lean",
+    "47\t0\tisp-hilbert-spaces/NOTICE",
+    "57\t0\tisp-hilbert-spaces/README.md",
+    "35\t0\tisp-hilbert-spaces/Solution.lean",
+    "38\t0\tisp-hilbert-spaces/Statement.lean",
+    "16\t0\tisp-hilbert-spaces/comparator.json",
+    "96\t0\tisp-hilbert-spaces/lake-manifest.json",
+    "23\t0\tisp-hilbert-spaces/lakefile.toml",
+    "1\t0\tisp-hilbert-spaces/lean-toolchain",
+    "-\t-\tisp-hilbert-spaces/paper.pdf",
+    "166\t0\tisp-hilbert-spaces/paper.tex",
+    "10\t0\tisp-hilbert-spaces/scripts/PrintAxioms.lean"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "isp_total_files": 27,
+  "isp_lean_files": 16,
+  "isp_lean_total_lines": 3753,
+  "static_scan_counts_excluding_challenge": {
+    "sorry": 0,
+    "axiom": 0,
+    "opaque": 0,
+    "partial": 0,
+    "native_decide": 0,
+    "unsafe": 0,
+    "implemented_by": 0,
+    "extern": 0,
+    "set_option": 0,
+    "Lean.ofReduceBool": 0,
+    "Lean.trustCompiler": 0
+  },
+  "static_scan_samples_excluding_challenge": {
+    "sorry": [],
+    "axiom": [],
+    "opaque": [],
+    "partial": [],
+    "native_decide": [],
+    "unsafe": [],
+    "implemented_by": [],
+    "extern": [],
+    "set_option": [],
+    "Lean.ofReduceBool": [],
+    "Lean.trustCompiler": []
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 24,
+      "lines": 3,
+      "sha256": "9ca1079da1eb805f0cdf26d0de3f2320e28e2d1cb2dfaf3afad0178aafbabc7b"
+    },
+    {
+      "path": "Challenge.lean",
+      "bytes": 591,
+      "lines": 24,
+      "sha256": "33d9e8ed15a5efa325147a9e8e42d66c3a18e37467851bf54d25232b8bcfb4fb"
+    },
+    {
+      "path": "comparator.json",
+      "bytes": 312,
+      "lines": 16,
+      "sha256": "369d377bfb592c68c87fdddfa9c09d0da902618c3b048446528774f578ced62b"
+    },
+    {
+      "path": "DEVIATIONS.md",
+      "bytes": 11634,
+      "lines": 116,
+      "sha256": "0f3e569a794b9c6c07934d9a58c06b04d78c3181ae728afc7fb80446bd601ac4"
+    },
+    {
+      "path": "lake-manifest.json",
+      "bytes": 3136,
+      "lines": 96,
+      "sha256": "9cffea8c003e66317e360bd26f2ed0dda226720079bac20469fb4be3255031aa"
+    },
+    {
+      "path": "lakefile.toml",
+      "bytes": 385,
+      "lines": 23,
+      "sha256": "91b8ffe4317e41e71e5a76b86e00c0efa1f35820a1d8657e320ca6fdc5163dba"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 25,
+      "lines": 1,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "lines": 201,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "Minimal/Blocks.lean",
+      "bytes": 21708,
+      "lines": 474,
+      "sha256": "4718d5731c226d5806a270ff4144b1a9ebe526d0b2de45061c8592484444d317"
+    },
+    {
+      "path": "Minimal/Construction.lean",
+      "bytes": 9379,
+      "lines": 218,
+      "sha256": "8f7e024f2d14828fcdc47376ddd6cf3c64888f4f4b8c3e6e7783b13b9556811e"
+    },
+    {
+      "path": "Minimal/Lemma1.lean",
+      "bytes": 18937,
+      "lines": 355,
+      "sha256": "df7ee47daff1a10e6be8b50ec28f06133a464c01ac7097805134e744574034e6"
+    },
+    {
+      "path": "Minimal/Lemma2.lean",
+      "bytes": 4379,
+      "lines": 85,
+      "sha256": "505429681056cff84a10e46f0d1c32a1accdcfead535aa8e25c19aa8c0badf20"
+    },
+    {
+      "path": "Minimal/Lemma2Reach.lean",
+      "bytes": 6570,
+      "lines": 133,
+      "sha256": "580c5465b2119d84ed516d9ef01ba95f03702dd357487caf2600f8fbec6da701"
+    },
+    {
+      "path": "Minimal/Lemma2Setup.lean",
+      "bytes": 20944,
+      "lines": 441,
+      "sha256": "d02925390df4c260f14a912a5a9d8fd309fef71049fcd00cb0895c35e0c8bbba"
+    },
+    {
+      "path": "Minimal/Lemma2Split.lean",
+      "bytes": 19510,
+      "lines": 382,
+      "sha256": "a275b5ce0375ab9aaa823bdf7c69586a3d856381dccc964c356d4dea8ba2001c"
+    },
+    {
+      "path": "Minimal/Limit.lean",
+      "bytes": 32995,
+      "lines": 600,
+      "sha256": "9bd815b04d3e49fd33393657f34992c2ce0f746cc51189437646ba485ee12004"
+    },
+    {
+      "path": "Minimal/Main.lean",
+      "bytes": 3916,
+      "lines": 81,
+      "sha256": "0778f5ff33de41d7c912e32d749d4b3d3caf87695559928d0c4864d25d4e655d"
+    },
+    {
+      "path": "Minimal/Slots.lean",
+      "bytes": 15094,
+      "lines": 363,
+      "sha256": "d51c5a64c27a928af443dbe4b0b999bf70436046f70275e1f08ebbc22a117a33"
+    },
+    {
+      "path": "Minimal/Tower.lean",
+      "bytes": 28330,
+      "lines": 508,
+      "sha256": "4f319a3d7d1c7b02cbd1a97f6f4205a98e07838938ea15b05be18e55defb4600"
+    },
+    {
+      "path": "Minimal.lean",
+      "bytes": 186,
+      "lines": 6,
+      "sha256": "f548158564ce6cf3af54d6c1b3bd5dda901bb1686811abb3e2239a231422cdff"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 3436,
+      "lines": 47,
+      "sha256": "331d6c7101387041162f4860054790e32d8968c679fbedaaa4e7f655debd68ad"
+    },
+    {
+      "path": "paper.pdf",
+      "bytes": 411332,
+      "lines": null,
+      "sha256": "57bb73fb883701080af9beae9872bea6fed070ccf6ca69501d5713c4f51e0b5f"
+    },
+    {
+      "path": "paper.tex",
+      "bytes": 22064,
+      "lines": 166,
+      "sha256": "68309d3639d304c17cf2cd2f089fad299250f39ec47640c0ddeaa39bf6c626c1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5955,
+      "lines": 57,
+      "sha256": "1a16b9dbc77494ffd82272ee3e8b3e42f162a0c86c074621e099fbd103b9cbbd"
+    },
+    {
+      "path": "scripts/PrintAxioms.lean",
+      "bytes": 284,
+      "lines": 10,
+      "sha256": "77cf66170be616eb667317b0cf35d71652bfd72da070c1730037aa9bf21fcfa3"
+    },
+    {
+      "path": "Solution.lean",
+      "bytes": 951,
+      "lines": 35,
+      "sha256": "b8e734951c9376337f3f45f4f8915156eaaa0abd9423c7206e52a2574f367674"
+    },
+    {
+      "path": "Statement.lean",
+      "bytes": 1749,
+      "lines": 38,
+      "sha256": "d605c443484b76988378ffee38e144337673365b63bb1a11206dc29880e6bb11"
+    }
+  ],
+  "rechecked_utc": "2026-12-06T04:20:59Z",
+  "remote_head_recheck": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "upstream_pins": {
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "mathlib_inputRev": "v4.34.1",
+    "all_9_lake_manifest_revs_match_replay": true,
+    "github_pins_file": ".github/pins/isp-hilbert-spaces.env",
+    "comparator_commit": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+    "nanoda_repo": "https://github.com/ammkrn/nanoda_lib.git",
+    "nanoda_commit": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+    "local_nanoda_commit_matches_upstream_pin": true,
+    "local_comparator_commit_matches_upstream_pin": true
+  }
+}

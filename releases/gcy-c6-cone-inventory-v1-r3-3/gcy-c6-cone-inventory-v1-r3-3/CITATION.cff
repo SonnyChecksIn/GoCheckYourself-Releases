@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and credit OpenAI, Anthropic, lean-eval, and mathlib4 authors."
+title: "Cone inventory across four Lean 4 formal releases: 45,883 non-Mathlib theorems, 14 verified Family 381 sub-cones, and a whitespace-normalized lean-eval Sard bridge"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:C6-ENUM-TOTALS] (COMPUTED): Deterministic Python enumeration across four Lean 4.34.1 releases counts 45,883 non-Mathlib theorems across 3,478 files (29,255/2,545 F381 + 229/14 ISP + 3,264/322 VP-VNP + 13,135/597 omega=9/4) and 45 notable entries.
+  [CLAIM:C6-F381-STEP3] (KERNEL-CHECKED): 11 declarations with bundled #print axioms logs (open_eqdim, C6SardBridge.sard, C6SardBridge.sard_codomain, and 8 C6NonVacuityF381 witnesses) depend strictly on [propext, Classical.choice, Quot.sound]; standalone nanoda_bin checks 14 exported Family 381 theorem sub-cones and combined leanchecker --fresh and lean4lean --fresh runs pass on C6NonVacuityF381 and C6SardBridge (COMPUTED execution receipts; standalone #print axioms logs for the other 13 sub-cones are not bundled).
+  [CLAIM:C6-F381-BFS-CENSUS] (COMPUTED): Kernel BFS reachability from smooth_dimension_four_false (132,902 constants) reaches 17/18 probed declarations (StarCover.mapping is in the module import cone only), with combined lean4lean --fresh runs checking 499,115 declarations (C6NonVacuityF381) and 395,323 declarations (C6SardBridge).
+  [CLAIM:C6-SARD-BRIDGE] (KERNEL-CHECKED): C6SardBridge.lean proves lean-eval's whitespace-normalized LeanEval.Geometry.SardTheoremProblem.sard statement from OAI.Analysis.Sard.measure_criticalValues across leanchecker --fresh, lean4lean --fresh (395,323 decls), and standalone nanoda_bin (44,884 decls) under strictly [propext, Classical.choice, Quot.sound].
+  [CLAIM:C6-SARD-CODOMAIN] (PROVED): C6SardBridge.lean exports LeanEval.Geometry.SardTheoremProblem.sard_codomain (volume (f '' {x | fderivRank f x < n}) = 0), equivalent to benchmark IsCriticalPoint when m >= n and strictly separated when m < n by f(x) = (x, 0), yielding a strictly stronger conclusion scope over {m n : N}, under strictly [propext, Classical.choice, Quot.sound].
+  [CLAIM:C6-MATHLIB-GREP-SCOPE] (COMPUTED): Mathlib4 d13f23b7 grep records grep_exit=1 for narrow patterns open_eqdim|InvarianceOfDomain|isOpen_of_continuous_injOn without claiming semantic completeness across alternative names.
+  [CLAIM:C6-NEG-CONTROLS] (COMPUTED): Two planted Lean negative controls (C6NegControlF381.lean and C6SardBridgeNeg.lean) reject those supplied formal constructions under altered hypotheses (exit 1), without claiming a mathematical counterexample to the weakened Sard statement.
+  [CLAIM:C6-OPEN-BOUNDARIES] (OPEN): Secondary entries across all four releases, nontrivial K != empty Bing and unconditional StarCover witnesses, specialist binder consensus, and visual PDF inspection outside automated verification remain OPEN.
+# GCY-SUMMARY:citation_abs:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.2.3"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "Lean 4"
+  - "cone inventory"
+  - "formal verification"
+  - "Sard theorem"
+  - "nanoda"
+  - "lean4lean"

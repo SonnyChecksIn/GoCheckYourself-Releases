@@ -1,0 +1,304 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-c6-cone-inventory-v1-r3-3",
+  "version": "1.2.3",
+  "title": "Cone inventory across four Lean 4 formal releases: 45,883 non-Mathlib theorems, 14 verified Family 381 sub-cones, and a whitespace-normalized lean-eval Sard bridge",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T01:51:40Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24988816",
+    "version_doi": "10.5281/zenodo.24988816",
+    "concept_doi": "10.5281/zenodo.24988815",
+    "record_url": "https://zenodo.org/records/24988816",
+    "doi_url": "https://doi.org/10.5281/zenodo.24988816",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24988816.svg"
+  },
+  "archive": {
+    "filename": "gcy-c6-cone-inventory-v1-r3.3.zip",
+    "size_bytes": 265173,
+    "sha256": "42dfc58377a7228b6a3e045974b13b0550374e29692416d6d547385352198152",
+    "md5": "fae293e5713b29ea52ebfd2c23d31b3a",
+    "download_url": "https://zenodo.org/records/24988816/files/gcy-c6-cone-inventory-v1-r3.3.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-c6-cone-inventory-v1-r3-3",
+    "manuscript_relpath": "FINDINGS-CLOSURE.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_receipts.py",
+    "total_files": 38,
+    "sha256sums_entries": 37,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 7,
+    "module_files": [
+      "lean/C6ConeReachCheck.lean",
+      "lean/C6NegControlF381.lean",
+      "lean/C6NonVacuityF381.lean",
+      "lean/C6SardBridge.lean",
+      "lean/C6SardBridgeAxioms.lean",
+      "lean/C6SardBridgeNeg.lean",
+      "lean/C6WitnessAxioms.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-c6-cone-inventory-v1-r3-3/gcy-c6-cone-inventory-v1-r3-3 && python -O -I scripts/verify_receipts.py",
+    "verifier_relpath": "scripts/verify_receipts.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 37,
+    "total_inner_files": 38,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 3284,
+      "sha256": "e67c86950ee3f7b238d532db871dade5203c708f85fd7cf6235aabef0b0a5d24",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 21360,
+      "sha256": "b4e887ad05b6c33c891bfbdbe6c0508450c348cb663f6517a10ac7d926c1b471",
+      "line_ending": "LF"
+    },
+    {
+      "path": "INVENTORY.md",
+      "size_bytes": 14905,
+      "sha256": "3e28f113062eb1e41171232e6b2d648cf19d2e72cf42ff5230bf7d1f9ede2e95",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "NOTICE",
+      "size_bytes": 1915,
+      "sha256": "2242b3110cd3f6ec2477a60a737f3bbaa59dc638c78db62b7e49abb0cce59c42",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 13613,
+      "sha256": "cc8307be82c7b710ed7b65facb4b5fc6ebcfeb1a47778cccccbb65af6c73a11b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REFS-MANIFEST.json",
+      "size_bytes": 6083,
+      "sha256": "ec2f99faf31044eb3ed9d1f97ad962930b40e7936ebb814dbf1661ed18b35d79",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 2392,
+      "sha256": "0b32bf53fc483b0c9dab6ac4a67708c0798b344b48e46dfa6a75e5d0876b636f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 3364,
+      "sha256": "21c55978a0c37cfa35b47477988ca01c08ab5afa9f5912b22fef747e62416004",
+      "line_ending": "LF"
+    },
+    {
+      "path": "arxiv/c6-cone-inventory-public.pdf",
+      "size_bytes": 88262,
+      "sha256": "0bbcc7772f226b0a11c582faaf6ace6898682d3dcf77909963b9f4a1e1dc5d40",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "arxiv/c6-cone-inventory-public.tex",
+      "size_bytes": 25313,
+      "sha256": "05e9065fb3ed6fd95c0008a5633be80660fbabda3e66811d53c73d7a3dc2cdd5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 47108,
+      "sha256": "2fdd6f185c3aed097a78f33530c3005221a766bb211646839aa0ed96d2708154",
+      "line_ending": "LF"
+    },
+    {
+      "path": "f381-openai-poincare/CONE-INVENTORY.md",
+      "size_bytes": 34446,
+      "sha256": "9aafbb2407300c77d63226a4e9605e3282edab7b311469b5e0782c1d3071c92b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "isp-anthropic/CONE-INVENTORY.md",
+      "size_bytes": 7208,
+      "sha256": "f2336b400884a0b47f00899d981a91902d20403bcd773523adca902d146e5202",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6ConeReachCheck.lean",
+      "size_bytes": 1785,
+      "sha256": "22c6acc131397d3638b53d033f58ab7565dbc9b3fd405f7b6752d1cb9959ff7e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6NegControlF381.lean",
+      "size_bytes": 788,
+      "sha256": "72c22cbcb46983328f3638b34f7bdc7f45d755ff304ac9440b58337e9692bee6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6NonVacuityF381.lean",
+      "size_bytes": 9497,
+      "sha256": "f207676badd3b2845ec892347e01dceed5a2652cd4ee8c7e7b601d78c6161b10",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6SardBridge.lean",
+      "size_bytes": 2543,
+      "sha256": "b91635386f233904785c90775a3345a5dae5e41096be36055922395c8cb35d0e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6SardBridgeAxioms.lean",
+      "size_bytes": 142,
+      "sha256": "a857d573bc619c12ec686730895dd71f54b554917ad8f91b903502ed5d6eb02a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6SardBridgeNeg.lean",
+      "size_bytes": 1823,
+      "sha256": "59a9377b2bdfeb0cda83d6ac86c6b4ba75bd85a35da174a791a4c70da91c3c55",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/C6WitnessAxioms.lean",
+      "size_bytes": 454,
+      "sha256": "888ed719e220f3ee16b3dcd2f0e15551012d6621e69bcc10c008f591331c75d4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/f381_checkers_summary.txt",
+      "size_bytes": 4272,
+      "sha256": "ad8b297bf7709e08d4dcdaec4676a52711fcce3c9466f93d007027990ba0ec6a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/lean4lean_f381_nv.log",
+      "size_bytes": 1095,
+      "sha256": "94fc22c11faf9fa2c8580ede7fc99fc47df5b8aaee417888d5a81c14a5dbf7ee",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/leanchecker_f381_nv.log",
+      "size_bytes": 46,
+      "sha256": "1b50b7d8a872805a751abeb53a0f8c7db093c6b2db7642ad259fe83b913e5d0e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/mathlib_invariance_grep.txt",
+      "size_bytes": 4556,
+      "sha256": "925854fd37ec8d0bc71f6f547b7a825b08f0d07bbcf933d535db911e4b7b45d8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/neg_control_f381.log",
+      "size_bytes": 587,
+      "sha256": "5cd4d596395521021a241ddc7bafc78407673e54ed69c245245eccd5b5bbf0b8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/neg_sard_bridge.log",
+      "size_bytes": 368,
+      "sha256": "cfae8ac1cece6ae5025b933c70919377393c88284092c32323a09cd863a09584",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/sard_and_annulus_exact.txt",
+      "size_bytes": 66027,
+      "sha256": "e9573de00df79d800a3bc0f79f22eacf8a4fe7e018a79900afeb17f69c266ad8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/sard_bridge_axioms.log",
+      "size_bytes": 246,
+      "sha256": "37376ea072be11c9845b4c14769f272689aa4cb0a64dd29f0e7959406a9156ff",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/sard_bridge_checkers.log",
+      "size_bytes": 563,
+      "sha256": "25fa8cab1ad67de4291410ac7d8f899044a71b38c30668e4b43b01d17426e212",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/sard_bridge_nanoda.log",
+      "size_bytes": 1210,
+      "sha256": "194745914beaa07c90e6bd50b932a7640cff0d2fcebdb55f02433f4136f24bb6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/test_nanoda.log",
+      "size_bytes": 1270,
+      "sha256": "e3da1614cb2bf6193f76b6a94bc99f2bf90f959cc887921a6f3e08c5413fef90",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/witness_axioms.log",
+      "size_bytes": 813,
+      "sha256": "385ce6360b68e52ab822846d143f77769fe33d2d132e540fabc372bcadc1c8cb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "omega94-openai/CONE-INVENTORY.md",
+      "size_bytes": 10368,
+      "sha256": "02fdcfebb9b2f8ed526aaa71021bc43c2ed7abcb1f8d40b7b15b9d3ef65049f9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158420,
+      "sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_receipts.py",
+      "size_bytes": 144800,
+      "sha256": "057410750f51b271595977dff490788ea18a73148408931b14dff7e3a250213f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "vpvnp-anthropic/CONE-INVENTORY.md",
+      "size_bytes": 9559,
+      "sha256": "0d7bf83c4f6ff1684896e266386cc6ec4a7e1234cf8e6532ab15a18e4040f885",
+      "line_ending": "LF"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+=== NEGATIVE CONTROL 1: arity-4 table ===
+NegControl.lean:5:67: error: Tactic `decide` proved that the proposition
+  wd (Wire.bit.pair Wire.bit) + wd (Wire.bit.pair Wire.bit) ≤ 3
+is false
+NEG1_RC=1
+=== NEGATIVE CONTROL 2: nanoda sorryAx rejection ===
+NegSorry.lean:2:8: warning: declaration uses `sorry`
+NegSorry.lean:2:8: warning: declaration uses `sorry`
+NEG2_LEAN_RC=0
+NegSorry.lean:2:8: warning: declaration uses `sorry`
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help
+NEG2_NANODA_RC=1

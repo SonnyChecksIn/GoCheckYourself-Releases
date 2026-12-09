@@ -1,0 +1,15 @@
+C6NonVacuityF381:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 2096
+C6NonVacuityF381:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 1885
+C6NonVacuityF381:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.embedding_valueGroupOrderIso: lean4lean took 1735
+C6NonVacuityF381:thmDecl OAI.Yamabe.Manifolds.Bundle.connectionCoefficient_hom: lean4lean took 1016
+C6NonVacuityF381:thmDecl Unitary.conjStarAlgEquiv_unitaryLinearIsometryEquiv: lean4lean took 2562
+C6NonVacuityF381:thmDecl Submodule.pow_induction_on_left': lean4lean took 1167
+C6NonVacuityF381:thmDecl Polynomial.iterate_derivative_derivative_mul_X: lean4lean took 28350
+C6NonVacuityF381:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.coe_valueGroupEquiv: lean4lean took 1528
+C6NonVacuityF381:thmDecl Unitary.conjStarAlgAut_symm_unitaryLinearIsometryEquiv: lean4lean took 1784
+C6NonVacuityF381:thmDecl LinearMap.lTensor_tensor: lean4lean took 1073
+checked 499115 declarations
+
+real	16m53.259s
+user	16m9.494s
+sys	0m7.661s

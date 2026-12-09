@@ -1,0 +1,38 @@
+{
+  "name": "CA_195_4_14_3",
+  "N": 195,
+  "t": 4,
+  "k": 14,
+  "v": 3,
+  "sha256": "e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210",
+  "verified_utc": "2026-12-06T06:22:30Z",
+  "verification": {
+    "status": "COMPUTED",
+    "command": "python verify_ca.py CA_195_4_14_3.txt 4 3 --n 195 --k 14 --planted-faults",
+    "output": "VERIFIED CA(195; 4, 14, 3) sha256=e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210 tuples=1001 missing=0 | planted-faults rejected as expected: flip(15,0->1) missed 20; drop_row(15) missed 68",
+    "exit_code": 0
+  },
+  "prior_best_known": {
+    "status": "CITED",
+    "N_old": 231,
+    "margin": 36,
+    "inherited_from_k": 15,
+    "tier": "CITED",
+    "source_id": "S1",
+    "source_detail": "2-Restricted SCPHF RE (CL)",
+    "construction": "2-Restricted SCPHF RE (CL)",
+    "pinned_table_url": "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_table.csv.gz",
+    "pinned_table_sha256": "434ec30d367944eced4adea5b0b8d915b36899f68a2180d60c47eb04cd11e88a"
+  },
+  "attribution": {
+    "author": "Sonny",
+    "seed_credit": "Base 195 x 13 array CA_195_4_13_3.txt created by Craig Vander Galien (ca-tools PR #167, merged 2026-12-05T21:13:52Z, CC BY 4.0) and preserved entry-for-entry in columns 0..12; non-equivariant 14th column extension by Sonny. Exhaustive check shows 0/243 orbit-constant, 0/729 global-Z_3-equivariant, and 54 sub-orbit extensions (9 up to S_3 relabeling) exist on CA_195_4_13_3.txt."
+  },
+  "current_best_known": {
+    "status": "CITED",
+    "N_curr": 200,
+    "margin": 5,
+    "source": "Craig Vander Galien, ca-tools PR #176 (CA_200_4_14_3.txt, merged 2026-12-06T06:57:32Z; prior pinned ca_table.csv.gz had CITED N_old=231 from k=15 S1 2-Restricted SCPHF RE (CL)).",
+    "checked_utc": "2026-12-07T12:27:36Z"
+  }
+}

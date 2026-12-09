@@ -1,0 +1,260 @@
+[
+  {
+    "chip": "AddwOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0268,
+    "label": "AddwOperation dual (u16)"
+  },
+  {
+    "chip": "AddwOperation",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 5.045,
+    "label": "AddwOperation spec (u16)"
+  },
+  {
+    "chip": "AddwOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "carry_bool",
+    "status": "sat",
+    "time_s": 0.0148,
+    "label": "AddwOperation neg drop carry_bool"
+  },
+  {
+    "chip": "AddwOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "msb_range",
+    "status": "sat",
+    "time_s": 0.0124,
+    "label": "AddwOperation neg drop msb_range"
+  },
+  {
+    "chip": "AddwOperation",
+    "mode": "dual",
+    "assume_u16": false,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.021,
+    "label": "AddwOperation weakened (no u16)"
+  },
+  {
+    "chip": "SubwOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0204,
+    "label": "SubwOperation dual (u16)"
+  },
+  {
+    "chip": "SubwOperation",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 5.0353,
+    "label": "SubwOperation spec (u16)"
+  },
+  {
+    "chip": "SubwOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "carry_bool",
+    "status": "sat",
+    "time_s": 0.0187,
+    "label": "SubwOperation neg drop carry_bool"
+  },
+  {
+    "chip": "SubwOperation",
+    "mode": "dual",
+    "assume_u16": false,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0226,
+    "label": "SubwOperation weakened (no u16)"
+  },
+  {
+    "chip": "SubOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0335,
+    "label": "SubOperation dual (u16)"
+  },
+  {
+    "chip": "SubOperation",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0205,
+    "label": "SubOperation spec (u16)"
+  },
+  {
+    "chip": "SubOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "carry_bool",
+    "status": "sat",
+    "time_s": 0.0611,
+    "label": "SubOperation neg drop carry_bool"
+  },
+  {
+    "chip": "SubOperation",
+    "mode": "dual",
+    "assume_u16": false,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0646,
+    "label": "SubOperation weakened (no u16)"
+  },
+  {
+    "chip": "SyscallAddrOperation",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0116,
+    "label": "SyscallAddrOp dual (u16)"
+  },
+  {
+    "chip": "SyscallAddrOperation",
+    "mode": "bounds",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0117,
+    "label": "SyscallAddrOp bounds (u16)"
+  },
+  {
+    "chip": "SyscallAddrOperation",
+    "mode": "bounds",
+    "assume_u16": true,
+    "drop": "range13",
+    "status": "sat",
+    "time_s": 0.0117,
+    "label": "SyscallAddrOp neg drop range13"
+  },
+  {
+    "chip": "SyscallAddrOperation",
+    "mode": "bounds",
+    "assume_u16": true,
+    "drop": "stack_guard",
+    "status": "sat",
+    "time_s": 0.0116,
+    "label": "SyscallAddrOp neg drop stack_guard"
+  },
+  {
+    "chip": "SyscallAddrOperation",
+    "mode": "bounds",
+    "assume_u16": false,
+    "drop": null,
+    "status": "sat",
+    "time_s": 0.0102,
+    "label": "SyscallAddrOp weakened (no u16)"
+  },
+  {
+    "chip": "SP1FieldWordRangeChecker",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0092,
+    "label": "SP1FieldWord dual (u16)"
+  },
+  {
+    "chip": "SP1FieldWordRangeChecker",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0118,
+    "label": "SP1FieldWord spec (u16)"
+  },
+  {
+    "chip": "SP1FieldWordRangeChecker",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": "zero_low",
+    "status": "sat",
+    "time_s": 0.0096,
+    "label": "SP1FieldWord neg drop zero_low"
+  },
+  {
+    "chip": "SP1FieldWordRangeChecker",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": "upper_zero",
+    "status": "sat",
+    "time_s": 0.0096,
+    "label": "SP1FieldWord neg drop upper_zero"
+  },
+  {
+    "chip": "FieldLtCols_Ed25519_32B",
+    "mode": "dual",
+    "assume_u8_lhs": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.2106,
+    "label": "FieldLtCols_32B dual (u8)"
+  },
+  {
+    "chip": "FieldLtCols_Ed25519_32B",
+    "mode": "spec",
+    "assume_u8_lhs": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0447,
+    "label": "FieldLtCols_32B spec (u8)"
+  },
+  {
+    "chip": "FieldLtCols_Ed25519_32B",
+    "mode": "spec",
+    "assume_u8_lhs": true,
+    "drop": "ltu_byte",
+    "status": "sat",
+    "time_s": 0.0324,
+    "label": "FieldLtCols_32B neg drop ltu_byte"
+  },
+  {
+    "chip": "FieldLtCols_Ed25519_32B",
+    "mode": "spec",
+    "assume_u8_lhs": false,
+    "drop": null,
+    "status": "sat",
+    "time_s": 0.0286,
+    "label": "FieldLtCols_32B weakened (no u8)"
+  },
+  {
+    "chip": "FieldOpCols_EvalFieldOp",
+    "mode": "dual",
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0144,
+    "label": "EvalFieldOp dual (u16 wit)"
+  },
+  {
+    "chip": "FieldOpCols_EvalFieldOp",
+    "mode": "spec",
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0169,
+    "label": "EvalFieldOp spec (eval 256 == 0)"
+  },
+  {
+    "chip": "FieldOpCols_EvalFieldOp",
+    "mode": "spec",
+    "drop": "witness_u16",
+    "status": "sat",
+    "time_s": 0.0232,
+    "label": "EvalFieldOp neg drop witness_u16"
+  }
+]

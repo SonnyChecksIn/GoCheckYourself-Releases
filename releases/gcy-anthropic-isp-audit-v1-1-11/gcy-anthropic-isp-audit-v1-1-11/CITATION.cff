@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Clean-room three-kernel audit of Anthropic's isp-hilbert-spaces formalization on l^2"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.1.11"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "Lean 4"
+  - "Invariant Subspace Problem"
+  - "Hilbert space"
+  - "l2"
+  - "formal verification"
+  - "leanchecker"
+  - "nanoda"
+  - "lean4lean"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:ISP-STATEMENT-HILBERT] (PROVED): Anthropic's Lean 4.34.1 formalization genuinely constructs a bounded linear operator on separable infinite-dimensional complex Hilbert space (l^2) with no nontrivial closed invariant subspace (Statement.OnL2, Statement.ISP, Statement.HilbertSpaceForm, and pure-Mathlib wrapper GcyAudit); higher-universe ULift transfer is noted informally.
+  [CLAIM:ISP-THREE-KERNEL-REPLAY] (COMPUTED): Clean-room replay passes lake build (8,941 jobs), leanchecker, lean4export (394,382,141 B / 7,338,917 lines), nanoda_bin (56,579 decls), lean4lean --fresh (785,092 decls), and 55,855-constant BFS cone census with strictly [propext, Classical.choice, Quot.sound], 0 upstream axioms/opaques, and 0 sorryAx.
+  [CLAIM:ISP-NONCLOSED-CONTROLS] (PROVED): Standalone GcyIspNonClosedNegation.lean establishes general Banach lemma GcyNegProof.span_range_not_top and refutes not_GcyStrongerNoClosed via Baire Category Theorem (PROVED); execution rejects GcyIspNegControl.lean (exit 1) when IsClosed is omitted and passes GcyIspNonClosedNegation.lean (exit 0) under strictly [propext, Classical.choice, Quot.sound] (COMPUTED).
+  [CLAIM:ISP-LITERATURE-INCOMPATIBILITY] (CONDITIONAL): Over complex scalars C, Anthropic's formalized theorem and the 2023 positive claims of Enflo (arXiv:2305.15442v2) and Neville (arXiv:2307.08176v2) are logically incompatible, conditional on faithful statement correspondence, authentic replay evidence, and soundness of the formal verification environment.
+  [CLAIM:ISP-OPEN-BOUNDARIES] (OPEN): No port to another proof assistant, journal refereeing of paper.pdf remains OPEN, con-leche/con-ron not installed locally, and compiled PDF sits outside verify.py's automated semantic boundary.
+# GCY-SUMMARY:citation_abs:END
+preferred-citation:
+  type: report
+  title: "Clean-room three-kernel audit of Anthropic's isp-hilbert-spaces formalization on l^2"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Private draft RC (GCY bundle gcy-anthropic-isp-audit-v1.1.11). v1.1.11: verification hardening."

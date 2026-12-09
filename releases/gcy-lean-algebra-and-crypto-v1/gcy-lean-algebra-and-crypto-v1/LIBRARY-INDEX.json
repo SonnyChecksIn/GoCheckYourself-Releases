@@ -1,0 +1,5270 @@
+{
+  "schema_version": "gcy-tier2-lean-library-index-v1",
+  "library_id": "gcy-lean-algebra-and-crypto-v1",
+  "title": "Zero-Mathlib FIPS 180-4 SHA-256 Reductions, Sparse-Polynomial Hitting Sets, Zarankiewicz Certificates, and Brent FMM Checks (Lean 4 Formal Library)",
+  "domain": "Algebra, Finite Geometry, and Formal Verification",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "status": "Staged offline — pending Zenodo release",
+  "generated_utc": "2026-11-29T02:12:40Z",
+  "families": [
+    "CRYPTO-1",
+    "ALG-1",
+    "ALG-2"
+  ],
+  "toolchain": "Zero-Mathlib Lean 4.34.1 (26 modules live-compiled with -DwarningAsError=true, including the full 19-module FIPS 180-4 SHA-256 + NAND CircuitSAT chain and all 4 Zarankiewicz K_{3,3}-free certificates) + archival Mathlib modules (P02/P03 hitting sets and GCY.FMM Brent-equation checks)",
+  "upstream_lean_toolchain": "leanprover/lean4:v4.34.1",
+  "upstream_mathlib_commit": "d13f23b723b8 (for archival Mathlib modules)",
+  "companion_tier1_reports": [],
+  "related_live_deposits": [],
+  "heavy_supplement_note": "Includes 26 live-compiled zero-Mathlib Lean 4.34.1 modules (full 19-module SHA-256 + NAND CircuitSAT reduction using only propext and Quot.sound with zero Classical.choice, 4 Zarankiewicz K_{3,3}-free incidence certificates, HittingCore, LowerLimits, and P02IntegerGcdData), 3 heavy-decide zero-Mathlib hitting-set modules (Hitting.lean, P02v2.lean, P02IntegerData.lean), plus archival Mathlib modules for P02/P03 sparse-polynomial hitting sets and the GCY.FMM Brent-equation verification suite (refactored cleanly from legacy namespace headers; planted damaged-scheme controls and generated P03 split chunks are omitted from the theorem tree). Turing-machine polynomial-time witnesses for the SHA-256 reduction remain explicitly OPEN.",
+  "shoulders_of_giants": [
+    "NIST FIPS 180-4 Secure Hash Standard (SHA-256 specification and test vectors)",
+    "Kazimierz Zarankiewicz (1951) and KST extremal bipartite-graph incidence theory",
+    "Volker Strassen (1969), Julian D. Laderman (1976), Nicolas T. Courtois, Gregory V. Bard, and Daniel Hulme (2011), Alhussein Fawzi et al. (2022), and Novikov et al. / Georgiev et al. (2025, AlphaEvolve) — published matrix-multiplication schemes formally checked by the GCY.FMM Brent verifier",
+    "Lean 4 and Mathlib community contributors"
+  ],
+  "summary": {
+    "lean_file_count": 115,
+    "total_structural_theorem_occurrences": 446,
+    "unique_structural_theorems_qsig": 395,
+    "unique_structural_theorems_ssig": 327,
+    "zero_mathlib_files": 29,
+    "live_compiled_zero_mathlib_files": 26,
+    "live_compiled_zero_mathlib_theorems": 177,
+    "archival_mathlib_files": 86,
+    "sorry_count": 0,
+    "admit_count": 0,
+    "custom_axiom_count": 0,
+    "native_decide_count": 0
+  },
+  "live_compile_groups": [
+    {
+      "group": "CRYPTO-1 FIPS 180-4 SHA-256 + NAND CircuitSAT (Zero-Mathlib, 19 modules)",
+      "modules": [
+        {
+          "rel_path": "lean/Sha256/BooleanLayer.lean",
+          "module_name": "BooleanLayer"
+        },
+        {
+          "rel_path": "lean/Sha256/ShaReference.lean",
+          "module_name": "ShaReference"
+        },
+        {
+          "rel_path": "lean/Sha256/NistVectors.lean",
+          "module_name": "NistVectors"
+        },
+        {
+          "rel_path": "lean/Sha256/NistOneProof.lean",
+          "module_name": "NistOneProof"
+        },
+        {
+          "rel_path": "lean/Sha256/NistTwoProof.lean",
+          "module_name": "NistTwoProof"
+        },
+        {
+          "rel_path": "lean/Sha256/RowFF.lean",
+          "module_name": "RowFF"
+        },
+        {
+          "rel_path": "lean/Sha256/RowFT.lean",
+          "module_name": "RowFT"
+        },
+        {
+          "rel_path": "lean/Sha256/RowTF.lean",
+          "module_name": "RowTF"
+        },
+        {
+          "rel_path": "lean/Sha256/RowTT.lean",
+          "module_name": "RowTT"
+        },
+        {
+          "rel_path": "lean/Sha256/Discharged.lean",
+          "module_name": "Discharged"
+        },
+        {
+          "rel_path": "lean/Sha256/CircuitReduction.lean",
+          "module_name": "CircuitReduction"
+        },
+        {
+          "rel_path": "lean/Sha256/Encoding.lean",
+          "module_name": "Encoding"
+        },
+        {
+          "rel_path": "lean/Sha256/ControlFacts.lean",
+          "module_name": "ControlFacts"
+        },
+        {
+          "rel_path": "lean/Sha256/CodecBase.lean",
+          "module_name": "CodecBase"
+        },
+        {
+          "rel_path": "lean/Sha256/EncodingFaithful.lean",
+          "module_name": "EncodingFaithful"
+        },
+        {
+          "rel_path": "lean/Sha256/SourceCodec.lean",
+          "module_name": "SourceCodec"
+        },
+        {
+          "rel_path": "lean/Sha256/CircuitEvaluation.lean",
+          "module_name": "CircuitEvaluation"
+        },
+        {
+          "rel_path": "lean/Sha256/NumericView.lean",
+          "module_name": "NumericView"
+        },
+        {
+          "rel_path": "lean/Sha256/Main.lean",
+          "module_name": "Main"
+        }
+      ]
+    },
+    {
+      "group": "ALG-1 Zarankiewicz K_{3,3}-Free Certificates (Zero-Mathlib, 4 modules)",
+      "modules": [
+        {
+          "rel_path": "lean/Zarankiewicz/F2_3.lean",
+          "module_name": "F2_3"
+        },
+        {
+          "rel_path": "lean/Zarankiewicz/F2_4.lean",
+          "module_name": "F2_4"
+        },
+        {
+          "rel_path": "lean/Zarankiewicz/Z_16_18_137_v1_block_rebuild.lean",
+          "module_name": "Z_16_18_137_v1_block_rebuild"
+        },
+        {
+          "rel_path": "lean/Zarankiewicz/Z_18_18_150_v1_block_rebuild.lean",
+          "module_name": "Z_18_18_150_v1_block_rebuild"
+        }
+      ]
+    },
+    {
+      "group": "ALG-1 Hitting Sets Core & GCD Data (Zero-Mathlib, 3 modules)",
+      "modules": [
+        {
+          "rel_path": "lean/HittingSetsZeroM/HittingCore.lean",
+          "module_name": "HittingCore"
+        },
+        {
+          "rel_path": "lean/HittingSetsZeroM/LowerLimits.lean",
+          "module_name": "LowerLimits"
+        },
+        {
+          "rel_path": "lean/HittingSetsZeroM/P02IntegerGcdData.lean",
+          "module_name": "P02IntegerGcdData"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rel_path": "lean/FmmBrent/CBH2011.lean",
+      "family_id": "ALG-2",
+      "sha256": "02e6fe1282a3fe3b848da17e0936235d7008b0463c9d14d848b2f329eb07eddb",
+      "bytes": 3146,
+      "lines": 97,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.CBH2011.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.CBH2011.scheme_eq_mul",
+          "sig_sha256": "1f86d9d6972d1d85"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/FMMCore.lean",
+      "family_id": "ALG-2",
+      "sha256": "d4165a9a84e235f836beff13910a237a58739896cac725a0083cc54be5e31833",
+      "bytes": 4381,
+      "lines": 98,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "sum_swap5",
+          "qualified_name": "GCY.FMM.sum_swap5",
+          "sig_sha256": "515b361422bd3a1e"
+        },
+        {
+          "kind": "theorem",
+          "name": "Scheme.eval_eq_mul",
+          "qualified_name": "GCY.FMM.Scheme.eval_eq_mul",
+          "sig_sha256": "c098aa32502aec6e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/FMMCore2.lean",
+      "family_id": "ALG-2",
+      "sha256": "c79f5fd2524d0ca78da459b47ce340d377d4304d0c2a8ddbb2a5b61eeef9b353",
+      "bytes": 3127,
+      "lines": 75,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "sum3_eq",
+          "qualified_name": "GCY.FMM.sum3_eq",
+          "sig_sha256": "711ecc5061ade535"
+        },
+        {
+          "kind": "theorem",
+          "name": "colScheme_brent",
+          "qualified_name": "GCY.FMM.colScheme_brent",
+          "sig_sha256": "298f637f709e2aa1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/FMMCore3.lean",
+      "family_id": "ALG-2",
+      "sha256": "c93bc4c1d9efbea396eea139088e1cdb87794e95e5ae2245f3cb04460ab6206b",
+      "bytes": 2053,
+      "lines": 51,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore2"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "length_decN",
+          "qualified_name": "GCY.FMM.length_decN",
+          "sig_sha256": "089f31d07df0df19"
+        },
+        {
+          "kind": "theorem",
+          "name": "colScheme5_brent",
+          "qualified_name": "GCY.FMM.colScheme5_brent",
+          "sig_sha256": "78f4908b6c3b74ff"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/Laderman.lean",
+      "family_id": "ALG-2",
+      "sha256": "093dba1f77d3fbf0decebd7796189b1d34172b1dc2a802c53ac5ff2e0461af04",
+      "bytes": 3138,
+      "lines": 97,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.Laderman.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.Laderman.scheme_eq_mul",
+          "sig_sha256": "1f86d9d6972d1d85"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/M01run.lean",
+      "family_id": "ALG-2",
+      "sha256": "b991739e06b9a1d75a1d1c6490382093ac6e119dae7dff1cc92e04a88253a9bd",
+      "bytes": 2188,
+      "lines": 79,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.M01run.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.M01run.scheme_eq_mul",
+          "sig_sha256": "e7ba26078067b917"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/M02run.lean",
+      "family_id": "ALG-2",
+      "sha256": "a3bc6475445e5beddce2843b95f657e849fb5548b747e9d85f0826c780abaa1c",
+      "bytes": 3141,
+      "lines": 97,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.M02run.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.M02run.scheme_eq_mul",
+          "sig_sha256": "1f86d9d6972d1d85"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/Matrix/M00_v1.lean",
+      "family_id": "ALG-1",
+      "sha256": "c3a82babec9419d18a63f4d01c4d8b1b26672cab8b3b98dec2aa4547b45918f5",
+      "bytes": 2224,
+      "lines": 67,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.MatrixM00.scheme_eq_mul",
+          "sig_sha256": "f2ab2e620f8305aa"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/Matrix/M01_v1.lean",
+      "family_id": "ALG-1",
+      "sha256": "c4e8105dbfe4297b73526cc23cab28ee2b171c57606fcb10542db841e1c6689f",
+      "bytes": 3490,
+      "lines": 97,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.MatrixM01.scheme_eq_mul",
+          "sig_sha256": "38b8df9e23525125"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/Matrix/M01_v1_r2.lean",
+      "family_id": "ALG-1",
+      "sha256": "05a894c75b3cb39447dc771333a4cbe4183fc465b32e18a58112d874a103c019",
+      "bytes": 2536,
+      "lines": 76,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.MatrixM01R2.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/Matrix/M02_v1_r2.lean",
+      "family_id": "ALG-1",
+      "sha256": "c7b3df074fe8589ab2b5735a6cb94a79455147ec5dd1ae99a2ab48801051dfb2",
+      "bytes": 3611,
+      "lines": 91,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.MatrixM02R2.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/Strassen.lean",
+      "family_id": "ALG-2",
+      "sha256": "2c426d375d700cfc35a4712b48184dbaaf47c4470cfd6bb367a6d76f852f9a3d",
+      "bytes": 1195,
+      "lines": 49,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.Strassen.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.Strassen.scheme_eq_mul",
+          "sig_sha256": "657ec0a34fed78a9"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ae/K_alpha_evolve_2x4x7_m45_mod0.lean",
+      "family_id": "ALG-2",
+      "sha256": "7118c49c74a909582cb5a628bd9e81295c84a4270df0d97cfbb2a17ad685c5d5",
+      "bytes": 8731,
+      "lines": 166,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.K_alpha_evolve_2x4x7_m45_mod0.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.K_alpha_evolve_2x4x7_m45_mod0.scheme_eq_mul",
+          "sig_sha256": "1ca0d66a1c02dab6"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ae/K_alpha_evolve_4x4x5_m61_mod0.lean",
+      "family_id": "ALG-2",
+      "sha256": "ccac1994149bf364eff44a08346057a69b42c85e8e3076a8d7c390d39e794d9f",
+      "bytes": 12616,
+      "lines": 214,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.K_alpha_evolve_4x4x5_m61_mod0.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.K_alpha_evolve_4x4x5_m61_mod0.scheme_eq_mul",
+          "sig_sha256": "35d1ce6fcd9f0199"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ae/K_alpha_evolve_5x5x5_m93_mod0.lean",
+      "family_id": "ALG-2",
+      "sha256": "a79044612007dbfd42e1fba27adb73c799a63318853baac9e4aa489b028a5e78",
+      "bytes": 24093,
+      "lines": 310,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.K_alpha_evolve_5x5x5_m93_mod0.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.K_alpha_evolve_5x5x5_m93_mod0.scheme_eq_mul",
+          "sig_sha256": "11758a8324fb11dc"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ae/Ring_alpha_evolve_2x4x7_m45_mod0.lean",
+      "family_id": "ALG-2",
+      "sha256": "e3f4d246dec98a644b40e519fc85c87331661addc0ce1a86f352cd605645af6c",
+      "bytes": 6904,
+      "lines": 142,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_evolve_2x4x7_m45_mod0.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ae/Ring_alpha_evolve_4x4x5_m61_mod0.lean",
+      "family_id": "ALG-2",
+      "sha256": "04aee266698f0b993d79db2462fe4039bdadd096ff4fa5de881792f098a8ab27",
+      "bytes": 9304,
+      "lines": 180,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_evolve_4x4x5_m61_mod0.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ae/Ring_alpha_evolve_5x5x5_m93_mod0.lean",
+      "family_id": "ALG-2",
+      "sha256": "11e456babfa27dcb7ea26ee8bf96532a8fc4a4a47edce7e58598251b13d41212",
+      "bytes": 14768,
+      "lines": 249,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_evolve_5x5x5_m93_mod0.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x2_m7_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "762a28cc17eef7df9e1e3931b4e950324fd5873cb6758b8d5236243f2b867b99",
+      "bytes": 1271,
+      "lines": 49,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x2_m7_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x2_m7_ZT.scheme_eq_mul",
+          "sig_sha256": "657ec0a34fed78a9"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x3_m11_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "df8f509f22a39649ec7e974b47692a69149206320499221e57ee9c56be4ca7a9",
+      "bytes": 1628,
+      "lines": 61,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x3_m11_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x3_m11_ZT.scheme_eq_mul",
+          "sig_sha256": "deeb01cc39cdd766"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x4_m14_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "8459f75f8dbb77b30f2d7932b269088ae42ad2ffa28ae91955073ad7d90db58b",
+      "bytes": 2002,
+      "lines": 70,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x4_m14_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x4_m14_ZT.scheme_eq_mul",
+          "sig_sha256": "e97c7bbc799cadaa"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x5_m18_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "cbffda4feb519c211be9cbd641959fb851859517d9a295e1cd9f734e5dc71bb3",
+      "bytes": 2548,
+      "lines": 82,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x5_m18_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x2x5_m18_ZT.scheme_eq_mul",
+          "sig_sha256": "2186c1394adeb486"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x3x3_m15_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "d495f77c97e6292a80881699757b5586289386adb93eab716f3933b772aaea57",
+      "bytes": 2135,
+      "lines": 73,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x3x3_m15_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x3x3_m15_ZT.scheme_eq_mul",
+          "sig_sha256": "e7ba26078067b917"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x3x4_m20_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "7326c7bc4c9f553716a90ec522137f1e71e37692b75108d5d25b7e05530a32ad",
+      "bytes": 2865,
+      "lines": 88,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x3x4_m20_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x3x4_m20_ZT.scheme_eq_mul",
+          "sig_sha256": "2b703065438b3425"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x3x5_m25_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "452b26d7158fff0cefee56abfe24529bb2837b3cf862de8ece34674e06633b14",
+      "bytes": 3721,
+      "lines": 103,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x3x5_m25_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x3x5_m25_ZT.scheme_eq_mul",
+          "sig_sha256": "7e7c5d6f1f94a287"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_2x4x4_m26_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "b5c02f36e03c57a9eeb8d1ffc4fa7e5d184960f7fb968288087f52d1ec306be7",
+      "bytes": 3913,
+      "lines": 106,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x4x4_m26_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_2x4x4_m26_ZT.scheme_eq_mul",
+          "sig_sha256": "2e27432332136c14"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_3x3x3_m23_Z.lean",
+      "family_id": "ALG-2",
+      "sha256": "5968909041413734254d11747289379a2ffd02ead14a6afd6189bf7d97da564b",
+      "bytes": 3220,
+      "lines": 97,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_3x3x3_m23_Z.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_3x3x3_m23_Z.scheme_eq_mul",
+          "sig_sha256": "1f86d9d6972d1d85"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_alpha_tensor_3x3x4_m29_Z.lean",
+      "family_id": "ALG-2",
+      "sha256": "4a648e3b6d5e6bd43f4ba3bdbe2f7f7a815b25ea220312c74b633a4ac49b1ca0",
+      "bytes": 4353,
+      "lines": 115,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_3x3x4_m29_Z.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_alpha_tensor_3x3x4_m29_Z.scheme_eq_mul",
+          "sig_sha256": "ef968ef76cd9556f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/pub/R_results_ZT_2x4x4_m26_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "2c9ba4afc678f6c3d9c4516afead5e98c170f2dd07af1a7305833d4fa745e1b8",
+      "bytes": 3937,
+      "lines": 106,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.R_results_ZT_2x4x4_m26_ZT.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.R_results_ZT_2x4x4_m26_ZT.scheme_eq_mul",
+          "sig_sha256": "2e27432332136c14"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/RKron44.lean",
+      "family_id": "ALG-2",
+      "sha256": "1ed511bf794de64466030cbd1aadbbf51117cc0e63c628310a5379adbae7cc68",
+      "bytes": 7111,
+      "lines": 149,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.RKron44.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/RKron66.lean",
+      "family_id": "ALG-2",
+      "sha256": "febd770fbee92edb6c5df53ffb33ffbacdc7dcfb24ef7131c83a8effa078d0e7",
+      "bytes": 24789,
+      "lines": 396,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.RKron66.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring2_alpha_tensor_3x3x3_m23_Z.lean",
+      "family_id": "ALG-2",
+      "sha256": "6b1afab5d90475474d43edf375679f8a156fb57d02bd9581cadcabee2209104e",
+      "bytes": 3715,
+      "lines": 90,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring2_alpha_tensor_3x3x3_m23_Z.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring2_alpha_tensor_3x3x4_m29_Z.lean",
+      "family_id": "ALG-2",
+      "sha256": "fb673bec9c3cc503bb9ed0c062428b4ca9a9e389b9341e4a9442e767853c1833",
+      "bytes": 4459,
+      "lines": 105,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring2_alpha_tensor_3x3x4_m29_Z.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x2_m7_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "3c704d0f94daa88b083e0d8ca47a6ef217e6f802fc86a95999b02301cb3a2193",
+      "bytes": 1876,
+      "lines": 53,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x2x2_m7_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x3_m11_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "dc3185b1a643d246a58ed887b3e00e8cf54770ab940d9a498ff5c4d9c67726c1",
+      "bytes": 2178,
+      "lines": 63,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x2x3_m11_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x4_m14_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "5c96804241acb9b04f4f88682154d566338fcb5cb312085c2abcb96677649e86",
+      "bytes": 2593,
+      "lines": 71,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x2x4_m14_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x5_m18_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "037087c2aa4aada33f2ef516111efec29b181111c5525bb5e8b6ccab3c60d30d",
+      "bytes": 3031,
+      "lines": 81,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x2x5_m18_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x3_m15_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "f7976a046402a42a04822816de671cdc078ba0d332baa9831a7f8209c86e21e4",
+      "bytes": 2704,
+      "lines": 71,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x3x3_m15_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x4_m20_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "d3bee2a8792d7ca538f3461f4f0d82688493055b212a7e20f13bb83c8d7d8525",
+      "bytes": 3295,
+      "lines": 83,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x3x4_m20_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x5_m25_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "6a7f4638bf24ca7145b735e37c6625d3e540a9004e65578e0a4f13137e4bc7f7",
+      "bytes": 3846,
+      "lines": 95,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x3x5_m25_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x4x4_m26_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "912efefc0b8996ae794776507fe04427499c1986429a6476e1ed9ef1bfbc3535",
+      "bytes": 3954,
+      "lines": 95,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_2x4x4_m26_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_3x3x3_m23_Z.lean",
+      "family_id": "ALG-2",
+      "sha256": "9d356d8190b3c63e95e3f096e8e59ec7b0cd4212e03882e724a373113f6aa790",
+      "bytes": 3679,
+      "lines": 90,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_3x3x3_m23_Z.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_alpha_tensor_3x3x4_m29_Z.lean",
+      "family_id": "ALG-2",
+      "sha256": "2b79e29702aaf0e122bbdf1948e597132868737ff43fbc694c97d13bc28cc971",
+      "bytes": 4443,
+      "lines": 105,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_alpha_tensor_3x3x4_m29_Z.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_results_ZT_2x4x4_m26_ZT.lean",
+      "family_id": "ALG-2",
+      "sha256": "8b9a26bc3cdfd39a0517d8cd5d163d32f013115cc970cd08bd933873c14f4e71",
+      "bytes": 4206,
+      "lines": 95,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_results_ZT_2x4x4_m26_ZT.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/ring/Ring_untransposed_2x3x4.lean",
+      "family_id": "ALG-2",
+      "sha256": "fe44563a31aea45b9ad29d924a0ff94abaf8d6d5c931e265c58a5f14820a5afb",
+      "bytes": 3267,
+      "lines": 83,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.Ring.Ring_untransposed_2x3x4.scheme_eq_mul",
+          "sig_sha256": "1084208264147bb1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/tests/Kron44.lean",
+      "family_id": "ALG-2",
+      "sha256": "5e8e5577ece86fa691a24a124a0c26270c84987f756041174a1f890bb64c229f",
+      "bytes": 8863,
+      "lines": 175,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.Kron44.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.Kron44.scheme_eq_mul",
+          "sig_sha256": "4be31dffafded14f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/tests/Kron66.lean",
+      "family_id": "ALG-2",
+      "sha256": "ed19733a80269b4de0f453b274de6a13b6f2b4a4198b79fd09f4635651392c43",
+      "bytes": 56559,
+      "lines": 511,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.Kron66.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.Kron66.scheme_eq_mul",
+          "sig_sha256": "1338593f3dc52118"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/tests/Kron66b.lean",
+      "family_id": "ALG-2",
+      "sha256": "17ed35bc4683eef5ac9e3747aa3e58fedcd09532a28830ea24c648a94e9d4c39",
+      "bytes": 56627,
+      "lines": 514,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "brent",
+          "qualified_name": "GCY.FMM.Kron66b.brent",
+          "sig_sha256": "e96014839c6f31f7"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.Kron66b.scheme_eq_mul",
+          "sig_sha256": "1338593f3dc52118"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/v2/C2Kron44.lean",
+      "family_id": "ALG-2",
+      "sha256": "d36a28f14e5b50ab6a020d1e68fd45cdf0cda54267800f5e7e302cba5b216418",
+      "bytes": 3516,
+      "lines": 72,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore2"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "ok",
+          "qualified_name": "GCY.FMM.C2Kron44.ok",
+          "sig_sha256": "e65f97c327b145fe"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.C2Kron44.scheme_eq_mul",
+          "sig_sha256": "1231615e88a6cefd"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/v2/C2Strassen.lean",
+      "family_id": "ALG-2",
+      "sha256": "99d918de0cf93beffcd5b6efc93ad694a0aeafc0a2668e84f3a9828434d02a22",
+      "bytes": 963,
+      "lines": 36,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore2"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "ok",
+          "qualified_name": "GCY.FMM.C2Strassen.ok",
+          "sig_sha256": "a662b39c6f158318"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.C2Strassen.scheme_eq_mul",
+          "sig_sha256": "2bd83f259962c42f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/v3/C3Kron44.lean",
+      "family_id": "ALG-2",
+      "sha256": "1e1ab5d2c7bbbee97e86e0f3cf489593e810e6f67fe3960146c8a0bb00fa2de0",
+      "bytes": 2576,
+      "lines": 73,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore3"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "ok",
+          "qualified_name": "GCY.FMM.C3Kron44.ok",
+          "sig_sha256": "bf2977e8757209d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.C3Kron44.scheme_eq_mul",
+          "sig_sha256": "e08be574b8b2f43b"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/FmmBrent/v3/C3Strassen.lean",
+      "family_id": "ALG-2",
+      "sha256": "a15cacf0f870ee40b0af74f39cbd3a0802c97e7be3f3c405712e86d632f4d2d1",
+      "bytes": 1006,
+      "lines": 37,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "FMMCore3"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "ok",
+          "qualified_name": "GCY.FMM.C3Strassen.ok",
+          "sig_sha256": "38681f004f6351dd"
+        },
+        {
+          "kind": "theorem",
+          "name": "scheme_eq_mul",
+          "qualified_name": "GCY.FMM.C3Strassen.scheme_eq_mul",
+          "sig_sha256": "d7032f6a8fecddcc"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P02Certificates.lean",
+      "family_id": "ALG-1",
+      "sha256": "1de76289f1aa682c9de86f63de30beace9d28a54d60a28a269ff7d48e4975c67",
+      "bytes": 63844,
+      "lines": 234,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P02Defs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "certificates_checked",
+          "qualified_name": "P02.certificates_checked",
+          "sig_sha256": "c9dd89df723ef238"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificates_valid",
+          "qualified_name": "P02.certificates_valid",
+          "sig_sha256": "7938edf1f594b2cc"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificates_cover",
+          "qualified_name": "P02.certificates_cover",
+          "sig_sha256": "8e0dae6d765b24f7"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P02Classification.lean",
+      "family_id": "ALG-1",
+      "sha256": "c2d24f2cdaf3301f048d09b9e28df2a49f6878c19ac0490ac7d0648d6b1a487d",
+      "bytes": 3536,
+      "lines": 89,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P02Proof"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "bad2",
+          "qualified_name": "P02.bad2",
+          "sig_sha256": "4a086ee03d031e5a"
+        },
+        {
+          "kind": "theorem",
+          "name": "bad3",
+          "qualified_name": "P02.bad3",
+          "sig_sha256": "1eac9dd670f6c983"
+        },
+        {
+          "kind": "theorem",
+          "name": "bad5",
+          "qualified_name": "P02.bad5",
+          "sig_sha256": "05cd4292ae48eb8e"
+        },
+        {
+          "kind": "theorem",
+          "name": "bad7",
+          "qualified_name": "P02.bad7",
+          "sig_sha256": "af1f95d2baad7850"
+        },
+        {
+          "kind": "theorem",
+          "name": "bad11",
+          "qualified_name": "P02.bad11",
+          "sig_sha256": "6b205942b399c993"
+        },
+        {
+          "kind": "theorem",
+          "name": "scale_nonzero",
+          "qualified_name": "P02.scale_nonzero",
+          "sig_sha256": "100cbc423c628078"
+        },
+        {
+          "kind": "theorem",
+          "name": "characteristic_classification",
+          "qualified_name": "P02.characteristic_classification",
+          "sig_sha256": "9ebf1a395deb09ac"
+        },
+        {
+          "kind": "theorem",
+          "name": "ring_characteristic_classification",
+          "qualified_name": "P02.ring_characteristic_classification",
+          "sig_sha256": "e5aea54543b9e9fd"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P02Defs.lean",
+      "family_id": "ALG-1",
+      "sha256": "c0120d15372e22471f8e3fa0a1508c5134f102e3694b4b09c29367821baa6dca",
+      "bytes": 2217,
+      "lines": 58,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.CharP.Basic",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.IntervalCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "entry_cast",
+          "qualified_name": "P02.entry_cast",
+          "sig_sha256": "c4796d707a57aada"
+        },
+        {
+          "kind": "theorem",
+          "name": "monomials_injective",
+          "qualified_name": "P02.monomials_injective",
+          "sig_sha256": "34a2fbcc4217a08a"
+        },
+        {
+          "kind": "theorem",
+          "name": "monomial_domain",
+          "qualified_name": "P02.monomial_domain",
+          "sig_sha256": "a0458e6775b654e4"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P02FiveTerm.lean",
+      "family_id": "ALG-1",
+      "sha256": "caa46415992ae43b9c03c5b7386334196b57c029950c74139dcee187a137018f",
+      "bytes": 1149,
+      "lines": 33,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P02Classification"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 2,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "five_term_obstruction",
+          "qualified_name": "P02.five_term_obstruction",
+          "sig_sha256": "32141353d199853d"
+        },
+        {
+          "kind": "theorem",
+          "name": "five_term_factorization",
+          "qualified_name": "P02.five_term_factorization",
+          "sig_sha256": "8092fc234f3058c5"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P02Proof.lean",
+      "family_id": "ALG-1",
+      "sha256": "bfbbdc44d9078b0cadedd8487129c8e750afc29841458c214c73c7d61685db07",
+      "bytes": 4552,
+      "lines": 104,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P02Certificates"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 7,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "certificate_sound",
+          "qualified_name": "P02.certificate_sound",
+          "sig_sha256": "02da303977c53e78"
+        },
+        {
+          "kind": "theorem",
+          "name": "ordered_block_kernel",
+          "qualified_name": "P02.ordered_block_kernel",
+          "sig_sha256": "43db335410cc5aeb"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_of_scale_ne_zero",
+          "qualified_name": "P02.hits_of_scale_ne_zero",
+          "sig_sha256": "dc949af75287eef5"
+        },
+        {
+          "kind": "theorem",
+          "name": "sparse_cast",
+          "qualified_name": "P02.sparse_cast",
+          "sig_sha256": "6ecc17ca1381a016"
+        },
+        {
+          "kind": "theorem",
+          "name": "sparse_of_support",
+          "qualified_name": "P02.sparse_of_support",
+          "sig_sha256": "dc598f8960912c77"
+        },
+        {
+          "kind": "theorem",
+          "name": "value_cast",
+          "qualified_name": "P02.value_cast",
+          "sig_sha256": "d3af84e8b49697cd"
+        },
+        {
+          "kind": "theorem",
+          "name": "bad_of_integer_witness",
+          "qualified_name": "P02.bad_of_integer_witness",
+          "sig_sha256": "7e1b581e77789166"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Defs.lean",
+      "family_id": "ALG-1",
+      "sha256": "0835c45ec12fc6abdae221abd47f051686eeb33848007b5773e49d1663ab6557",
+      "bytes": 1681,
+      "lines": 42,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P02Defs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "entry_cast",
+          "qualified_name": "P03.entry_cast",
+          "sig_sha256": "c7eae49d8e1fb30b"
+        },
+        {
+          "kind": "theorem",
+          "name": "monomials_injective",
+          "qualified_name": "P03.monomials_injective",
+          "sig_sha256": "34a2fbcc4217a08a"
+        },
+        {
+          "kind": "theorem",
+          "name": "monomial_domain",
+          "qualified_name": "P03.monomial_domain",
+          "sig_sha256": "a0458e6775b654e4"
+        },
+        {
+          "kind": "theorem",
+          "name": "value_eq_mulVec",
+          "qualified_name": "P03.value_eq_mulVec",
+          "sig_sha256": "402e773578ad2ae8"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Exclusion.lean",
+      "family_id": "ALG-1",
+      "sha256": "3fb6c47007c23e0344d555c346e6e1f5dbf6b32a5e7451f12d86a8f142520a5c",
+      "bytes": 2840,
+      "lines": 83,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionCoverage00",
+        "P03ExclusionCoverage01",
+        "P03ExclusionCoverage02",
+        "P03ExclusionCoverage03",
+        "P03ExclusionCoverage04",
+        "P03ExclusionCoverage05",
+        "P03ExclusionCoverage06",
+        "P03ExclusionCoverage07",
+        "P03ExclusionCoverage08",
+        "P03ExclusionCoverage09"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "partCoverage_bounded",
+          "qualified_name": "P03.Exclusion.partCoverage_bounded",
+          "sig_sha256": "360fc373d0c800a7"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificates_cover",
+          "qualified_name": "P03.Exclusion.certificates_cover",
+          "sig_sha256": "62d9c659a98c4205"
+        },
+        {
+          "kind": "theorem",
+          "name": "sorted_not_hits",
+          "qualified_name": "P03.Exclusion.sorted_not_hits",
+          "sig_sha256": "3f809e393d2d3222"
+        },
+        {
+          "kind": "theorem",
+          "name": "no_five_in_grid",
+          "qualified_name": "P03.Exclusion.no_five_in_grid",
+          "sig_sha256": "e1de053428d066b8"
+        },
+        {
+          "kind": "theorem",
+          "name": "minimum_six",
+          "qualified_name": "P03.Exclusion.minimum_six",
+          "sig_sha256": "2aa9830dfa8ea388"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionCoverageDefs.lean",
+      "family_id": "ALG-1",
+      "sha256": "2a88fa0f3bd394af9936ac6fc76df97e1a155e3f5da0a4c951fc988e8e100576",
+      "bytes": 3884,
+      "lines": 84,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionData00",
+        "P03ExclusionData01",
+        "P03ExclusionData02",
+        "P03ExclusionData03",
+        "P03ExclusionData04",
+        "P03ExclusionData05",
+        "P03ExclusionData06",
+        "P03ExclusionData07",
+        "P03ExclusionData08",
+        "P03ExclusionData09",
+        "P03ExclusionData10",
+        "P03ExclusionData11",
+        "P03ExclusionData12",
+        "P03ExclusionData13",
+        "P03ExclusionFast",
+        "P03ExclusionTransport"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "append_valid",
+          "qualified_name": "P03.Exclusion.append_valid",
+          "sig_sha256": "40c3607e3a023d7e"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificates_valid",
+          "qualified_name": "P03.Exclusion.certificates_valid",
+          "sig_sha256": "4cea93d822c05020"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_partCertificates",
+          "qualified_name": "P03.Exclusion.mem_partCertificates",
+          "sig_sha256": "2623c0a06e24c0e2"
+        },
+        {
+          "kind": "theorem",
+          "name": "choicesPart_cover",
+          "qualified_name": "P03.Exclusion.choicesPart_cover",
+          "sig_sha256": "8be182c1081cefa5"
+        },
+        {
+          "kind": "theorem",
+          "name": "eligible_first_small",
+          "qualified_name": "P03.Exclusion.eligible_first_small",
+          "sig_sha256": "bb4172b5e63af95a"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData00.lean",
+      "family_id": "ALG-1",
+      "sha256": "6baa5ff43e3bfe4373a5a6861aaf1e1e97ea130226fde1e9014c2983e48169ec",
+      "bytes": 96372,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk00_valid",
+          "qualified_name": "P03.Exclusion.chunk00_valid",
+          "sig_sha256": "9ccb38e7f382b4f3"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData01.lean",
+      "family_id": "ALG-1",
+      "sha256": "ddc9775f3a99cfef35262c4223bdad931732122d6c4d6543b8b66a542fc3c2fa",
+      "bytes": 96680,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk01_valid",
+          "qualified_name": "P03.Exclusion.chunk01_valid",
+          "sig_sha256": "e948dd292718ccc8"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData02.lean",
+      "family_id": "ALG-1",
+      "sha256": "69f9bdfe69418d638b99f8c1b3c12d9e7173e5774b8ff3d1ec4a40c1ed13036d",
+      "bytes": 97288,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk02_valid",
+          "qualified_name": "P03.Exclusion.chunk02_valid",
+          "sig_sha256": "8c73f6451a4d110e"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData03.lean",
+      "family_id": "ALG-1",
+      "sha256": "cf03b1cce9deffff08f7e64050816282f7d3c8df99efd12da5c0e800c589e4d1",
+      "bytes": 96613,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk03_valid",
+          "qualified_name": "P03.Exclusion.chunk03_valid",
+          "sig_sha256": "f1564cfc15a04ebe"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData04.lean",
+      "family_id": "ALG-1",
+      "sha256": "ac18a665a19c0c6332f7f2cb33ea394da36341ceb72a57c36a3c1979db1fe594",
+      "bytes": 97257,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk04_valid",
+          "qualified_name": "P03.Exclusion.chunk04_valid",
+          "sig_sha256": "d47b9f3576771c88"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData05.lean",
+      "family_id": "ALG-1",
+      "sha256": "8a25335618f43f10d50ed440cb50805d29a290bbd20810f2311e0e18d01486b6",
+      "bytes": 96605,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk05_valid",
+          "qualified_name": "P03.Exclusion.chunk05_valid",
+          "sig_sha256": "9b78144d3f49c8c7"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData06.lean",
+      "family_id": "ALG-1",
+      "sha256": "1d8cb0b2c4788b4e4398692108e9c1dc16ada77cf397fb66b63bd31e7d5e23bd",
+      "bytes": 97063,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk06_valid",
+          "qualified_name": "P03.Exclusion.chunk06_valid",
+          "sig_sha256": "639eb9af312e2124"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData07.lean",
+      "family_id": "ALG-1",
+      "sha256": "8e1586c1e810a316fb49289ad56542ef508a4adefbbc6192a38adda909e9207c",
+      "bytes": 97007,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk07_valid",
+          "qualified_name": "P03.Exclusion.chunk07_valid",
+          "sig_sha256": "15878c8f5a442dbf"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData08.lean",
+      "family_id": "ALG-1",
+      "sha256": "4090f6f82f53470da4194476653bb87219a9d5872c25d671eac6bd1c76fc6d36",
+      "bytes": 97207,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk08_valid",
+          "qualified_name": "P03.Exclusion.chunk08_valid",
+          "sig_sha256": "09eb66546f9d4aff"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData09.lean",
+      "family_id": "ALG-1",
+      "sha256": "4c67232553eb63f5520f3d4db4dcc14a3f3f6a2951cfdd9306db9cd0d4c00a81",
+      "bytes": 97003,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk09_valid",
+          "qualified_name": "P03.Exclusion.chunk09_valid",
+          "sig_sha256": "d0dd57bafea59bbd"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData10.lean",
+      "family_id": "ALG-1",
+      "sha256": "be2dee19684f11c783bf1b4c0cf35891927d5e29e82b49b879e47352516d5779",
+      "bytes": 97346,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk10_valid",
+          "qualified_name": "P03.Exclusion.chunk10_valid",
+          "sig_sha256": "5dc0a4b6030f7c12"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData11.lean",
+      "family_id": "ALG-1",
+      "sha256": "849ffb265690e89334de24cd95a5800965b8eb1aa9467460647c4b169ad8a5f9",
+      "bytes": 97943,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk11_valid",
+          "qualified_name": "P03.Exclusion.chunk11_valid",
+          "sig_sha256": "a61ac05d1c839869"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData12.lean",
+      "family_id": "ALG-1",
+      "sha256": "287b27e0c4b3fe1e71700add6a148fbacf0c2d3b17921d08e94483e9da11a8c1",
+      "bytes": 97977,
+      "lines": 1013,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk12_valid",
+          "qualified_name": "P03.Exclusion.chunk12_valid",
+          "sig_sha256": "91d8e1e4254493bb"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionData13.lean",
+      "family_id": "ALG-1",
+      "sha256": "4848dc25a87274da3c49b2a0712e1e538b3bccead43a7fa724d97b625338a46f",
+      "bytes": 31690,
+      "lines": 333,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "chunk13_valid",
+          "qualified_name": "P03.Exclusion.chunk13_valid",
+          "sig_sha256": "78b2e77a9bb743a5"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionDefs.lean",
+      "family_id": "ALG-1",
+      "sha256": "cdb105f1b23533fe82f8a04f69161dda5bd03fb15d206ea79383544ab4c4e05a",
+      "bytes": 3203,
+      "lines": 79,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03Prelaunch"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "obstruction_sound",
+          "qualified_name": "P03.Exclusion.obstruction_sound",
+          "sig_sha256": "80dc943b4b62da26"
+        },
+        {
+          "kind": "theorem",
+          "name": "choices_cover",
+          "qualified_name": "P03.Exclusion.choices_cover",
+          "sig_sha256": "6dfda881bebe225f"
+        },
+        {
+          "kind": "theorem",
+          "name": "eligible_of_hits",
+          "qualified_name": "P03.Exclusion.eligible_of_hits",
+          "sig_sha256": "b97f7f362d9ec92f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionFast.lean",
+      "family_id": "ALG-1",
+      "sha256": "17a798ef75538b60264e64ed90c160c02afbee9b30065db0d6287edce4ad2663",
+      "bytes": 2204,
+      "lines": 52,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "finite_pair_rule",
+          "qualified_name": "P03.Exclusion.finite_pair_rule",
+          "sig_sha256": "93105e388d08ccac"
+        },
+        {
+          "kind": "theorem",
+          "name": "pair_rule",
+          "qualified_name": "P03.Exclusion.pair_rule",
+          "sig_sha256": "79fff605b4300bc3"
+        },
+        {
+          "kind": "theorem",
+          "name": "positive_image_card",
+          "qualified_name": "P03.Exclusion.positive_image_card",
+          "sig_sha256": "6648c089421aa30c"
+        },
+        {
+          "kind": "theorem",
+          "name": "eligible_fast",
+          "qualified_name": "P03.Exclusion.eligible_fast",
+          "sig_sha256": "f8d99cc7a52e0878"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExclusionTransport.lean",
+      "family_id": "ALG-1",
+      "sha256": "1b770a7137c8baa0ab7b128e76ffad65c3baae403a2848cd17735872de2b3cf0",
+      "bytes": 1420,
+      "lines": 40,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExclusionDefs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "sorted_choice_of_hits",
+          "qualified_name": "P03.Exclusion.sorted_choice_of_hits",
+          "sig_sha256": "5455b4be0ed0f097"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03ExtensionData.lean",
+      "family_id": "ALG-1",
+      "sha256": "2d6ba8ad095ee629df5b7b055e0e8fbf62da965946ef86103e82b16b52ef4a9e",
+      "bytes": 70389,
+      "lines": 301,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03Repair"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 11,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "base_checked",
+          "qualified_name": "P03.base_checked",
+          "sig_sha256": "31bc74f953a6916d"
+        },
+        {
+          "kind": "theorem",
+          "name": "base_valid",
+          "qualified_name": "P03.base_valid",
+          "sig_sha256": "4b19332993adb0cb"
+        },
+        {
+          "kind": "theorem",
+          "name": "base_covers",
+          "qualified_name": "P03.base_covers",
+          "sig_sha256": "2ca7c68d7766382e"
+        },
+        {
+          "kind": "theorem",
+          "name": "kernels_checked",
+          "qualified_name": "P03.kernels_checked",
+          "sig_sha256": "eb85ea17c3f204f6"
+        },
+        {
+          "kind": "theorem",
+          "name": "kernels_valid",
+          "qualified_name": "P03.kernels_valid",
+          "sig_sha256": "9ac66eb4036880ee"
+        },
+        {
+          "kind": "theorem",
+          "name": "good_checked_0",
+          "qualified_name": "P03.good_checked_0",
+          "sig_sha256": "0e7bddfb7a62f5fc"
+        },
+        {
+          "kind": "theorem",
+          "name": "good_valid_0",
+          "qualified_name": "P03.good_valid_0",
+          "sig_sha256": "9e340d583a64a1c8"
+        },
+        {
+          "kind": "theorem",
+          "name": "good_checked_17",
+          "qualified_name": "P03.good_checked_17",
+          "sig_sha256": "17f2dab3071a7ce2"
+        },
+        {
+          "kind": "theorem",
+          "name": "good_valid_17",
+          "qualified_name": "P03.good_valid_17",
+          "sig_sha256": "77239dfa21b9f43f"
+        },
+        {
+          "kind": "theorem",
+          "name": "good_checked_19",
+          "qualified_name": "P03.good_checked_19",
+          "sig_sha256": "5c7efd037254c768"
+        },
+        {
+          "kind": "theorem",
+          "name": "good_valid_19",
+          "qualified_name": "P03.good_valid_19",
+          "sig_sha256": "034b65707881350f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Extensions.lean",
+      "family_id": "ALG-1",
+      "sha256": "d49881118356281080270458f862d25e2356b7772ff21ac62f6a80cd80d02dc6",
+      "bytes": 2651,
+      "lines": 60,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExtensionData"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "extension_hits_of_good",
+          "qualified_name": "P03.extension_hits_of_good",
+          "sig_sha256": "d42e69471b1d4b59"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_extensions_char0",
+          "qualified_name": "P03.all_extensions_char0",
+          "sig_sha256": "eef7ad960074dd6c"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_extensions_char17",
+          "qualified_name": "P03.all_extensions_char17",
+          "sig_sha256": "99191edba76f4e4a"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_extensions_char19",
+          "qualified_name": "P03.all_extensions_char19",
+          "sig_sha256": "71e17b36bfa8c2fe"
+        },
+        {
+          "kind": "theorem",
+          "name": "common_six_point_construction",
+          "qualified_name": "P03.common_six_point_construction",
+          "sig_sha256": "4eb42438fe514654"
+        },
+        {
+          "kind": "theorem",
+          "name": "common_six_in_grid",
+          "qualified_name": "P03.common_six_in_grid",
+          "sig_sha256": "d0c2da006bcd0718"
+        },
+        {
+          "kind": "theorem",
+          "name": "success_list_counts",
+          "qualified_name": "P03.success_list_counts",
+          "sig_sha256": "ed3d59a01e4bc2ef"
+        },
+        {
+          "kind": "theorem",
+          "name": "rational_success_grid_description",
+          "qualified_name": "P03.rational_success_grid_description",
+          "sig_sha256": "c3b7676a9b57325f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Failure.lean",
+      "family_id": "ALG-1",
+      "sha256": "39e47b8c7eefbc314a59627854697dd4388cde894e98dbb3bc1f6002efffcd5e",
+      "bytes": 1373,
+      "lines": 36,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03Extensions"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "failure_sound",
+          "qualified_name": "P03.failure_sound",
+          "sig_sha256": "6366a127d80eb57f"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Minimum.lean",
+      "family_id": "ALG-1",
+      "sha256": "8d5ebeaa729f69c85896c6d0fcbf9f08dc3e06b189603e0d8f2cbf5d2a45035b",
+      "bytes": 1771,
+      "lines": 45,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03Exclusion",
+        "P03OutcomeClassification",
+        "P03Rational"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 5,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "exact_minimum_char0",
+          "qualified_name": "P03.exact_minimum_char0",
+          "sig_sha256": "4840deea82005291"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_minimum_modular",
+          "qualified_name": "P03.exact_minimum_modular",
+          "sig_sha256": "ddfafdf15a393c7a"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_minimum_char17",
+          "qualified_name": "P03.exact_minimum_char17",
+          "sig_sha256": "a216e31b8be40f06"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_minimum_char19",
+          "qualified_name": "P03.exact_minimum_char19",
+          "sig_sha256": "fc6db959d65c8b94"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_minimum_targets",
+          "qualified_name": "P03.exact_minimum_targets",
+          "sig_sha256": "0c59c79e95c6eda8"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03OutcomeClassification.lean",
+      "family_id": "ALG-1",
+      "sha256": "6ba81c08ded347aa581de82d29e18999b2f1e0443a9cebf472ae1f569a8abc4d",
+      "bytes": 5990,
+      "lines": 114,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03Failure"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "failures_checked_0",
+          "qualified_name": "P03.failures_checked_0",
+          "sig_sha256": "fbd549e40172fb68"
+        },
+        {
+          "kind": "theorem",
+          "name": "outcomes_cover_0",
+          "qualified_name": "P03.outcomes_cover_0",
+          "sig_sha256": "a237061801e0ff57"
+        },
+        {
+          "kind": "theorem",
+          "name": "extensions_iff_char0",
+          "qualified_name": "P03.extensions_iff_char0",
+          "sig_sha256": "ad91d46799bad16d"
+        },
+        {
+          "kind": "theorem",
+          "name": "failures_checked_17",
+          "qualified_name": "P03.failures_checked_17",
+          "sig_sha256": "654c0efc7a770d8d"
+        },
+        {
+          "kind": "theorem",
+          "name": "outcomes_cover_17",
+          "qualified_name": "P03.outcomes_cover_17",
+          "sig_sha256": "71b25c06a301d679"
+        },
+        {
+          "kind": "theorem",
+          "name": "extensions_iff_char17",
+          "qualified_name": "P03.extensions_iff_char17",
+          "sig_sha256": "180568fb0b8d3202"
+        },
+        {
+          "kind": "theorem",
+          "name": "failures_checked_19",
+          "qualified_name": "P03.failures_checked_19",
+          "sig_sha256": "a3818912743a9442"
+        },
+        {
+          "kind": "theorem",
+          "name": "outcomes_cover_19",
+          "qualified_name": "P03.outcomes_cover_19",
+          "sig_sha256": "15f060e02c7e7345"
+        },
+        {
+          "kind": "theorem",
+          "name": "extensions_iff_char19",
+          "qualified_name": "P03.extensions_iff_char19",
+          "sig_sha256": "c50fee40f15f50c4"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Prelaunch.lean",
+      "family_id": "ALG-1",
+      "sha256": "c3294b5ca17ded599009f1d9a6309a1e06a4699becde097a10779c77b5798bbd",
+      "bytes": 10840,
+      "lines": 264,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+        "Mathlib.LinearAlgebra.Matrix.ToLin",
+        "P03Defs"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 17,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "baseline_inverse",
+          "qualified_name": "P03.baseline_inverse",
+          "sig_sha256": "62f821e945777c1f"
+        },
+        {
+          "kind": "theorem",
+          "name": "baseline_hits_of_six_ne_zero",
+          "qualified_name": "P03.baseline_hits_of_six_ne_zero",
+          "sig_sha256": "ac30fc299f85fd34"
+        },
+        {
+          "kind": "theorem",
+          "name": "baseline_hits",
+          "qualified_name": "P03.baseline_hits",
+          "sig_sha256": "c186c332796d9de5"
+        },
+        {
+          "kind": "theorem",
+          "name": "baseline_in_grid",
+          "qualified_name": "P03.baseline_in_grid",
+          "sig_sha256": "bad6e10b44c1a577"
+        },
+        {
+          "kind": "theorem",
+          "name": "embedCoeffs_apply",
+          "qualified_name": "P03.embedCoeffs_apply",
+          "sig_sha256": "d25927abd1ced3c9"
+        },
+        {
+          "kind": "theorem",
+          "name": "embedCoeffs_sparse",
+          "qualified_name": "P03.embedCoeffs_sparse",
+          "sig_sha256": "aae5f089068c60d5"
+        },
+        {
+          "kind": "theorem",
+          "name": "value_embedCoeffs",
+          "qualified_name": "P03.value_embedCoeffs",
+          "sig_sha256": "88b81f13c0373f59"
+        },
+        {
+          "kind": "theorem",
+          "name": "selected_kernel_zero",
+          "qualified_name": "P03.selected_kernel_zero",
+          "sig_sha256": "30c1976b0500e3ce"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_minimum_five",
+          "qualified_name": "P03.hits_minimum_five",
+          "sig_sha256": "f8bdf81ae98ec724"
+        },
+        {
+          "kind": "theorem",
+          "name": "selected_linear_injective",
+          "qualified_name": "P03.selected_linear_injective",
+          "sig_sha256": "e4dcd587d9eefeb7"
+        },
+        {
+          "kind": "theorem",
+          "name": "selected_row_nonzero",
+          "qualified_name": "P03.selected_row_nonzero",
+          "sig_sha256": "8c78458ddcf9327d"
+        },
+        {
+          "kind": "theorem",
+          "name": "five_rows_x_ne_zero",
+          "qualified_name": "P03.five_rows_x_ne_zero",
+          "sig_sha256": "95ecb85c3d12788b"
+        },
+        {
+          "kind": "theorem",
+          "name": "five_rows_y_ne_zero",
+          "qualified_name": "P03.five_rows_y_ne_zero",
+          "sig_sha256": "fe0adc537a85429b"
+        },
+        {
+          "kind": "theorem",
+          "name": "five_rows_positive",
+          "qualified_name": "P03.five_rows_positive",
+          "sig_sha256": "4327074f5ffb5be3"
+        },
+        {
+          "kind": "theorem",
+          "name": "distinct_x_at_least_four",
+          "qualified_name": "P03.distinct_x_at_least_four",
+          "sig_sha256": "ddc2cf012beb0014"
+        },
+        {
+          "kind": "theorem",
+          "name": "distinct_y_at_least_four",
+          "qualified_name": "P03.distinct_y_at_least_four",
+          "sig_sha256": "d27741dc54d42ab9"
+        },
+        {
+          "kind": "theorem",
+          "name": "five_rows_injective",
+          "qualified_name": "P03.five_rows_injective",
+          "sig_sha256": "6cc3bf5c46907370"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Rational.lean",
+      "family_id": "ALG-1",
+      "sha256": "6672fbfc24ff613fe3be15ad09ea09d63929ecf5240b739a7ddc7a414f8cefdb",
+      "bytes": 2412,
+      "lines": 51,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03RationalData"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "rational_certificate_sound",
+          "qualified_name": "P03.rational_certificate_sound",
+          "sig_sha256": "0efcb4d879bfbde8"
+        },
+        {
+          "kind": "theorem",
+          "name": "five_point_char0",
+          "qualified_name": "P03.five_point_char0",
+          "sig_sha256": "f6294167147598e1"
+        },
+        {
+          "kind": "theorem",
+          "name": "minimum_char0",
+          "qualified_name": "P03.minimum_char0",
+          "sig_sha256": "2019c3b93a9f5601"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03RationalData.lean",
+      "family_id": "ALG-1",
+      "sha256": "9dfd62ef36837493af4aa7864107ea852004aec183cca4d9edc21ada85bd3eb2",
+      "bytes": 49123,
+      "lines": 274,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P03ExtensionData"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "rational_checked",
+          "qualified_name": "P03.rational_checked",
+          "sig_sha256": "de491ff19db8b8d4"
+        },
+        {
+          "kind": "theorem",
+          "name": "rational_supports_match",
+          "qualified_name": "P03.rational_supports_match",
+          "sig_sha256": "83140f390905ca0d"
+        },
+        {
+          "kind": "theorem",
+          "name": "rational_valid",
+          "qualified_name": "P03.rational_valid",
+          "sig_sha256": "cfd8c0276bd9f47b"
+        },
+        {
+          "kind": "theorem",
+          "name": "rational_in_grid",
+          "qualified_name": "P03.rational_in_grid",
+          "sig_sha256": "0d57199c9c9c93eb"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsMathlib/P03Repair.lean",
+      "family_id": "ALG-1",
+      "sha256": "41ab4dce65c2e8d27f9bc70e0231d69a9d435a9ee9f1b5659c037522058c008e",
+      "bytes": 7096,
+      "lines": 158,
+      "zero_mathlib": false,
+      "live_compile_target": false,
+      "compilation_tier": "archival_mathlib",
+      "imports": [
+        "P02Classification",
+        "P03Prelaunch"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "hits_of_support_kernels",
+          "qualified_name": "P03.hits_of_support_kernels",
+          "sig_sha256": "fa7d44fd349074b7"
+        },
+        {
+          "kind": "theorem",
+          "name": "repair_kernel",
+          "qualified_name": "P03.repair_kernel",
+          "sig_sha256": "c43e2820c7823cbe"
+        },
+        {
+          "kind": "theorem",
+          "name": "base_certificate_sound",
+          "qualified_name": "P03.base_certificate_sound",
+          "sig_sha256": "093fc5a04e289f4a"
+        },
+        {
+          "kind": "theorem",
+          "name": "repaired_certificate_sound",
+          "qualified_name": "P03.repaired_certificate_sound",
+          "sig_sha256": "66de251d212728bd"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsZeroM/Hitting.lean",
+      "family_id": "ALG-1",
+      "sha256": "93b7a463fb420c96e047055426d59607f1c2fe39b818adce4ad05e497335df23",
+      "bytes": 75476,
+      "lines": 1135,
+      "zero_mathlib": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_zero_mathlib_heavy_decide",
+      "imports": [],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 27,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "S_congr",
+          "qualified_name": "GCY.S_congr",
+          "sig_sha256": "f2b0ba76f3ff10fa"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_zero",
+          "qualified_name": "GCY.S_zero",
+          "sig_sha256": "81bbfc65d50df923"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_add",
+          "qualified_name": "GCY.S_add",
+          "sig_sha256": "e00ce697ad9eaa39"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_sub",
+          "qualified_name": "GCY.S_sub",
+          "sig_sha256": "c6bd301b66cec057"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_mul_left",
+          "qualified_name": "GCY.S_mul_left",
+          "sig_sha256": "114bf916abc2cfcb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_comm",
+          "qualified_name": "GCY.S_comm",
+          "sig_sha256": "2c6def061cddb2fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_dvd",
+          "qualified_name": "GCY.S_dvd",
+          "sig_sha256": "68997a10c401233c"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_delta",
+          "qualified_name": "GCY.S_delta",
+          "sig_sha256": "76221d6f8ca300fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "inv_sound",
+          "qualified_name": "GCY.inv_sound",
+          "sig_sha256": "c23c1a5d8b93254b"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_cand",
+          "qualified_name": "GCY.mem_cand",
+          "sig_sha256": "5ae70010cf7df5f0"
+        },
+        {
+          "kind": "theorem",
+          "name": "strictInc_of_pairwise",
+          "qualified_name": "GCY.strictInc_of_pairwise",
+          "sig_sha256": "c64d60f7c75dcf47"
+        },
+        {
+          "kind": "theorem",
+          "name": "checkInv_sound",
+          "qualified_name": "GCY.checkInv_sound",
+          "sig_sha256": "5571af776041baae"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "c21c1a43e338e869"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "b2326a5e1812730f"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_of_check",
+          "qualified_name": "GCY.hits_of_check",
+          "sig_sha256": "a6b7358dd3ba1d12"
+        },
+        {
+          "kind": "theorem",
+          "name": "P00_q_prime",
+          "qualified_name": "GCY.P00_q_prime",
+          "sig_sha256": "c147f986201c644c"
+        },
+        {
+          "kind": "theorem",
+          "name": "P00_check",
+          "qualified_name": "GCY.P00_check",
+          "sig_sha256": "5aa9d3cdcbaf9860"
+        },
+        {
+          "kind": "theorem",
+          "name": "P00_hits",
+          "qualified_name": "GCY.P00_hits",
+          "sig_sha256": "405404018ab6889c"
+        },
+        {
+          "kind": "theorem",
+          "name": "P01_q_prime",
+          "qualified_name": "GCY.P01_q_prime",
+          "sig_sha256": "d3fb5188de718253"
+        },
+        {
+          "kind": "theorem",
+          "name": "P01_check",
+          "qualified_name": "GCY.P01_check",
+          "sig_sha256": "0a67852844599f16"
+        },
+        {
+          "kind": "theorem",
+          "name": "P01_hits",
+          "qualified_name": "GCY.P01_hits",
+          "sig_sha256": "38f46a4d722d1b2c"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_q_prime",
+          "qualified_name": "GCY.P02_q_prime",
+          "sig_sha256": "25b82e28ac47c6d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_check",
+          "qualified_name": "GCY.P02_check",
+          "sig_sha256": "0df0c8d002e1ed61"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_hits",
+          "qualified_name": "GCY.P02_hits",
+          "sig_sha256": "8a054f40f220729b"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_q_prime",
+          "qualified_name": "GCY.P02X_q_prime",
+          "sig_sha256": "3e72697b972145c9"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_check",
+          "qualified_name": "GCY.P02X_check",
+          "sig_sha256": "d1a380789694e8c5"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_hits",
+          "qualified_name": "GCY.P02X_hits",
+          "sig_sha256": "f67ba49990cc4246"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsZeroM/HittingCore.lean",
+      "family_id": "ALG-1",
+      "sha256": "8e0ae1005ff6304bd412df39bb1ac1263b04293f4b1108949965e246e9f32e83",
+      "bytes": 10208,
+      "lines": 260,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 15,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "S_congr",
+          "qualified_name": "GCY.S_congr",
+          "sig_sha256": "f2b0ba76f3ff10fa"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_zero",
+          "qualified_name": "GCY.S_zero",
+          "sig_sha256": "81bbfc65d50df923"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_add",
+          "qualified_name": "GCY.S_add",
+          "sig_sha256": "e00ce697ad9eaa39"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_sub",
+          "qualified_name": "GCY.S_sub",
+          "sig_sha256": "c6bd301b66cec057"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_mul_left",
+          "qualified_name": "GCY.S_mul_left",
+          "sig_sha256": "114bf916abc2cfcb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_comm",
+          "qualified_name": "GCY.S_comm",
+          "sig_sha256": "2c6def061cddb2fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_dvd",
+          "qualified_name": "GCY.S_dvd",
+          "sig_sha256": "68997a10c401233c"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_delta",
+          "qualified_name": "GCY.S_delta",
+          "sig_sha256": "76221d6f8ca300fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "inv_sound",
+          "qualified_name": "GCY.inv_sound",
+          "sig_sha256": "c23c1a5d8b93254b"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_cand",
+          "qualified_name": "GCY.mem_cand",
+          "sig_sha256": "5ae70010cf7df5f0"
+        },
+        {
+          "kind": "theorem",
+          "name": "strictInc_of_pairwise",
+          "qualified_name": "GCY.strictInc_of_pairwise",
+          "sig_sha256": "c64d60f7c75dcf47"
+        },
+        {
+          "kind": "theorem",
+          "name": "checkInv_sound",
+          "qualified_name": "GCY.checkInv_sound",
+          "sig_sha256": "5571af776041baae"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "c21c1a43e338e869"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "b2326a5e1812730f"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_of_check",
+          "qualified_name": "GCY.hits_of_check",
+          "sig_sha256": "a6b7358dd3ba1d12"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsZeroM/LowerLimits.lean",
+      "family_id": "ALG-1",
+      "sha256": "4e22a9b1cdff87f0ffb78af34ebbd1e81c9d437fd3471339aacc770008bf5e85",
+      "bytes": 14596,
+      "lines": 348,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 18,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "S_congr",
+          "qualified_name": "GCY.S_congr",
+          "sig_sha256": "f2b0ba76f3ff10fa"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_zero",
+          "qualified_name": "GCY.S_zero",
+          "sig_sha256": "81bbfc65d50df923"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_add",
+          "qualified_name": "GCY.S_add",
+          "sig_sha256": "e00ce697ad9eaa39"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_sub",
+          "qualified_name": "GCY.S_sub",
+          "sig_sha256": "c6bd301b66cec057"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_mul_left",
+          "qualified_name": "GCY.S_mul_left",
+          "sig_sha256": "114bf916abc2cfcb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_comm",
+          "qualified_name": "GCY.S_comm",
+          "sig_sha256": "2c6def061cddb2fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_dvd",
+          "qualified_name": "GCY.S_dvd",
+          "sig_sha256": "68997a10c401233c"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_delta",
+          "qualified_name": "GCY.S_delta",
+          "sig_sha256": "76221d6f8ca300fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "inv_sound",
+          "qualified_name": "GCY.inv_sound",
+          "sig_sha256": "c23c1a5d8b93254b"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_cand",
+          "qualified_name": "GCY.mem_cand",
+          "sig_sha256": "5ae70010cf7df5f0"
+        },
+        {
+          "kind": "theorem",
+          "name": "strictInc_of_pairwise",
+          "qualified_name": "GCY.strictInc_of_pairwise",
+          "sig_sha256": "c64d60f7c75dcf47"
+        },
+        {
+          "kind": "theorem",
+          "name": "checkInv_sound",
+          "qualified_name": "GCY.checkInv_sound",
+          "sig_sha256": "5571af776041baae"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "c21c1a43e338e869"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "b2326a5e1812730f"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_of_check",
+          "qualified_name": "GCY.hits_of_check",
+          "sig_sha256": "a6b7358dd3ba1d12"
+        },
+        {
+          "kind": "theorem",
+          "name": "P00_lower",
+          "qualified_name": "GCY.P00_lower",
+          "sig_sha256": "9b5be263af20e6d6"
+        },
+        {
+          "kind": "theorem",
+          "name": "P01_two",
+          "qualified_name": "GCY.P01_two",
+          "sig_sha256": "966ac1ed4f8fe403"
+        },
+        {
+          "kind": "theorem",
+          "name": "P01_lower",
+          "qualified_name": "GCY.P01_lower",
+          "sig_sha256": "2f649ace33cb74a1"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsZeroM/P02IntegerData.lean",
+      "family_id": "ALG-1",
+      "sha256": "6d9abee9c2345899778d4064d6370fba6c385a72dac3401fb6b0e889fe50aea8",
+      "bytes": 11930,
+      "lines": 95,
+      "zero_mathlib": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_zero_mathlib_heavy_decide",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "enumeration_sizes",
+          "qualified_name": "P02IntegerData.enumeration_sizes",
+          "sig_sha256": "03f6f18b243564e9"
+        },
+        {
+          "kind": "theorem",
+          "name": "raw_minor_data",
+          "qualified_name": "P02IntegerData.raw_minor_data",
+          "sig_sha256": "2758574dbce2538e"
+        },
+        {
+          "kind": "theorem",
+          "name": "raw_gcd_data",
+          "qualified_name": "P02IntegerData.raw_gcd_data",
+          "sig_sha256": "55084cdb0ba77881"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_gcds_positive",
+          "qualified_name": "P02IntegerData.all_gcds_positive",
+          "sig_sha256": "5ea73c31701e2e6b"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_gcds_divide_common_multiple",
+          "qualified_name": "P02IntegerData.all_gcds_divide_common_multiple",
+          "sig_sha256": "dcb7870d26378518"
+        },
+        {
+          "kind": "theorem",
+          "name": "common_multiple_factorization",
+          "qualified_name": "P02IntegerData.common_multiple_factorization",
+          "sig_sha256": "3a7b3bb38ccbd37c"
+        },
+        {
+          "kind": "theorem",
+          "name": "each_exceptional_prime_occurs",
+          "qualified_name": "P02IntegerData.each_exceptional_prime_occurs",
+          "sig_sha256": "519401eb569f968b"
+        },
+        {
+          "kind": "theorem",
+          "name": "raw_data_certificate",
+          "qualified_name": "P02IntegerData.raw_data_certificate",
+          "sig_sha256": "63677d953f7fa588"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsZeroM/P02IntegerGcdData.lean",
+      "family_id": "ALG-1",
+      "sha256": "9e3ee0789f5343ef418c6e112a12b31e90a001cbc72204248c2c62d5fe31f34d",
+      "bytes": 10136,
+      "lines": 52,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 7,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "data_shape",
+          "qualified_name": "P02IntegerGcdData.data_shape",
+          "sig_sha256": "798f20b3e776b330"
+        },
+        {
+          "kind": "theorem",
+          "name": "raw_gcd_data",
+          "qualified_name": "P02IntegerGcdData.raw_gcd_data",
+          "sig_sha256": "55084cdb0ba77881"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_gcds_positive",
+          "qualified_name": "P02IntegerGcdData.all_gcds_positive",
+          "sig_sha256": "5ea73c31701e2e6b"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_gcds_divide_common_multiple",
+          "qualified_name": "P02IntegerGcdData.all_gcds_divide_common_multiple",
+          "sig_sha256": "dcb7870d26378518"
+        },
+        {
+          "kind": "theorem",
+          "name": "common_multiple_factorization",
+          "qualified_name": "P02IntegerGcdData.common_multiple_factorization",
+          "sig_sha256": "3a7b3bb38ccbd37c"
+        },
+        {
+          "kind": "theorem",
+          "name": "each_exceptional_prime_occurs",
+          "qualified_name": "P02IntegerGcdData.each_exceptional_prime_occurs",
+          "sig_sha256": "519401eb569f968b"
+        },
+        {
+          "kind": "theorem",
+          "name": "raw_gcd_certificate",
+          "qualified_name": "P02IntegerGcdData.raw_gcd_certificate",
+          "sig_sha256": "ee1ecee8407e9768"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/HittingSetsZeroM/P02v2.lean",
+      "family_id": "ALG-1",
+      "sha256": "b7b63e74a0bf75ac69f229b532e92ef3dff731a9b5655c034e78672e757cd56d",
+      "bytes": 155677,
+      "lines": 2339,
+      "zero_mathlib": true,
+      "live_compile_target": false,
+      "compilation_tier": "archival_zero_mathlib_heavy_decide",
+      "imports": [],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 32,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "S_congr",
+          "qualified_name": "GCY.S_congr",
+          "sig_sha256": "f2b0ba76f3ff10fa"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_zero",
+          "qualified_name": "GCY.S_zero",
+          "sig_sha256": "81bbfc65d50df923"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_add",
+          "qualified_name": "GCY.S_add",
+          "sig_sha256": "e00ce697ad9eaa39"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_sub",
+          "qualified_name": "GCY.S_sub",
+          "sig_sha256": "c6bd301b66cec057"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_mul_left",
+          "qualified_name": "GCY.S_mul_left",
+          "sig_sha256": "114bf916abc2cfcb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_comm",
+          "qualified_name": "GCY.S_comm",
+          "sig_sha256": "2c6def061cddb2fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_dvd",
+          "qualified_name": "GCY.S_dvd",
+          "sig_sha256": "68997a10c401233c"
+        },
+        {
+          "kind": "theorem",
+          "name": "S_delta",
+          "qualified_name": "GCY.S_delta",
+          "sig_sha256": "76221d6f8ca300fb"
+        },
+        {
+          "kind": "theorem",
+          "name": "inv_sound",
+          "qualified_name": "GCY.inv_sound",
+          "sig_sha256": "c23c1a5d8b93254b"
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_cand",
+          "qualified_name": "GCY.mem_cand",
+          "sig_sha256": "5ae70010cf7df5f0"
+        },
+        {
+          "kind": "theorem",
+          "name": "strictInc_of_pairwise",
+          "qualified_name": "GCY.strictInc_of_pairwise",
+          "sig_sha256": "c64d60f7c75dcf47"
+        },
+        {
+          "kind": "theorem",
+          "name": "checkInv_sound",
+          "qualified_name": "GCY.checkInv_sound",
+          "sig_sha256": "5571af776041baae"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "c21c1a43e338e869"
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_mem",
+          "qualified_name": "GCY.getD_mem",
+          "sig_sha256": "b2326a5e1812730f"
+        },
+        {
+          "kind": "theorem",
+          "name": "hits_of_check",
+          "qualified_name": "GCY.hits_of_check",
+          "sig_sha256": "a6b7358dd3ba1d12"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_q_prime",
+          "qualified_name": "GCY.P02_q_prime",
+          "sig_sha256": "25b82e28ac47c6d3"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_check",
+          "qualified_name": "GCY.P02_check",
+          "sig_sha256": "0df0c8d002e1ed61"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_hits",
+          "qualified_name": "GCY.P02_hits",
+          "sig_sha256": "8a054f40f220729b"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_q_prime",
+          "qualified_name": "GCY.P02X_q_prime",
+          "sig_sha256": "3e72697b972145c9"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_check",
+          "qualified_name": "GCY.P02X_check",
+          "sig_sha256": "d1a380789694e8c5"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_hits",
+          "qualified_name": "GCY.P02X_hits",
+          "sig_sha256": "f67ba49990cc4246"
+        },
+        {
+          "kind": "theorem",
+          "name": "pairwise_of_strictInc",
+          "qualified_name": "GCY.pairwise_of_strictInc",
+          "sig_sha256": "ce321c4023a69e9d"
+        },
+        {
+          "kind": "theorem",
+          "name": "not_hits_of_witOK",
+          "qualified_name": "GCY.not_hits_of_witOK",
+          "sig_sha256": "5aa691a40bc8ceed"
+        },
+        {
+          "kind": "theorem",
+          "name": "not_hits_of_witAll",
+          "qualified_name": "GCY.not_hits_of_witAll",
+          "sig_sha256": "a264fe6d62abb454"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_result",
+          "qualified_name": "GCY.P02_result",
+          "sig_sha256": "2d32e87716cb3b1a"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_result",
+          "qualified_name": "GCY.P02X_result",
+          "sig_sha256": "3fd2e5bc58177c55"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_four17_check",
+          "qualified_name": "GCY.P02_four17_check",
+          "sig_sha256": "5c783fc8efab831b"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_four19_check",
+          "qualified_name": "GCY.P02X_four19_check",
+          "sig_sha256": "c3e1cc757af8958d"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_four17_count",
+          "qualified_name": "GCY.P02_four17_count",
+          "sig_sha256": "0f77ac2fcf146af4"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_four19_count",
+          "qualified_name": "GCY.P02X_four19_count",
+          "sig_sha256": "4f743bfdd5585fe0"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02_four17_fail",
+          "qualified_name": "GCY.P02_four17_fail",
+          "sig_sha256": "13eaeccef451262b"
+        },
+        {
+          "kind": "theorem",
+          "name": "P02X_four19_fail",
+          "qualified_name": "GCY.P02X_four19_fail",
+          "sig_sha256": "622e1db7ce90f3d2"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/BooleanLayer.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "57357e3b36f62aababa0a349e08793e853e6b04dd801aa03c18f4c8ac9d8b33e",
+      "bytes": 10407,
+      "lines": 280,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Init"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 25,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "nand_diag",
+          "qualified_name": "GCY.ShaReference.nand_diag",
+          "sig_sha256": "d55677ddc7c37c01"
+        },
+        {
+          "kind": "theorem",
+          "name": "double_not",
+          "qualified_name": "GCY.ShaReference.double_not",
+          "sig_sha256": "cecd474c21794842"
+        },
+        {
+          "kind": "theorem",
+          "name": "nand_and",
+          "qualified_name": "GCY.ShaReference.nand_and",
+          "sig_sha256": "fc4d2714151fda97"
+        },
+        {
+          "kind": "theorem",
+          "name": "nand_or",
+          "qualified_name": "GCY.ShaReference.nand_or",
+          "sig_sha256": "50bfd70b9f8c0046"
+        },
+        {
+          "kind": "theorem",
+          "name": "variable_pair",
+          "qualified_name": "GCY.ShaReference.variable_pair",
+          "sig_sha256": "dfe743d65b0a8070"
+        },
+        {
+          "kind": "theorem",
+          "name": "closing_forces_true",
+          "qualified_name": "GCY.ShaReference.closing_forces_true",
+          "sig_sha256": "38d8942df630d1b7"
+        },
+        {
+          "kind": "theorem",
+          "name": "closing_true",
+          "qualified_name": "GCY.ShaReference.closing_true",
+          "sig_sha256": "4971926f7a440a13"
+        },
+        {
+          "kind": "theorem",
+          "name": "triple_no_self",
+          "qualified_name": "GCY.ShaReference.triple_no_self",
+          "sig_sha256": "76010a662472c600"
+        },
+        {
+          "kind": "theorem",
+          "name": "extend_solution",
+          "qualified_name": "GCY.ShaReference.extend_solution",
+          "sig_sha256": "be0a262cf8276a3f"
+        },
+        {
+          "kind": "theorem",
+          "name": "helper_neg",
+          "qualified_name": "GCY.ShaReference.helper_neg",
+          "sig_sha256": "e5e68cf79bb02b85"
+        },
+        {
+          "kind": "theorem",
+          "name": "helper_copy",
+          "qualified_name": "GCY.ShaReference.helper_copy",
+          "sig_sha256": "376061a1138be615"
+        },
+        {
+          "kind": "theorem",
+          "name": "project_solution",
+          "qualified_name": "GCY.ShaReference.project_solution",
+          "sig_sha256": "24ee5e064a97b9e9"
+        },
+        {
+          "kind": "theorem",
+          "name": "project_extend",
+          "qualified_name": "GCY.ShaReference.project_extend",
+          "sig_sha256": "6dba44f81abca041"
+        },
+        {
+          "kind": "theorem",
+          "name": "extend_project",
+          "qualified_name": "GCY.ShaReference.extend_project",
+          "sig_sha256": "92b362fad8ff1f93"
+        },
+        {
+          "kind": "theorem",
+          "name": "triple_exists_iff",
+          "qualified_name": "GCY.ShaReference.triple_exists_iff",
+          "sig_sha256": "45ae86d9b94936e8"
+        },
+        {
+          "kind": "theorem",
+          "name": "decode_solution",
+          "qualified_name": "GCY.ShaReference.decode_solution",
+          "sig_sha256": "78f25513085d2e76"
+        },
+        {
+          "kind": "theorem",
+          "name": "decode_lift_at",
+          "qualified_name": "GCY.ShaReference.decode_lift_at",
+          "sig_sha256": "86a0057c69b67d8d"
+        },
+        {
+          "kind": "theorem",
+          "name": "lift_solution",
+          "qualified_name": "GCY.ShaReference.lift_solution",
+          "sig_sha256": "d93506bec2af183e"
+        },
+        {
+          "kind": "theorem",
+          "name": "decode_lift",
+          "qualified_name": "GCY.ShaReference.decode_lift",
+          "sig_sha256": "a686956fdafc110d"
+        },
+        {
+          "kind": "theorem",
+          "name": "lift_decode",
+          "qualified_name": "GCY.ShaReference.lift_decode",
+          "sig_sha256": "22ac338ad227e346"
+        },
+        {
+          "kind": "theorem",
+          "name": "hash_exists_iff",
+          "qualified_name": "GCY.ShaReference.hash_exists_iff",
+          "sig_sha256": "0d09c8d8f54d4acf"
+        },
+        {
+          "kind": "theorem",
+          "name": "observed_table_law",
+          "qualified_name": "GCY.ShaReference.observed_table_law",
+          "sig_sha256": "5b47cf7338c23bce"
+        },
+        {
+          "kind": "theorem",
+          "name": "sha_rows_all",
+          "qualified_name": "GCY.ShaReference.sha_rows_all",
+          "sig_sha256": "2842e7a308494ae3"
+        },
+        {
+          "kind": "theorem",
+          "name": "actual_sha_law",
+          "qualified_name": "GCY.ShaReference.actual_sha_law",
+          "sig_sha256": "fe8b4150de8d79c0"
+        },
+        {
+          "kind": "theorem",
+          "name": "actual_sha_no_self_equivalence",
+          "qualified_name": "GCY.ShaReference.actual_sha_no_self_equivalence",
+          "sig_sha256": "37a44c19b3bb0120"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/CircuitEvaluation.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "2d211ef09616e4e2227d43f7cb279d3100d127ec5174ad88eb9b5a26cef7bd18",
+      "bytes": 2884,
+      "lines": 75,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "SourceCodec"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 4,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "eval_input",
+          "qualified_name": "GCY.ShaHardness.eval_input",
+          "sig_sha256": "e4179665dcf49e3f"
+        },
+        {
+          "kind": "theorem",
+          "name": "eval_gate",
+          "qualified_name": "GCY.ShaHardness.eval_gate",
+          "sig_sha256": "fa1c9fee34221b2d"
+        },
+        {
+          "kind": "theorem",
+          "name": "assignment_eval_unique",
+          "qualified_name": "GCY.ShaHardness.assignment_eval_unique",
+          "sig_sha256": "c08811f099ac76c5"
+        },
+        {
+          "kind": "theorem",
+          "name": "circuitSAT_eval_iff",
+          "qualified_name": "GCY.ShaHardness.circuitSAT_eval_iff",
+          "sig_sha256": "54088a8798c7d1f4"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/CircuitReduction.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "7f4fbe4b92c78e8de4b07afe4f613d51fbce585afb2b7885c59497293531cd56",
+      "bytes": 5182,
+      "lines": 151,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Discharged",
+        "Lean"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "wireNode_input",
+          "qualified_name": "GCY.ShaHardness.wireNode_input",
+          "sig_sha256": "953a74038cb752bc"
+        },
+        {
+          "kind": "theorem",
+          "name": "wireNode_gate",
+          "qualified_name": "GCY.ShaHardness.wireNode_gate",
+          "sig_sha256": "8c31e646aff722ea"
+        },
+        {
+          "kind": "theorem",
+          "name": "values_wire",
+          "qualified_name": "GCY.ShaHardness.values_wire",
+          "sig_sha256": "1be5ed9f7f49f51d"
+        },
+        {
+          "kind": "theorem",
+          "name": "circuit_to_boolean",
+          "qualified_name": "GCY.ShaHardness.circuit_to_boolean",
+          "sig_sha256": "1f97a350bbaa3026"
+        },
+        {
+          "kind": "theorem",
+          "name": "boolean_to_circuit",
+          "qualified_name": "GCY.ShaHardness.boolean_to_circuit",
+          "sig_sha256": "aead2831f073c903"
+        },
+        {
+          "kind": "theorem",
+          "name": "circuit_boolean_iff",
+          "qualified_name": "GCY.ShaHardness.circuit_boolean_iff",
+          "sig_sha256": "95fb48cc2623b6ad"
+        },
+        {
+          "kind": "theorem",
+          "name": "compile_no_self",
+          "qualified_name": "GCY.ShaHardness.compile_no_self",
+          "sig_sha256": "bacce60ff6cfd8b4"
+        },
+        {
+          "kind": "theorem",
+          "name": "compile_correct",
+          "qualified_name": "GCY.ShaHardness.compile_correct",
+          "sig_sha256": "0661d1eaeac83bb5"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/CodecBase.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "ce8f37ae1ba576a0b7aee112930a94b7a7947e33691f2b2814021a9c9c7a62d8",
+      "bytes": 3578,
+      "lines": 91,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "ControlFacts"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "unary_succ",
+          "qualified_name": "GCY.ShaHardness.unary_succ",
+          "sig_sha256": "cc6406ab91118960"
+        },
+        {
+          "kind": "theorem",
+          "name": "readUnary_append",
+          "qualified_name": "GCY.ShaHardness.readUnary_append",
+          "sig_sha256": "601050793b47d783"
+        },
+        {
+          "kind": "theorem",
+          "name": "readUnary_unary",
+          "qualified_name": "GCY.ShaHardness.readUnary_unary",
+          "sig_sha256": "43299c0e5cfee777"
+        },
+        {
+          "kind": "theorem",
+          "name": "readPairs_append",
+          "qualified_name": "GCY.ShaHardness.readPairs_append",
+          "sig_sha256": "453c492c17aa9562"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeCircuit_pairs",
+          "qualified_name": "GCY.ShaHardness.encodeCircuit_pairs",
+          "sig_sha256": "400b397b2cd66dca"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeRecord_pairs",
+          "qualified_name": "GCY.ShaHardness.encodeRecord_pairs",
+          "sig_sha256": "81f86c2cbecf79a6"
+        },
+        {
+          "kind": "theorem",
+          "name": "circuit_fields_roundtrip",
+          "qualified_name": "GCY.ShaHardness.circuit_fields_roundtrip",
+          "sig_sha256": "137b00103d4d6f9c"
+        },
+        {
+          "kind": "theorem",
+          "name": "record_fields_roundtrip",
+          "qualified_name": "GCY.ShaHardness.record_fields_roundtrip",
+          "sig_sha256": "eaf490497e2ccfe2"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/ControlFacts.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "4b41da80552db09a36f9d9cd7bdda03e195aad0a1bd4b2d1647aa6cbab581a5a",
+      "bytes": 2572,
+      "lines": 70,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Encoding"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 6,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "compile_correct_for",
+          "qualified_name": "GCY.ShaHardness.compile_correct_for",
+          "sig_sha256": "4ae774eb9827c478"
+        },
+        {
+          "kind": "theorem",
+          "name": "wrongQ_zero_bit",
+          "qualified_name": "GCY.ShaHardness.wrongQ_zero_bit",
+          "sig_sha256": "b684d136413b4d49"
+        },
+        {
+          "kind": "theorem",
+          "name": "wrongQ_every_network_consistent",
+          "qualified_name": "GCY.ShaHardness.wrongQ_every_network_consistent",
+          "sig_sha256": "5f3c5475a9ad7ae3"
+        },
+        {
+          "kind": "theorem",
+          "name": "falseCircuit_unsat",
+          "qualified_name": "GCY.ShaHardness.falseCircuit_unsat",
+          "sig_sha256": "275eff88f50a6732"
+        },
+        {
+          "kind": "theorem",
+          "name": "wrongQ_reduction_false",
+          "qualified_name": "GCY.ShaHardness.wrongQ_reduction_false",
+          "sig_sha256": "dc74a5e489369e3a"
+        },
+        {
+          "kind": "theorem",
+          "name": "compile_strict_correct",
+          "qualified_name": "GCY.ShaHardness.compile_strict_correct",
+          "sig_sha256": "4d26f24a9ed591a6"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/Discharged.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "ad29dbb989a48acedfa74f715a469bd9226a01d0976dd32e40a60b254eadfc5d",
+      "bytes": 1026,
+      "lines": 34,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "NistOneProof",
+        "NistTwoProof",
+        "RowFF",
+        "RowFT",
+        "RowTF",
+        "RowTT"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 3,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "reference_rows",
+          "qualified_name": "GCY.Sha256Reference.reference_rows",
+          "sig_sha256": "10cff76c2c21bdcf"
+        },
+        {
+          "kind": "theorem",
+          "name": "reference_nand_law",
+          "qualified_name": "GCY.Sha256Reference.reference_nand_law",
+          "sig_sha256": "3555e8e7cff3ba04"
+        },
+        {
+          "kind": "theorem",
+          "name": "sha256_no_self_equivalence",
+          "qualified_name": "GCY.Sha256Reference.sha256_no_self_equivalence",
+          "sig_sha256": "b14793871858a821"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/Encoding.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "5293b0e2640f83617d008cfa1218cb49da20eaf856dbab5d52018ac32622e379",
+      "bytes": 5266,
+      "lines": 143,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "CircuitReduction"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 13,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "unary_length",
+          "qualified_name": "GCY.ShaHardness.unary_length",
+          "sig_sha256": "09163aac6f164eaa"
+        },
+        {
+          "kind": "theorem",
+          "name": "allNodes_length",
+          "qualified_name": "GCY.ShaHardness.allNodes_length",
+          "sig_sha256": "cabe1f9ac191cdc1"
+        },
+        {
+          "kind": "theorem",
+          "name": "flatMap_const_length",
+          "qualified_name": "GCY.ShaHardness.flatMap_const_length",
+          "sig_sha256": "56025b9fa651e4d7"
+        },
+        {
+          "kind": "theorem",
+          "name": "allRecords_length",
+          "qualified_name": "GCY.ShaHardness.allRecords_length",
+          "sig_sha256": "7536e0f00e95f905"
+        },
+        {
+          "kind": "theorem",
+          "name": "nodeId_lt",
+          "qualified_name": "GCY.ShaHardness.nodeId_lt",
+          "sig_sha256": "a4a86433315cc35e"
+        },
+        {
+          "kind": "theorem",
+          "name": "roleId_lt",
+          "qualified_name": "GCY.ShaHardness.roleId_lt",
+          "sig_sha256": "5d7c74e39123159a"
+        },
+        {
+          "kind": "theorem",
+          "name": "recordId_lt",
+          "qualified_name": "GCY.ShaHardness.recordId_lt",
+          "sig_sha256": "99049378e12506de"
+        },
+        {
+          "kind": "theorem",
+          "name": "inputSize_lower",
+          "qualified_name": "GCY.ShaHardness.inputSize_lower",
+          "sig_sha256": "40906f242d50f90f"
+        },
+        {
+          "kind": "theorem",
+          "name": "flatMap_length_le",
+          "qualified_name": "GCY.ShaHardness.flatMap_length_le",
+          "sig_sha256": "c2ea32be9a67c0a0"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeRecord_length_le",
+          "qualified_name": "GCY.ShaHardness.encodeRecord_length_le",
+          "sig_sha256": "95711cf14dca439a"
+        },
+        {
+          "kind": "theorem",
+          "name": "compile_record_count",
+          "qualified_name": "GCY.ShaHardness.compile_record_count",
+          "sig_sha256": "31500e775ceaddf3"
+        },
+        {
+          "kind": "theorem",
+          "name": "count_le_input",
+          "qualified_name": "GCY.ShaHardness.count_le_input",
+          "sig_sha256": "79f342b0f583a323"
+        },
+        {
+          "kind": "theorem",
+          "name": "outputSize_polynomial",
+          "qualified_name": "GCY.ShaHardness.outputSize_polynomial",
+          "sig_sha256": "5e08f3e1908a56e3"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/EncodingFaithful.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "455d94c7b10478ceaa53fac26ed1eda4afd40f57bec4205e79bf5285700a6726",
+      "bytes": 3202,
+      "lines": 85,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "CodecBase"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 11,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "nodeId_injective",
+          "qualified_name": "GCY.ShaHardness.nodeId_injective",
+          "sig_sha256": "a0c2f55fffe253bc"
+        },
+        {
+          "kind": "theorem",
+          "name": "roleId_injective",
+          "qualified_name": "GCY.ShaHardness.roleId_injective",
+          "sig_sha256": "f24caf5e795591c9"
+        },
+        {
+          "kind": "theorem",
+          "name": "recordId_injective",
+          "qualified_name": "GCY.ShaHardness.recordId_injective",
+          "sig_sha256": "8f2d94e883a4fc63"
+        },
+        {
+          "kind": "theorem",
+          "name": "allNodes_mem",
+          "qualified_name": "GCY.ShaHardness.allNodes_mem",
+          "sig_sha256": "455900fe17f0f23f"
+        },
+        {
+          "kind": "theorem",
+          "name": "allRoles_mem",
+          "qualified_name": "GCY.ShaHardness.allRoles_mem",
+          "sig_sha256": "82f16e0e2785ab27"
+        },
+        {
+          "kind": "theorem",
+          "name": "allRecords_mem",
+          "qualified_name": "GCY.ShaHardness.allRecords_mem",
+          "sig_sha256": "d711e6105780a443"
+        },
+        {
+          "kind": "theorem",
+          "name": "same_record_pairs",
+          "qualified_name": "GCY.ShaHardness.same_record_pairs",
+          "sig_sha256": "c5644981f6b592ee"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeRecord_injective",
+          "qualified_name": "GCY.ShaHardness.encodeRecord_injective",
+          "sig_sha256": "a84cfc1cfaa99904"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeRecord_language",
+          "qualified_name": "GCY.ShaHardness.encodeRecord_language",
+          "sig_sha256": "b8f0d93e80fa5309"
+        },
+        {
+          "kind": "theorem",
+          "name": "encoded_compile_correct",
+          "qualified_name": "GCY.ShaHardness.encoded_compile_correct",
+          "sig_sha256": "c7295abb3ff7d517"
+        },
+        {
+          "kind": "theorem",
+          "name": "encoded_compile_size",
+          "qualified_name": "GCY.ShaHardness.encoded_compile_size",
+          "sig_sha256": "b01b925af4aa81b7"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/Main.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "2ad2115defb33a9361c52582ceb2a6cde567b5f0b36c9ae25f5b59c2bb1f4f73",
+      "bytes": 1563,
+      "lines": 42,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "NumericView"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "bit_selected_sha_reduction_certificate",
+          "qualified_name": "GCY.ShaHardness.bit_selected_sha_reduction_certificate",
+          "sig_sha256": "cb9386e1ef2b826d"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/NistOneProof.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "25295b5aee5aa7e0c1ced52eae037fdfbdfe0e1da5ad526a04b1a02557869835",
+      "bytes": 314,
+      "lines": 8,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "NistVectors"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "nist_one_correct",
+          "qualified_name": "GCY.Sha256Reference.nist_one_correct",
+          "sig_sha256": "3e5b99b452786a94"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/NistTwoProof.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "a3bccf7a70a851d49a8995c103e1762488dacd7acdac61d1eeb3a9c6a1a5ddbb",
+      "bytes": 298,
+      "lines": 8,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "NistVectors"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "nist_two_correct",
+          "qualified_name": "GCY.Sha256Reference.nist_two_correct",
+          "sig_sha256": "ce049e8749619602"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/NistVectors.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "7b14fea0c5055c5e636add9ff4d5bd90ca6701b4e84eb9eb05a8a4346ab311ae",
+      "bytes": 809,
+      "lines": 17,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "ShaReference"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/Sha256/NumericView.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "9c5d1fee24f6343964b7d4c85ef50ed2e7df4f87b5f27aefae800ded9faf9c0e",
+      "bytes": 4076,
+      "lines": 107,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "CircuitEvaluation"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "decodeNode_id",
+          "qualified_name": "GCY.ShaHardness.decodeNode_id",
+          "sig_sha256": "e640799b5919a405"
+        },
+        {
+          "kind": "theorem",
+          "name": "decodeRole_id",
+          "qualified_name": "GCY.ShaHardness.decodeRole_id",
+          "sig_sha256": "7ce1b3663ed6982b"
+        },
+        {
+          "kind": "theorem",
+          "name": "decodeRecord_id",
+          "qualified_name": "GCY.ShaHardness.decodeRecord_id",
+          "sig_sha256": "2a6fd519153d0afd"
+        },
+        {
+          "kind": "theorem",
+          "name": "decodeRecord_recordFin",
+          "qualified_name": "GCY.ShaHardness.decodeRecord_recordFin",
+          "sig_sha256": "51a2a4c7a94384d0"
+        },
+        {
+          "kind": "theorem",
+          "name": "recordFin_decodeRecord",
+          "qualified_name": "GCY.ShaHardness.recordFin_decodeRecord",
+          "sig_sha256": "28a949efe3ad920c"
+        },
+        {
+          "kind": "theorem",
+          "name": "numeric_consistency_iff",
+          "qualified_name": "GCY.ShaHardness.numeric_consistency_iff",
+          "sig_sha256": "c37c0fbe59026553"
+        },
+        {
+          "kind": "theorem",
+          "name": "numeric_no_self_iff",
+          "qualified_name": "GCY.ShaHardness.numeric_no_self_iff",
+          "sig_sha256": "71e199a9ae1297ba"
+        },
+        {
+          "kind": "theorem",
+          "name": "numeric_compile_correct",
+          "qualified_name": "GCY.ShaHardness.numeric_compile_correct",
+          "sig_sha256": "d6f4f6aeedb974e4"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/RowFF.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "70a6503155a0bba851477cf6ea6bf6f30b5a56639bd408ae4e05897d61d9d945",
+      "bytes": 343,
+      "lines": 9,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "ShaReference"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "row_ff",
+          "qualified_name": "GCY.Sha256Reference.row_ff",
+          "sig_sha256": "8571d92ef7c4b23a"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/RowFT.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "e2c62545e84c369352ace4cfc2d8078d9b77aa8dd060c10c2a873878c84d76a7",
+      "bytes": 341,
+      "lines": 9,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "ShaReference"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "row_ft",
+          "qualified_name": "GCY.Sha256Reference.row_ft",
+          "sig_sha256": "3bf24b7a3b6c4867"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/RowTF.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "b3f196fe5fb572c0a1a9d0b32b399835dc5bee63df66b53cd134182787f0b872",
+      "bytes": 341,
+      "lines": 9,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "ShaReference"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "row_tf",
+          "qualified_name": "GCY.Sha256Reference.row_tf",
+          "sig_sha256": "1bd1707b1c81e130"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/RowTT.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "3642f889b4ecc8a7ed4b18ffd3c5941724523f43b663c8afc64d591c6bf9fee9",
+      "bytes": 339,
+      "lines": 9,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "ShaReference"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 1,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "row_tt",
+          "qualified_name": "GCY.Sha256Reference.row_tt",
+          "sig_sha256": "a05d8d374c0a3f5d"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Sha256/ShaReference.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "570d2f8410c73eb3ae79cc9aadd64f776c510f5f75e2973f6b1046943427db25",
+      "bytes": 3929,
+      "lines": 99,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "BooleanLayer"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 0,
+      "theorems": []
+    },
+    {
+      "rel_path": "lean/Sha256/SourceCodec.lean",
+      "family_id": "CRYPTO-1",
+      "sha256": "f0a92ab2194963c6ded54cb23c459d9c11a4eb2e7a9d5dbe2bc9638893939b7b",
+      "bytes": 5151,
+      "lines": 144,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "EncodingFaithful"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 10,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "pairAt_circuit",
+          "qualified_name": "GCY.ShaHardness.pairAt_circuit",
+          "sig_sha256": "ab219852f9acca80"
+        },
+        {
+          "kind": "theorem",
+          "name": "rawValid_circuit",
+          "qualified_name": "GCY.ShaHardness.rawValid_circuit",
+          "sig_sha256": "fc47d97fedfb58e0"
+        },
+        {
+          "kind": "theorem",
+          "name": "makeCircuit_roundtrip",
+          "qualified_name": "GCY.ShaHardness.makeCircuit_roundtrip",
+          "sig_sha256": "8b4cfce614fd0caf"
+        },
+        {
+          "kind": "theorem",
+          "name": "decodeCircuit_roundtrip",
+          "qualified_name": "GCY.ShaHardness.decodeCircuit_roundtrip",
+          "sig_sha256": "fe1a4ca6414c5946"
+        },
+        {
+          "kind": "theorem",
+          "name": "decodeCircuit_sound",
+          "qualified_name": "GCY.ShaHardness.decodeCircuit_sound",
+          "sig_sha256": "e3b5bca8fe805e4f"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeCircuit_injective",
+          "qualified_name": "GCY.ShaHardness.encodeCircuit_injective",
+          "sig_sha256": "01f8a02304259543"
+        },
+        {
+          "kind": "theorem",
+          "name": "encodeCircuit_language",
+          "qualified_name": "GCY.ShaHardness.encodeCircuit_language",
+          "sig_sha256": "4fd19a8ec749717a"
+        },
+        {
+          "kind": "theorem",
+          "name": "reduceBits_correct",
+          "qualified_name": "GCY.ShaHardness.reduceBits_correct",
+          "sig_sha256": "68cf0491e110f258"
+        },
+        {
+          "kind": "theorem",
+          "name": "default_length_le",
+          "qualified_name": "GCY.ShaHardness.default_length_le",
+          "sig_sha256": "99c1396a8fa4a4a4"
+        },
+        {
+          "kind": "theorem",
+          "name": "reduceBits_length",
+          "qualified_name": "GCY.ShaHardness.reduceBits_length",
+          "sig_sha256": "28f06758b3447fd5"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Zarankiewicz/F2_3.lean",
+      "family_id": "ALG-1",
+      "sha256": "361524a6a9b8cc79fd29e7ddd600c2e0e1f1abae2f17c431c1068b1270fda979",
+      "bytes": 4346,
+      "lines": 118,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "commonNeighbors_nodup",
+          "qualified_name": "F2_3.commonNeighbors_nodup",
+          "sig_sha256": "969b7882d8a3bcce"
+        },
+        {
+          "kind": "theorem",
+          "name": "tripleBound_implies_noAllOnes",
+          "qualified_name": "F2_3.tripleBound_implies_noAllOnes",
+          "sig_sha256": "a5e859ef653c8a35"
+        },
+        {
+          "kind": "theorem",
+          "name": "shape",
+          "qualified_name": "F2_3.shape",
+          "sig_sha256": "cc284bb9d97e4aea"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_edge_count",
+          "qualified_name": "F2_3.exact_edge_count",
+          "sig_sha256": "5788556c21f98f66"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_distinct_row_triples",
+          "qualified_name": "F2_3.all_distinct_row_triples",
+          "sig_sha256": "00d89d775afa4c41"
+        },
+        {
+          "kind": "theorem",
+          "name": "no_all_ones_3_by_3",
+          "qualified_name": "F2_3.no_all_ones_3_by_3",
+          "sig_sha256": "1d8449be32ca14ea"
+        },
+        {
+          "kind": "theorem",
+          "name": "parity_construction",
+          "qualified_name": "F2_3.parity_construction",
+          "sig_sha256": "cb5c5b4b594b883a"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificate",
+          "qualified_name": "F2_3.certificate",
+          "sig_sha256": "034e3126ebc095a3"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Zarankiewicz/F2_4.lean",
+      "family_id": "ALG-1",
+      "sha256": "8f75587601748cc1acaed8291818dd3477c88dc690aa5c63f6f692845e29c1cb",
+      "bytes": 4425,
+      "lines": 118,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 8,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "commonNeighbors_nodup",
+          "qualified_name": "F2_4.commonNeighbors_nodup",
+          "sig_sha256": "969b7882d8a3bcce"
+        },
+        {
+          "kind": "theorem",
+          "name": "tripleBound_implies_noAllOnes",
+          "qualified_name": "F2_4.tripleBound_implies_noAllOnes",
+          "sig_sha256": "a5e859ef653c8a35"
+        },
+        {
+          "kind": "theorem",
+          "name": "shape",
+          "qualified_name": "F2_4.shape",
+          "sig_sha256": "c8ce16a53e0b4633"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_edge_count",
+          "qualified_name": "F2_4.exact_edge_count",
+          "sig_sha256": "a9307afd9ffff412"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_distinct_row_triples",
+          "qualified_name": "F2_4.all_distinct_row_triples",
+          "sig_sha256": "00d89d775afa4c41"
+        },
+        {
+          "kind": "theorem",
+          "name": "no_all_ones_3_by_3",
+          "qualified_name": "F2_4.no_all_ones_3_by_3",
+          "sig_sha256": "1d8449be32ca14ea"
+        },
+        {
+          "kind": "theorem",
+          "name": "parity_construction",
+          "qualified_name": "F2_4.parity_construction",
+          "sig_sha256": "b438edc0d47523b3"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificate",
+          "qualified_name": "F2_4.certificate",
+          "sig_sha256": "822aecd60d4cd893"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Zarankiewicz/Z_16_18_137_v1_block_rebuild.lean",
+      "family_id": "ALG-1",
+      "sha256": "c3598b9ad1cf2a679a8204ea95190ff5cd948f023666d6fee407f1b3f8190bbf",
+      "bytes": 5479,
+      "lines": 123,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "commonNeighbors_nodup",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.commonNeighbors_nodup",
+          "sig_sha256": "969b7882d8a3bcce"
+        },
+        {
+          "kind": "theorem",
+          "name": "tripleBound_implies_noAllOnes",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.tripleBound_implies_noAllOnes",
+          "sig_sha256": "a5e859ef653c8a35"
+        },
+        {
+          "kind": "theorem",
+          "name": "shape",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.shape",
+          "sig_sha256": "e4ba70c8fa5340e9"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_edge_count",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.exact_edge_count",
+          "sig_sha256": "2b8353676f8ee8c0"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_distinct_row_triples",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.all_distinct_row_triples",
+          "sig_sha256": "00d89d775afa4c41"
+        },
+        {
+          "kind": "theorem",
+          "name": "no_all_ones_3_by_3",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.no_all_ones_3_by_3",
+          "sig_sha256": "1d8449be32ca14ea"
+        },
+        {
+          "kind": "theorem",
+          "name": "input_grid_shape",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.input_grid_shape",
+          "sig_sha256": "b6849ef53405fa92"
+        },
+        {
+          "kind": "theorem",
+          "name": "input_grid_encoding",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.input_grid_encoding",
+          "sig_sha256": "1c1f577f27f13750"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificate",
+          "qualified_name": "Z_16_18_137_v1_block_rebuild.certificate",
+          "sig_sha256": "0380771d85d47a85"
+        }
+      ]
+    },
+    {
+      "rel_path": "lean/Zarankiewicz/Z_18_18_150_v1_block_rebuild.lean",
+      "family_id": "ALG-1",
+      "sha256": "73a57159126148696d5275e2e24de1a3b982141d2268dcf819e8b5db4b86c586",
+      "bytes": 5608,
+      "lines": 123,
+      "zero_mathlib": true,
+      "live_compile_target": true,
+      "compilation_tier": "live_compiled_zero_mathlib",
+      "imports": [
+        "Std"
+      ],
+      "sorry_count": 0,
+      "admit_count": 0,
+      "custom_axiom_count": 0,
+      "native_decide_count": 0,
+      "structural_theorem_count": 9,
+      "theorems": [
+        {
+          "kind": "theorem",
+          "name": "commonNeighbors_nodup",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.commonNeighbors_nodup",
+          "sig_sha256": "969b7882d8a3bcce"
+        },
+        {
+          "kind": "theorem",
+          "name": "tripleBound_implies_noAllOnes",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.tripleBound_implies_noAllOnes",
+          "sig_sha256": "a5e859ef653c8a35"
+        },
+        {
+          "kind": "theorem",
+          "name": "shape",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.shape",
+          "sig_sha256": "554d0b91ef737a2f"
+        },
+        {
+          "kind": "theorem",
+          "name": "exact_edge_count",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.exact_edge_count",
+          "sig_sha256": "d5ebe4130d7120df"
+        },
+        {
+          "kind": "theorem",
+          "name": "all_distinct_row_triples",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.all_distinct_row_triples",
+          "sig_sha256": "00d89d775afa4c41"
+        },
+        {
+          "kind": "theorem",
+          "name": "no_all_ones_3_by_3",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.no_all_ones_3_by_3",
+          "sig_sha256": "1d8449be32ca14ea"
+        },
+        {
+          "kind": "theorem",
+          "name": "input_grid_shape",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.input_grid_shape",
+          "sig_sha256": "97bee74a644719ef"
+        },
+        {
+          "kind": "theorem",
+          "name": "input_grid_encoding",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.input_grid_encoding",
+          "sig_sha256": "1c1f577f27f13750"
+        },
+        {
+          "kind": "theorem",
+          "name": "certificate",
+          "qualified_name": "Z_18_18_150_v1_block_rebuild.certificate",
+          "sig_sha256": "22d33ca405bdc962"
+        }
+      ]
+    }
+  ]
+}

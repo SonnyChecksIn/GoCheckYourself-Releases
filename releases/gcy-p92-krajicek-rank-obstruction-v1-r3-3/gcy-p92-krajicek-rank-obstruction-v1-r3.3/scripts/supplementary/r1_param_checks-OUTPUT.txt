@@ -1,0 +1,12 @@
+(a) n in [2,2e5] violating ceil(log2 n(n+1)) <= 3log2 n - 1: [2, 3] count 2
+(b) violations of 2+4log2(n+1) >= 2ceil(log2 n(n+1)): 0
+(c) p=2: exponent d*log2(p) = d*1.0000
+(c) p=3: exponent d*log2(p) = d*1.5850
+(c) p=5: exponent d*log2(p) = d*2.3219
+(c) p=7: exponent d*log2(p) = d*2.8074
+(d) p=2 f_p=5/8 c_p=0.1695 c'_p=0.3390
+(d) p=3 f_p=5/9 c_p=0.2120 c'_p=0.4240
+(d) p=5 f_p=9/25 c_p=0.3685 c'_p=0.7370
+(d) p=7 f_p=13/49 c_p=0.4786 c'_p=0.9571
+(d) p=11 f_p=21/121 c_p=0.6316 c'_p=1.2633
+(e) d=1 conflict pairs found among (constant, linear) pairs: 0

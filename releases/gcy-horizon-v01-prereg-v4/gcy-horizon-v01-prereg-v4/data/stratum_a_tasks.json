@@ -1,0 +1,300 @@
+{
+  "protocol_version": "Horizon-v0.1-v4",
+  "pinned_mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+  "pinned_mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+  "total_tasks": 15,
+  "total_planted_faults_arm_d": 51,
+  "tasks": [
+    {
+      "task_id": "hrz-task-a01",
+      "domain": "math_formal_replay",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24569649",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p38",
+      "input_sha256": "b29d899950a56c813318b64115f078de1ddfe8911181709b5b2a71f45d935dda",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "d5a934000f4ed31570e973a08bd5f724b93e2ea039d97f060ad0d3cfcd408467",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a01-fault-01",
+        "hrz-task-a01-fault-02",
+        "hrz-task-a01-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a02",
+      "domain": "math_formal_replay",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24570349",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p54-v2",
+      "input_sha256": "0b01ee67566267e2793916e9e510e77f8aa930285492e22e1b0f021a21fbc7b5",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "349f1483563767346a794fcd675defecc8e8f8f203e2c2d863381b0b08960503",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a02-fault-01",
+        "hrz-task-a02-fault-02",
+        "hrz-task-a02-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a03",
+      "domain": "math_formal_replay",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24633821",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p74-hodge-fermat-delsarte-cm-v1",
+      "input_sha256": "a270d841e53db0d30a415867fbaad02b0d57f2ef21690c0b78d6aa1b060ded79",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "76873dcbb8de6be51d6343c426499ad8ab9223512f38726e078b41570218085b",
+      "planted_fault_count": 4,
+      "planted_fault_ids": [
+        "hrz-task-a03-fault-01",
+        "hrz-task-a03-fault-02",
+        "hrz-task-a03-fault-03",
+        "hrz-task-a03-fault-04"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a04",
+      "domain": "math_formal_replay",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24641541",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p80-hodge-even-fermat-v1",
+      "input_sha256": "0e48a9c424517d0f2b95645e84301cb2bfb41006d1e37eac6f5d431e18b4d394",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "45beb10712a9a1fdfccede5daa186b3f2fba0fb3cb9cafa1cebfbd52812faf68",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a04-fault-01",
+        "hrz-task-a04-fault-02",
+        "hrz-task-a04-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a05",
+      "domain": "math_formal_replay",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24655137",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p83-hodge-fermat-110-conic-bundle-v1",
+      "input_sha256": "509e4ac49d5b6683d930ccd1b785bcc850a66e512db628463baa5a14645334cb",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "a4709783f35aa64ccb2ba41f519d9d8e97c133f77ca29c1266d5064a5d78b944",
+      "planted_fault_count": 4,
+      "planted_fault_ids": [
+        "hrz-task-a05-fault-01",
+        "hrz-task-a05-fault-02",
+        "hrz-task-a05-fault-03",
+        "hrz-task-a05-fault-04"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a06",
+      "domain": "ci_verification_gate",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24633099",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p72-ens-foundations-f2-v1",
+      "input_sha256": "9441e269fb8363ea10651218af188f54a8c9238097926ca1b8afc1b8cfe481c7",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "fe845d9d85256c139a3fd8422dd695d9c4367d3a1260be6adc2d3b7bab2156a2",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a06-fault-01",
+        "hrz-task-a06-fault-02",
+        "hrz-task-a06-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a07",
+      "domain": "ci_verification_gate",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24592841",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-ens-count3-v1",
+      "input_sha256": "0e15ada7e9cd451b1816710a6ef256d31e88e1554d96bb758c974046c4457607",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "190f6e2067787e5f1109418c4f6b49138c57abcfd952934453c90608324a9658",
+      "planted_fault_count": 4,
+      "planted_fault_ids": [
+        "hrz-task-a07-fault-01",
+        "hrz-task-a07-fault-02",
+        "hrz-task-a07-fault-03",
+        "hrz-task-a07-fault-04"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a08",
+      "domain": "ci_verification_gate",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24666820",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p70-erdos1186-delta4-v1",
+      "input_sha256": "d66c0b4e97bdc33fec52183ff26fa24a32277d88514cac3a1ca2f3d19fa1393a",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "fef66a4c9dc83c4016e0b54279909d67e328302104c7e794dc04e7b2ff12f503",
+      "planted_fault_count": 4,
+      "planted_fault_ids": [
+        "hrz-task-a08-fault-01",
+        "hrz-task-a08-fault-02",
+        "hrz-task-a08-fault-03",
+        "hrz-task-a08-fault-04"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a09",
+      "domain": "ci_verification_gate",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24632948",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p71-covering-array-extension-v1",
+      "input_sha256": "7a0cda868875c6ee160729e84e7b16c9550d4dd241f99f189d8cbdbbae8180fa",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "12cd843957e4842b8a86ce20c244ffb6127d1e236f885365a4b88dad086cc979",
+      "planted_fault_count": 4,
+      "planted_fault_ids": [
+        "hrz-task-a09-fault-01",
+        "hrz-task-a09-fault-02",
+        "hrz-task-a09-fault-03",
+        "hrz-task-a09-fault-04"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a10",
+      "domain": "physical_engineering_qa",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24593127",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-3body-orbits-v1",
+      "input_sha256": "2a22912a12f38541daf3d56bdfce6cd6c6549768430132ed5274ba30512e0ea2",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "148651aa6bfe61e01c45279e930829d123265bf4a7df3262b4a13cc03e541737",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a10-fault-01",
+        "hrz-task-a10-fault-02",
+        "hrz-task-a10-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a11",
+      "domain": "physical_engineering_qa",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24634224",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p75-3body-dual-kam-v1",
+      "input_sha256": "9b8bafd7ac280acfb717a4d96e7176d3007d4d77838cd36f2aac56773e4b7e90",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "cf9b8ce44e7f1ba57d1f0fca0cc5e7605becc77639dc8f189ad57700ca98e395",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a11-fault-01",
+        "hrz-task-a11-fault-02",
+        "hrz-task-a11-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a12",
+      "domain": "physical_engineering_qa",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24632135",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p68-horizon-entropy-jacobson-v1",
+      "input_sha256": "0921c1f55bfe52372b0e22109de5c89ca2778c2b9de88fede583f5a7bf094767",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "f61371da9bc86173702ae07eaa32b504b48c7ea3c3e441c554ce1c40ce59b34b",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a12-fault-01",
+        "hrz-task-a12-fault-02",
+        "hrz-task-a12-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a13",
+      "domain": "optimization_search",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24669133",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p87-erdos36-upper-record-v1",
+      "input_sha256": "2ec6cf1d21d8b70cf3f2faec7cf3282fc56c8f368197970bbad9bf5ffbfab310",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "211234ffc7dee35eb8932c8c539aea46abd78f89032c8965af89437d6d04cc2a",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a13-fault-01",
+        "hrz-task-a13-fault-02",
+        "hrz-task-a13-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a14",
+      "domain": "optimization_search",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24691384",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-p88-erdos77-ramsey-v1",
+      "input_sha256": "3bd7765a096af7ef5c10adf8481ad42cc2950d5566ad497bce5d8a2d4ffafe28",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "167499dcd63ec3660dc36c779f39786d6be118c6dc8e5cbbb6133009114ede94",
+      "planted_fault_count": 3,
+      "planted_fault_ids": [
+        "hrz-task-a14-fault-01",
+        "hrz-task-a14-fault-02",
+        "hrz-task-a14-fault-03"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    },
+    {
+      "task_id": "hrz-task-a15",
+      "domain": "optimization_search",
+      "task_source": "gcy_public_archive",
+      "input_ref": "https://doi.org/10.5281/zenodo.24798490",
+      "mirror_repo": "SonnyChecksIn/GoCheckYourself-Releases",
+      "mirror_commit": "b6e8efbf82057b813a8c8304c2b886237defc943",
+      "release_slug": "gcy-erdos128-0253-v1",
+      "input_sha256": "67aaaea3f3a825fbf34d9a4158ea8fdda01e489eec00aba94008aee46303a89a",
+      "checker_cmd": "python3 -B -O -I scripts/verify_bundle.py --self-test",
+      "checker_sha256": "6d8fa892d8c882937eba88c6eee40769ad7992c320c88d0dd51b46a323a0d294",
+      "planted_fault_count": 4,
+      "planted_fault_ids": [
+        "hrz-task-a15-fault-01",
+        "hrz-task-a15-fault-02",
+        "hrz-task-a15-fault-03",
+        "hrz-task-a15-fault-04"
+      ],
+      "cost_tier": "low_1_to_3_usd"
+    }
+  ]
+}

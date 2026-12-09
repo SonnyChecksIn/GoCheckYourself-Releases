@@ -1,0 +1,78 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={Clean-Room Audit of zizorobotics/pvsnp (UACD GF(3) Degree-4 Closure)},
+  pdfcreator={Sonny},
+  pdfsubject={Proof-complexity and Lean 4 audit of zizorobotics/pvsnp}
+}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\F}{\mathbb{F}}
+
+\title[Audit of zizorobotics/pvsnp (UACD)]{Clean-Room Audit of \texorpdfstring{\code{zizorobotics/pvsnp}}{zizorobotics/pvsnp} (UACD / \texorpdfstring{$\F_3$}{GF(3)} Degree-4 Closure)}
+\author{Sonny}
+\address{Go Check Yourself (\url{https://gocheckyourself.org})}
+\thanks{Bundle \code{gcy-pvsnp-uacd-audit-v1-r3.2}, version 1.0.13, \texttt{DRAFT} (verification hardening; empirical numbers unchanged). Target repository: \code{zizorobotics/pvsnp} (Ziad Ramadan, Apache-2.0, commit \code{bd8740e2}). License: CC-BY-4.0.}
+\date{8 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+This deposit presents a clean-room Lean~\code{4.31.0} and proof-complexity audit of Ziad Ramadan's repository \code{zizorobotics/pvsnp} (commit \code{bd8740e2}, Apache-2.0), which proposes a proof of $\mathrm{P}=\mathrm{NP}$ via degree-$4$ algebraic closure over $\F_3$ (UACD). The repository's $\mathrm{P}=\mathrm{NP}$ claim remains \texttt{CLAIMED} (unestablished). Archived computational counterexamples to the inspected degree-4 solver's decision claim, together with a separately scoped syntactic Polynomial Calculus analysis. Leading with a mod-$2$ parity contradiction ($2\sum_e x_e \equiv 0 \neq 1 \pmod 2$), concrete $16$--$24$ variable $4$-regular Tseitin parity instances are mathematically \code{UNSAT} (with \code{Tseitin\_K44} exhaustively verified \code{UNSAT} across all $2^{16}=65{,}536$ assignments), yet the inspected concrete syntactic operations of unconditioned degree-$4$ UACD over $\F_3$ are simulated by degree-$4$ Polynomial Calculus over $\F_3$, stabilize in a separate historical \code{EquationClosure} check (\code{verify\_closed = True}) without deriving $1=0$, and return \code{UNDECIDED} in \code{quartic\_bridge\_SAT.py} in $0.977$--$4.313\,\mathrm{s}$ (historical archived solver outcomes; dense closure certificates unarchived), refuting completeness of the inspected solver implementation (an empirical implementation counterexample, separate from the conditional syntactic degree-$4$ Polynomial Calculus lower-bound argument). As historical reported results from the isolated WSL2 session, all $25$ active Lean~\code{4.31.0} library targets compile and pass \code{lake env leanchecker} (exit~$0$), while archived logs pin $0$ \code{sorry}, $0$ \code{unsafe}, and $0$ non-standard axioms across $2{,}757$ audited declarations. However, the Lean theorems certify bounded-degree closure soundness (\code{DPoly}), output basis length $\le 5(n+1)^4$ (\code{buildClosure\_length\_le} via \code{numMonos\_le}; \code{buildClosure\_cost\_le} is a standalone arithmetic inequality), degree-$4$ refutation on \code{BuiltM 1}, and unbounded-degree Haj\'os completeness (\code{PCHajosThm.refuted\_some\_degree}). The inspected concrete syntactic operations of degree-$4$ UACD translate at degree~$4$ (modulo the complete degree-$\le 2$ indicator ideal identity $S_u S_v - 1 = I_u S_v + I_v$) to the standard $0/1$-indicator encoding.
+\end{abstract}
+
+\maketitle
+
+\section{Pinned Provenance and Audit Verdict}
+
+Target repository: \url{https://github.com/zizorobotics/pvsnp}~\cite{Ram26} (Ziad Ramadan, Apache-2.0), pinned at commit \nolinkurl{bd8740e2c2723a465e01706efa9f41aec5ef0aeb} (tree \nolinkurl{e1fcf9a68616c721ba1dc8a5a82358b02a14b464}, deterministic $230$-file SHA-256 \nolinkurl{d528896ce0b36f317a094cda299a03a7f9b10982613aa656daa04b586db486b9}). Unmodified solver SHA-256 digests: \code{quartic\_bridge.py} (\code{db164cda...}) and \code{quartic\_bridge\_SAT.py} (\code{1578d59d...}).
+
+\textbf{Scope statement:} This deposit does not claim to establish or refute $\mathrm{P}=\mathrm{NP}$ or $\mathrm{P}\neq\mathrm{NP}$. Third-party alternative Lean kernels (\code{nanoda\_bin}, \code{lean4lean}) have not yet been run (\texttt{OPEN}), the top-level \code{GuardedPooling} target fails an import check (\texttt{COMPUTED}; its individual submodules built cleanly and lie outside the \code{Closure4}/\code{PC*} dependency cone), and this audit has not undergone external peer review (\texttt{OPEN}).
+
+\section{Historical Lean 4.31.0 Kernel Acceptance and Proof-Complexity Equivalence}
+
+\begin{itemize}
+\item \textbf{Lean build and axiom scan (\texttt{COMPUTED}):} As historical reported results from \code{leanprover/lean4:v4.31.0} (zero Mathlib; full \code{lake build}/\code{leanchecker} outputs unarchived in \code{logs/}), all $25$ active modules pass \code{lake build} and \code{lake env leanchecker} (exit~$0$). \code{Lean.collectAxioms} over $2{,}757$ audited declarations (archived in \nolinkurl{logs/lean_audit_log.txt}) reports $0$ \code{unsafe} and $0$ non-standard axioms (only subsets of \code{[propext, Classical.choice, Quot.sound]}). Historical static scan ($44$ files, $22{,}914$ lines): $0$ \code{sorry}, $0$ raw \code{axiom}, $0$ \code{@[implemented\_by]}, $1$ \code{native\_decide} outside the closure cone, and $5$ \code{partial def} outside \code{Closure4Port}/\allowbreak\code{PCHajosThm}.
+\item \textbf{Exact theorem scope (\texttt{REVIEWED}):} \code{Closure4.buildClosure} pairs each basis row with a \code{DPoly} derivation; \nolinkurl{buildClosure_length_le} and \code{numMonos\_le} bound output length by $5(n+1)^4$ via \code{Closure4.dedupList\_length\_le} on \code{Closure4.monosUpTo n 4}. For the mathematical set of distinct normal-form monomials ($M_4(n)$), the principal sorted $4$-tuple injection over $\{0,\dots,n\}$ ($n+1$ symbols, including a padding symbol) gives $M_4(n) \le \binom{n+4}{4} \le (n+1)^4 \le 5(n+1)^4$ for all $n \ge 0$ (Lean's \code{Closure4.monosOfLen} is unarchived in \nolinkurl{logs/lean_decls_print.txt}, so Lean enumeration uniqueness is omitted from offline re-verification); \code{buildClosure\_cost\_le} proves an arithmetic inequality, not a runtime bound; \code{PCTight.Derives.congr} provides semantic $\F_3$-congruence alongside the inspected concrete syntactic operations in \code{Closure4}; \nolinkurl{PCHajosBudget.builtM1_refuted} handles only the inductive construction-history class \code{BuiltM 1} (branch-depth budget $k \le 1$ of costly \code{rename}/\code{lift} steps per root-to-leaf path, preserved across \code{BuiltM.join}; one higher-budget derivation does not exclude an alternative \code{BuiltM 1} derivation); \nolinkurl{PCHajosThm.refuted_some_degree} assumes loop-free and vertex-bounded graphs (\code{e.fst < G.n} $\land$ \code{e.snd < G.n}) with unbounded Haj\'os fold depth $3+k$ (hash-pinned \code{\#print} signatures in \nolinkurl{logs/lean_decls_print.txt}). No theorem implies fixed-degree completeness for all graphs.
+\item \textbf{Degree-4 PC simulation and encoding map (\texttt{REVIEWED} / \texttt{COMPUTED} / \texttt{CITED}):} Restricted to the inspected concrete syntactic operations (excluding \code{PCTight.Derives.congr}), \code{Closure4} uses no extension variables and only multiplies degree-$\le 3$ rows by a single variable $y_v$, normalizing $y_v^3\mapsto y_v$; thus unconditioned \code{UNSAT} verdicts are simulated by degree-$4$ Polynomial Calculus over $\F_3$. Setting $y_v = x_{v,1} + 2 x_{v,2} \pmod 3$ satisfies $y_v^3-y_v \equiv (x_{v,1}^3-x_{v,1}) + 2(x_{v,2}^3-x_{v,2}) \pmod 3$ identically (derivable in degree~$3$ via $x^3-x=(x+1)(x^2-x)$) and, writing $A_w := x_{w,1}+x_{w,2}$ and $S_w := x_{w,0}+A_w = I_w+1$, reduces via $S_u S_v - 1 = I_u S_v + I_v$ and the complete degree-$2$ ideal witness $(S_u S_v - 1) - I_u A_v - I_v A_u = I_u x_{v,0} + I_v x_{u,0} - I_u I_v \in \langle I_u, I_v \rangle$ to $-(x_{u,0}x_{v,0}+x_{u,1}x_{v,1}+x_{u,2}x_{v,2})$ modulo $\langle B_{w,c}, M_{w,c,c'} \rangle$ (verified symbolically over $\F_3$ and across all $9$ valid $1$-hot colour pairs), preserving degree~$4$. Primary literature (cited; original PDFs unbundled) uses these matching standard $0/1$-indicator $3$-colouring and Boolean Tseitin encodings and establishes $\Omega(n)$ PC degree lower bounds for $3$-colouring (Lauria--Nordstr\"om~\cite{LN17}, Thm.~4.1/Cor.~4.2 on bounded-degree bipartite boundary-expander FPHP gadgets; Conneryd et~al.~\cite{CDNPR23}, Thms.~1.1--1.2 a.a.s.\ on sparse random $G(n,d)$ and $G(n,c/n)$ for large constant $d,c$) and Tseitin mod-$2$ contradictions on constant-degree expanders over characteristic~$\neq 2$ (Buss--Grigoriev--Impagliazzo--Pitassi~\cite{BGIP01}, Thm.~3.3/Cor.~3.4).
+\end{itemize}
+
+\section{Reproducible Solver Runs (\texttt{COMPUTED})}
+
+\begin{table}[ht]
+\centering
+\caption{4-regular Tseitin parity instances (\code{ilp} mode: provably \code{UNSAT}, CLI returns \code{UNDECIDED}).}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l r r l l r@{}}
+\toprule
+Instance & $n_v$ & Vars & \code{EquationClosure} (\code{verify\_closed}) & CLI verdict (probes / mults) & Wall \\
+\midrule
+\code{Tseitin\_K44} & 8 & 16 & $4{,}124 / 4{,}573$ (\code{True}) & \code{UNDECIDED} ($2$ / $20{,}204$) & $0.977\,\mathrm{s}$ \\
+\code{Tseitin\_K55\_minus\_M} & 10 & 20 & $8{,}405 / 10{,}206$ (\code{True}) & \code{UNDECIDED} ($2$ / $31{,}592$) & $1.179\,\mathrm{s}$ \\
+\code{Tseitin\_Bip66\_4reg} & 12 & 24 & $14{,}946 / 19{,}875$ (\code{True}) & \code{UNDECIDED} ($3$ / $64{,}774$) & $4.313\,\mathrm{s}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On $5$-regular $K_4$-free non-$3$-colourable graphs, UACD refuted $n=12..32$ in $0.041$--$4.533\,\mathrm{s}$, hit the $20\,\mathrm{s}$ cap at $n=36..48$ and on \code{FPHP(4->3)} ($n=99$), and completed \code{UNSAT} at $n=36$ in $71.487\,\mathrm{s}$ ($194{,}506$ mults) in a standalone $300\,\mathrm{s}$-capped run (\code{2026-12-05T22:38:51Z}; offline \code{python3 -B -O -I -S verify.py -{}-extended-n36} checks the graph and archived record rather than a live solver run), whereas DSATUR decided each of those $5$-regular and FPHP instances in $\le 0.007\,\mathrm{s}$ (and all archived graph instances in $\le 0.009\,\mathrm{s}$).
+
+\textbf{Offline verification:} Obtain the release archive SHA-256 from a trusted channel (Zenodo record or sidecar) and authenticate it externally before running \code{python3 -B -O -I -S verify.py} (or \code{python3 -B -O -I -S verify.py -{}-extended-n36}), because the root script cannot authenticate itself. Startup hooks (including \texttt{.pth} files, \texttt{sitecustomize.py}, and \texttt{usercustomize.py}) are only excluded when \texttt{-S} is given (with \texttt{-I}). Exit~$3$ means a wrong interpreter or flags and names the exact retry (\code{INCOMPATIBLE\_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter}). Under B13-R13, B13-R12, and B13-R11, \code{verify.py} enforces \texttt{-I -S} at entry, retains \code{\_trusted\_start()} (\code{-I -S -B}, \code{PYTHON*}-free) as defense in depth, prints \code{INTERPRETER:}, sanitizes \code{sys.path} after importing only \code{os}/\code{sys}, and runs fail-fast Stage~0 checks (exact directory/file inventory, \code{PINNED\_FILE\_SHA256}, strict \code{SHA256SUMS.txt} grammar, no \code{\_\_pycache\_\_}/hardlinks/symlinks/empty dirs) before explicit-path loading of \code{scripts/} modules, verifies \code{claims.json} (\code{gcy-claims-v2.5}, \code{gcy\_receipts v1.2}), $9$-point $\F_3$ equivalence, exhaustive $2^{16}=65{,}536$ \code{Tseitin\_K44} \code{UNSAT}, $4$ \code{SAT} witnesses and DSATUR on all $21$ non-Tseitin \code{UNSAT} records ($20$ distinct graphs), $M_4(n) \le 5(n+1)^4$ ($0 \le n \le 40$, combinatorial count), Lean/solver logs, PDF structure/pages/text, and planted, cache-independent shadow-module, \texttt{-I -S} \texttt{PYTHONPATH}/\texttt{sitecustomize.py}/\texttt{usercustomize.py}, and entry-flag exit-$3$ controls (endpoint-snapshot tree invariance; compiled PDF rendering outside automated semantic boundary).
+
+\begin{thebibliography}{9}
+\bibitem[BGIP01]{BGIP01} S.~Buss, D.~Grigoriev, R.~Impagliazzo, and T.~Pitassi, \emph{Linear gaps between degrees for the polynomial calculus modulo distinct primes}, J.~Comput. System Sci. 62 (2001), 267--289.
+\bibitem[CDNPR23]{CDNPR23} J.~Conneryd, S.~F. de Rezende, J.~Nordstr\"om, S.~Pang, and K.~Risse, \emph{Graph colouring is hard on average for polynomial calculus and Nullstellensatz}, 64th IEEE FOCS (2023), \code{arXiv:2503.17022}.
+\bibitem[LN17]{LN17} M.~Lauria and J.~Nordstr\"om, \emph{Graph colouring is hard for algorithms based on Hilbert's Nullstellensatz and Gr\"obner bases}, CCC 2017, LIPIcs 79, DOI \code{10.4230/LIPIcs.CCC.2017.2}.
+\bibitem[Ram26]{Ram26} Z.~Ramadan, \code{zizorobotics/pvsnp}, commit \code{bd8740e2}, Apache-2.0, \url{https://github.com/zizorobotics/pvsnp}.
+\end{thebibliography}
+
+\end{document}

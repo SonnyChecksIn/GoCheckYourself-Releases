@@ -1,0 +1,128 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-horizon-v01-prereg-v4",
+  "version": "4.0.0",
+  "title": "Horizon-v0.1 Pre-Registration Protocol (v4): Task-Pinned 4-Arm Ablations, Self-Enforcing Draft 2020-12 Schema, and Fail-Closed Scrubbing Gate",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:22:10Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24867394",
+    "version_doi": "10.5281/zenodo.24867394",
+    "concept_doi": "10.5281/zenodo.24867393",
+    "record_url": "https://zenodo.org/records/24867394",
+    "doi_url": "https://doi.org/10.5281/zenodo.24867394",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24867394.svg"
+  },
+  "archive": {
+    "filename": "gcy-horizon-v01-prereg-v4.zip",
+    "size_bytes": 57282,
+    "sha256": "a9aa38af78abf6cbc9912b5df2c537ca4792acc0f9f2ac759097ed903c857c21",
+    "md5": "7273dcd90cb901b5e40384a23b2ab4de",
+    "download_url": "https://zenodo.org/records/24867394/files/gcy-horizon-v01-prereg-v4.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-horizon-v01-prereg-v4",
+    "manuscript_relpath": "PROTOCOL.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 10,
+    "sha256sums_entries": 9,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-horizon-v01-prereg-v4/gcy-horizon-v01-prereg-v4 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 9,
+    "total_inner_files": 10,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "LICENSE",
+      "size_bytes": 163,
+      "sha256": "41519f24571a7898f5f588e377a2e5447753095c3453dacbb2a90b60002aa384",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "size_bytes": 3314,
+      "sha256": "9aebc722def5a84a1405ff2c56d7686280ef564e94f3c1259a346ac881015350",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 494,
+      "sha256": "888590b2de88511e6e33efc9f2f2b4a09b987bc49518af688f0fe0d2a405046a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 784,
+      "sha256": "35fb1c8f17683f342ade77d6c9a6ee66ed34278ea9fc4349f98ecc26cc899edb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/dry_run_fixture.jsonl",
+      "size_bytes": 2551,
+      "sha256": "8b5da38e9b7f3c6076a6e421951fc4bfc4b433955aaf652b97b6c89c2a326d44",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/episode_schema.json",
+      "size_bytes": 6857,
+      "sha256": "8692c3116f024df3a70cb9178cf1e8fab19469d020d742a5b89cc7ae95ead7c6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/stratum_a_schedule.json",
+      "size_bytes": 2882,
+      "sha256": "fe4c0a787dc4448b4b36f919611564383c43a3e36cd83f48b95f6039625ca17e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/stratum_a_tasks.json",
+      "size_bytes": 12996,
+      "sha256": "e43c6b51aeda6e9a633224dca58f6306070f36ab9a18a56d83c9134f50bd6fd1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/horizon_scrubber.py",
+      "size_bytes": 12279,
+      "sha256": "3cdb42103c74035e33ddd3055267c7c35e1f7274068fe4e08b85a038443a052c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 13270,
+      "sha256": "0adacdd7d63a410324428a4b503e5f87caaceda9d5b5cb85f24e2cce0b9d45fb",
+      "line_ending": "LF"
+    }
+  ]
+}

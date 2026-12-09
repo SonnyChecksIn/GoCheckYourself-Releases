@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="980" height="420" fill="white"/>
+<text x="490" y="24" text-anchor="middle" font-size="15" font-weight="bold">Explicit coupling bounds in Shen's three theorems (log scale; larger is better; lattice only)</text>
+<text x="270" y="48" text-anchor="middle" font-weight="bold">Theorems 1 (n = 3) and 2 (n = 4, 5, 6): b*(n), bound on t = N²β</text>
+<line x1="70" y1="340.0" x2="470" y2="340.0" stroke="#e6e6e6"/>
+<text x="64" y="344.0" text-anchor="end" fill="#555">1e−16</text>
+<line x1="70" y1="300.0" x2="470" y2="300.0" stroke="#e6e6e6"/>
+<text x="64" y="304.0" text-anchor="end" fill="#555">1e−14</text>
+<line x1="70" y1="260.0" x2="470" y2="260.0" stroke="#e6e6e6"/>
+<text x="64" y="264.0" text-anchor="end" fill="#555">1e−12</text>
+<line x1="70" y1="220.0" x2="470" y2="220.0" stroke="#e6e6e6"/>
+<text x="64" y="224.0" text-anchor="end" fill="#555">1e−10</text>
+<line x1="70" y1="180.0" x2="470" y2="180.0" stroke="#e6e6e6"/>
+<text x="64" y="184.0" text-anchor="end" fill="#555">1e−8</text>
+<line x1="70" y1="140.0" x2="470" y2="140.0" stroke="#e6e6e6"/>
+<text x="64" y="144.0" text-anchor="end" fill="#555">1e−6</text>
+<line x1="70" y1="100.0" x2="470" y2="100.0" stroke="#e6e6e6"/>
+<text x="64" y="104.0" text-anchor="end" fill="#555">1e−4</text>
+<line x1="70" y1="60.0" x2="470" y2="60.0" stroke="#e6e6e6"/>
+<text x="64" y="64.0" text-anchor="end" fill="#555">1e−2</text>
+<text x="110.0" y="358" text-anchor="middle" fill="#555">n = 3</text>
+<text x="216.7" y="358" text-anchor="middle" fill="#555">n = 4</text>
+<text x="323.3" y="358" text-anchor="middle" fill="#555">n = 5</text>
+<text x="430.0" y="358" text-anchor="middle" fill="#555">n = 6</text>
+<polyline points="110.0,187.7 216.7,230.8 323.3,267.7 430.0,300.8" fill="none" stroke="#c8742c" stroke-width="2"/>
+<circle cx="110.0" cy="187.7" r="4" fill="#c8742c"/>
+<text x="117.0" y="180.7" fill="#c8742c">≈ 4.13e−9</text>
+<circle cx="216.7" cy="230.8" r="4" fill="#c8742c"/>
+<text x="223.7" y="223.8" fill="#c8742c">≈ 2.87e−11</text>
+<circle cx="323.3" cy="267.7" r="4" fill="#c8742c"/>
+<text x="330.3" y="260.7" fill="#c8742c">≈ 4.13e−13</text>
+<circle cx="430.0" cy="300.8" r="4" fill="#c8742c"/>
+<text x="437.0" y="293.8" fill="#c8742c">≈ 9.07e−15</text>
+<polyline points="110.0,72.4 216.7,83.1 323.3,92.1 430.0,98.3" fill="none" stroke="#2464b4" stroke-width="2"/>
+<circle cx="110.0" cy="72.4" r="4" fill="#2464b4"/>
+<text x="117.0" y="65.4" fill="#2464b4">≥ 2.403e−3</text>
+<circle cx="216.7" cy="83.1" r="4" fill="#2464b4"/>
+<text x="223.7" y="76.1" fill="#2464b4">≥ 7.028e−4</text>
+<circle cx="323.3" cy="92.1" r="4" fill="#2464b4"/>
+<text x="330.3" y="85.1" fill="#2464b4">≥ 2.474e−4</text>
+<circle cx="430.0" cy="98.3" r="4" fill="#2464b4"/>
+<text x="437.0" y="91.3" fill="#2464b4">≥ 1.221e−4</text>
+<rect x="80" y="370" width="12" height="3" fill="#c8742c"/><text x="98" y="375" fill="#333">Shen baseline (D_3 CITED; n≥4 CONJECTURED reconstruction, COMPUTED)</text>
+<rect x="80" y="388" width="12" height="3" fill="#2464b4"/><text x="98" y="393" fill="#333">certified lower bound, robust count (PROVED + COMPUTED)</text>
+<text x="695" y="48" text-anchor="middle" font-weight="bold">Theorem 3 (staggered 3D): δ, bound on N²·max(β_b, β_c)</text>
+<line x1="560.0" y1="60" x2="560.0" y2="340" stroke="#e6e6e6"/>
+<text x="560.0" y="358" text-anchor="middle" fill="#555">1e−16</text>
+<line x1="590.0" y1="60" x2="590.0" y2="340" stroke="#e6e6e6"/>
+<line x1="620.0" y1="60" x2="620.0" y2="340" stroke="#e6e6e6"/>
+<text x="620.0" y="358" text-anchor="middle" fill="#555">1e−14</text>
+<line x1="650.0" y1="60" x2="650.0" y2="340" stroke="#e6e6e6"/>
+<line x1="680.0" y1="60" x2="680.0" y2="340" stroke="#e6e6e6"/>
+<text x="680.0" y="358" text-anchor="middle" fill="#555">1e−12</text>
+<line x1="710.0" y1="60" x2="710.0" y2="340" stroke="#e6e6e6"/>
+<line x1="740.0" y1="60" x2="740.0" y2="340" stroke="#e6e6e6"/>
+<text x="740.0" y="358" text-anchor="middle" fill="#555">1e−10</text>
+<line x1="770.0" y1="60" x2="770.0" y2="340" stroke="#e6e6e6"/>
+<line x1="800.0" y1="60" x2="800.0" y2="340" stroke="#e6e6e6"/>
+<text x="800.0" y="358" text-anchor="middle" fill="#555">1e−8</text>
+<line x1="830.0" y1="60" x2="830.0" y2="340" stroke="#e6e6e6"/>
+<line x1="860.0" y1="60" x2="860.0" y2="340" stroke="#e6e6e6"/>
+<text x="860.0" y="358" text-anchor="middle" fill="#555">1e−6</text>
+<line x1="890.0" y1="60" x2="890.0" y2="340" stroke="#e6e6e6"/>
+<line x1="920.0" y1="60" x2="920.0" y2="340" stroke="#e6e6e6"/>
+<text x="920.0" y="358" text-anchor="middle" fill="#555">1e−4</text>
+<line x1="950.0" y1="60" x2="950.0" y2="340" stroke="#e6e6e6"/>
+<rect x="560" y="68.0" width="55.4" height="34.0" fill="#c8742c" opacity="0.85"/>
+<text x="564" y="66.0" fill="#333">Shen-literal, all plaquettes (Δ = 748): δ ≈ 7.01e−15</text>
+<rect x="560" y="124.0" width="81.8" height="34.0" fill="#c8742c" opacity="0.85"/>
+<text x="564" y="122.0" fill="#333">Shen-literal (Δ_B = 271, c = 3993): δ ≈ 5.34e−14</text>
+<rect x="560" y="180.0" width="164.5" height="34.0" fill="#c8742c" opacity="0.85"/>
+<text x="564" y="178.0" fill="#333">Shen-literal, x ≥ 2 (c = 167): δ ≈ 3.05e−11</text>
+<rect x="560" y="236.0" width="316.4" height="34.0" fill="#c8742c" opacity="0.85"/>
+<text x="564" y="234.0" fill="#333">(eΔ_B) rooted count: δ ≈ 3.53e−6</text>
+<rect x="560" y="292.0" width="358.2" height="34.0" fill="#2464b4" opacity="0.85"/>
+<text x="564" y="290.0" fill="#333">this bundle (ρ = 1430): δ ≥ 1/11440 ≈ 8.74e−5</text>
+<text x="560" y="380" fill="#333">orange: COMPUTED from readings of Shen's terse text</text>
+<text x="560" y="396" fill="#333">blue: PROVED + COMPUTED here (hat-box link count)</text>
+</svg>

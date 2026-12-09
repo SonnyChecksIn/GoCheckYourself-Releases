@@ -1,0 +1,88 @@
+# Command: lake env lean --stdin (Lean 4.31.0, zero Mathlib; imports Closure4Port, PCHajosThm)
+def Closure4.natPow : Nat → Nat → Nat :=
+fun n x => Nat.brecOn x (Closure4.natPow._f n)
+def Closure4.monosUpTo : Nat → Nat → List Closure4.Mono :=
+fun n d => List.flatMap (Closure4.monosOfLen n) (List.range (d + 1))
+def Closure4.numMonos : Nat → Nat :=
+fun n => (Closure4.monosUpTo n 4).length
+theorem Closure4.numMonos_le : ∀ (n : Nat), Closure4.numMonos n ≤ 5 * Closure4.natPow n 4 :=
+fun n => Closure4.monosUpTo_le n 4
+theorem Closure4.buildClosure_length_le : ∀ {es : PCTight.Edges} {d : Nat} (hd : 2 ≤ d) (n : Nat),
+  (Closure4.buildClosure hd n).length ≤ Closure4.numMonos n :=
+fun {es} {d} hd n =>
+  have h1 :=
+    Closure4.BasisWF_length_le (Closure4.dedupList (Closure4.monosUpTo n 4)) (Closure4.buildClosure hd n)
+      (Closure4.buildClosure_WF hd n);
+  have h2 := Closure4.dedupList_length_le (Closure4.monosUpTo n 4);
+  trans (trans h1 h2) rfl
+theorem Closure4.buildClosure_cost_le : ∀ (n : Nat),
+  (Closure4.numMonos n + 1) * Closure4.numMonos n * n * Closure4.numMonos n ≤
+    (5 * Closure4.natPow n 4 + 1) * (5 * Closure4.natPow n 4) * n * (5 * Closure4.natPow n 4) :=
+fun n =>
+  have h := Closure4.numMonos_le n;
+  have h1 := Decidable.byContradiction fun a => Closure4.buildClosure_cost_le._proof_1_1 n h a;
+  Nat.mul_le_mul (Nat.mul_le_mul (Nat.mul_le_mul h1 h) (Nat.le_refl n)) h
+inductive PCTight.Derives : Nat → List PCTight.Expr → PCTight.Expr → Prop
+number of parameters: 2
+constructors:
+PCTight.Derives.ax : ∀ {d : Nat} {S : List PCTight.Expr} {p : PCTight.Expr}, p ∈ S → p.deg ≤ d → PCTight.Derives d S p
+PCTight.Derives.lin : ∀ {d : Nat} {S : List PCTight.Expr} {p q : PCTight.Expr} (a b : Fin 3),
+  PCTight.Derives d S p →
+    PCTight.Derives d S q → PCTight.Derives d S (((PCTight.Expr.const a).mul p).add ((PCTight.Expr.const b).mul q))
+PCTight.Derives.mulv : ∀ {d : Nat} {S : List PCTight.Expr} {p : PCTight.Expr} (v : Nat),
+  PCTight.Derives d S p → p.deg < d → PCTight.Derives d S ((PCTight.Expr.var v).mul p)
+PCTight.Derives.congr : ∀ {d : Nat} {S : List PCTight.Expr} {p q : PCTight.Expr},
+  PCTight.Derives d S p →
+    (∀ (σ : Nat → Fin 3), PCTight.Expr.eval σ p = PCTight.Expr.eval σ q) → q.deg ≤ d → PCTight.Derives d S q
+inductive PCHajosBudget.BuiltM : Nat → PCTight.Edges → Prop
+number of parameters: 0
+constructors:
+PCHajosBudget.BuiltM.base : PCHajosBudget.BuiltM 0 PCTight.k4
+PCHajosBudget.BuiltM.join : ∀ {k : Nat} {es₁ es₂ : PCTight.Edges} {x₁ y₁ x₂ y₂ : Nat},
+  PCHajosBudget.BuiltM k es₁ →
+    PCHajosBudget.BuiltM k es₂ →
+      (x₁, y₁) ∈ es₁ →
+        (x₂, y₂) ∈ es₂ → PCHajosBudget.BuiltM k (PCJoin.joinU es₁ (x₁, y₁) es₂ (x₂, y₂) (PCTight.vbound es₁))
+PCHajosBudget.BuiltM.rename : ∀ {k : Nat} {es : PCTight.Edges} (ρ : Nat → Nat),
+  PCHajosBudget.BuiltM k es →
+    (∀ (g : Nat × Nat), g ∈ es → ρ g.fst ≠ ρ g.snd) → PCHajosBudget.BuiltM (k + 1) (List.map (PCTight.emap ρ) es)
+PCHajosBudget.BuiltM.mergeFree : ∀ {k : Nat} {es : PCTight.Edges} {u v : Nat},
+  PCHajosBudget.BuiltM k es →
+    u ≠ v →
+      (∀ (g : Nat × Nat), g ∈ es → ¬(g = (u, v) ∨ g = (v, u))) →
+        (∀ (a : Nat),
+            a ≠ u → a ≠ v → PCMerge.Adj es a u → PCMerge.Adj es a v → PCMergeCherry.WeakCherry (3 + k) es a u v) →
+          PCHajosBudget.BuiltM k (PCMerge.mergeEdges es u v)
+PCHajosBudget.BuiltM.lift : ∀ {k : Nat} {es : PCTight.Edges},
+  PCHajosBudget.BuiltM k es → PCHajosBudget.BuiltM (k + 1) es
+theorem PCHajosBudget.builtM1_refuted : ∀ {es : PCTight.Edges},
+  PCHajosBudget.BuiltM 1 es → PCTight.Derives 4 (PCTight.edgeEqs es) (PCTight.Expr.const 1) :=
+fun {es} h =>
+  And.casesOn (PCHajosBudget.builtM_tight h) fun t right =>
+    And.casesOn right fun left right =>
+      Exists.casesOn right fun g hg => PCHajosBudget.refuted_of_tightU (of_decide_eq_true (id (Eq.refl true))) t hg
+theorem PCHajosBudget.builtM1_answer : ∀ {es : PCTight.Edges},
+  PCHajosBudget.BuiltM 1 es → PCCertSize.answerT (PCHajosBudget.builtGraph es) 4 = true :=
+fun {es} h =>
+  PCLink.answerT_complete' (PCHajosBudget.builtGraph es) 4 (of_decide_eq_true (id (Eq.refl true)))
+    (fun x he => (PCHajosBudget.builtM_tight h).right.left x he) (fun x he => PCTight.lt_vbound he)
+    (PCHajosBudget.builtM1_refuted h)
+def PCCertSize.answerT : Integrator.Graph → Nat → Bool :=
+fun G d =>
+  match PCCertSize.certifyT G d with
+  | some cert => PCCert.check G d cert
+  | none => false
+theorem PCHajosThm.refuted_some_degree : ∀ (G : Integrator.Graph),
+  (∀ (e : Nat × Nat), e ∈ G.edges.toList → e.fst ≠ e.snd) →
+    (∀ (e : Nat × Nat), e ∈ G.edges.toList → e.fst < G.n ∧ e.snd < G.n) →
+      ¬PCCert.Colorable G → ∃ k, PCCertSize.answerT G (3 + k) = true :=
+fun G hloop hvert hnc =>
+  have hnc' := hnc;
+  Exists.casesOn (PCHajosThm.hajos_rec hloop hvert hnc') fun k hk =>
+    Exists.casesOn (PCHajosThm.edge_of_not_col hnc') fun g hg =>
+      Exists.intro k
+        (PCLink.answerT_complete' G (3 + k)
+          (Decidable.byContradiction fun a => PCHajosThm.refuted_some_degree._proof_1_1 k a) hloop hvert
+          (PCHajosBudget.refuted_of_tightU
+            (Decidable.byContradiction fun a => PCHajosThm.refuted_some_degree._proof_1_1 k a)
+            (PCHajosThm.rec_tight hk hloop) hg))

@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Explicit Tightened Constants for Large-N Lattice U(N) Yang-Mills Area Law (arXiv:2505.16585)"
+abstract: "gcy-ym-arealaw-explicit-2505-v1. Explicit tightened rational and outward 256-bit interval constants for Theorems 3.1 and 4.1 of Cao, Nissim, and Sheffield (arXiv:2505.16585) in pure U(N) lattice Yang-Mills theory across dimensions d = 2, 3, 4, 5. In d = 4 (perimeter-separated form), beta_0(4) = 1/16000 (versus 2.5e-41) and N_0(4) = 1520 (versus 1.048576e16); in the all-rectangles pure-area form (valid for all R, L >= 1), beta_0(4) = 1/50000 and N_0(4) = 1360. Verified in exact Python fractions, outward 256-bit flint.arb, and zero-Mathlib Lean 4.34.1 (trustLevel = 0, axioms subset of [propext]). Nothing in this deposit establishes or refutes the Clay Yang-Mills Existence and Mass Gap Millennium Problem."
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "Lean 4"
+  - "formal verification"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+  - "lattice Yang-Mills theory"
+  - "area law"
+  - "explicit constants"
+  - "master loop equation"
+references:
+  - type: article
+    title: "Expanded regimes of area law for lattice Yang-Mills theories"
+    authors:
+      - family-names: "Cao"
+        given-names: "Sky"
+      - family-names: "Nissim"
+        given-names: "Ron"
+      - family-names: "Sheffield"
+        given-names: "Scott"
+    identifiers:
+      - type: other
+        value: "arXiv:2505.16585"
+  - type: article
+    title: "Gauge field theories on a lattice"
+    authors:
+      - family-names: "Osterwalder"
+        given-names: "Konrad"
+      - family-names: "Seiler"
+        given-names: "Erhard"
+    doi: "10.1016/0003-4916(78)90039-8"
+  - type: article
+    title: "Dynamical approach to area law for lattice Yang-Mills"
+    authors:
+      - family-names: "Cao"
+        given-names: "Sky"
+      - family-names: "Nissim"
+        given-names: "Ron"
+      - family-names: "Sheffield"
+        given-names: "Scott"
+    identifiers:
+      - type: other
+        value: "arXiv:2509.04688"
+  - type: article
+    title: "Rigorous solution of strongly coupled SO(N) lattice gauge theory in the large N limit"
+    authors:
+      - family-names: "Chatterjee"
+        given-names: "Sourav"
+    doi: "10.1007/s00220-019-03353-3"
+  - type: article
+    title: "A new derivation of the finite N master loop equation for lattice Yang-Mills"
+    authors:
+      - family-names: "Shen"
+        given-names: "Hao"
+      - family-names: "Smith"
+        given-names: "Scott A."
+      - family-names: "Zhu"
+        given-names: "Rongchan"
+    doi: "10.1214/24-ejp1090"

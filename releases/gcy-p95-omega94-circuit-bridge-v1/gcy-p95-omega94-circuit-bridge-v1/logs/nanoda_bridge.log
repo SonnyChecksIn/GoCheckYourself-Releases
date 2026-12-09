@@ -1,0 +1,50 @@
+theorem GcyCircuitBridge.boolCircuit_net (F : Type 0) :
+  forall [inst._@.GcyCircuitBridge.1053594311._hygCtx._hyg.3 : Field F] {n : Nat} (c : GcyCircuitBridge.BoolCircuit n),
+  Exists
+    (fun (v : Nat) =>
+    And
+      (LE.le v
+        (HAdd.hAdd (HAdd.hAdd n (HMul.hMul (OfNat.ofNat 3) (GcyCircuitBridge.BoolCircuit.size c))) (OfNat.ofNat 2)))
+      (OAI.LinearAlgebra.MatrixExponent.Net F (OAI.LinearAlgebra.MatrixExponent.word n)
+        OAI.LinearAlgebra.MatrixExponent.Wire.unit
+        (fun (x : OAI.LinearAlgebra.MatrixExponent.Val (OAI.LinearAlgebra.MatrixExponent.word n))
+          (x._@.GcyCircuitBridge.1053594311._hygCtx._hyg.58 :
+            OAI.LinearAlgebra.MatrixExponent.Val OAI.LinearAlgebra.MatrixExponent.Wire.unit) =>
+        ite (Eq (GcyCircuitBridge.BoolCircuit.eval c (GcyCircuitBridge.funOfWord n x)) Bool.true) (OfNat.ofNat 1)
+          (OfNat.ofNat 0)) v)) :=
+  _
+
+theorem GcyCircuitBridge.realizes_of_boolCircuit (w : Nat)
+  (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w))
+  (hc : GcyCircuitBridge.ComputesDistinctness w c) :
+  Exists
+    (fun (m : Nat) =>
+    And (OAI.LinearAlgebra.MatrixExponent.Realizes (ZMod (OfNat.ofNat 2)) w (OfNat.ofNat 1) m)
+      (LE.le m
+        (HAdd.hAdd
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (OAI.LinearAlgebra.MatrixExponent.listBits w))
+            (HMul.hMul (OfNat.ofNat 3) (GcyCircuitBridge.BoolCircuit.size c))) (OfNat.ofNat 2)))) :=
+  _
+
+theorem GcyCircuitBridge.boolean_element_distinctness_lower_bound :
+  Exists
+    (fun (η : Real) =>
+    And (LT.lt (OfNat.ofNat 0) η)
+      (Filter.Eventually
+        (fun (w : Nat) =>
+        forall (c : GcyCircuitBridge.BoolCircuit (OAI.LinearAlgebra.MatrixExponent.listBits w)),
+        GcyCircuitBridge.ComputesDistinctness w c → LT.lt
+          (HDiv.hDiv
+            (HSub.hSub (HMul.hMul (Nat.cast (OAI.LinearAlgebra.MatrixExponent.listBits w)) (HPow.hPow (Nat.cast w) η))
+              (HMul.hMul (OfNat.ofNat 3) (Nat.cast (OAI.LinearAlgebra.MatrixExponent.listBits w)))) (OfNat.ofNat 4))
+          (Nat.cast (GcyCircuitBridge.BoolCircuit.size c))) Filter.atTop)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 45556 declarations with no errors
+COMPLETED_UTC=2026-12-05T19:27:50Z

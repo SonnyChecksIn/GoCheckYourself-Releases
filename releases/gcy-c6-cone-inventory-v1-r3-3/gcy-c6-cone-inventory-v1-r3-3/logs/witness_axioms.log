@@ -1,0 +1,9 @@
+'C6NonVacuityF381.witness_invariance_of_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_sard_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_morse_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_fredholm_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_excision_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_bing_unit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C6NonVacuityF381.witness_vankampen_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+AX_RC=0

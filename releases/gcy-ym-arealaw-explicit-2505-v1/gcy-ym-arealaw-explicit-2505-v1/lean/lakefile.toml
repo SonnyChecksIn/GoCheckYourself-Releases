@@ -1,0 +1,16 @@
+name = "ym_arealaw_lean"
+version = "0.1.0"
+defaultTargets = ["YmAreaLawLean"]
+
+[leanOptions]
+maxRecDepth = 131072
+maxHeartbeats = 0
+warningAsError = true
+
+[[lean_lib]]
+name = "YmAreaLawLean"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = [
+  "AreaLawChecker",
+  "VerifyAll"
+]

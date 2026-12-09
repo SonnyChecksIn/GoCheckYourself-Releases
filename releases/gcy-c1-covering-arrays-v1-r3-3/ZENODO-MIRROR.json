@@ -1,0 +1,236 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-c1-covering-arrays-v1-r3-3",
+  "version": "1.2.3",
+  "title": "Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T01:51:01Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24990275",
+    "version_doi": "10.5281/zenodo.24990275",
+    "concept_doi": "10.5281/zenodo.24990274",
+    "record_url": "https://zenodo.org/records/24990275",
+    "doi_url": "https://doi.org/10.5281/zenodo.24990275",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24990275.svg"
+  },
+  "archive": {
+    "filename": "gcy-c1-covering-arrays-v1-r3.3.zip",
+    "size_bytes": 231146,
+    "sha256": "d50e087d5db204131bba4ea27618c155be505c6e8d35e58509d056360c660d2d",
+    "md5": "eeb289a47a6a98fd312d473a68c7340a",
+    "download_url": "https://zenodo.org/records/24990275/files/gcy-c1-covering-arrays-v1-r3.3.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-c1-covering-arrays-v1-r3.3",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 28,
+    "sha256sums_entries": 27,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-c1-covering-arrays-v1-r3-3/gcy-c1-covering-arrays-v1-r3.3 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 27,
+    "total_inner_files": 28,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 3064,
+      "sha256": "6bdaa6e33a05e59757068837979499e0e0248381db8751cde1ec13696fc5e7f5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 40383,
+      "sha256": "38832955e59b8437f34a39ae8187d40d345d926f5ade38b9fa178908b7935f5d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 12879,
+      "sha256": "b276c90aa7aaeca192cecd3e3dd7eef04111a582f6d3efde6485d60fc041afcf",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 13076,
+      "sha256": "1b7966807c9bb3953c7574074ffc6007f20538680180052ed2df9e969dfa265c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 3060,
+      "sha256": "1084b59f3fb18dac2cad8fe7537c36d915c911ab8f64c166248ef091fdb81bc3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 2459,
+      "sha256": "2da5cfad6b9f9485b79088bab60d6a029e01b6c6336f298a74208362f0187459",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 49282,
+      "sha256": "b4c89cdfa8138c82c3326174fde89085392d824650abb0ce3d8885d9cdf59373",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_195_4_14_3.MANIFEST.json",
+      "size_bytes": 1823,
+      "sha256": "bc0912bee07d88e910dd07bb74cc3ae571eefd6871ec1dc7bb2dcf0effa79107",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_195_4_14_3.OBSTRUCTION.json",
+      "size_bytes": 14549,
+      "sha256": "5d78f7646f11fd55fc727dd0b0f2ad7fa60c4bfa87ff42c0159af3f8917758b3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_195_4_14_3.txt",
+      "size_bytes": 5460,
+      "sha256": "e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_214_4_15_3.MANIFEST.json",
+      "size_bytes": 1655,
+      "sha256": "96f1e22e5fd80ccc8512bf0452effbcbc76499594baefeb7a0ce3c3fe00dce98",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_214_4_15_3.txt",
+      "size_bytes": 6420,
+      "sha256": "2c9c4d75935413119fe48cb0f7821e04d65c34ca06203e49734e07fb73ed8438",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_324_3_34_5.MANIFEST.json",
+      "size_bytes": 1800,
+      "sha256": "f0b99c997f5b5f9a937ec3d5215d16b7432f6119d1cf40c26063671ad01f4fad",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_324_3_34_5.txt",
+      "size_bytes": 22032,
+      "sha256": "8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_477_5_12_3.MANIFEST.json",
+      "size_bytes": 1831,
+      "sha256": "178b569cc9d47e0de75c4afa8373ca5084f59df11ed5b3019bf612afac857548",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_477_5_12_3.txt",
+      "size_bytes": 11448,
+      "sha256": "e6daed281223a4fa0ab588bde0573e82f754335d4681c854b3a0f023fac48e8e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_94_5_17_2.MANIFEST.json",
+      "size_bytes": 2307,
+      "sha256": "1e35ebaf7611c99ea44e97f8e79641e67363d52a4b5ac5d61ce4890fa86010b6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/CA_94_5_17_2.txt",
+      "size_bytes": 3196,
+      "sha256": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/INCUMBENT-LEDGER.json",
+      "size_bytes": 4448,
+      "sha256": "8e34cc8dee6660bc6a89fae3cea0fd9a5ddfc206f19bd0abf9ffbcc3ecfcd650",
+      "line_ending": "LF"
+    },
+    {
+      "path": "paper/gcy-c1-covering-arrays-v1-r3.3.log",
+      "size_bytes": 19631,
+      "sha256": "90238a18e4703b5ecc9b101ca317a59aad83dd275857ff7d63199600ec56bcd3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "paper/gcy-c1-covering-arrays-v1-r3.3.pdf",
+      "size_bytes": 77900,
+      "sha256": "e589fde5827a147f4adc8bc3def827b7e6ee6e1eb7a19fd3a11de04b1780e3d7",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "paper/gcy-c1-covering-arrays-v1-r3.3.tex",
+      "size_bytes": 8835,
+      "sha256": "1efd0cace84fdc8d9be34bc328be3c3a792fb931a400e2c5a3a7653252c966a8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158499,
+      "sha256": "6d048f4ecf193d105eda793d1de6fede7154e9012098c725f74f5b85c898aa5b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 140210,
+      "sha256": "53f9b9600beaa4a15694df3fe92d51b788c487353723006157686c6969727971",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_ca.py",
+      "size_bytes": 6652,
+      "sha256": "de2bf598b0b319eb77000388801365df07fa5af1bb429cfb9c85c1ac7d06b7bc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify.py",
+      "size_bytes": 17572,
+      "sha256": "8e5e842c24101289421c4df0efad878a573fc98bdcb96e2cde5dbc79f1bcdaa6",
+      "line_ending": "LF"
+    }
+  ]
+}

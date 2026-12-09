@@ -1,0 +1,16 @@
+Run 2026-12-03 in the cloud workspace (python3 -I, stdlib only, single process).
+Encoding: -PHP^m_n over F2; pigeon axioms 1+sum_j x_ij (degree 1), hole axioms x_ij x_i'j (degree 2);
+Boolean reduction by support union; design = F2-linear functional on squarefree monomials of degree <= d,
+omega(1)=1, omega(f*mono)=0 whenever deg(f)+deg(mono) <= d. B(omega)_{i,m} = omega(x_i m) + omega(x_i)omega(m),
+m over squarefree monomials of degree 1..d-1.
+
+m=3 n=2 d=2: no design (1 in degree-2 span)
+m=3 n=2 d=3: no design (1 in degree-3 span)
+m=4 n=3 d=3: no design (1 in degree-3 span)
+m=5 n=4 d=3: vars=20 monomials=1351 design-space dim=95 (200 sampled) rank histogram={15: 200}
+m=4 n=3 d=4: no design (1 in degree-4 span)
+
+Reading: COMPUTED. On the one non-vacuous cell (PHP^5_4, d=3), 200 random designs from a 95-dimensional
+affine design space all have defect rank 15 >= 2, consistent with the rank floor (B01). Small cells are
+vacuous under this encoding (the replay-064 PHP_2^3 fixture uses a different encoding). This is a sanity
+check only; the general statement rests on the written proof.

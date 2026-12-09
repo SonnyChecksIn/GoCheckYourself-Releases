@@ -1,0 +1,241 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-freedman-recognition-audit-v1-1-2",
+  "version": "1.1.2",
+  "title": "Independent audit: a Lean proof of the 4D topological Poincaré conjecture for smooth manifolds inside openai/math @ 231fff3d (Family 381)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-07",
+  "mirrored_utc": "2026-12-09T01:50:33Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24934079",
+    "version_doi": "10.5281/zenodo.24934079",
+    "concept_doi": "10.5281/zenodo.24892244",
+    "record_url": "https://zenodo.org/records/24934079",
+    "doi_url": "https://doi.org/10.5281/zenodo.24934079",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24934079.svg"
+  },
+  "archive": {
+    "filename": "gcy-freedman-recognition-audit-v1.1.2.zip",
+    "size_bytes": 208737,
+    "sha256": "ce41fc934f49f1f201e499e0933db85da99b967f45f7d049ca6c58d9b5171003",
+    "md5": "9ee011664929be029cd3e734557badf2",
+    "download_url": "https://zenodo.org/records/24934079/files/gcy-freedman-recognition-audit-v1.1.2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-freedman-recognition-audit-v1.1.2",
+    "manuscript_relpath": "README.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_receipts.py",
+    "total_files": 27,
+    "sha256sums_entries": 26,
+    "crlf_preserved_files": [
+      "SHA256SUMS.txt",
+      "claims.json",
+      "logs/pdf_compile.log"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 6,
+    "module_files": [
+      "lean/GcyFreedmanNegControl.lean",
+      "lean/GcyFreedmanNonVacuity.lean",
+      "lean/GcyFreedmanSmoothCheck.lean",
+      "lean/GcyFreedmanWrapper.lean",
+      "upstream/EulerCharacteristic.lean",
+      "upstream/SmoothSphere.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-freedman-recognition-audit-v1-1-2/gcy-freedman-recognition-audit-v1.1.2 && python -O -I scripts/verify_receipts.py",
+    "verifier_relpath": "scripts/verify_receipts.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 26,
+    "total_inner_files": 27,
+    "crlf_preserved_files": 3
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 2239,
+      "sha256": "94de4e0ef384dccc350bb19c5dbf96ea232831ac789177b0cd83deb08f21fc76",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "NOTICE",
+      "size_bytes": 1875,
+      "sha256": "fe71c385f50cf9df27dd8059069b6250eb3cfb34e0d7c72c7bffa23c2b2e2bea",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 9595,
+      "sha256": "77d9f17a3b84e3dc8aaacacb1881df71bd7df93bc9ba3f336873a8dd4edd396b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 2381,
+      "sha256": "e313adedd9bb3f54c66c95d7489144e938b76a088b1cd2c613421400dd6a32c0",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 40075,
+      "sha256": "823db119b40fb28a40d90d95163c5aed6808314c05bccc904a7c0a0387404341",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "docs/OAI-CONE-SIZE.md",
+      "size_bytes": 5847,
+      "sha256": "259c602d39eee1322eb0aaa779fad9c391545117fd0a7b298e7168121889d0ef",
+      "line_ending": "LF"
+    },
+    {
+      "path": "docs/OPENAI-WORDING-CHECK.md",
+      "size_bytes": 12059,
+      "sha256": "98d95b2560f5ef4e8982652023f69e25c04a56827458e28f2d77494d1f68e2d8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "docs/STATEMENT-READ.md",
+      "size_bytes": 18222,
+      "sha256": "0653a3562b0cd5d7d020517ad2864f7e84f1e1e33a93623b36b66a26cf536bbd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "freedman-1982-audit-public.pdf",
+      "size_bytes": 97960,
+      "sha256": "89665da4484b6d787d7d43e490b7fa594cc2fe9cd6da70d5e24141c5d36bc9c8",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "freedman-1982-audit-public.tex",
+      "size_bytes": 23174,
+      "sha256": "5724e71a3018b5ded30ca5eb2d2e5b052a81c6aa8d9ebd4e41ee3288f34f522b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyFreedmanNegControl.lean",
+      "size_bytes": 941,
+      "sha256": "947115db491e17ed97c87c6f65101eabf34ba75213796a46a1be5986bdad54b3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyFreedmanNonVacuity.lean",
+      "size_bytes": 8516,
+      "sha256": "dd7c311471680337779933fdb0cbc637606e4b56afebd1d48d45831ddef0cab4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyFreedmanSmoothCheck.lean",
+      "size_bytes": 7786,
+      "sha256": "2daca24c2a6c14b4688a0c79de548d6e763a315e89eb58d2388cd5cd34099959",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyFreedmanWrapper.lean",
+      "size_bytes": 1323,
+      "sha256": "6c9d6114a79e4e2e37f3f6d475412f07c9e4326cc764991bafb0220d1034a2e5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/freedman_3kernels.log",
+      "size_bytes": 5709,
+      "sha256": "c7f4c13867faec1d87f51863d1ae9e38043fa5f776b572c7bc4e595985051c8f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/freedman_audit.log",
+      "size_bytes": 12391,
+      "sha256": "401f6b88f0d55bb9798b0870e05044a8c9de3403fdfc529582b8d7c180a6bea3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/freedman_wrapper_prints.log",
+      "size_bytes": 3244,
+      "sha256": "334a19447d9c13f31c6782f44b671c48650a99cddfcc08dc66ac715e49c98f89",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/leanchecker_freedman.log",
+      "size_bytes": 14347,
+      "sha256": "4bf8428f161707ccf26ec9f1d51d43ab86be7ed4f70dea207c26d7f0f1266352",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/neg_control_diffeo.log",
+      "size_bytes": 291,
+      "sha256": "d719e0d77b6b54ddcdbd5fe73776ba2fef6b2000fc521c8ab9d6530ef6c5e4cd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/non_vacuity.log",
+      "size_bytes": 4884,
+      "sha256": "18b332c2ccb97a44c74fdebb1aa4fa0868334fa4e8a4ff5d921d9301f1ea60e1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/pdf_compile.log",
+      "size_bytes": 22306,
+      "sha256": "4bd17f9c4ccf51ac49d6046f4030f8355b9110d500635b3b38b942974dac7672",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "logs/smooth_poincare_bfs_dep.log",
+      "size_bytes": 2379,
+      "sha256": "90dc73936af02636a6523f4ada64d48392a137c9b4c0bff6fabb5fff07e4eda7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 139538,
+      "sha256": "fa30f215ba391b99e453f81152caccb1cc6dbc77befba5a99eb0511964ca45de",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_receipts.py",
+      "size_bytes": 48697,
+      "sha256": "ef9fe0d4b820f7c4186b5f95eb1806be1d508263387b97a62950ec44e49ced19",
+      "line_ending": "LF"
+    },
+    {
+      "path": "upstream/EulerCharacteristic.lean",
+      "size_bytes": 1376,
+      "sha256": "bc6545b22cf581ec4f1818ff7f7a18f400551b2617ca1f939136db71383d8674",
+      "line_ending": "LF"
+    },
+    {
+      "path": "upstream/SmoothSphere.lean",
+      "size_bytes": 5882,
+      "sha256": "e3f9bd77851928a6fd0f1d7051f0fbd486b856fc41a79066197cc5d7c4c75f71",
+      "line_ending": "LF"
+    }
+  ]
+}

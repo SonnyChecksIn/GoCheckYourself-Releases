@@ -1,0 +1,38 @@
+{
+  "name": "CA_94_5_17_2",
+  "N": 94,
+  "t": 5,
+  "k": 17,
+  "v": 2,
+  "sha256": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143",
+  "verified_utc": "2026-12-06T06:22:30Z",
+  "verification": {
+    "status": "COMPUTED",
+    "command": "python verify_ca.py CA_94_5_17_2.txt 5 2 --n 94 --k 17 --planted-faults",
+    "output": "VERIFIED CA(94; 5, 17, 2) sha256=c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143 tuples=6188 missing=0 | planted-faults rejected as expected: flip(84,0->1) missed 94; drop_row(84) missed 277",
+    "exit_code": 0
+  },
+  "prior_best_known": {
+    "status": "CITED",
+    "N_old": 98,
+    "margin": 4,
+    "inherited_from_k": 17,
+    "tier": "VERIFIED",
+    "source_id": "S7",
+    "source_detail": "Built in ca-tools 2026-11-10 (debate 16): columns 0 to 15 are indexed by the vectors of GF(2)^4 and the group Z_2^4 acts on them by XOR on the index; column 16 is fixed by the group. The array is the 16 images of each of 6 generator words of 17 bits plus the all-zero and all-one rows (98 rows), found by annealing on one representative of each group orbit of 5-sets (programs/grpm.c with the spec of programs/mkact.py; commands python3 mkact.py Z2^4 1,G 6x1,G,G -o u17_98.spec and grpm 5 u17_98.spec 1 150 5.5 u17_98_s1 -r 40, random start, 0 holes after 112,400 moves, about 1 s; generators in programs/CA_98_5_17_2_gen.txt). Exact check with ca_verify, all 5-sets",
+    "construction": "Group-orbit array: the Z_2^4 (XOR) images of 6 generator words on 16 columns plus one fixed column, with both constant rows, found by orbit-class annealing",
+    "pinned_table_url": "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_table.csv.gz",
+    "pinned_table_sha256": "434ec30d367944eced4adea5b0b8d915b36899f68a2180d60c47eb04cd11e88a"
+  },
+  "attribution": {
+    "author": "Sonny",
+    "seed_credit": "Derived by Sonny via column extension and row-deletion tabu repair from Christopher P. B. Smolen's CA_84_5_16_2.txt (ca-tools smolen-2026-12-t5-signed-orbit, CC BY 4.0)."
+  },
+  "current_best_known": {
+    "status": "CITED",
+    "N_curr": 98,
+    "margin": 4,
+    "source": "Christopher P. B. Smolen (VERIFIED S7, smolen-2026-11-d16-products, CA_98_5_17_2.txt, entered 2026-11-10).",
+    "checked_utc": "2026-12-07T12:27:36Z"
+  }
+}

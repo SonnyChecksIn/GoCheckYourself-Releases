@@ -1,0 +1,12 @@
+name = "fndsa_lean"
+version = "0.1.0"
+defaultTargets = ["FndsaLean"]
+
+[leanOptions]
+maxRecDepth = 262144
+maxHeartbeats = 0
+warningAsError = true
+
+[[lean_lib]]
+name = "FndsaLean"
+roots = ["FndsaSpec", "FndsaChecker", "Certs512", "Certs1024", "VerifyAll"]

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and credit all upstream authors."
+title: "SMT and reduced-polynomial AIR soundness audit of SP1 v6.10.0 core machine chips over KoalaBear"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:SP1-HEADLINE-BOUNDED] (COMPUTED): No incorrect-output or non-uniqueness counterexample was found within the specified SMT queries and modeled caller contracts across all 9 audited target groups.
+  [CLAIM:SP1-KOALABEAR-PRIME] (COMPUTED): KoalaBear field modulus p = 2^31 - 2^24 + 1 = 2130706433.
+  [CLAIM:SP1-DIVREM-184-RUNS] (COMPUTED): DivRemChip returns UNSAT across 184 fixed-divisor runs on 8 distinct opcodes (128 spec + 56 dual): signed word opcodes (divw/remw) satisfy |c_32 * q_32| <= 2^62 < 2^63 inside [-2^63, 2^63 - 1], while unsigned word opcodes (divuw/remuw) satisfy 0 <= c_32 * q_32 <= (2^32 - 1)^2 < 2^64 (zero attainable), lying within [0, 2^64 - 1].
+  [CLAIM:SP1-NEGATIVE-CONTROLS-45] (COMPUTED): 45 planted negative controls (8 offline re-executed pure-Python reduced-polynomial controls + 37 historical Z3 controls: 4 LtChip witness checks, 5 DivRemChip output-discrepancy checks, and 28 multi-chip controls in data/sat_control_witnesses.json verified for archived smt2_sha256 query integrity and non-empty witness presence without offline SAT re-evaluation).
+  [CLAIM:SP1-BOUNDARY-PROBES] (COMPUTED): Caller-boundary probes confirm external u16/u8 invariants are load-bearing on LtChip step_B3c (SAT), SyscallAddrOperation (SAT), and FieldLtCols (SAT), while StoreByteChip without u16 returned timeout (30.0076s).
+  [CLAIM:SP1-EVALFIELDOP-LIFT] (PROVED-WRITTEN): EvalFieldOp bounded modular-to-integer lift: for k = 0..6 (NB_LIMBS = 4, NB_WIT = 6) with endpoint carries w_{-1} - 32768 = 0 and w_6 - 32768 = 0, |v_k| <= 600000 and 0 <= w_i < 65536 (offset 32768), |v_k - ((w_{k-1} - 32768) - 256*(w_k - 32768))| <= 600000 + 257*32768 = 9021376 < p = 2130706433, so modular congruences lift to exact integer identities and vanish at x = 256.
+  [CLAIM:SP1-OPEN-BOUNDARIES] (OPEN): ByteOpcode lookup soundness, MemoryGlobalChip/MemoryLocalChip u16 enforcement, upstream .rs SHA-256 digests and automated Rust-to-Python equivalence, QF_NIA MulOperation spec, FieldSqrtCols Rust-to-model correspondence and symbolic spec beyond M=65519, absent syscall/precompile dirs, and compiled PDF rendering remain OPEN / outside verified boundary.
+  [CLAIM:SP1-UPSTREAM-CITED] (CITED): Upstream Succinct Labs SP1 v6.10.0 at commit 92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e (MIT / Apache-2.0).
+  [CLAIM:SP1-FIELDSQRT-UNIQUE-WRITTEN] (PROVED-WRITTEN): Odd-prime canonical square-root uniqueness (mathematical specification lemma proving at-most-one uniqueness, <= 1 canonical root per (a, b), without asserting root existence for arbitrary residue/parity; FieldSqrtCols Rust-to-model correspondence remains OPEN): for odd prime M > 2, a in [0, M-1], b in {0, 1}, at most one s in [0, M-1] satisfies s^2 == a (mod M) and s mod 2 == b.
+# GCY-SUMMARY:citation_abs:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.1.11"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "SP1"
+  - "zkVM"
+  - "KoalaBear"
+  - "AIR"
+  - "Z3"
+  - "soundness audit"
+references:
+  - type: software
+    title: "Succinct SP1 (v6.10.0)"
+    authors: [{name: "Succinct Labs"}]
+    url: "https://github.com/succinctlabs/sp1"
+    commit: "92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e"
+    license: "MIT OR Apache-2.0"

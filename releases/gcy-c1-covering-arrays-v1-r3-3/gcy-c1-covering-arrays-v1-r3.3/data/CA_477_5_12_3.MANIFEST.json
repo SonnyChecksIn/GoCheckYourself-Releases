@@ -1,0 +1,49 @@
+{
+  "name": "CA_477_5_12_3",
+  "N": 477,
+  "t": 5,
+  "k": 12,
+  "v": 3,
+  "sha256": "e6daed281223a4fa0ab588bde0573e82f754335d4681c854b3a0f023fac48e8e",
+  "verified_utc": "2026-12-06T06:22:31Z",
+  "verification": {
+    "status": "COMPUTED",
+    "command": "python verify_ca.py CA_477_5_12_3.txt 5 3 --n 477 --k 12 --planted-faults",
+    "output": "VERIFIED CA(477; 5, 12, 3) sha256=e6daed281223a4fa0ab588bde0573e82f754335d4681c854b3a0f023fac48e8e tuples=792 missing=0 | planted-faults rejected as expected: flip(180,0->1) missed 63; drop_row(180) missed 144",
+    "exit_code": 0
+  },
+  "prior_best_known": {
+    "status": "CITED",
+    "N_old": 483,
+    "margin": 6,
+    "inherited_from_k": 12,
+    "tier": "CITED",
+    "source_id": "S1",
+    "source_detail": "SCPHF Sim Annealing (TJ-IM)",
+    "construction": "SCPHF Sim Annealing (TJ-IM)",
+    "pinned_table_url": "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_table.csv.gz",
+    "pinned_table_sha256": "434ec30d367944eced4adea5b0b8d915b36899f68a2180d60c47eb04cd11e88a"
+  },
+  "attribution": {
+    "author": "Sonny",
+    "seed_credit": "Derived by Sonny via row-deletion tabu post-optimization from Scott Swingle's CA_483_5_12_3.txt (ca-tools PR #169, CC BY 4.0). Also improves k=11 from 483 to 477."
+  },
+  "current_best_known": {
+    "status": "CITED",
+    "N_curr": 483,
+    "margin": 6,
+    "source": "Torres-Jimenez & Izquierdo-Marquez (CITED S1, SCPHF Sim Annealing) and Scott Swingle (VERIFIED S7, ca-tools PR #169 CA_483_5_12_3.txt, merged 2026-12-05T23:36:29Z).",
+    "checked_utc": "2026-12-07T12:27:36Z"
+  },
+  "projection_consequence": {
+    "status": "COMPUTED",
+    "t": 5,
+    "k": 11,
+    "v": 3,
+    "N": 477,
+    "column_combinations_checked": 462,
+    "required_interactions": 112266,
+    "cited_incumbent_N": 483,
+    "margin": 6
+  }
+}

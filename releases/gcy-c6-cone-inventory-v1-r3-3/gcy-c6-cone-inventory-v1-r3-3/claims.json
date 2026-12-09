@@ -1,0 +1,1032 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-c6-cone-inventory-v1-r3.3",
+  "version": "1.2.3",
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "verification_scope": {
+    "lean_invoked": true,
+    "historical_execution": {
+      "lean_invoked": true,
+      "kernel_replayed": true,
+      "full_kernel_replayed": false,
+      "executed_utc": "2026-12-06T12:38:50Z",
+      "tools": [
+        "lake",
+        "lean4export",
+        "leanchecker",
+        "lean4lean",
+        "nanoda_bin"
+      ]
+    },
+    "current_offline_verifier": {
+      "lean_invoked": false,
+      "kernel_replayed": false,
+      "full_kernel_replayed": false,
+      "offline_only": true,
+      "endpoint_snapshot": true
+    }
+  },
+  "toolchain": {
+    "python_version": "3.14.10",
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  },
+  "required_files": [
+    "README.md",
+    "CITATION.cff",
+    "INVENTORY.md",
+    "FINDINGS-CLOSURE.md",
+    "REVIEW-ALLOWLIST.md",
+    "NOTICE",
+    "LICENSE",
+    "REFS-MANIFEST.json",
+    "claims.json",
+    "SHA256SUMS.txt",
+    "arxiv/c6-cone-inventory-public.tex",
+    "arxiv/c6-cone-inventory-public.pdf",
+    "f381-openai-poincare/CONE-INVENTORY.md",
+    "isp-anthropic/CONE-INVENTORY.md",
+    "vpvnp-anthropic/CONE-INVENTORY.md",
+    "omega94-openai/CONE-INVENTORY.md",
+    "lean/C6NonVacuityF381.lean",
+    "lean/C6ConeReachCheck.lean",
+    "lean/C6WitnessAxioms.lean",
+    "lean/C6NegControlF381.lean",
+    "lean/C6SardBridge.lean",
+    "lean/C6SardBridgeNeg.lean",
+    "lean/C6SardBridgeAxioms.lean",
+    "logs/f381_checkers_summary.txt",
+    "logs/test_nanoda.log",
+    "logs/lean4lean_f381_nv.log",
+    "logs/leanchecker_f381_nv.log",
+    "logs/witness_axioms.log",
+    "logs/neg_control_f381.log",
+    "logs/sard_bridge_checkers.log",
+    "logs/sard_bridge_nanoda.log",
+    "logs/sard_bridge_axioms.log",
+    "logs/neg_sard_bridge.log",
+    "logs/mathlib_invariance_grep.txt",
+    "logs/sard_and_annulus_exact.txt",
+    "scripts/verify_receipts.py",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py"
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract"
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "INVENTORY.md",
+        "mode": "full"
+      },
+      {
+        "file": "arxiv/c6-cone-inventory-public.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ]
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "Lean 4.34.1 scripts",
+      "reason": "Lean compiler toolchain version 4.34.1",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.2.3` (`gcy-c6-cone-inventory-v1-r3.3`, `DRAFT`, `publication_authorized = false`, Apache-2.0 upstream / CC BY 4.0 GCY prose & scripts)",
+      "reason": "Package version and upstream/GCY license identifiers",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version Note:** `v1.2.3`: verification hardening.",
+      "reason": "Version 1.2.3 release note summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Across status labels, Lean-replayed declarations with bundled `#print axioms` logs carry `KERNEL-CHECKED`, mathematical proofs carry `PROVED`, checker executions, BFS reachability, and static enumerations carry `COMPUTED`, and unbundled prior-audit metrics carry `CITED`.",
+      "reason": "Status-tag convention distinguishing KERNEL-CHECKED, PROVED, COMPUTED, and CITED entries",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Apache License, Version 2.0",
+      "reason": "Upstream Apache 2.0 license version",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "SHA-256 provenance metadata",
+      "reason": "Hash algorithm identifier SHA-256",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`100.yaml`, `1000.yaml`",
+      "reason": "Upstream Mathlib theorem YAML filenames",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "structured claim manifest (`gcy-claims-v2.5` with frozen `toolchain` block)",
+      "reason": "Claim manifest schema version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Standalone public verification note (Sonny, Go Check Yourself)",
+      "reason": "Document role description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "multi-checker kernel replay by Go Check Yourself",
+      "reason": "Replay attribution",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "all `11` declarations with bundled axiom logs",
+      "reason": "Bundled axiom log declaration count",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "compiled from `.tex` with Tectonic (`0` Overfull `\\hbox`)",
+      "reason": "PDF TeX build tooling and zero overfull hbox diagnostic summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`R1` shared receipt primitives, `R2` mechanism disablement tests, `R3` L3 robustness suite, `B13-R7` trust-root byte pinning and semantic validation, and `R6` frozen `toolchain` manifest",
+      "reason": "Batch 13 verification standard feature summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "complete cross-round findings closure table (`C6-01..06`, `C6-R3-01..08`, `C6-R12-01..08`, `R1..R6`)",
+      "reason": "Summary description of FINDINGS-CLOSURE.md",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`gcy_claims.py v2.5` parity + duplicate-RC rejection; trust-root SHA-256 pinning across sealed bundle files; `22` planted negative test controls + `R2` mechanism disablement tests + cross-OS `toolchain` checks with `verify_python_major_minor=False`",
+      "reason": "Offline verifier stage coverage summary",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "`22` planted negative test controls + `R2` mechanism disablement tests",
+      "reason": "Negative test control count in offline verifier summary",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "`gcy-c6-cone-inventory-v1-r3.3` (`v1.2.3`, `DRAFT`, `publication_authorized = false`)",
+      "reason": "Archive slug and version metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "Lean `4.34.1` replay",
+      "reason": "Lean compiler toolchain version 4.34.1",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "external snapshot digests fetched `2026-12-06T12:31:25Z`\u2013`12:31:52Z`",
+      "reason": "Snapshot fetch UTC timestamp range in reference manifest note",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "fetched `2026-12-06T12:31:52Z`, tarball SHA-256",
+      "reason": "lean-eval snapshot fetch timestamp and SHA-256 algorithm identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "`49faf27c9b1c906f198b0e590d0a3b3e4051d4e4`, `359` entries",
+      "reason": "Upstream lean-eval-leaderboard entry count cited in Section 3",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "`effective_date = \"2026-08-20\"`",
+      "reason": "Upstream lean-eval archived status effective_date field",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "no `FlatSphere` Annulus match found in Family 381",
+      "reason": "Family 381 label in Annulus check",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "three kernel checkers (`nanoda_bin` on standalone sub-cone exports plus `leanchecker --fresh` and `lean4lean --fresh` on combined modules, `COMPUTED` execution receipts backing `KERNEL-CHECKED` formal declarations)",
+      "reason": "Execution mode description separating COMPUTED checker runs from KERNEL-CHECKED formal declarations",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "exact diagnostic sets, `COMPUTED`",
+      "reason": "Status tag COMPUTED on negative-control execution log results",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "\\texttt{23} in Family~381, \\texttt{9} in $\\omega = 9/4$, \\texttt{9} in \\texttt{vp-vnp}, and \\texttt{4} in \\texttt{isp-hilbert-spaces}",
+      "reason": "Breakdown of the 45 notable entries across the four releases",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "Eight concrete Mathlib witnesses in \\texttt{C6NonVacuityF381.lean} typecheck under strictly standard axioms (\\texttt{KERNEL-CHECKED})",
+      "reason": "Count and status tag of concrete Mathlib witnesses in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "passes \\texttt{22} negative test controls, \\texttt{R2} mechanism disablement tests, \\texttt{R3} L3 robustness suite checks, and frozen \\texttt{toolchain} validation",
+      "reason": "Offline verifier negative test control and robustness check count in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "A prior standalone GCY audit (\\texttt{CITED}) verified \\texttt{SphereRecognition\\dotbrk homeomorphic\\usbrk of\\usbrk homotopy} (\\texttt{71,376} constants).",
+      "reason": "Prior standalone GCY audit reference with CITED attribution",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "\\caption{Verified Family~381 sub-cone entries (\\texttt{KERNEL-CHECKED} / \\texttt{COMPUTED}); \\texttt{11} declarations carry bundled \\texttt{\\#print axioms} logs (\\texttt{open\\usbrk eqdim}, \\texttt{C6SardBridge.sard}, \\texttt{C6SardBridge.sard\\usbrk codomain}, and the \\texttt{8} \\texttt{C6NonVacuityF381} witnesses) strictly within \\texttt{[propext, Classical.choice, Quot.sound]}.}",
+      "reason": "Table 1 caption scoping bundled #print axioms logs to the exact 11 declarations",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "In addition, \\texttt{C6SardBridge.lean} proves \\texttt{lean-eval}'s whitespace-normalized \\texttt{LeanEval.\\allowbreak Geometry.\\allowbreak SardTheoremProblem.\\allowbreak sard} statement",
+      "reason": "Section 3 prose restating Sard bridge theorem",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "checks the prioritized sub-cones via standalone \\texttt{nanoda\\usbrk bin} exports alongside combined-module \\texttt{leanchecker --fresh} and \\texttt{lean4lean --fresh} runs (\\texttt{COMPUTED} replay receipts backing \\texttt{KERNEL-CHECKED} formal declarations).",
+      "reason": "Methodology note separating COMPUTED replay receipts from KERNEL-CHECKED formal declarations",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "Framed along a human-assessed proposed five-level non-vacuity rubric (\\texttt{NV0} syntactic typecheck, \\texttt{NV1} satisfiable hypotheses, \\texttt{NV2} nontrivial conclusion, \\texttt{NV3} separation from weaker statement, \\texttt{NV4} representative non-degenerate application; proposed human-assessed rubric rather than kernel-certified or existing external standard), these eight individual witness grades distinguish trivial or conditional instances from nontrivial satisfiability.",
+      "reason": "Proposed human-assessed five-level non-vacuity rubric description",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "Across the other three releases, prior audits (\\texttt{CITED} here) verified headline theorems",
+      "reason": "Section 3 summary of prior audited releases",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "This paper and accompanying deposit do not claim isolated three-checker replay or standalone non-vacuity for the \\texttt{OPEN} entries in $\\omega = 9/4$, \\texttt{vp-vnp}, \\texttt{isp-hilbert-spaces}, and secondary Family~381 modules.",
+      "reason": "Explicit OPEN boundary 1",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "This deposit does not claim independence from Lean~4.34.1, standard Lean kernel axioms, or pinned \\texttt{mathlib4} (\\texttt{d13f23b7}); cross-verification across three distinct kernel checkers (\\texttt{leanchecker}, \\texttt{nanoda\\usbrk bin}, \\texttt{lean4lean}) reduces reliance on any single checker implementation.",
+      "reason": "Explicit OPEN boundary 3",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Check the archive SHA-256 against a trusted channel (Zenodo record or `.sha256` sidecar) before running",
+      "reason": "External archive SHA-256 verification boundary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "library-mode `gcy_claims.py v2.5` and `gcy_receipts.py v1.2` refuse direct execution with exit `2` before imports",
+      "reason": "B13-R10.1 library-mode module refusal description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "exact singleton-RC, exact identifier-set, and strict JSON/TOML parsing via `gcy_receipts v1.2`",
+      "reason": "B13-R10.1 canonical gcy_receipts v1.2 identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "`scripts/verify_receipts.py` + `scripts/gcy_claims.py` `v2.5` + `scripts/gcy_receipts.py` `v1.2`",
+      "reason": "B13-R10.1 canonical library versions in INVENTORY",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "before and after the run---an endpoint snapshot that does not monitor transient writes during the run",
+      "reason": "B13-R9.5 endpoint snapshot qualification in TeX",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "authenticated Stage 0 bootstrap stripping package paths from `sys.path` and verifying exact directory/file inventory, canonical `SHA256SUMS.txt` grammar, and pinned non-root digests before explicit-path helper loading",
+      "reason": "B13-R11 authenticated Stage 0 bootstrap description in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Verification succeeds with exit status `0` and the exact terminal receipt line `ALL VERIFICATION STAGES PASSED (ENDPOINT_SNAPSHOT_OK)` (an exit `0` without that line is not a passing verification).",
+      "reason": "B13-R11.5 exact terminal receipt line requirement in README",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "authenticated Stage 0 bootstrap before explicit-path helper loading",
+      "reason": "B13-R11 authenticated Stage 0 bootstrap description in INVENTORY",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c6-cone-inventory-public.tex",
+      "match": "\\texttt{-I -S}-isolated execution (sole entrypoint \\texttt{python3 -B -O -I -S scripts/\\allowbreak verify\\usbrk receipts.py}, retaining defense-in-depth \\texttt{-I -S -B} \\texttt{PYTHON*}-scrubbing re-execution; omitting \\texttt{-I} or \\texttt{-S} exits~3; public version note: verification hardening) and authenticated Stage~0 bootstrap stripping package paths from \\texttt{sys.path} and verifying exact directory/file inventory, canonical \\texttt{SHA256SUMS.txt} grammar, and pinned non-root digests before explicit-path helper loading",
+      "reason": "B13-R11 authenticated Stage 0 bootstrap description in TeX",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive SHA-256 digest",
+      "reason": "B13-R12 threat model trust-root phrasing",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "external upstream repo census completeness `CITED` via pinned unbundled commits in `REFS-MANIFEST.json`",
+      "reason": "C6-R17-03 external census completeness CITED distinction",
+      "occurrences": 1
+    },
+    {
+      "file": "INVENTORY.md",
+      "match": "enumeration `COMPUTED` historically over pinned external snapshots; upstream repo completeness `CITED` via `REFS-MANIFEST.json`",
+      "reason": "C6-R17-03 historical enumeration vs external snapshot distinction in INVENTORY",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "omitting `-I` or `-S` exits `3`",
+      "reason": "B13-R13 exit code 3 incompatible environment diagnostic",
+      "occurrences": 1
+    }
+  ],
+  "allowed_free_prose": [],
+  "receipts": {
+    "f381_nanoda_targets": {
+      "expected_ids": [
+        "schoenflies_double",
+        "sard",
+        "vankampen",
+        "uhlenbeck_fixed",
+        "hadamard",
+        "morse",
+        "fredholm",
+        "weitzenbock",
+        "lichnerowicz",
+        "excision",
+        "bing",
+        "sphere_H2",
+        "sphere_euler",
+        "nv_witnesses"
+      ]
+    },
+    "smooth_poincare_bfs_targets": {
+      "expected_ids": [
+        "OAI.GeometricTopology.InvarianceOfDomain.open_eqdim",
+        "OAI.GeometricTopology.InvarianceOfDomain.image_mem_nhds",
+        "OAI.GeometricTopology.Schoenflies.interior_homeomorphic_of_double",
+        "OAI.GeometricTopology.Schoenflies.ProperQuotient.homeomorphic_of_one_fiber",
+        "OAI.Analysis.Sard.measure_criticalValues",
+        "OAI.AlgebraicTopology.VanKampen.StarCover.mapping",
+        "OAI.Yamabe.Uhlenbeck.Compactness.compact_fixed",
+        "OAI.Yamabe.Uhlenbeck.Compactness.compact",
+        "OAI.DifferentialTopology.hadamard_lemma",
+        "OAI.DifferentialTopology.SmoothAt.morse_lemma",
+        "OAI.Analysis.Fredholm.isFredholm_of_parametrices",
+        "OAI.Yamabe.Dirac.weitzenbock",
+        "OAI.Yamabe.Dirac.lichnerowicz",
+        "OAI.AlgebraicTopology.AugmentedSingular.excision",
+        "OAI.GeometricTopology.Shrinking.BingCondition.approximable",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy"
+      ]
+    },
+    "f381_witness_axioms": {
+      "expected_ids": [
+        "C6NonVacuityF381.witness_invariance_of_domain",
+        "C6NonVacuityF381.witness_sard_quadratic",
+        "C6NonVacuityF381.witness_hadamard",
+        "C6NonVacuityF381.witness_morse_lemma",
+        "C6NonVacuityF381.witness_fredholm_id",
+        "C6NonVacuityF381.witness_excision_real",
+        "C6NonVacuityF381.witness_bing_unit_interval",
+        "C6NonVacuityF381.witness_vankampen_real"
+      ]
+    },
+    "sard_bridge_axioms": {
+      "expected_ids": [
+        "LeanEval.Geometry.SardTheoremProblem.sard",
+        "LeanEval.Geometry.SardTheoremProblem.sard_codomain"
+      ]
+    },
+    "refs_manifest_sources": {
+      "expected_ids": [
+        "Mathlib proof_wanted & 100/1000 theorem YAML lists (v4.34.1 pinned)",
+        "Lean Evaluation Problem Set (leanprover/lean-eval)",
+        "Lean Evaluation Leaderboard (leanprover/lean-eval-leaderboard)",
+        "Freek Wiedijk 100 Theorems & Lean 1000+ Theorems (upstream live pages + YAML)"
+      ]
+    },
+    "refs_manifest_local_files": {
+      "expected_ids": [
+        "eval_problems_parsed.json",
+        "lean_1000_html",
+        "lean_eval_catalog.json",
+        "lean_eval_problems.html",
+        "leanprover_lean-eval-leaderboard.tar.gz",
+        "leanprover_lean-eval.tar.gz",
+        "mathlib_100.yaml",
+        "mathlib_1000.yaml",
+        "mathlib_proof_wanted_d13f23b723b8.json",
+        "pinned_100.yaml",
+        "pinned_1000.yaml",
+        "pinned_overview.yaml",
+        "pinned_undergrad.yaml",
+        "proof_wanted_all.json",
+        "w100_l1000_parsed.json"
+      ]
+    }
+  },
+  "lean": {
+    "source_declarations": {
+      "lean/C6NonVacuityF381.lean": [
+        "witness_invariance_of_domain",
+        "witness_sard_quadratic",
+        "witness_hadamard",
+        "witness_morse_lemma",
+        "witness_fredholm_id",
+        "witness_excision_real",
+        "witness_bing_unit_interval",
+        "witness_vankampen_real"
+      ],
+      "lean/C6NegControlF381.lean": [
+        "false_invariance_dim_mismatch"
+      ],
+      "lean/C6SardBridge.lean": [
+        "fderivRank",
+        "IsCriticalPoint",
+        "criticalValues",
+        "sard",
+        "sard_codomain"
+      ],
+      "lean/C6SardBridgeNeg.lean": [
+        "sard"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "C6-ENUM-TOTALS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "Deterministic Python enumeration across four Lean 4.34.1 releases counts 45,883 non-Mathlib theorems across 3,478 files (29,255/2,545 F381 + 229/14 ISP + 3,264/322 VP-VNP + 13,135/597 omega=9/4) and 45 notable entries.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Cone inventory across four Lean 4\\.34\\.1 formal releases \\(`45,883` non-Mathlib theorems across `3,478` files; `45` notable entries, `(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "Enumerates `45,883` non-Mathlib theorems across `3,478` Lean `4\\.34\\.1` files \\(`45` notable entries across four releases, `(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "Phases 1\u20132 in deterministic Python \\(`3,478` files, `45,883` theorems, `(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "## 1\\. Release Summary Table \\((?P<status>COMPUTED)\\)"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "This deposit inventories \\\\texttt\\{45,883\\} non-Mathlib theorems across \\\\texttt\\{3,478\\} Lean~4\\.34\\.1 files.*?\\\\texttt\\{29,255\\} theorems in \\\\texttt\\{2,545\\} files\\).*?\\\\texttt\\{13,135\\} theorems in \\\\texttt\\{597\\} modules\\).*?\\\\texttt\\{3,264\\} theorems in \\\\texttt\\{322\\} files\\).*?\\\\texttt\\{229\\} theorems in \\\\texttt\\{14\\} files\\).*?\\\\texttt\\{34\\} \\\\texttt\\{proof\\\\usbrk wanted\\} declarations\\), \\\\texttt\\{lean-eval\\} \\(\\\\texttt\\{367\\} benchmark problems\\).*?identifies \\\\texttt\\{45\\} notable entries across the four releases"
+        },
+        {
+          "file": "isp-anthropic/CONE-INVENTORY.md",
+          "pattern": "## 1\\. Enumeration Summary \\((?P<status>COMPUTED), Windows Python\\).*?\\*\\*Files scanned[:]\\*\\* `14`.*?\\*\\*Total `theorem`/`lemma` declarations[:]\\*\\* `229`\\."
+        },
+        {
+          "file": "vpvnp-anthropic/CONE-INVENTORY.md",
+          "pattern": "## 1\\. Enumeration Summary \\((?P<status>COMPUTED), Windows Python\\).*?\\*\\*Files scanned[:]\\*\\* `322`.*?\\*\\*Total `theorem`/`lemma` declarations[:]\\*\\* `3,264`\\."
+        },
+        {
+          "file": "omega94-openai/CONE-INVENTORY.md",
+          "pattern": "## 1\\. Enumeration Summary \\((?P<status>COMPUTED), Windows Python\\).*?`597`.*?`13,135`\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "isp_theorems",
+          "direction": "==",
+          "endpoint": "229",
+          "locations": [
+            {
+              "file": "isp-anthropic/CONE-INVENTORY.md",
+              "pattern": "Total `theorem`/`lemma` declarations:\\*\\* `(?P<val>229)`\\."
+            },
+            {
+              "file": "INVENTORY.md",
+              "pattern": "isp-hilbert-spaces`.*?\\| `14` \\| `(?P<val>229)` \\|"
+            }
+          ]
+        },
+        {
+          "id": "total_theorems",
+          "direction": "==",
+          "endpoint": "45883",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>45,883)` non-Mathlib theorems across `3,478` files"
+            },
+            {
+              "file": "INVENTORY.md",
+              "pattern": "\\*\\*Total\\*\\* \\| \\*\\*4 releases\\*\\* \\| \u2014 \\| \\*\\*`3,478`\\*\\* \\| \\*\\*`(?P<val>45,883)`\\*\\*"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "inventories \\\\texttt\\{(?P<val>45,883)\\} non-Mathlib theorems"
+            }
+          ]
+        },
+        {
+          "id": "total_files",
+          "direction": "==",
+          "endpoint": "3478",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "non-Mathlib theorems across `(?P<val>3,478)` files"
+            },
+            {
+              "file": "INVENTORY.md",
+              "pattern": "\\*\\*Total\\*\\* \\| \\*\\*4 releases\\*\\* \\| \u2014 \\| \\*\\*`(?P<val>3,478)`\\*\\*"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "across \\\\texttt\\{(?P<val>3,478)\\} Lean~4\\.34\\.1 files"
+            }
+          ]
+        },
+        {
+          "id": "notable_entries",
+          "direction": "==",
+          "endpoint": "45",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`3,478` files; `(?P<val>45)` notable entries, `COMPUTED`\\)"
+            },
+            {
+              "file": "INVENTORY.md",
+              "pattern": "\\(`(?P<val>45)` notable entries across four releases, `COMPUTED`\\)"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "identifies \\\\texttt\\{(?P<val>45)\\} notable entries across the four releases"
+            }
+          ]
+        },
+        {
+          "id": "lean_eval_problems",
+          "direction": "==",
+          "endpoint": "367",
+          "data_file": "REFS-MANIFEST.json",
+          "data_path": "sources.1.problem_count",
+          "locations": [
+            {
+              "file": "INVENTORY.md",
+              "pattern": "leanprover/lean-eval`.*?`(?P<val>367)` benchmark problems"
+            }
+          ]
+        },
+        {
+          "id": "proof_wanted_count",
+          "direction": "==",
+          "endpoint": "34",
+          "data_file": "REFS-MANIFEST.json",
+          "data_path": "sources.0.proof_wanted_count",
+          "locations": [
+            {
+              "file": "INVENTORY.md",
+              "pattern": "Mathlib4.*?`(?P<val>34)` `proof_wanted` declarations"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "REFS-MANIFEST.json",
+        "data_checks": [
+          {
+            "path": "sources.0.proof_wanted_count",
+            "equals": 34
+          },
+          {
+            "path": "sources.1.problem_count",
+            "equals": 367
+          }
+        ]
+      }
+    },
+    {
+      "id": "C6-F381-STEP3",
+      "status": "KERNEL-CHECKED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "11 declarations with bundled #print axioms logs (open_eqdim, C6SardBridge.sard, C6SardBridge.sard_codomain, and 8 C6NonVacuityF381 witnesses) depend strictly on [propext, Classical.choice, Quot.sound]; standalone nanoda_bin checks 14 exported Family 381 theorem sub-cones and combined leanchecker --fresh and lean4lean --fresh runs pass on C6NonVacuityF381 and C6SardBridge (COMPUTED execution receipts; standalone #print axioms logs for the other 13 sub-cones are not bundled).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Step 3 verification of `14` newly exported Family 381 theorem sub-cones \\(`13` in `logs/f381_checkers_summary\\.txt` \\+ `open_eqdim` in `logs/test_nanoda\\.log`, checked via standalone `nanoda_bin` exports alongside combined-module `leanchecker --fresh` and `lean4lean --fresh` runs on `C6NonVacuityF381` and `C6SardBridge` \\[`COMPUTED`\\] and `11` declarations with bundled `\\[propext, Classical\\.choice, Quot\\.sound\\]` `#print axioms` logs \\[`(?P<status>KERNEL-CHECKED)`\\]\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "Replay and catalog grep logs \\(`13` F381 theorem sub-cones \\+ `1` witness export.*?`14` newly verified F381 theorem sub-cones via standalone `nanoda_bin`"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "Family 381 Step 3 \\(`14` standalone `nanoda` sub-cones \\[`COMPUTED`\\] \\+ `11` bundled `#print axioms` declarations \\[`(?P<status>KERNEL-CHECKED)`\\] \\+ `C6NonVacuityF381`/`C6SardBridge` replays\\) PASS"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "checks `14` newly exported Family 381 theorem sub-cones via standalone `nanoda_bin 0\\.4\\.32` exports.*?combined-module `leanchecker --fresh` and `lean4lean --fresh` \\(`499,115` decls\\) on `C6NonVacuityF381`.*?typechecks `8/8` concrete Mathlib witnesses under strictly standard axioms \\(`(?P<status>KERNEL-CHECKED)`\\)"
+        },
+        {
+          "file": "f381-openai-poincare/CONE-INVENTORY.md",
+          "pattern": "only declarations with standalone `nanoda_bin` / `lean4lean --fresh` / `leanchecker --fresh` execution receipts \\*\\*and\\*\\* bundled `\\[propext, Classical\\.choice, Quot\\.sound\\]` `#print axioms` logs.*?are marked \\*\\*`(?P<status>KERNEL-CHECKED)`\\*\\*"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "\\\\section\\{Family 381 Verification \\(\\\\texttt\\{(?P<status>KERNEL-CHECKED)\\}"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "All \\\\texttt\\{14\\} newly exported Family~381 theorem sub-cones \\(\\\\texttt\\{13\\} in.*?\\\\texttt\\{open\\\\usbrk eqdim\\}.*?\\\\texttt\\{499,115\\} declarations, \\\\texttt\\{exit 0\\}\\) and \\\\texttt\\{leanchecker --fresh\\} \\(\\\\texttt\\{exit 0\\}\\)\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "`8/8` concrete Mathlib witnesses \\(`\\[propext, Classical\\.choice, Quot\\.sound\\]`, `(?P<status>KERNEL-CHECKED)`\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "f381_subcones",
+          "direction": "==",
+          "endpoint": "14",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "Step 3 verification of `(?P<val>14)` newly exported Family 381 theorem sub-cones"
+            },
+            {
+              "file": "INVENTORY.md",
+              "pattern": "checks `(?P<val>14)` newly exported Family 381 theorem sub-cones via standalone"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "nanoda_targets": 14,
+        "witness_axioms": 8
+      }
+    },
+    {
+      "id": "C6-F381-BFS-CENSUS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "Kernel BFS reachability from smooth_dimension_four_false (132,902 constants) reaches 17/18 probed declarations (StarCover.mapping is in the module import cone only), with combined lean4lean --fresh runs checking 499,115 declarations (C6NonVacuityF381) and 395,323 declarations (C6SardBridge).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "combined-module `lean4lean --fresh` `499,115` \\+ `395,323` decls `exit 0`; `leanchecker --fresh` `exit 0`; `17/18` BFS reachability `true` and `StarCover\\.mapping = false`"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "`17/18` probed declarations sit inside the `132,902`-constant BFS cone of `OAI\\.Geometry\\.SmoothPoincare\\.smooth_dimension_four_false`"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "In Family~381, alongside a prior GCY audit.*?kernel BFS on \\\\texttt\\{smooth\\\\usbrk dimension\\\\usbrk four\\\\usbrk false\\} \\(\\\\texttt\\{132,902\\} constants\\) confirms \\\\texttt\\{17/18\\} probed classical declarations are reachable in the transitive declaration dependency cone.*?\\\\texttt\\{15,302\\}\\) resides in the module import cone\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "f381_bfs_size",
+          "direction": "==",
+          "endpoint": "132902",
+          "locations": [
+            {
+              "file": "INVENTORY.md",
+              "pattern": "inside the `(?P<val>132,902)`-constant BFS cone"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "smooth\\\\usbrk dimension\\\\usbrk four\\\\usbrk false\\} \\(\\\\texttt\\{(?P<val>132,902)\\} constants\\)"
+            }
+          ]
+        },
+        {
+          "id": "f381_l4l_decls",
+          "direction": "==",
+          "endpoint": "499115",
+          "locations": [
+            {
+              "file": "INVENTORY.md",
+              "pattern": "`lean4lean --fresh` \\(`(?P<val>499,115)` decls\\)"
+            },
+            {
+              "file": "README.md",
+              "pattern": "`lean4lean --fresh` `(?P<val>499,115)` \\+ `395,323` decls"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "C6NonVacuityF381\\} passes \\\\texttt\\{lean4lean --fresh\\} \\(\\\\texttt\\{(?P<val>499,115)\\} declarations"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "logs": [
+          "logs/f381_checkers_summary.txt",
+          "logs/lean4lean_f381_nv.log",
+          "logs/sard_bridge_checkers.log"
+        ]
+      }
+    },
+    {
+      "id": "C6-SARD-BRIDGE",
+      "status": "KERNEL-CHECKED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "C6SardBridge.lean proves lean-eval's whitespace-normalized LeanEval.Geometry.SardTheoremProblem.sard statement from OAI.Analysis.Sard.measure_criticalValues across leanchecker --fresh, lean4lean --fresh (395,323 decls), and standalone nanoda_bin (44,884 decls) under strictly [propext, Classical.choice, Quot.sound].",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "whitespace-normalized `C6SardBridge\\.lean` \\(`lean-eval` `SardTheoremProblem\\.sard` plus the codomain-only interface `SardTheoremProblem\\.sard_codomain` with `fderivRank f x < n`, `(?P<status>KERNEL-CHECKED)` from `OAI\\.Analysis\\.Sard\\.measure_criticalValues`; `PROVED` equivalent to `IsCriticalPoint` for `m >= n` and broader when `m < n`, separated by `x -> \\(x, 0\\)`\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "`C6SardBridge` `sard` & `sard_codomain` `44,884` decls `nanoda_bin` `0` errors"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "establishes `lean-eval`'s whitespace-normalized `LeanEval\\.Geometry\\.SardTheoremProblem\\.sard` statement \\(`(?P<status>KERNEL-CHECKED)`\\) and exports the codomain-only interface `LeanEval\\.Geometry\\.SardTheoremProblem\\.sard_codomain` \\(`fderivRank f x < n`.*?\\) from `OAI\\.Analysis\\.Sard\\.measure_criticalValues` across standalone `nanoda_bin`, `leanchecker --fresh`, and `lean4lean --fresh`"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "Standalone \\\\texttt\\{C6SardBridge\\.lean\\} proves \\\\texttt\\{lean-eval\\}'s whitespace-normalized.*?\\\\texttt\\{(?P<status>KERNEL-CHECKED)\\}.*?\\\\texttt\\{fderivRank f x < n\\}.*?\\\\texttt\\{395,323\\} declarations\\), and standalone \\\\texttt\\{nanoda\\\\usbrk bin\\} \\(\\\\texttt\\{44,884\\} declarations\\) under strictly \\\\texttt\\{\\[propext, Classical\\.choice, Quot\\.sound\\]\\}\\."
+        },
+        {
+          "file": "f381-openai-poincare/CONE-INVENTORY.md",
+          "pattern": "Bundled Sard Bridge \\(`lean/C6SardBridge\\.lean`, \\*\\*`(?P<status>KERNEL-CHECKED)`\\*\\*\\).*?exports codomain-only `sard_codomain`"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "sard_nanoda_decls",
+          "direction": "==",
+          "endpoint": 44884,
+          "locations": [
+            {
+              "file": "INVENTORY.md",
+              "pattern": "`C6SardBridge\\.lean`, `(?P<val>44,884)` `nanoda_bin` decls"
+            },
+            {
+              "file": "README.md",
+              "pattern": "`C6SardBridge` `sard` & `sard_codomain` `(?P<val>44,884)` decls"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "standalone \\\\texttt\\{nanoda\\\\usbrk bin\\} \\(\\\\texttt\\{(?P<val>44,884)\\} declarations"
+            }
+          ]
+        },
+        {
+          "id": "sard_l4l_decls",
+          "direction": "==",
+          "endpoint": 395323,
+          "locations": [
+            {
+              "file": "INVENTORY.md",
+              "pattern": "`nanoda_bin` decls, `(?P<val>395,323)` `lean4lean` decls"
+            },
+            {
+              "file": "README.md",
+              "pattern": "`499,115` \\+ `(?P<val>395,323)` decls"
+            },
+            {
+              "file": "arxiv/c6-cone-inventory-public.tex",
+              "pattern": "\\\\texttt\\{lean4lean\\} \\(\\\\texttt\\{(?P<val>395,323)\\} declarations"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "lean_file": "lean/C6SardBridge.lean",
+        "theorems": [
+          "LeanEval.Geometry.SardTheoremProblem.sard"
+        ]
+      }
+    },
+    {
+      "id": "C6-SARD-CODOMAIN",
+      "status": "PROVED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "C6SardBridge.lean exports LeanEval.Geometry.SardTheoremProblem.sard_codomain (volume (f '' {x | fderivRank f x < n}) = 0), equivalent to benchmark IsCriticalPoint when m >= n and strictly separated when m < n by f(x) = (x, 0), yielding a strictly stronger conclusion scope over {m n : N}, under strictly [propext, Classical.choice, Quot.sound].",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "## Codomain-Only Interface \\(`sard_codomain`\\) & Dimension Qualification\\n- \\*\\*Result \\(`(?P<status>PROVED)` / `KERNEL-CHECKED`\\):\\*\\* Separately from `lean-eval`'s benchmark definition `IsCriticalPoint f x := fderivRank f x < m \u2227 fderivRank f x < n`, `lean/C6SardBridge\\.lean` proves `LeanEval\\.Geometry\\.SardTheoremProblem\\.sard_codomain` \\(`volume \\(f '' \\{x \\| fderivRank f x < n\\}\\) = 0`\\) from `OAI\\.Analysis\\.Sard\\.measure_criticalValues` under `\\[propext, Classical\\.choice, Quot\\.sound\\]`\\. For linear derivatives `E m -> E n`, `fderivRank f x <= min m n`, so when `m >= n` \\(`rank < n` implies `rank < m`\\), `IsCriticalPoint f x` and `fderivRank f x < n` are equivalent predicates \\(coinciding on `m = n`\\); when `m < n`, the linear inclusion `f\\(x\\) = \\(x, 0\\)` \\(`E m -> E n`\\) establishes strict predicate separation \\(`fderivRank = m` makes `IsCriticalPoint` empty whereas `fderivRank < n` holds everywhere, with lower-dimensional measure-zero image\\), so dropping `fderivRank f x < m` yields a strictly stronger conclusion scope over universally quantified `\\{m n : N\\}` while agreeing on `m >= n` \\(this predicate/scope comparison does not assert logical independence of the universally quantified theorem statements\\)\\."
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "exports the codomain-only interface `sard_codomain` \\(`volume \\(f '' \\{x \\| fderivRank f x < n\\}\\) = 0`, `KERNEL-CHECKED`\\).*?\\(\\*\\*`(?P<status>PROVED)`\\*\\*\\):"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "\\\\paragraph\\{Codomain-Only Interface \\(\\\\texttt\\{sard\\\\usbrk codomain\\}\\) and Dimension Qualification\\.\\}.*?\\\\texttt\\{(?P<status>PROVED)\\}.*?\\\\texttt\\{fderivRank f x < n\\}"
+        }
+      ],
+      "evidence": {
+        "lean_file": "lean/C6SardBridge.lean",
+        "theorems": [
+          "LeanEval.Geometry.SardTheoremProblem.sard_codomain"
+        ]
+      }
+    },
+    {
+      "id": "C6-MATHLIB-GREP-SCOPE",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "Mathlib4 d13f23b7 grep records grep_exit=1 for narrow patterns open_eqdim|InvarianceOfDomain|isOpen_of_continuous_injOn without claiming semantic completeness across alternative names.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Narrow Mathlib grep \\(`mathlib_invariance_grep\\.txt`: `grep_exit=1` for `open_eqdim\\|InvarianceOfDomain\\|isOpen_of_continuous_injOn` in `d13f23b7`, without claiming semantic completeness across alternative names\\)"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "Narrow Invariance-of-Domain name queries in pinned `mathlib4` \\(`d13f23b7`\\) record `grep_exit=1` without claiming semantic completeness across alternative names \\(`(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "do not rule out an equivalent theorem under another name or formulation in `mathlib4` \\(no semantic completeness claimed"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "narrow regex greps of pinned \\\\texttt\\{mathlib4\\} \\\\texttt\\{d13f23b7\\} record \\\\texttt\\{grep\\\\usbrk exit=1\\} for queried Invariance-of-Domain names without claiming semantic completeness across alternative names \\(\\\\texttt\\{(?P<status>COMPUTED)\\}\\)"
+        }
+      ],
+      "evidence": {
+        "log_file": "logs/mathlib_invariance_grep.txt"
+      }
+    },
+    {
+      "id": "C6-NEG-CONTROLS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "Two planted Lean negative controls (C6NegControlF381.lean and C6SardBridgeNeg.lean) reject those supplied formal constructions under altered hypotheses (exit 1), without claiming a mathematical counterexample to the weakened Sard statement.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "and `2` planted Lean negative controls rejecting those formal constructions \\(`exit 1`, exact diagnostic sets, `(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "two planted Lean negative controls \\(dimension mismatch and continuity-only Sard\\) reject those formal constructions \\(\\\\texttt\\{exit 1\\}, exact single-diagnostic sets, \\\\texttt\\{(?P<status>COMPUTED)\\}\\)"
+        },
+        {
+          "file": "INVENTORY.md",
+          "pattern": "C6SardBridgeNeg\\.lean` \\(`Continuous f`, `Invalid field contDiffAt`, `NEG_SARD_RC=1`, `(?P<status>COMPUTED)` \u2014 exact single-diagnostic rejection of the supplied `contDiffAt` formal construction, not establishing a mathematical counterexample to the weakened statement\\)"
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "NEG\\\\usbrk SARD\\\\usbrk RC=1\\}, \\\\texttt\\{(?P<status>COMPUTED)\\}, exact single-diagnostic rejection of the supplied formal construction rather than serving as a mathematical counterexample"
+        }
+      ],
+      "evidence": {
+        "logs": [
+          "logs/neg_control_f381.log",
+          "logs/neg_sard_bridge.log"
+        ]
+      }
+    },
+    {
+      "id": "C6-OPEN-BOUNDARIES",
+      "status": "OPEN",
+      "conditional": false,
+      "open_boundary": "Secondary entries across all four releases, nontrivial K != empty Bing and unconditional StarCover witnesses, specialist binder consensus, and visual PDF inspection outside automated verification remain OPEN.",
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "Secondary entries across all four releases, nontrivial K != empty Bing and unconditional StarCover witnesses, specialist binder consensus, and visual PDF inspection outside automated verification remain OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "visual PDF layout inspection remains outside automated verification"
+        },
+        {
+          "file": "README.md",
+          "pattern": "- Scope note: This package does not claim isolated sub-cone replay or standalone non-vacuity for the `(?P<status>OPEN)` secondary entries across all four releases \\(including the `10` secondary Family 381 `OPEN` entries\\), nor does it bundle the replay logs of prior-audited headline entries outside Family 381;.*?runs\\."
+        },
+        {
+          "file": "arxiv/c6-cone-inventory-public.tex",
+          "pattern": "\\\\section\\{Explicit \\\\texttt\\{(?P<status>OPEN)\\} Boundaries\\}"
+        }
+      ],
+      "evidence": {
+        "pdf_rendering_boundary": "Tectonic-compiled PDF checked by header/bytes/SHA256SUMS; visual layout outside automated checks"
+      }
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "daf9ceabb19790d73feef1dec6fb2a0faf880a82d9d8d5f45b4c4a53e850eaba",
+    "CITATION.cff": "afcfd0b76dd7e4e3cc27cc1ba01ddfc48248b8a41a4255670c8576e00fc958a8",
+    "INVENTORY.md": "3e28f113062eb1e41171232e6b2d648cf19d2e72cf42ff5230bf7d1f9ede2e95",
+    "arxiv/c6-cone-inventory-public.tex": "05e9065fb3ed6fd95c0008a5633be80660fbabda3e66811d53c73d7a3dc2cdd5",
+    "FINDINGS-CLOSURE.md": "b4e887ad05b6c33c891bfbdbe6c0508450c348cb663f6517a10ac7d926c1b471",
+    "REVIEW-ALLOWLIST.md": "0b32bf53fc483b0c9dab6ac4a67708c0798b344b48e46dfa6a75e5d0876b636f",
+    "f381-openai-poincare/CONE-INVENTORY.md": "9aafbb2407300c77d63226a4e9605e3282edab7b311469b5e0782c1d3071c92b",
+    "isp-anthropic/CONE-INVENTORY.md": "f2336b400884a0b47f00899d981a91902d20403bcd773523adca902d146e5202",
+    "omega94-openai/CONE-INVENTORY.md": "02fdcfebb9b2f8ed526aaa71021bc43c2ed7abcb1f8d40b7b15b9d3ef65049f9",
+    "vpvnp-anthropic/CONE-INVENTORY.md": "0d7bf83c4f6ff1684896e266386cc6ec4a7e1234cf8e6532ab15a18e4040f885"
+  }
+}

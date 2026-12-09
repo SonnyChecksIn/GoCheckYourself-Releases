@@ -1,0 +1,21 @@
+{
+ "source_bundle": "gcy-ns-type1-418-v1",
+ "source_doi": "10.5281/zenodo.24593291",
+ "source_archive": "gcy-ns-type1-418-v1 (Zenodo 10.5281/zenodo.24593291)",
+ "source_archive_sha256": "f2a27205ca709b1ff3f2347051289de74e9edc4a3a7c054366f531ebe3373026",
+ "source_cert_sha256": "a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686",
+ "M_exact": "209/50",
+ "eps_D_exact": "1/10000",
+ "eps_E_exact": "1/10000",
+ "E_mod_decay_exp_exact": "1/7000",
+ "coercivity_floor": "0.020647",
+ "coercivity_ceil": "1.395842",
+ "tail_blocks": [
+  "Ttail_M2",
+  "Ttail_M0",
+  "Ttail_M1",
+  "Ptail_M0",
+  "Ptail_M1",
+  "Ptail_M2"
+ ]
+}

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "An Explicit Liouville Threshold 209/50 for Type I Backward Discretely Self-Similar Navier–Stokes Profiles, Rotated or Reflected"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.1.12"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:THMP-MAIN] (PROVED, CONDITIONAL): Every smooth, divergence-free, not identically zero backward discretely self-similar Navier-Stokes profile W (periodic in self-similar time S > 0 up to any isometry R in O(3), with stipulated Type I velocity and derivative decay |nabla^j W(s,y)| <= C(1 + |y|)^(-1-j) for j = 0, 1, 2; j = 1, 2 via [AB] Remark 1.2, CITED) satisfies sup_{s,y} (1 + |y|)|W(s,y)| > 209/50 = 4.18 (equivalently, under these j = 0, 1, 2 derivative-decay hypotheses, envelope constant at most 4.18 forces W === 0), conditional on Theorem A (gcy-ns-type1-418-v1).
+  [CLAIM:THMP-CONDITIONAL-A] (CONDITIONAL): Theorem P inherits Theorem A of gcy-ns-type1-418-v1 (DOI 10.5281/zenodo.24593291); two inherited items (Section 3.2 sphere/strain identities and matrix reduction; Int-to-real lift of Lean lemmas) are not formally machine-proved.
+  [CLAIM:OPEN-WALL] (OPEN): Profiles with C_W > 4.18, the Navier-Stokes Millennium problem, and whether the unreleased Alpoge-Buckmaster certificate yields a profile remain OPEN.
+  [CLAIM:BOOKKEEPING-COMPUTED] (COMPUTED): Bookkeeping, exact time-normalization arithmetic, recorded boundary power counting, and claim-to-evidence parity are COMPUTED by scripts/verify_bundle.py.
+  [CLAIM:APPENDIX-A-UNIFORM-FLUX] (PROVED, CONDITIONAL): Channel-local flux domination L|F_k(R)| <= C Phi_k(R) with sum_k Phi_k(R) = Phi(R) and absolute channel summability hold uniformly in l; rho -> 0+ origin repair PROVED for smooth DSS profiles (general H^2_sigma origin extension OPEN).
+# GCY-SUMMARY:citation_abs:END
+keywords:
+  - "Navier-Stokes equations"
+  - "Type I singularity"
+  - "backward discretely self-similar solution"
+  - "rotated self-similar solution"
+  - "Liouville theorem"
+  - "Bradshaw-Tsai Open Problem 5.1"
+  - "Leray self-similar profile"
+  - "finite-time blowup"
+preferred-citation:
+  type: report
+  title: "An Explicit Liouville Threshold 209/50 for Type I Backward Discretely Self-Similar Navier–Stokes Profiles, Rotated or Reflected"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "DRAFT candidate (GCY-2 bundle gcy-p89-ns-dss-liouville-418-v1.1.12). v1.1.12: verification hardening."
+references:
+  - type: dataset
+    title: "Explicit-Constant Finite-Time Type I Blowup Exclusion for 3D Navier-Stokes Beyond Uniform L^3 Bounds (209/50 = 4.1800)"
+    authors: [{name: "Sonny"}]
+    doi: "10.5281/zenodo.24593291"
+  - type: software
+    title: "Finite-time blow-up for the Navier-Stokes equations (paper and Lean formalization)"
+    authors: [{family-names: "Alpöge", given-names: "Levent"}, {family-names: "Buckmaster", given-names: "Tristan"}]
+    url: "https://github.com/tristanbuckmaster/navier-stokes"
+  - type: article
+    title: "Rotationally corrected scaling invariant solutions to the Navier-Stokes equations"
+    authors: [{family-names: "Bradshaw", given-names: "Zachary"}, {family-names: "Tsai", given-names: "Tai-Peng"}]
+    doi: "10.1080/03605302.2017.1323922"

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and credit all upstream base/table authors."
+title: "Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:C1-RELEASE-STATUS] (COMPUTED): Release version (`release_state=RELEASE`, `publication_authorized=true`, release date `2026-12-08`); five arrays, projection bound, and 8-hyperedge obstruction verified offline.
+  [CLAIM:C1-CA195] (COMPUTED): CA(195; 4, 14, 3) construction verified in data/CA_195_4_14_3.txt (N=195, 1001 column combinations, 81081 interactions).
+  [CLAIM:C1-CA214] (COMPUTED): CA(214; 4, 15, 3) construction verified in data/CA_214_4_15_3.txt (N=214, 1365 column combinations, 110565 interactions).
+  [CLAIM:C1-CA477] (COMPUTED): CA(477; 5, 12, 3) construction verified in data/CA_477_5_12_3.txt (N=477, 792 column combinations, 192456 interactions).
+  [CLAIM:C1-CAN5113-PROJECTION] (COMPUTED): By 11-column projection of data/CA_477_5_12_3.txt (462 column combinations, 112266 interactions), CAN(5, 11, 3) <= 477, improving by 6 rows on the timestamped cited incumbent 483 (CITED).
+  [CLAIM:C1-CA94] (COMPUTED): CA(94; 5, 17, 2) construction verified in data/CA_94_5_17_2.txt (N=94, 6188 column combinations, 198016 interactions).
+  [CLAIM:C1-CA324] (COMPUTED): CA(324; 3, 34, 5) construction verified in data/CA_324_3_34_5.txt (N=324, 5984 column combinations, 748000 interactions).
+  [CLAIM:C1-INCUMBENT-COMPARISON] (CITED): Timestamped cited ca-tools incumbents (pinned 2026-12-06T06:01:33Z table + PRs through #176 at 2026-12-06T06:57:32Z, re-checked 2026-12-07T12:27:36Z): N_curr = 200 (-5 vs 195), 219 (-5 vs 214), 483 (-6 vs 477), 98 (-4 vs 94), and 325 (-1 vs 324); pinned table N_old = 231, 231, 483, 98, 325.
+  [CLAIM:C1-195-OBSTRUCTION] (COMPUTED): CA_195_4_13_3 entry-for-entry base (pinned canonical 13-col projection SHA-256 1e0dc9f35b17fa7a70833d562663a92cbcc034b7b8d89882154c11b4a345f5da; upstream PR #167 identity CITED, not independently compared to original file) has 194 distinct hyperedges, 39 row-mult-3, 1989 row-mult-6 (78 with orbit-mult-3), and 117 orbit-mult-3 interactions, 0/243 orbit-constant, 0/729 global-equivariant, and exactly 54 sub-orbit-constant extensions (9 S_3 classes).
+  [CLAIM:C1-195-HYPERGRAPH-CERT] (COMPUTED): Inclusion-minimal 8-hyperedge obstruction certificate over the 15 sub-orbits of CA_195_4_13_3 excludes all 729 global-(G_col x Z_3)-equivariant 14th-column extensions (deletion survivors 36, 12, 72, 18, 18, 12, 6, 6; minimum cardinality OPEN).
+  [CLAIM:C1-OPEN-OPTIMALITY] (OPEN): Optimality CAN(t, k, v) = N and lower bounds remain OPEN for all parameter sets.
+# GCY-SUMMARY:citation_abs:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.2.3"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "covering arrays"
+  - "combinatorial testing"
+  - "reproducible mathematics"
+  - "equivariance obstruction"

@@ -1,0 +1,14 @@
+{
+ "label": "PLANTED (deliberately wrong; verify.py must reject every one)",
+ "planted": [
+  {"id": "P1-extra-residue",   "kind": "row", "n": 4,  "e": 42,    "S": [6, 12, 18, 20, 24, 30, 32], "why": "residue 30 added to the true set"},
+  {"id": "P2-missing-residue", "kind": "row", "n": 6,  "e": 204,   "S": [20, 44, 128], "why": "residue 152 removed"},
+  {"id": "P3-off-by-two",      "kind": "row", "n": 8,  "e": 2046,  "S": [512, 896, 1016, 1020], "why": "1022 replaced by 1020"},
+  {"id": "P4-fake-lift",       "kind": "row", "n": 2,  "e": 40,    "S": [4, 8], "why": "20 is exceptional; 40 copied from it is not"},
+  {"id": "P5-linear-class",    "kind": "row", "n": 2,  "e": 5,     "S": [2], "why": "passes e|d and the Hodge test but is linear-supported (5 | (1-m)+1)"},
+  {"id": "P6-dropped-row",     "kind": "drop_row", "n": 4, "e": 39, "global_bound": 300, "why": "row e=39 silently removed from the n=4 table"},
+  {"id": "P7-count-plus-one",  "kind": "count", "n": 4, "m": 6, "d": 2604, "exceptional_denominators": [14, 28, 42, 84], "num_exceptional_characters": 55, "why": "true count is 54"},
+  {"id": "P8-perturbed-large", "kind": "row", "n": 12, "e": 3279,  "S": [365, 851, 1013, 1067, 1085, 1090], "why": "1091 replaced by 1090"},
+  {"id": "P9-fake-doubling",   "kind": "row", "n": 10, "e": 16380, "S": [2048, 3968, 4064, 4094], "why": "8190 doubled with its residues copied"}
+ ]
+}

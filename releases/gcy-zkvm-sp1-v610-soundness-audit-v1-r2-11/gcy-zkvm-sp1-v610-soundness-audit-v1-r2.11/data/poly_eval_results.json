@@ -1,0 +1,42 @@
+[
+  {
+    "control": "LoadByteChip_drop_byte_u8",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "LoadHalfChip_drop_msb_range",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "StoreByteChip_drop_reg_u8",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "StoreHalfChip_drop_store_eq",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "SubwOperation_drop_carry_bool",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "SyscallAddrOperation_drop_stack_guard",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "SP1FieldWord_drop_zero_low",
+    "full_accepts": false,
+    "dropped_accepts": true
+  },
+  {
+    "control": "EvalFieldOp_drop_witness_u16",
+    "full_accepts": false,
+    "dropped_accepts": true
+  }
+]

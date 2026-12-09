@@ -1,0 +1,1365 @@
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/Challenge.lean ===
+import ChallengeDeps
+
+open LeanEval.Topology
+open scoped unitInterval
+
+theorem annulus_theorem_dim_four (f g : FlatSphere 4)
+    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))
+    (hnest : Set.range g.toFun ⊆ inside (Set.range f.toFun)) :
+    Nonempty ((regionBetween f g) ≃ₜ (Sph 4 × I)) := by
+  sorry
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/ChallengeDeps.lean ===
+import Mathlib
+
+namespace LeanEval
+namespace Topology
+
+open Metric (sphere)
+
+/-!
+# Shared infrastructure for the Annulus Theorem eval problems
+
+The annulus theorem states that the closed region between two disjoint, nested,
+*locally flat* embedded `(n-1)`-spheres in `ℝⁿ` is homeomorphic to `Sⁿ⁻¹ × [0,1]`.
+Local flatness is essential — the Alexander horned sphere is a (non locally flat)
+embedded `S²` in `ℝ³` for which the bounded complementary region is not even
+simply connected, so the conclusion fails.
+
+This module collects the definitions shared by the two eval problems for the
+theorem, which live in separate modules because their two dimension regimes are
+of entirely different difficulty:
+
+* `AnnulusTheoremHighDim` — Kirby (1969), ambient dimension `n ≥ 5`, via the
+  stable homeomorphism conjecture and the torus trick;
+* `AnnulusTheoremDimFour` — Quinn (1982), ambient dimension `n = 4`, building on
+  Freedman's topology of 4-manifolds.
+
+(Low dimensions `n ≤ 3` are classical, by Radó and Moise, and are not stated.)
+Keeping the problems in separate files means a solver can attempt Kirby's case
+without Quinn's `4`-dimensional theorem appearing in the workspace at all.
+
+* **Local flatness** of an embedding `c : Sⁿ⁻¹ → ℝⁿ` is encoded, as in
+  `KnotTheory/Slice.lean`, by partial homeomorphisms of `ℝⁿ`: near every image
+  point there is an ambient chart carrying the image locally onto the model
+  hyperplane `{x | x₀ = 0}`.
+* **Inside.** Rather than invoke the Jordan–Brouwer separation theorem (which
+  Mathlib does not have — it is itself an eval problem here), we *define* the
+  inside of a set `S` to be the points whose connected component in the
+  complement is bounded. For a locally flat sphere this is exactly the bounded
+  complementary ball, but the definition is unconditional.
+
+The closed region between an outer sphere `f` and a nested inner sphere `g` is
+`closure (inside (range f)) \ inside (range g)`: the closed ball bounded by `f`,
+with the open ball bounded by `g` removed. For locally flat nested spheres the
+inside of `g` is automatically contained in the inside of `f` (generalized
+Schoenflies), so this is the genuine annular shell; it is not assumed.
+
+Mathlib has `Homeomorph`, `OpenPartialHomeomorph`, spheres, and connected
+components, but no Jordan–Brouwer/Schoenflies theorem, no notion of locally flat
+embedding, and nothing of Kirby's torus trick or Quinn's 4-dimensional work.
+-/
+
+/-- Ambient Euclidean space `ℝⁿ`. -/
+abbrev Amb (n : ℕ) : Type := EuclideanSpace ℝ (Fin n)
+
+/-- The unit `(n-1)`-sphere `Sⁿ⁻¹ ⊂ ℝⁿ`. -/
+noncomputable abbrev Sph (n : ℕ) : Set (Amb n) := sphere (0 : Amb n) 1
+
+/-- The model hyperplane `{x | x₀ = 0}` in `ℝⁿ`, the local model for a flatly
+embedded sphere. -/
+def modelHyperplane (n : ℕ) [NeZero n] : Set (Amb n) := {x | x 0 = 0}
+
+/-- An embedding `c : Sⁿ⁻¹ → ℝⁿ` is **locally flat** if near every image point
+there is an ambient partial homeomorphism of `ℝⁿ` carrying the image of the
+sphere locally onto the model hyperplane. -/
+def LocallyFlat {n : ℕ} [NeZero n] (c : Sph n → Amb n) : Prop :=
+  ∀ p : Sph n, ∃ h : OpenPartialHomeomorph (Amb n) (Amb n),
+    c p ∈ h.source ∧
+    h.toFun '' (h.source ∩ Set.range c) = h.target ∩ modelHyperplane n
+
+/-- A **locally flat embedded `(n-1)`-sphere** in `ℝⁿ`: a continuous injective
+locally flat map from the unit sphere. -/
+structure FlatSphere (n : ℕ) [NeZero n] where
+  /-- The embedding. -/
+  toFun : Sph n → Amb n
+  /-- It is continuous. -/
+  continuous : Continuous toFun
+  /-- It is injective. -/
+  injective : Function.Injective toFun
+  /-- It is locally flat. -/
+  flat : LocallyFlat toFun
+
+/-- The **inside** of a set `S ⊆ ℝⁿ`: the points of the complement whose
+connected component there is bounded. For a locally flat sphere this is the open
+ball it bounds. -/
+def inside {n : ℕ} (S : Set (Amb n)) : Set (Amb n) :=
+  {x | x ∉ S ∧ Bornology.IsBounded (connectedComponentIn Sᶜ x)}
+
+/-- The closed region between an outer flat sphere `f` and an inner flat sphere
+`g`: the closed ball bounded by `f` with the open ball bounded by `g` removed. -/
+def regionBetween {n : ℕ} [NeZero n] (f g : FlatSphere n) : Set (Amb n) :=
+  closure (inside (Set.range f.toFun)) \ inside (Set.range g.toFun)
+
+end Topology
+end LeanEval
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/README.md ===
+# `annulus_theorem_dim_four`
+
+The Annulus Theorem in dimension 4 (Quinn)
+
+- Problem ID: `annulus_theorem_dim_four`
+- Group: `formalization-evaluation`
+- Status: `active`
+- Visible: yes
+- Statement Revision: 1
+- Tags: none
+- Submitter: Kim Morrison
+- Notes: The closed region between two disjoint, nested, locally flat embedded 3-spheres in ℝ⁴ is homeomorphic to S³ × [0,1]. This is the four-dimensional annulus theorem, of an entirely different difficulty from the n ≥ 5 case: it was settled by Quinn (1982), building on Freedman's topology of 4-manifolds. Same infrastructure as annulus_theorem_high_dim; local flatness is essential, and 'inside' is defined via bounded complementary components rather than the (absent) Jordan–Brouwer theorem.
+- Source: F. Quinn, *Ends of maps III: dimensions 4 and 5*, J. Differential Geom. 17 (1982), building on M. H. Freedman, *The topology of four-dimensional manifolds*, J. Differential Geom. 17 (1982).
+- Informal solution: No formalization is feasible today: this needs Freedman–Quinn 4-dimensional topology (Casson handles, the disk embedding theorem), none of which is in Mathlib, on top of the missing Jordan–Brouwer separation and locally-flat-embedding theory.
+
+Do not modify `Challenge.lean` or `Solution.lean`. Those files are part of the
+trusted benchmark and fixed by the repository.
+
+Write your solution in `Submission.lean` and any additional local modules under
+`Submission/`.
+
+Participants may use declarations from the existing Mathlib imports. Broadening
+the import header (especially to `import Mathlib`) can change elaboration of the
+fixed statement; any added import must leave `lake build Solution` green. Helper
+code not available through compatible imports must be inlined into the workspace.
+
+Multi-file submissions are allowed through `Submission.lean` and additional local
+modules under `Submission/`.
+
+`lake test` runs comparator for this problem. The command expects a comparator
+binary in `PATH`, or in the `COMPARATOR_BIN` environment variable.
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/Solution.lean ===
+import ChallengeDeps
+import Submission
+
+open LeanEval.Topology
+open scoped unitInterval
+
+theorem annulus_theorem_dim_four (f g : FlatSphere 4)
+    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))
+    (hnest : Set.range g.toFun ⊆ inside (Set.range f.toFun)) :
+    Nonempty ((regionBetween f g) ≃ₜ (Sph 4 × I)) := by
+  exact Submission.annulus_theorem_dim_four f g hdisj hnest
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/Submission.lean ===
+import ChallengeDeps
+import Submission.Helpers
+
+open LeanEval.Topology
+open scoped unitInterval
+
+namespace Submission
+
+theorem annulus_theorem_dim_four (f g : FlatSphere 4)
+    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))
+    (hnest : Set.range g.toFun ⊆ inside (Set.range f.toFun)) :
+    Nonempty ((regionBetween f g) ≃ₜ (Sph 4 × I)) := by
+  sorry
+
+end Submission
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/Submission/Helpers.lean ===
+namespace Submission.Helpers
+
+end Submission.Helpers
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/WorkspaceTest.lean ===
+import Lean
+
+open Lean
+
+/-- Compare canonical paths on directory boundaries. -/
+private def withinWorkspace (roots : Array System.FilePath) (path : System.FilePath) : Bool :=
+  roots.any fun root => path == root ||
+    path.toString.startsWith (root.toString ++ System.FilePath.pathSeparator.toString)
+
+/-- Drop workspace/cache search directories, including relative paths and symlink aliases.
+Nonexistent directories are omitted rather than allowing a build to create them later. -/
+private def trustedSearchPath (roots : Array System.FilePath) (value : String) : IO String := do
+  let mut dirs : System.SearchPath := []
+  for dir in System.SearchPath.parse value do
+    if dir.toString.isEmpty then continue
+    try
+      let dir ← IO.FS.realPath dir
+      if !(withinWorkspace roots dir) && (← dir.isDir) then
+        dirs := dirs ++ [dir]
+    catch _ => pure ()
+  return dirs.toString
+
+/-- Use the executable supplied by the invoking Lake, outside writable build roots. -/
+private def trustedTool (roots : Array System.FilePath) (tool : System.FilePath) :
+    IO String := do
+  let resolved ← IO.FS.realPath tool
+  if withinWorkspace roots resolved then
+    throw <| IO.userError s!"Tool must point outside the evaluation workspace and its writable cache: {resolved}"
+  return resolved.toString
+
+/-- Run the toolchain's comparator, enforcing bundled NanoDa as well as Lean.
+Lake supplies LAKE, LEAN_SYSROOT, and LEAN_PATH to this trusted test driver.
+Filter executable/library lookup before starting the outer supervisor; submission
+elaboration belongs only inside comparator's sandboxes. -/
+def main : IO UInt32 := do
+  try
+    let workspace ← IO.FS.realPath (← IO.currentDir)
+    let roots := #[workspace, ← IO.FS.realPath (workspace / ".lake")]
+    let path ← trustedSearchPath roots ((← IO.getEnv "PATH").getD "")
+    if path.isEmpty then
+      throw <| IO.userError "No trusted executable search directories remain"
+    let mut env := #[("PATH", some path)]
+    for envName in #["LD_LIBRARY_PATH", "DYLD_LIBRARY_PATH"] do
+      if let some value ← IO.getEnv envName then
+        let value ← trustedSearchPath roots value
+        env := env.push (envName, if value.isEmpty then none else some value)
+    let some lake ← IO.getEnv "LAKE"
+      | throw <| IO.userError "Run this driver with `lake test` (LAKE is missing)."
+    let some sysroot ← IO.getEnv "LEAN_SYSROOT"
+      | throw <| IO.userError "Run this driver with `lake test` (LEAN_SYSROOT is missing)."
+    let lake ← trustedTool roots lake
+    let nanoda ← trustedTool roots ((System.FilePath.mk sysroot) / "bin" / "nanoda_bin")
+    let configText ← IO.FS.readFile "config.json"
+    let config ← IO.ofExcept (Json.parse configText)
+    let config := config.setObjVal! "enable_nanoda" (Json.bool false)
+    let config := config.setObjVal! "external_kernels"
+      (Json.mkObj [("nanoda", Json.arr #[Json.str nanoda])])
+    IO.FS.withTempFile fun handle enforcedPath => do
+      handle.putStr config.pretty
+      handle.flush
+      let child ← IO.Process.spawn {
+        cmd := lake
+        args := #["comparator", "--config", enforcedPath.toString]
+        env
+      }
+      child.wait
+  catch err =>
+    IO.eprintln "Failed to run `lake comparator`."
+    IO.eprintln "Install the pinned Lean toolchain and bubblewrap; run this workspace with `lake test`."
+    IO.eprintln s!"Original error: {err}"
+    pure 2
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/config.json ===
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "annulus_theorem_dim_four"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/holes.json ===
+{
+  "id": "annulus_theorem_dim_four",
+  "module": "LeanEval.Topology.AnnulusTheoremDimFour",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.annulus_theorem_dim_four",
+      "basename": "annulus_theorem_dim_four",
+      "kind": "theorem",
+      "body": "/-- **The Annulus Theorem in dimension `4`** (Quinn, 1982, building on Freedman).\nLet `f` be a locally flat embedded `3`-sphere in `\u211d\u2074` and `g` a second one nested\nstrictly inside `f`: the two images are disjoint and `g`'s image lies in the\ninside of `f`. Then the closed region between them is homeomorphic to the product\n`S\u00b3 \u00d7 [0,1]`. -/\ntheorem annulus_theorem_dim_four\n    (f g : FlatSphere 4)\n    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))\n    (hnest : Set.range g.toFun \u2286 inside (Set.range f.toFun)) :\n    Nonempty ((regionBetween f g) \u2243\u209c (Sph 4 \u00d7 I)) := by\n  sorry"
+    }
+  ]
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/lakefile.toml ===
+name = "annulus_theorem_dim_four"
+testDriver = "workspace_test"
+defaultTargets = ["Challenge", "Solution", "Submission"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "lean-pool"
+git = "https://github.com/Vilin97/lean-pool.git"
+rev = "e9d53e9cbcff8dfd0cc816ba94db7a26b082929f"
+
+[[require]]
+name = "cfsg"
+git = "https://github.com/AxiomMath/CFSG.git"
+rev = "5437cdc31389dd9aeaa5c2a9465a4e164f8dea33"
+
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks.git"
+rev = "c496df0d9beea9deaeabcea8492605f9a0a2313b"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "ChallengeDeps"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Submission"
+
+[[lean_exe]]
+name = "workspace_test"
+root = "WorkspaceTest"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_dim_four/lean-toolchain ===
+leanprover/lean4:v4.37.0-rc1
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/Challenge.lean ===
+import ChallengeDeps
+
+open LeanEval.Topology
+open scoped unitInterval
+
+theorem annulus_theorem_high_dim {n : ℕ} [NeZero n] (hn : 5 ≤ n)
+    (f g : FlatSphere n)
+    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))
+    (hnest : Set.range g.toFun ⊆ inside (Set.range f.toFun)) :
+    Nonempty ((regionBetween f g) ≃ₜ (Sph n × I)) := by
+  sorry
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/ChallengeDeps.lean ===
+import Mathlib
+
+namespace LeanEval
+namespace Topology
+
+open Metric (sphere)
+
+/-!
+# Shared infrastructure for the Annulus Theorem eval problems
+
+The annulus theorem states that the closed region between two disjoint, nested,
+*locally flat* embedded `(n-1)`-spheres in `ℝⁿ` is homeomorphic to `Sⁿ⁻¹ × [0,1]`.
+Local flatness is essential — the Alexander horned sphere is a (non locally flat)
+embedded `S²` in `ℝ³` for which the bounded complementary region is not even
+simply connected, so the conclusion fails.
+
+This module collects the definitions shared by the two eval problems for the
+theorem, which live in separate modules because their two dimension regimes are
+of entirely different difficulty:
+
+* `AnnulusTheoremHighDim` — Kirby (1969), ambient dimension `n ≥ 5`, via the
+  stable homeomorphism conjecture and the torus trick;
+* `AnnulusTheoremDimFour` — Quinn (1982), ambient dimension `n = 4`, building on
+  Freedman's topology of 4-manifolds.
+
+(Low dimensions `n ≤ 3` are classical, by Radó and Moise, and are not stated.)
+Keeping the problems in separate files means a solver can attempt Kirby's case
+without Quinn's `4`-dimensional theorem appearing in the workspace at all.
+
+* **Local flatness** of an embedding `c : Sⁿ⁻¹ → ℝⁿ` is encoded, as in
+  `KnotTheory/Slice.lean`, by partial homeomorphisms of `ℝⁿ`: near every image
+  point there is an ambient chart carrying the image locally onto the model
+  hyperplane `{x | x₀ = 0}`.
+* **Inside.** Rather than invoke the Jordan–Brouwer separation theorem (which
+  Mathlib does not have — it is itself an eval problem here), we *define* the
+  inside of a set `S` to be the points whose connected component in the
+  complement is bounded. For a locally flat sphere this is exactly the bounded
+  complementary ball, but the definition is unconditional.
+
+The closed region between an outer sphere `f` and a nested inner sphere `g` is
+`closure (inside (range f)) \ inside (range g)`: the closed ball bounded by `f`,
+with the open ball bounded by `g` removed. For locally flat nested spheres the
+inside of `g` is automatically contained in the inside of `f` (generalized
+Schoenflies), so this is the genuine annular shell; it is not assumed.
+
+Mathlib has `Homeomorph`, `OpenPartialHomeomorph`, spheres, and connected
+components, but no Jordan–Brouwer/Schoenflies theorem, no notion of locally flat
+embedding, and nothing of Kirby's torus trick or Quinn's 4-dimensional work.
+-/
+
+/-- Ambient Euclidean space `ℝⁿ`. -/
+abbrev Amb (n : ℕ) : Type := EuclideanSpace ℝ (Fin n)
+
+/-- The unit `(n-1)`-sphere `Sⁿ⁻¹ ⊂ ℝⁿ`. -/
+noncomputable abbrev Sph (n : ℕ) : Set (Amb n) := sphere (0 : Amb n) 1
+
+/-- The model hyperplane `{x | x₀ = 0}` in `ℝⁿ`, the local model for a flatly
+embedded sphere. -/
+def modelHyperplane (n : ℕ) [NeZero n] : Set (Amb n) := {x | x 0 = 0}
+
+/-- An embedding `c : Sⁿ⁻¹ → ℝⁿ` is **locally flat** if near every image point
+there is an ambient partial homeomorphism of `ℝⁿ` carrying the image of the
+sphere locally onto the model hyperplane. -/
+def LocallyFlat {n : ℕ} [NeZero n] (c : Sph n → Amb n) : Prop :=
+  ∀ p : Sph n, ∃ h : OpenPartialHomeomorph (Amb n) (Amb n),
+    c p ∈ h.source ∧
+    h.toFun '' (h.source ∩ Set.range c) = h.target ∩ modelHyperplane n
+
+/-- A **locally flat embedded `(n-1)`-sphere** in `ℝⁿ`: a continuous injective
+locally flat map from the unit sphere. -/
+structure FlatSphere (n : ℕ) [NeZero n] where
+  /-- The embedding. -/
+  toFun : Sph n → Amb n
+  /-- It is continuous. -/
+  continuous : Continuous toFun
+  /-- It is injective. -/
+  injective : Function.Injective toFun
+  /-- It is locally flat. -/
+  flat : LocallyFlat toFun
+
+/-- The **inside** of a set `S ⊆ ℝⁿ`: the points of the complement whose
+connected component there is bounded. For a locally flat sphere this is the open
+ball it bounds. -/
+def inside {n : ℕ} (S : Set (Amb n)) : Set (Amb n) :=
+  {x | x ∉ S ∧ Bornology.IsBounded (connectedComponentIn Sᶜ x)}
+
+/-- The closed region between an outer flat sphere `f` and an inner flat sphere
+`g`: the closed ball bounded by `f` with the open ball bounded by `g` removed. -/
+def regionBetween {n : ℕ} [NeZero n] (f g : FlatSphere n) : Set (Amb n) :=
+  closure (inside (Set.range f.toFun)) \ inside (Set.range g.toFun)
+
+end Topology
+end LeanEval
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/README.md ===
+# `annulus_theorem_high_dim`
+
+The Annulus Theorem in dimension ≥ 5 (Kirby)
+
+- Problem ID: `annulus_theorem_high_dim`
+- Group: `formalization-evaluation`
+- Status: `active`
+- Visible: yes
+- Statement Revision: 1
+- Tags: none
+- Submitter: Kim Morrison
+- Notes: The closed region between two disjoint, nested, locally flat embedded (n-1)-spheres in ℝⁿ (n ≥ 5) is homeomorphic to Sⁿ⁻¹ × [0,1]. Local flatness is essential (the Alexander horned sphere is a counterexample without it). This was the hard core of Kirby's stable-homeomorphism work, via the torus trick. The 'inside' of a sphere is defined via bounded complementary components rather than the Jordan–Brouwer theorem, which Mathlib lacks; for locally flat nested spheres the inside of g is automatically inside f, so it is not assumed. Paired with annulus_theorem_dim_four, the much harder n = 4 case (Quinn).
+- Source: R. C. Kirby, *Stable homeomorphisms and the annulus conjecture*, Ann. of Math. 89 (1969).
+- Informal solution: No formalization is feasible today: there is no Jordan–Brouwer separation, no theory of locally flat embeddings, and none of Kirby's torus-trick / stable-homeomorphism machinery in Mathlib.
+
+Do not modify `Challenge.lean` or `Solution.lean`. Those files are part of the
+trusted benchmark and fixed by the repository.
+
+Write your solution in `Submission.lean` and any additional local modules under
+`Submission/`.
+
+Participants may use declarations from the existing Mathlib imports. Broadening
+the import header (especially to `import Mathlib`) can change elaboration of the
+fixed statement; any added import must leave `lake build Solution` green. Helper
+code not available through compatible imports must be inlined into the workspace.
+
+Multi-file submissions are allowed through `Submission.lean` and additional local
+modules under `Submission/`.
+
+`lake test` runs comparator for this problem. The command expects a comparator
+binary in `PATH`, or in the `COMPARATOR_BIN` environment variable.
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/Solution.lean ===
+import ChallengeDeps
+import Submission
+
+open LeanEval.Topology
+open scoped unitInterval
+
+theorem annulus_theorem_high_dim {n : ℕ} [NeZero n] (hn : 5 ≤ n)
+    (f g : FlatSphere n)
+    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))
+    (hnest : Set.range g.toFun ⊆ inside (Set.range f.toFun)) :
+    Nonempty ((regionBetween f g) ≃ₜ (Sph n × I)) := by
+  exact Submission.annulus_theorem_high_dim hn f g hdisj hnest
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/Submission.lean ===
+import ChallengeDeps
+import Submission.Helpers
+
+open LeanEval.Topology
+open scoped unitInterval
+
+namespace Submission
+
+theorem annulus_theorem_high_dim {n : ℕ} [NeZero n] (hn : 5 ≤ n)
+    (f g : FlatSphere n)
+    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))
+    (hnest : Set.range g.toFun ⊆ inside (Set.range f.toFun)) :
+    Nonempty ((regionBetween f g) ≃ₜ (Sph n × I)) := by
+  sorry
+
+end Submission
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/Submission/Helpers.lean ===
+namespace Submission.Helpers
+
+end Submission.Helpers
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/WorkspaceTest.lean ===
+import Lean
+
+open Lean
+
+/-- Compare canonical paths on directory boundaries. -/
+private def withinWorkspace (roots : Array System.FilePath) (path : System.FilePath) : Bool :=
+  roots.any fun root => path == root ||
+    path.toString.startsWith (root.toString ++ System.FilePath.pathSeparator.toString)
+
+/-- Drop workspace/cache search directories, including relative paths and symlink aliases.
+Nonexistent directories are omitted rather than allowing a build to create them later. -/
+private def trustedSearchPath (roots : Array System.FilePath) (value : String) : IO String := do
+  let mut dirs : System.SearchPath := []
+  for dir in System.SearchPath.parse value do
+    if dir.toString.isEmpty then continue
+    try
+      let dir ← IO.FS.realPath dir
+      if !(withinWorkspace roots dir) && (← dir.isDir) then
+        dirs := dirs ++ [dir]
+    catch _ => pure ()
+  return dirs.toString
+
+/-- Use the executable supplied by the invoking Lake, outside writable build roots. -/
+private def trustedTool (roots : Array System.FilePath) (tool : System.FilePath) :
+    IO String := do
+  let resolved ← IO.FS.realPath tool
+  if withinWorkspace roots resolved then
+    throw <| IO.userError s!"Tool must point outside the evaluation workspace and its writable cache: {resolved}"
+  return resolved.toString
+
+/-- Run the toolchain's comparator, enforcing bundled NanoDa as well as Lean.
+Lake supplies LAKE, LEAN_SYSROOT, and LEAN_PATH to this trusted test driver.
+Filter executable/library lookup before starting the outer supervisor; submission
+elaboration belongs only inside comparator's sandboxes. -/
+def main : IO UInt32 := do
+  try
+    let workspace ← IO.FS.realPath (← IO.currentDir)
+    let roots := #[workspace, ← IO.FS.realPath (workspace / ".lake")]
+    let path ← trustedSearchPath roots ((← IO.getEnv "PATH").getD "")
+    if path.isEmpty then
+      throw <| IO.userError "No trusted executable search directories remain"
+    let mut env := #[("PATH", some path)]
+    for envName in #["LD_LIBRARY_PATH", "DYLD_LIBRARY_PATH"] do
+      if let some value ← IO.getEnv envName then
+        let value ← trustedSearchPath roots value
+        env := env.push (envName, if value.isEmpty then none else some value)
+    let some lake ← IO.getEnv "LAKE"
+      | throw <| IO.userError "Run this driver with `lake test` (LAKE is missing)."
+    let some sysroot ← IO.getEnv "LEAN_SYSROOT"
+      | throw <| IO.userError "Run this driver with `lake test` (LEAN_SYSROOT is missing)."
+    let lake ← trustedTool roots lake
+    let nanoda ← trustedTool roots ((System.FilePath.mk sysroot) / "bin" / "nanoda_bin")
+    let configText ← IO.FS.readFile "config.json"
+    let config ← IO.ofExcept (Json.parse configText)
+    let config := config.setObjVal! "enable_nanoda" (Json.bool false)
+    let config := config.setObjVal! "external_kernels"
+      (Json.mkObj [("nanoda", Json.arr #[Json.str nanoda])])
+    IO.FS.withTempFile fun handle enforcedPath => do
+      handle.putStr config.pretty
+      handle.flush
+      let child ← IO.Process.spawn {
+        cmd := lake
+        args := #["comparator", "--config", enforcedPath.toString]
+        env
+      }
+      child.wait
+  catch err =>
+    IO.eprintln "Failed to run `lake comparator`."
+    IO.eprintln "Install the pinned Lean toolchain and bubblewrap; run this workspace with `lake test`."
+    IO.eprintln s!"Original error: {err}"
+    pure 2
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/config.json ===
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "annulus_theorem_high_dim"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/holes.json ===
+{
+  "id": "annulus_theorem_high_dim",
+  "module": "LeanEval.Topology.AnnulusTheoremHighDim",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.annulus_theorem_high_dim",
+      "basename": "annulus_theorem_high_dim",
+      "kind": "theorem",
+      "body": "/-- **The Annulus Theorem in dimension `\u2265 5`** (Kirby, 1969). Let `f` be a\nlocally flat embedded `(n-1)`-sphere in `\u211d\u207f` (`n \u2265 5`) and `g` a second one\nnested strictly inside `f`: the two images are disjoint and `g`'s image lies in\nthe inside of `f`. Then the closed region between them is homeomorphic to the\nproduct `S\u207f\u207b\u00b9 \u00d7 [0,1]`. -/\ntheorem annulus_theorem_high_dim {n : \u2115} [NeZero n] (hn : 5 \u2264 n)\n    (f g : FlatSphere n)\n    (hdisj : Disjoint (Set.range f.toFun) (Set.range g.toFun))\n    (hnest : Set.range g.toFun \u2286 inside (Set.range f.toFun)) :\n    Nonempty ((regionBetween f g) \u2243\u209c (Sph n \u00d7 I)) := by\n  sorry"
+    }
+  ]
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/lakefile.toml ===
+name = "annulus_theorem_high_dim"
+testDriver = "workspace_test"
+defaultTargets = ["Challenge", "Solution", "Submission"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "lean-pool"
+git = "https://github.com/Vilin97/lean-pool.git"
+rev = "e9d53e9cbcff8dfd0cc816ba94db7a26b082929f"
+
+[[require]]
+name = "cfsg"
+git = "https://github.com/AxiomMath/CFSG.git"
+rev = "5437cdc31389dd9aeaa5c2a9465a4e164f8dea33"
+
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks.git"
+rev = "c496df0d9beea9deaeabcea8492605f9a0a2313b"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "ChallengeDeps"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Submission"
+
+[[lean_exe]]
+name = "workspace_test"
+root = "WorkspaceTest"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/annulus_theorem_high_dim/lean-toolchain ===
+leanprover/lean4:v4.37.0-rc1
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/Challenge.lean ===
+import ChallengeDeps
+
+open LeanEval.Geometry.RegularValue
+open MeasureTheory
+open scoped ContDiff
+
+theorem regular_value_ae {m : ℕ} (f : EuclideanSpace ℝ (Fin m) → ℝ)
+    (hf : ContDiff ℝ ∞ f) :
+    ∀ᵐ c ∂(volume : Measure ℝ), IsRegularValue f c := by
+  sorry
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/ChallengeDeps.lean ===
+import Mathlib
+
+namespace LeanEval.Geometry.RegularValue
+
+/-!
+# Sard's regular-value corollary
+
+`regular_value_ae`: for a smooth `f : ℝᵐ → ℝ`, almost every `c ∈ ℝ` is a regular
+value (every point of the level set `f⁻¹(c)` has nonzero derivative). This is the
+measure-theoretic heart of the regular-value form of Sard's theorem; the main
+critical-set-null Sard theorem is already in lean-eval (§125 main / `sard`).
+The trusted helper `IsRegularValue` is a non-hole. Mathlib has the equal-
+dimension Jacobian-null lemma and Hausdorff-dimension corollaries but not the
+general critical-values-are-null statement.
+
+Category-(b) candidate from §125 of the Knill survey (additional statement 1).
+-/
+
+open MeasureTheory
+open scoped ContDiff
+
+/-- `c` is a **regular value** of `f : ℝᵐ → ℝ`: every point of the level set
+`f⁻¹(c)` has nonzero derivative. -/
+def IsRegularValue {m : ℕ} (f : EuclideanSpace ℝ (Fin m) → ℝ) (c : ℝ) : Prop :=
+  ∀ x, f x = c → fderiv ℝ f x ≠ 0
+
+
+
+end LeanEval.Geometry.RegularValue
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/README.md ===
+# `regular_value_ae`
+
+Sard's regular-value corollary
+
+- Problem ID: `regular_value_ae`
+- Group: `formalization-evaluation`
+- Status: `archived`
+- Visible: yes
+- Statement Revision: 1
+- Tags: none
+- Submitter: Kim Morrison
+- Notes: For a smooth f : ℝᵐ → ℝ, almost every c ∈ ℝ is a regular value (every point of f⁻¹(c) has nonzero derivative). The measure-theoretic heart of the regular-value form of Sard's theorem; the main critical-set-null Sard theorem is a separate lean-eval problem (§125 main). Trusted helper IsRegularValue (non-hole). Mathlib has the equal-dimension Jacobian lemma and Hausdorff-dimension corollaries but not the general critical-values-null statement. Candidate from §125 of the Knill survey (additional 1).
+- Source: A. Sard, *The measure of the critical values of differentiable maps*, Bull. AMS 48 (1942); A. P. Morse (1939). Knill, *Some fundamental theorems in mathematics*, §125.
+- Informal solution: Apply Sard's theorem with target dimension n = 1: the set of critical values of f (images of points where df = 0) has Lebesgue measure zero. A value c is regular iff it is not a critical value, so the regular values are the complement of a null set, i.e. almost every c is regular. Reduces to the main Sard theorem (critical set null) specialized to real-valued f.
+
+Do not modify `Challenge.lean` or `Solution.lean`. Those files are part of the
+trusted benchmark and fixed by the repository.
+
+Write your solution in `Submission.lean` and any additional local modules under
+`Submission/`.
+
+Participants may use declarations from the existing Mathlib imports. Broadening
+the import header (especially to `import Mathlib`) can change elaboration of the
+fixed statement; any added import must leave `lake build Solution` green. Helper
+code not available through compatible imports must be inlined into the workspace.
+
+Multi-file submissions are allowed through `Submission.lean` and additional local
+modules under `Submission/`.
+
+`lake test` runs comparator for this problem. The command expects a comparator
+binary in `PATH`, or in the `COMPARATOR_BIN` environment variable.
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/Solution.lean ===
+import ChallengeDeps
+import Submission
+
+open LeanEval.Geometry.RegularValue
+open MeasureTheory
+open scoped ContDiff
+
+theorem regular_value_ae {m : ℕ} (f : EuclideanSpace ℝ (Fin m) → ℝ)
+    (hf : ContDiff ℝ ∞ f) :
+    ∀ᵐ c ∂(volume : Measure ℝ), IsRegularValue f c := by
+  exact Submission.regular_value_ae f hf
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/Submission.lean ===
+import ChallengeDeps
+import Submission.Helpers
+
+open LeanEval.Geometry.RegularValue
+open MeasureTheory
+open scoped ContDiff
+
+namespace Submission
+
+theorem regular_value_ae {m : ℕ} (f : EuclideanSpace ℝ (Fin m) → ℝ)
+    (hf : ContDiff ℝ ∞ f) :
+    ∀ᵐ c ∂(volume : Measure ℝ), IsRegularValue f c := by
+  sorry
+
+end Submission
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/Submission/Helpers.lean ===
+namespace Submission.Helpers
+
+end Submission.Helpers
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/WorkspaceTest.lean ===
+import Lean
+
+open Lean
+
+/-- Compare canonical paths on directory boundaries. -/
+private def withinWorkspace (roots : Array System.FilePath) (path : System.FilePath) : Bool :=
+  roots.any fun root => path == root ||
+    path.toString.startsWith (root.toString ++ System.FilePath.pathSeparator.toString)
+
+/-- Drop workspace/cache search directories, including relative paths and symlink aliases.
+Nonexistent directories are omitted rather than allowing a build to create them later. -/
+private def trustedSearchPath (roots : Array System.FilePath) (value : String) : IO String := do
+  let mut dirs : System.SearchPath := []
+  for dir in System.SearchPath.parse value do
+    if dir.toString.isEmpty then continue
+    try
+      let dir ← IO.FS.realPath dir
+      if !(withinWorkspace roots dir) && (← dir.isDir) then
+        dirs := dirs ++ [dir]
+    catch _ => pure ()
+  return dirs.toString
+
+/-- Use the executable supplied by the invoking Lake, outside writable build roots. -/
+private def trustedTool (roots : Array System.FilePath) (tool : System.FilePath) :
+    IO String := do
+  let resolved ← IO.FS.realPath tool
+  if withinWorkspace roots resolved then
+    throw <| IO.userError s!"Tool must point outside the evaluation workspace and its writable cache: {resolved}"
+  return resolved.toString
+
+/-- Run the toolchain's comparator, enforcing bundled NanoDa as well as Lean.
+Lake supplies LAKE, LEAN_SYSROOT, and LEAN_PATH to this trusted test driver.
+Filter executable/library lookup before starting the outer supervisor; submission
+elaboration belongs only inside comparator's sandboxes. -/
+def main : IO UInt32 := do
+  try
+    let workspace ← IO.FS.realPath (← IO.currentDir)
+    let roots := #[workspace, ← IO.FS.realPath (workspace / ".lake")]
+    let path ← trustedSearchPath roots ((← IO.getEnv "PATH").getD "")
+    if path.isEmpty then
+      throw <| IO.userError "No trusted executable search directories remain"
+    let mut env := #[("PATH", some path)]
+    for envName in #["LD_LIBRARY_PATH", "DYLD_LIBRARY_PATH"] do
+      if let some value ← IO.getEnv envName then
+        let value ← trustedSearchPath roots value
+        env := env.push (envName, if value.isEmpty then none else some value)
+    let some lake ← IO.getEnv "LAKE"
+      | throw <| IO.userError "Run this driver with `lake test` (LAKE is missing)."
+    let some sysroot ← IO.getEnv "LEAN_SYSROOT"
+      | throw <| IO.userError "Run this driver with `lake test` (LEAN_SYSROOT is missing)."
+    let lake ← trustedTool roots lake
+    let nanoda ← trustedTool roots ((System.FilePath.mk sysroot) / "bin" / "nanoda_bin")
+    let configText ← IO.FS.readFile "config.json"
+    let config ← IO.ofExcept (Json.parse configText)
+    let config := config.setObjVal! "enable_nanoda" (Json.bool false)
+    let config := config.setObjVal! "external_kernels"
+      (Json.mkObj [("nanoda", Json.arr #[Json.str nanoda])])
+    IO.FS.withTempFile fun handle enforcedPath => do
+      handle.putStr config.pretty
+      handle.flush
+      let child ← IO.Process.spawn {
+        cmd := lake
+        args := #["comparator", "--config", enforcedPath.toString]
+        env
+      }
+      child.wait
+  catch err =>
+    IO.eprintln "Failed to run `lake comparator`."
+    IO.eprintln "Install the pinned Lean toolchain and bubblewrap; run this workspace with `lake test`."
+    IO.eprintln s!"Original error: {err}"
+    pure 2
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/config.json ===
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "regular_value_ae"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/holes.json ===
+{
+  "id": "regular_value_ae",
+  "module": "LeanEval.Geometry.RegularValue",
+  "holes": [
+    {
+      "name": "LeanEval.Geometry.RegularValue.regular_value_ae",
+      "basename": "regular_value_ae",
+      "kind": "theorem",
+      "body": "/-- **Regular value corollary (Sard).** For a smooth `f : \u211d\u1d50 \u2192 \u211d`, almost every\n`c \u2208 \u211d` is a regular value. -/\ntheorem regular_value_ae {m : \u2115} (f : EuclideanSpace \u211d (Fin m) \u2192 \u211d)\n    (hf : ContDiff \u211d \u221e f) :\n    \u2200\u1d50 c \u2202(volume : Measure \u211d), IsRegularValue f c := by\n  sorry"
+    }
+  ]
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/lakefile.toml ===
+name = "regular_value_ae"
+testDriver = "workspace_test"
+defaultTargets = ["Challenge", "Solution", "Submission"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "lean-pool"
+git = "https://github.com/Vilin97/lean-pool.git"
+rev = "e9d53e9cbcff8dfd0cc816ba94db7a26b082929f"
+
+[[require]]
+name = "cfsg"
+git = "https://github.com/AxiomMath/CFSG.git"
+rev = "5437cdc31389dd9aeaa5c2a9465a4e164f8dea33"
+
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks.git"
+rev = "c496df0d9beea9deaeabcea8492605f9a0a2313b"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "ChallengeDeps"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Submission"
+
+[[lean_exe]]
+name = "workspace_test"
+root = "WorkspaceTest"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/regular_value_ae/lean-toolchain ===
+leanprover/lean4:v4.37.0-rc1
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/Challenge.lean ===
+import ChallengeDeps
+
+open LeanEval.Geometry.SardTheoremProblem
+open MeasureTheory Module
+open scoped ContDiff
+
+theorem sard {m n : ℕ} (f : E m → E n) (_hf : ContDiff ℝ ∞ f) :
+    volume (criticalValues f) = 0 := by
+  sorry
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/ChallengeDeps.lean ===
+import Mathlib
+
+namespace LeanEval
+namespace Geometry
+namespace SardTheoremProblem
+
+/-!
+# Sard's theorem (Morse 1939 / Sard 1942), Knill's rank-deficient form
+
+For a smooth map `f : ℝᵐ → ℝⁿ`, the image of the rank-deficient set
+`{x | rank df(x) < m ∧ rank df(x) < n}` — points where the Jacobian
+`df(x)` is neither injective nor surjective — has Lebesgue measure
+zero. The manifold form follows from this Euclidean version
+chart-by-chart, so the substance of the theorem lives at the
+Euclidean level used here. §125 of Knill's *Some Fundamental Theorems
+in Mathematics*.
+
+This is Knill's specific phrasing: "rank smaller than both `m` and
+`n`". The standard textbook Sard theorem instead defines critical
+points by `rank df(x) < n` (failure of surjectivity), which is a
+weaker condition than Knill's and produces a larger critical set; the
+textbook statement therefore *implies* the form proved here. The two
+agree when `m ≥ n`; for `m < n` a smooth immersion has every point
+critical under the textbook definition but no critical points under
+Knill's.
+
+Mathlib has the equal-dimension case `μ (f '' s) = 0` when
+`det (f' x) = 0` on `s`
+(`MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero`)
+plus topological corollaries via Hausdorff dimension, but no general
+critical-value / Sard statement.
+-/
+
+open MeasureTheory Module
+open scoped ContDiff
+
+/-- The Euclidean model space `ℝⁿ`. -/
+abbrev E (n : ℕ) := EuclideanSpace ℝ (Fin n)
+
+/-- The rank of the Fréchet derivative of `f` at `x`. -/
+noncomputable def fderivRank {m n : ℕ} (f : E m → E n) (x : E m) : ℕ :=
+  finrank ℝ (LinearMap.range (fderiv ℝ f x).toLinearMap)
+
+/-- A **critical point** of `f` (Knill's definition): a point where
+`df(x)` has rank less than both `m` and `n`, so `df(x)` fails to have
+full rank `min m n`. Weaker than the textbook condition
+`rank df(x) < n`; see the module docstring. -/
+def IsCriticalPoint {m n : ℕ} (f : E m → E n) (x : E m) : Prop :=
+  fderivRank f x < m ∧ fderivRank f x < n
+
+/-- The **critical values** of `f`: the image in `ℝⁿ` of the
+rank-deficient locus. -/
+def criticalValues {m n : ℕ} (f : E m → E n) : Set (E n) :=
+  f '' {x | IsCriticalPoint f x}
+
+
+
+end SardTheoremProblem
+end Geometry
+end LeanEval
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/README.md ===
+# `sard_theorem`
+
+Sard's theorem (critical-set image has measure zero)
+
+- Problem ID: `sard_theorem`
+- Group: `formalization-evaluation`
+- Status: `archived`
+- Visible: yes
+- Statement Revision: 1
+- Tags: none
+- Submitter: Kim Morrison
+- Notes: For a smooth map f : ℝᵐ → ℝⁿ, the image of the rank-deficient locus {x | rank df(x) < m ∧ rank df(x) < n} has Lebesgue measure zero. This is Knill's specific phrasing — the standard textbook Sard theorem uses the larger critical set {x | rank df(x) < n} (failure of surjectivity), which is a weaker hypothesis, so textbook Sard *implies* the form proved here. The two agree when m ≥ n; for m < n a smooth immersion has every point critical under the textbook definition but no critical points under Knill's. The manifold form follows chart-by-chart from this Euclidean version. Mathlib has the equal-dimension case (`addHaar_image_eq_zero_of_det_fderivWithin_eq_zero`) when det df = 0, plus topological corollaries via Hausdorff dimension (`ContDiff.dense_compl_range_of_finrank_lt_finrank`), but no general critical-value / Sard statement. §125 of Knill's *Some Fundamental Theorems in Mathematics*.
+- Source: A.P. Morse, 'The behavior of a function on its critical set', Ann. of Math. (2) 40 (1939) 62–70; A. Sard, 'The measure of the critical values of differentiable maps', Bull. Amer. Math. Soc. 48 (1942) 883–890. §125 in O. Knill, *Some Fundamental Theorems in Mathematics* (https://people.math.harvard.edu/~knill/graphgeometry/papers/fundamental.pdf).
+- Informal solution: The classical proof stratifies the critical set by rank, applies the implicit function theorem to straighten `f` locally on each stratum into a normal form, and bounds the image with Taylor estimates plus Fubini and countable covers. The standard regularity threshold is `C^k` for `k ≥ max(m − n + 1, 1)` (Whitney's threshold for the surjectivity-failure form); the smooth (`C^∞`) hypothesis used here is stronger than needed. Knill's rank-deficient form is implied by the textbook surjectivity-failure form. Mathlib has the equal-dimension Jacobian-determinant lemma (`addHaar_image_eq_zero_of_det_fderivWithin_eq_zero`) and Hausdorff-dimension topological corollaries, but not the rank-stratification / normal-form / Fubini-and-cover machinery, and not the general critical-value Sard statement.
+
+Do not modify `Challenge.lean` or `Solution.lean`. Those files are part of the
+trusted benchmark and fixed by the repository.
+
+Write your solution in `Submission.lean` and any additional local modules under
+`Submission/`.
+
+Participants may use declarations from the existing Mathlib imports. Broadening
+the import header (especially to `import Mathlib`) can change elaboration of the
+fixed statement; any added import must leave `lake build Solution` green. Helper
+code not available through compatible imports must be inlined into the workspace.
+
+Multi-file submissions are allowed through `Submission.lean` and additional local
+modules under `Submission/`.
+
+`lake test` runs comparator for this problem. The command expects a comparator
+binary in `PATH`, or in the `COMPARATOR_BIN` environment variable.
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/Solution.lean ===
+import ChallengeDeps
+import Submission
+
+open LeanEval.Geometry.SardTheoremProblem
+open MeasureTheory Module
+open scoped ContDiff
+
+theorem sard {m n : ℕ} (f : E m → E n) (_hf : ContDiff ℝ ∞ f) :
+    volume (criticalValues f) = 0 := by
+  exact Submission.sard f _hf
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/Submission.lean ===
+import ChallengeDeps
+import Submission.Helpers
+
+open LeanEval.Geometry.SardTheoremProblem
+open MeasureTheory Module
+open scoped ContDiff
+
+namespace Submission
+
+theorem sard {m n : ℕ} (f : E m → E n) (_hf : ContDiff ℝ ∞ f) :
+    volume (criticalValues f) = 0 := by
+  sorry
+
+end Submission
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/Submission/Helpers.lean ===
+namespace Submission.Helpers
+
+end Submission.Helpers
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/WorkspaceTest.lean ===
+import Lean
+
+open Lean
+
+/-- Compare canonical paths on directory boundaries. -/
+private def withinWorkspace (roots : Array System.FilePath) (path : System.FilePath) : Bool :=
+  roots.any fun root => path == root ||
+    path.toString.startsWith (root.toString ++ System.FilePath.pathSeparator.toString)
+
+/-- Drop workspace/cache search directories, including relative paths and symlink aliases.
+Nonexistent directories are omitted rather than allowing a build to create them later. -/
+private def trustedSearchPath (roots : Array System.FilePath) (value : String) : IO String := do
+  let mut dirs : System.SearchPath := []
+  for dir in System.SearchPath.parse value do
+    if dir.toString.isEmpty then continue
+    try
+      let dir ← IO.FS.realPath dir
+      if !(withinWorkspace roots dir) && (← dir.isDir) then
+        dirs := dirs ++ [dir]
+    catch _ => pure ()
+  return dirs.toString
+
+/-- Use the executable supplied by the invoking Lake, outside writable build roots. -/
+private def trustedTool (roots : Array System.FilePath) (tool : System.FilePath) :
+    IO String := do
+  let resolved ← IO.FS.realPath tool
+  if withinWorkspace roots resolved then
+    throw <| IO.userError s!"Tool must point outside the evaluation workspace and its writable cache: {resolved}"
+  return resolved.toString
+
+/-- Run the toolchain's comparator, enforcing bundled NanoDa as well as Lean.
+Lake supplies LAKE, LEAN_SYSROOT, and LEAN_PATH to this trusted test driver.
+Filter executable/library lookup before starting the outer supervisor; submission
+elaboration belongs only inside comparator's sandboxes. -/
+def main : IO UInt32 := do
+  try
+    let workspace ← IO.FS.realPath (← IO.currentDir)
+    let roots := #[workspace, ← IO.FS.realPath (workspace / ".lake")]
+    let path ← trustedSearchPath roots ((← IO.getEnv "PATH").getD "")
+    if path.isEmpty then
+      throw <| IO.userError "No trusted executable search directories remain"
+    let mut env := #[("PATH", some path)]
+    for envName in #["LD_LIBRARY_PATH", "DYLD_LIBRARY_PATH"] do
+      if let some value ← IO.getEnv envName then
+        let value ← trustedSearchPath roots value
+        env := env.push (envName, if value.isEmpty then none else some value)
+    let some lake ← IO.getEnv "LAKE"
+      | throw <| IO.userError "Run this driver with `lake test` (LAKE is missing)."
+    let some sysroot ← IO.getEnv "LEAN_SYSROOT"
+      | throw <| IO.userError "Run this driver with `lake test` (LEAN_SYSROOT is missing)."
+    let lake ← trustedTool roots lake
+    let nanoda ← trustedTool roots ((System.FilePath.mk sysroot) / "bin" / "nanoda_bin")
+    let configText ← IO.FS.readFile "config.json"
+    let config ← IO.ofExcept (Json.parse configText)
+    let config := config.setObjVal! "enable_nanoda" (Json.bool false)
+    let config := config.setObjVal! "external_kernels"
+      (Json.mkObj [("nanoda", Json.arr #[Json.str nanoda])])
+    IO.FS.withTempFile fun handle enforcedPath => do
+      handle.putStr config.pretty
+      handle.flush
+      let child ← IO.Process.spawn {
+        cmd := lake
+        args := #["comparator", "--config", enforcedPath.toString]
+        env
+      }
+      child.wait
+  catch err =>
+    IO.eprintln "Failed to run `lake comparator`."
+    IO.eprintln "Install the pinned Lean toolchain and bubblewrap; run this workspace with `lake test`."
+    IO.eprintln s!"Original error: {err}"
+    pure 2
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/config.json ===
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "sard"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/holes.json ===
+{
+  "id": "sard_theorem",
+  "module": "LeanEval.Geometry.SardTheorem",
+  "holes": [
+    {
+      "name": "LeanEval.Geometry.SardTheoremProblem.sard",
+      "basename": "sard",
+      "kind": "theorem",
+      "body": "/-- **Sard's theorem** (Morse 1939 / Sard 1942), Knill's rank-\ndeficient form. The image of the rank-deficient locus of a smooth\nmap `f : \u211d\u1d50 \u2192 \u211d\u207f` has Lebesgue measure zero. -/\ntheorem sard {m n : \u2115} (f : E m \u2192 E n) (_hf : ContDiff \u211d \u221e f) :\n    volume (criticalValues f) = 0 := by\n  sorry"
+    }
+  ]
+}
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/lakefile.toml ===
+name = "sard_theorem"
+testDriver = "workspace_test"
+defaultTargets = ["Challenge", "Solution", "Submission"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "lean-pool"
+git = "https://github.com/Vilin97/lean-pool.git"
+rev = "e9d53e9cbcff8dfd0cc816ba94db7a26b082929f"
+
+[[require]]
+name = "cfsg"
+git = "https://github.com/AxiomMath/CFSG.git"
+rev = "5437cdc31389dd9aeaa5c2a9465a4e164f8dea33"
+
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks.git"
+rev = "c496df0d9beea9deaeabcea8492605f9a0a2313b"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "ChallengeDeps"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Submission"
+
+[[lean_exe]]
+name = "workspace_test"
+root = "WorkspaceTest"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/generated/sard_theorem/lean-toolchain ===
+leanprover/lean4:v4.37.0-rc1
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/manifests/problems/annulus_theorem_dim_four.toml ===
+id = "annulus_theorem_dim_four"
+title = "The Annulus Theorem in dimension 4 (Quinn)"
+group = "formalization-evaluation"
+status = "active"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.Topology.AnnulusTheoremDimFour"
+holes = ["annulus_theorem_dim_four"]
+submitter = "Kim Morrison"
+notes = "The closed region between two disjoint, nested, locally flat embedded 3-spheres in ℝ⁴ is homeomorphic to S³ × [0,1]. This is the four-dimensional annulus theorem, of an entirely different difficulty from the n ≥ 5 case: it was settled by Quinn (1982), building on Freedman's topology of 4-manifolds. Same infrastructure as annulus_theorem_high_dim; local flatness is essential, and 'inside' is defined via bounded complementary components rather than the (absent) Jordan–Brouwer theorem."
+source = "F. Quinn, *Ends of maps III: dimensions 4 and 5*, J. Differential Geom. 17 (1982), building on M. H. Freedman, *The topology of four-dimensional manifolds*, J. Differential Geom. 17 (1982)."
+informal_solution = "No formalization is feasible today: this needs Freedman–Quinn 4-dimensional topology (Casson handles, the disk embedding theorem), none of which is in Mathlib, on top of the missing Jordan–Brouwer separation and locally-flat-embedding theory."
+
+[[status_history]]
+status = "active"
+effective_date = "2026-08-20"
+reason = "policy"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/manifests/problems/annulus_theorem_high_dim.toml ===
+id = "annulus_theorem_high_dim"
+title = "The Annulus Theorem in dimension ≥ 5 (Kirby)"
+group = "formalization-evaluation"
+status = "active"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.Topology.AnnulusTheoremHighDim"
+holes = ["annulus_theorem_high_dim"]
+submitter = "Kim Morrison"
+notes = "The closed region between two disjoint, nested, locally flat embedded (n-1)-spheres in ℝⁿ (n ≥ 5) is homeomorphic to Sⁿ⁻¹ × [0,1]. Local flatness is essential (the Alexander horned sphere is a counterexample without it). This was the hard core of Kirby's stable-homeomorphism work, via the torus trick. The 'inside' of a sphere is defined via bounded complementary components rather than the Jordan–Brouwer theorem, which Mathlib lacks; for locally flat nested spheres the inside of g is automatically inside f, so it is not assumed. Paired with annulus_theorem_dim_four, the much harder n = 4 case (Quinn)."
+source = "R. C. Kirby, *Stable homeomorphisms and the annulus conjecture*, Ann. of Math. 89 (1969)."
+informal_solution = "No formalization is feasible today: there is no Jordan–Brouwer separation, no theory of locally flat embeddings, and none of Kirby's torus-trick / stable-homeomorphism machinery in Mathlib."
+
+[[status_history]]
+status = "active"
+effective_date = "2026-08-20"
+reason = "policy"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/manifests/problems/regular_value_ae.toml ===
+id = "regular_value_ae"
+title = "Sard's regular-value corollary"
+group = "formalization-evaluation"
+status = "archived"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.Geometry.RegularValue"
+holes = ["regular_value_ae"]
+submitter = "Kim Morrison"
+notes = "For a smooth f : ℝᵐ → ℝ, almost every c ∈ ℝ is a regular value (every point of f⁻¹(c) has nonzero derivative). The measure-theoretic heart of the regular-value form of Sard's theorem; the main critical-set-null Sard theorem is a separate lean-eval problem (§125 main). Trusted helper IsRegularValue (non-hole). Mathlib has the equal-dimension Jacobian lemma and Hausdorff-dimension corollaries but not the general critical-values-null statement. Candidate from §125 of the Knill survey (additional 1)."
+source = "A. Sard, *The measure of the critical values of differentiable maps*, Bull. AMS 48 (1942); A. P. Morse (1939). Knill, *Some fundamental theorems in mathematics*, §125."
+informal_solution = "Apply Sard's theorem with target dimension n = 1: the set of critical values of f (images of points where df = 0) has Lebesgue measure zero. A value c is regular iff it is not a critical value, so the regular values are the complement of a null set, i.e. almost every c is regular. Reduces to the main Sard theorem (critical set null) specialized to real-valued f."
+
+[[status_history]]
+status = "archived"
+effective_date = "2026-08-20"
+reason = "policy"
+
+=== lean-eval-063acb7e9c63ae1c1a6b40fcecd58c5406796994/manifests/problems/sard_theorem.toml ===
+id = "sard_theorem"
+title = "Sard's theorem (critical-set image has measure zero)"
+group = "formalization-evaluation"
+status = "archived"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.Geometry.SardTheorem"
+holes = ["sard"]
+submitter = "Kim Morrison"
+notes = "For a smooth map f : ℝᵐ → ℝⁿ, the image of the rank-deficient locus {x | rank df(x) < m ∧ rank df(x) < n} has Lebesgue measure zero. This is Knill's specific phrasing — the standard textbook Sard theorem uses the larger critical set {x | rank df(x) < n} (failure of surjectivity), which is a weaker hypothesis, so textbook Sard *implies* the form proved here. The two agree when m ≥ n; for m < n a smooth immersion has every point critical under the textbook definition but no critical points under Knill's. The manifold form follows chart-by-chart from this Euclidean version. Mathlib has the equal-dimension case (`addHaar_image_eq_zero_of_det_fderivWithin_eq_zero`) when det df = 0, plus topological corollaries via Hausdorff dimension (`ContDiff.dense_compl_range_of_finrank_lt_finrank`), but no general critical-value / Sard statement. §125 of Knill's *Some Fundamental Theorems in Mathematics*."
+source = "A.P. Morse, 'The behavior of a function on its critical set', Ann. of Math. (2) 40 (1939) 62–70; A. Sard, 'The measure of the critical values of differentiable maps', Bull. Amer. Math. Soc. 48 (1942) 883–890. §125 in O. Knill, *Some Fundamental Theorems in Mathematics* (https://people.math.harvard.edu/~knill/graphgeometry/papers/fundamental.pdf)."
+informal_solution = "The classical proof stratifies the critical set by rank, applies the implicit function theorem to straighten `f` locally on each stratum into a normal form, and bounds the image with Taylor estimates plus Fubini and countable covers. The standard regularity threshold is `C^k` for `k ≥ max(m − n + 1, 1)` (Whitney's threshold for the surjectivity-failure form); the smooth (`C^∞`) hypothesis used here is stronger than needed. Knill's rank-deficient form is implied by the textbook surjectivity-failure form. Mathlib has the equal-dimension Jacobian-determinant lemma (`addHaar_image_eq_zero_of_det_fderivWithin_eq_zero`) and Hausdorff-dimension topological corollaries, but not the rank-stratification / normal-form / Fubini-and-cover machinery, and not the general critical-value Sard statement."
+
+[[status_history]]
+status = "archived"
+effective_date = "2026-08-20"
+reason = "policy"
+
+=== F381 ANNULUS FILES (67) ===
+DifferentialTopology\Handles\Annuli.lean
+DifferentialTopology\Handles\CommonExterior\LocateExterior.lean
+DifferentialTopology\Handles\CommonExterior\MoveBoundary.lean
+DifferentialTopology\Handles\CommonExterior\RootModel.lean
+DifferentialTopology\Handles\CrossSeam.lean
+DifferentialTopology\Handles\CrossingPaths.lean
+DifferentialTopology\Handles\ExtendCore.lean
+DifferentialTopology\Handles\ExtendStage.lean
+DifferentialTopology\Handles\ExteriorCollar.lean
+DifferentialTopology\Handles\ExteriorCondition.lean
+DifferentialTopology\Handles\FramedCaps.lean
+DifferentialTopology\Handles\HandleSites\HandledDisk.lean
+DifferentialTopology\Handles\Inversion.lean
+DifferentialTopology\Handles\LocalFraming.lean
+DifferentialTopology\Handles\NewCap.lean
+DifferentialTopology\Handles\PerturbCaps.lean
+DifferentialTopology\Handles\PuncturedSphere.lean
+DifferentialTopology\Handles\SeparateTowers.lean
+DifferentialTopology\Handles\SlitTorus.lean
+DifferentialTopology\Handles\StandardSurface.lean
+DifferentialTopology\Handles\TorusCircles.lean
+DifferentialTopology\Handles\TowerModel\Ends.lean
+DifferentialTopology\Handles\TowerModel\Realization.lean
+DifferentialTopology\Handles\TowerModel\SingleStage.lean
+DifferentialTopology\Handles\TrimBoundary.lean
+GeometricTopology\CoreParametrization\Compression.lean
+GeometricTopology\CoreTwist\Tilt.lean
+GeometricTopology\InvarianceOfDomain\Annulus.lean
+GeometricTopology\InvarianceOfDomain\CoordinateBalls.lean
+GeometricTopology\TorusReplacement\BoundaryTwist.lean
+GeometricTopology\TorusSubdivision\AnnularCharts.lean
+GeometricTopology\TorusSubdivision\Preservation.lean
+Yamabe\Localization\AnnulusJacobian.lean
+Yamabe\Localization\AnnulusVolume.lean
+Yamabe\Localization\CoreGeometry.lean
+Yamabe\Localization\CoreHolonomy.lean
+Yamabe\Localization\CoreSweeps.lean
+Yamabe\Localization\CountTransfer.lean
+Yamabe\Localization\ExteriorAnnulus.lean
+Yamabe\Localization\ExteriorLocalization.lean
+=== F381 ANNULUS DECLS (91) ===
+DifferentialTopology\Handles\Annuli.lean:31: def closedUnitAnnulus (r : ℝ) : Set ℂ := {z | r ≤‖z‖ ∧ ‖z‖ ≤ 1}
+DifferentialTopology\Handles\Annuli.lean:36: lemma closedAnnulus_subset_disk (r) : closedUnitAnnulus r ⊆ closedUnitDisk := fun _ w => mem_closedUnitDisk_iff.mpr w.2
+DifferentialTopology\Handles\Annuli.lean:37: lemma isCompact_closedAnnulus (r) : IsCompact (closedUnitAnnulus r) :=
+DifferentialTopology\Handles\Annuli.lean:43: lemma closedAnnulus_mono (h : r ≤ s) : closedUnitAnnulus s ⊆ closedUnitAnnulus r := fun _ m => ⟨h.trans m.1, m.2⟩
+DifferentialTopology\Handles\Annuli.lean:44: lemma unitCircleSet_closedAnnulus (h : r ≤ 1) :
+DifferentialTopology\Handles\Annuli.lean:47: lemma eventually_on_closedAnnulus
+DifferentialTopology\Handles\CrossingPaths.lean:19: def crossingAnnulus (χ : thickenedTorus → complexTwoSpace) (r η : ℝ) :
+DifferentialTopology\Handles\CrossingPaths.lean:66: lemma continuousOn_crossingAnnulus : ContinuousOn (crossingAnnulus χ r η)
+DifferentialTopology\Handles\CrossingPaths.lean:73: lemma mapsTo_ambient : MapsTo (crossingAnnulus χ r η)
+DifferentialTopology\Handles\CrossingPaths.lean:77: lemma injective_crossingAnnulus : InjOn (crossingAnnulus χ r η)
+DifferentialTopology\Handles\CrossSeam.lean:21: lemma openSeamAnnulus_diskInTorus {x} (i : x ∈ openSeamAnnulus) :
+DifferentialTopology\Handles\CrossSeam.lean:23: lemma mem_circle_of_transition_norms {x} (i : x ∈ closedSeamAnnulus) (h : 1 ≤‖x‖)
+DifferentialTopology\Handles\CrossSeam.lean:37: lemma seam_mem_planeChartSource (i : p ∈ C.sites) (w : x ∈ openSeamAnnulus) :
+DifferentialTopology\Handles\CrossSeam.lean:45: lemma seam_identification (i : p ∈ C.sites) (w : x ∈ openSeamAnnulus) :
+DifferentialTopology\Handles\ExtendCore.lean:21: def scaledAnnulus (s : ℝ) := C.scaledBaseChart s '' zeroSlice (closedUnitAnnulus s)
+DifferentialTopology\Handles\ExtendCore.lean:23: lemma plus_margin (d : 0<s) {x} (a : x ∈ zeroSlice (closedUnitAnnulus s)) :
+DifferentialTopology\Handles\ExtendCore.lean:155: lemma base (a : BoundaryRestriction x y f s) : x.attachingBoundary.support ⊆ boundaryAnnulus f s := by
+DifferentialTopology\Handles\ExtendCore.lean:157: lemma boundary_subset_annulus (a : BoundaryRestriction x y f s) : y.attachingBoundary.support ⊆ boundaryAnnulus f s := by
+DifferentialTopology\Handles\ExtendCore.lean:163: lemma collar_subset (a : BoundaryRestriction x y f s) : boundaryAnnulus f s ⊆ x.support :=
+DifferentialTopology\Handles\ExteriorCollar.lean:18: def halfOpenAnnulus (s : ℝ) : Set complexTwoSpace := zeroSlice (closedUnitAnnulus s) \ attachingCircle
+DifferentialTopology\Handles\ExteriorCollar.lean:19: def outerCollar (f : ambientSelfMap) (s : ℝ) := f '' halfOpenAnnulus s
+DifferentialTopology\Handles\ExteriorCollar.lean:22: def openAnnulus (s : ℝ) : Set complexTwoSpace := zeroSlice {z|s<‖z‖ ∧ ‖z‖<1}
+DifferentialTopology\Handles\ExteriorCollar.lean:25: lemma openAnnulus_sub : openAnnulus s ⊆ zeroSlice (closedUnitAnnulus s) :=
+DifferentialTopology\Handles\ExteriorCollar.lean:27: lemma halfOpenAnnulus_mem : x ∈ halfOpenAnnulus s ↔ (s ≤‖x.1‖ ∧ ‖x.1‖<1) ∧ x.2 = 0 := by
+DifferentialTopology\Handles\ExteriorCollar.lean:30: lemma onto_openAnnulus (h : 0<s) : openAnnulus s = inwardRadialMap '' cylinderOver (Ioo 0 (1-s)) := by
+DifferentialTopology\Handles\ExteriorCollar.lean:44: lemma onto_halfOpenAnnulus (h : 0<s) : halfOpenAnnulus s = inwardRadialMap '' cylinderOver
+DifferentialTopology\Handles\ExteriorCollar.lean:61: include d l in lemma rescale_mapsTo_annulus : MapsTo (radialScaling s) attachingCircle (halfOpenAnnulus s) := by
+DifferentialTopology\Handles\ExteriorCollar.lean:65: include a d l in lemma image_boundaryCircle : outerCollar f s\((f ∘ radialScaling s) '' attachingCircle) = f '' openAnnulus s := by
+DifferentialTopology\Handles\ExteriorCollar.lean:89: lemma eventually_mem_collar_iff (h : x ∈ halfOpenAnnulus s) :
+DifferentialTopology\Handles\ExteriorCollar.lean:129: lemma outerCollar_cover : boundaryAnnulus f s ⊆ outerCollar f s ∪ f '' attachingCircle := by
+DifferentialTopology\Handles\ExteriorCollar.lean:134: lemma outerCollar_sub : outerCollar f s ⊆ boundaryAnnulus f s := image_mono sdiff_subset
+DifferentialTopology\Handles\Inversion.lean:18: def closedSeamAnnulus : Set ℂ := {x|1/2 ≤‖x‖ ∧ ‖x‖ ≤ 2}
+DifferentialTopology\Handles\Inversion.lean:19: def openSeamAnnulus : Set ℂ := {x|1/2<‖x‖ ∧ ‖x‖<2}
+DifferentialTopology\Handles\Inversion.lean:21: lemma isCompact_closedSeamAnnulus : IsCompact closedSeamAnnulus :=
+DifferentialTopology\Handles\Inversion.lean:25: lemma open_openSeamAnnulus : IsOpen openSeamAnnulus :=
+DifferentialTopology\Handles\Inversion.lean:27: lemma openSeamAnnulus_closedSeamAnnulus : openSeamAnnulus ⊆ closedSeamAnnulus := fun _ i => ⟨i.1.le, i.2.le⟩
+DifferentialTopology\Handles\Inversion.lean:28: lemma closedSeamAnnulus_ne {x} (i : x ∈ closedSeamAnnulus) : x ≠ 0 := norm_ne_zero_iff.mp <|
+DifferentialTopology\Handles\Inversion.lean:31: lemma inversion_mem_closedSeamAnnulus {x} (i : x ∈ closedSeamAnnulus) :
+DifferentialTopology\Handles\Inversion.lean:37: lemma inversion_mem_openSeamAnnulus {x} (i : x ∈ openSeamAnnulus) :
+DifferentialTopology\Handles\Inversion.lean:43: lemma overlap_openSeamAnnulus {x : ℂ} (w : x ∈ closedSeamAnnulus) (i : 1/2<‖x‖)

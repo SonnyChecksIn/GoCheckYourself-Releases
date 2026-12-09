@@ -1,0 +1,32 @@
+Run 2026-12-03. Script: second_read_params.py
+Cor.1 failures (p<120, S up to 2^197): [] count 0
+p=2 slope of tree height per log2 S: 2/log2(8/5) = 2.949539694713897
+p=2 slope of allowed height h0+log2 S per log2 S: 2p ln2 + 1 = 3.772588722239781 (+ intercept 2 ln2 = 1.3862943611198906 )
+p=2 rank-1 slope 2/log2(4/3) = 4.818841679306419
+rank-1-only at F2 smallest failing S = 2^t, t = 3
+Problem 3.5, log base 2
+  p = 2 1/f = 1.6 refuted for all tested (r,n)? False
+  p = 3 1/f = 1.8 refuted for all tested (r,n)? False
+  p = 5 1/f = 2.7777777777777777 refuted for all tested (r,n)? False
+  p = 7 1/f = 3.769230769230769 refuted for all tested (r,n)? False
+  p = 11 1/f = 5.761904761904762 refuted for all tested (r,n)? True
+  p = 13 1/f = 6.76 refuted for all tested (r,n)? True
+  p = 17 1/f = 8.757575757575758 refuted for all tested (r,n)? True
+  p = 19 1/f = 9.756756756756756 refuted for all tested (r,n)? True
+  p = 23 1/f = 11.755555555555556 refuted for all tested (r,n)? True
+  p = 29 1/f = 14.75438596491228 refuted for all tested (r,n)? True
+  p = 31 1/f = 15.754098360655737 refuted for all tested (r,n)? True
+  p = 37 1/f = 18.753424657534246 refuted for all tested (r,n)? True
+Problem 3.5, log base e
+  p = 2 1/f = 1.6 refuted for all tested (r,n)? False
+  p = 3 1/f = 1.8 refuted for all tested (r,n)? False
+  p = 5 1/f = 2.7777777777777777 refuted for all tested (r,n)? False
+  p = 7 1/f = 3.769230769230769 refuted for all tested (r,n)? False
+  p = 11 1/f = 5.761904761904762 refuted for all tested (r,n)? False
+  p = 13 1/f = 6.76 refuted for all tested (r,n)? False
+  p = 17 1/f = 8.757575757575758 refuted for all tested (r,n)? True
+  p = 19 1/f = 9.756756756756756 refuted for all tested (r,n)? True
+  p = 23 1/f = 11.755555555555556 refuted for all tested (r,n)? True
+  p = 29 1/f = 14.75438596491228 refuted for all tested (r,n)? True
+  p = 31 1/f = 15.754098360655737 refuted for all tested (r,n)? True
+  p = 37 1/f = 18.753424657534246 refuted for all tested (r,n)? True

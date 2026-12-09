@@ -1,0 +1,19 @@
+theorem Solution.onL2 : Statement.OnL2 := _
+
+theorem Solution.not_ISP : Not Statement.ISP := _
+
+theorem Solution.hilbert_space_form : Statement.HilbertSpaceForm := _
+
+theorem GcyAudit.gcy_onL2 : GcyAudit.GcyOnL2 := _
+
+theorem GcyAudit.gcy_not_ISP : Not GcyAudit.GcyISP := _
+
+theorem GcyAudit.gcy_hilbert_space_form : GcyAudit.GcyHilbertSpaceForm := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 56579 declarations with no errors

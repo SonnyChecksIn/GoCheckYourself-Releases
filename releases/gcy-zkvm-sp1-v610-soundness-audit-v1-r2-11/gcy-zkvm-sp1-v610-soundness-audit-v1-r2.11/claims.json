@@ -1,0 +1,1289 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11",
+  "version": "1.1.11",
+  "required_files": [
+    "README.md",
+    "CITATION.cff",
+    "REPORT.md",
+    "NOTICE.md",
+    "FINDINGS-CLOSURE.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "verify.py",
+    "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+    "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.pdf",
+    "data/smt_scan_results.json",
+    "data/divrem_results.json",
+    "data/mem_chips_results.json",
+    "data/ops_field_results.json",
+    "data/field_sqrt_results.json",
+    "data/poly_eval_results.json",
+    "data/constraint_correspondence_ledger.json",
+    "data/sat_control_witnesses.json",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "scripts/gadget_spec.py",
+    "scripts/smt_scan.py",
+    "scripts/divrem_spec.py",
+    "scripts/divrem_scan.py",
+    "scripts/mem_chips_scan.py",
+    "scripts/ops_field_scan.py",
+    "scripts/poly_eval_all.py",
+    "scripts/verify_poly_controls.py"
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract"
+    }
+  ],
+  "doc_coverage": {
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "REPORT.md",
+        "mode": "full"
+      },
+      {
+        "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ],
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true
+  },
+  "receipts": {
+    "ltchip_queries": {
+      "expected_ids": [
+        "LtChip|ref_traces|python|7of7|u16=True|drop=None|pass",
+        "LtChip|valid_trace|A1|u16=True|drop=None|sat",
+        "LtChip|mutated_output|A2|u16=True|drop=None|unsat",
+        "LtChip|selector_excl|B0|u16=True|drop=None|unsat",
+        "LtChip|dual|B1|u16=True|drop=None|unsat",
+        "LtChip|spec|B2|u16=True|drop=None|unsat",
+        "LtChip|padding_row|B3_is_real_0|u16=True|drop=None|sat",
+        "LtChip|weakened_dual|B3_no_u16|u16=False|drop=None|unsat",
+        "LtChip|non_u16_accept|B3c|u16=False|drop=None|sat",
+        "LtChip|neg|A3|u16=True|drop=u16_compare_range16|sat",
+        "LtChip|neg|A3|u16=True|drop=prefix_eq_limb_3|sat",
+        "LtChip|neg|A3|u16=True|drop=b_msb_range16|sat",
+        "LtChip|neg|A3|u16=True|drop=not_eq_inv_check|sat"
+      ]
+    },
+    "mul_queries": {
+      "expected_ids": [
+        "MulOperation|mul_stage1_decomp_u16|drop=None|unsat",
+        "MulOperation|mul_stage1_decomp_weakened_fp|drop=None|unsat",
+        "MulOperation|mul_stage1_neg_drop_bhi_u8|drop=bhi_u8|sat",
+        "MulOperation|mul_stage1_neg_drop_b_msb|drop=b_msb|sat",
+        "MulOperation|mul_stage2_carry_prop|drop=None|unsat",
+        "MulOperation|mul_stage2_neg_drop_k0_u16|drop=k0_u16|sat",
+        "MulOperation|mul_stage2_neg_drop_p0_u8|drop=p0_u8|sat"
+      ]
+    },
+    "divrem_opcodes": {
+      "expected_ids": [
+        "div",
+        "divu",
+        "rem",
+        "remu",
+        "divw",
+        "remw",
+        "divuw",
+        "remuw"
+      ]
+    },
+    "divrem_queries": {
+      "expected_ids": [
+        "DivRemChip|dual_and_spec|div|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|divu|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|rem|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|remu|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|divw|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|remw|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|divuw|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|dual_and_spec|remuw|spec=16|dual=7|u16=True|drop=None|unsat",
+        "DivRemChip|weakened_caller_no_u16_b|div|c=0x3|u16=False|drop=None|unsat",
+        "DivRemChip|weakened_caller_no_u16_b|divu|c=0x3|u16=False|drop=None|unsat",
+        "DivRemChip|weakened_caller_no_u16_b|divw|c=0x3|u16=False|drop=None|unsat",
+        "DivRemChip|weakened_caller_no_u16_b|remw|c=0x3|u16=False|drop=None|unsat",
+        "DivRemChip|neg_drop_rem_lt|divu|c=0x3|u16=True|drop=rem_lt|sat",
+        "DivRemChip|neg_drop_div_by_zero|divu|c=0x0|u16=True|drop=div_by_zero|sat",
+        "DivRemChip|neg_drop_overflow_pin|div|c=0xffffffffffffffff|u16=True|drop=overflow_pin|sat",
+        "DivRemChip|neg_drop_rem_sign_neg|rem|c=0x3|u16=True|drop=rem_sign_neg|sat",
+        "DivRemChip|neg_drop_abs_add_zero|divw|c=0xfffffffffffffffd|u16=True|drop=abs_add_zero|sat"
+      ]
+    },
+    "mem_chips_queries": {
+      "expected_ids": [
+        "LoadByteChip|dual|u16=True|drop=None|unsat",
+        "LoadByteChip|spec_8_offsets|u16=True|drop=None|unsat",
+        "LoadByteChip|dual|u16=True|drop=byte_u8|sat",
+        "LoadByteChip|dual|u16=True|drop=msb_range|sat",
+        "LoadByteChip|dual|u16=True|drop=addr_align_range13|sat",
+        "LoadByteChip|dual|u16=False|drop=None|unsat",
+        "LoadHalfChip|dual|u16=True|drop=None|unsat",
+        "LoadHalfChip|spec|u16=True|drop=None|unsat",
+        "LoadHalfChip|dual|u16=True|drop=half_select|sat",
+        "LoadHalfChip|dual|u16=True|drop=msb_range|sat",
+        "LoadHalfChip|dual|u16=True|drop=addr_align_range13|sat",
+        "LoadHalfChip|dual|u16=False|drop=None|unsat",
+        "StoreByteChip|dual_8_offsets|u16=True|drop=None|unsat",
+        "StoreByteChip|spec_8_offsets|u16=True|drop=None|unsat",
+        "StoreByteChip|dual|u16=True|drop=reg_u8|sat",
+        "StoreByteChip|dual|u16=True|drop=mem_u8|sat",
+        "StoreByteChip|dual|u16=True|drop=addr_align_range13|sat",
+        "StoreByteChip|weakened_off_0_1|u16=False|drop=None|timeout",
+        "StoreHalfChip|dual|u16=True|drop=None|unsat",
+        "StoreHalfChip|spec|u16=True|drop=None|unsat",
+        "StoreHalfChip|dual|u16=True|drop=store_eq|sat",
+        "StoreHalfChip|dual|u16=True|drop=addr_align_range13|sat",
+        "StoreHalfChip|dual|u16=False|drop=None|unsat"
+      ]
+    },
+    "ops_field_queries": {
+      "expected_ids": [
+        "AddwOperation|dual|caller=u16_True|drop=None|unsat",
+        "AddwOperation|spec|caller=u16_True|drop=None|unsat",
+        "AddwOperation|dual|caller=u16_True|drop=carry_bool|sat",
+        "AddwOperation|dual|caller=u16_True|drop=msb_range|sat",
+        "AddwOperation|dual|caller=u16_False|drop=None|unsat",
+        "SubwOperation|dual|caller=u16_True|drop=None|unsat",
+        "SubwOperation|spec|caller=u16_True|drop=None|unsat",
+        "SubwOperation|dual|caller=u16_True|drop=carry_bool|sat",
+        "SubwOperation|dual|caller=u16_False|drop=None|unsat",
+        "SubOperation|dual|caller=u16_True|drop=None|unsat",
+        "SubOperation|spec|caller=u16_True|drop=None|unsat",
+        "SubOperation|dual|caller=u16_True|drop=carry_bool|sat",
+        "SubOperation|dual|caller=u16_False|drop=None|unsat",
+        "SyscallAddrOperation|dual|caller=u16_True|drop=None|unsat",
+        "SyscallAddrOperation|bounds|caller=u16_True|drop=None|unsat",
+        "SyscallAddrOperation|bounds|caller=u16_True|drop=range13|sat",
+        "SyscallAddrOperation|bounds|caller=u16_True|drop=stack_guard|sat",
+        "SyscallAddrOperation|bounds|caller=u16_False|drop=None|sat",
+        "SP1FieldWordRangeChecker|dual|caller=u16_True|drop=None|unsat",
+        "SP1FieldWordRangeChecker|spec|caller=u16_True|drop=None|unsat",
+        "SP1FieldWordRangeChecker|spec|caller=u16_True|drop=zero_low|sat",
+        "SP1FieldWordRangeChecker|spec|caller=u16_True|drop=upper_zero|sat",
+        "FieldLtCols_Ed25519_32B|dual|caller=u8_True|drop=None|unsat",
+        "FieldLtCols_Ed25519_32B|spec|caller=u8_True|drop=None|unsat",
+        "FieldLtCols_Ed25519_32B|spec|caller=u8_True|drop=ltu_byte|sat",
+        "FieldLtCols_Ed25519_32B|spec|caller=u8_False|drop=None|sat",
+        "FieldOpCols_EvalFieldOp|dual|caller=u16_wit|drop=None|unsat",
+        "FieldOpCols_EvalFieldOp|spec|caller=u16_wit|drop=None|unsat",
+        "FieldOpCols_EvalFieldOp|spec|caller=u16_wit|drop=witness_u16|sat"
+      ]
+    },
+    "field_sqrt_queries": {
+      "expected_ids": [
+        "FieldSqrtCols|a=4|is_odd=0|drop=None|unsat",
+        "FieldSqrtCols|a=4|is_odd=1|drop=None|unsat",
+        "FieldSqrtCols|a=0|is_odd=0|drop=None|unsat",
+        "FieldSqrtCols|a=9|is_odd=1|drop=None|unsat",
+        "FieldSqrtCols|a=1|is_odd=0|drop=None|unsat",
+        "FieldSqrtCols|a=4|is_odd=0|drop=lsb_eq|sat",
+        "FieldSqrtCols|a=1|is_odd=0|drop=range_lt_M|sat",
+        "FieldSqrtCols|a=4|is_odd=0|drop=and_lsb|sat"
+      ]
+    },
+    "poly_eval_controls": {
+      "expected_ids": [
+        "LoadByteChip_drop_byte_u8",
+        "LoadHalfChip_drop_msb_range",
+        "StoreByteChip_drop_reg_u8",
+        "StoreHalfChip_drop_store_eq",
+        "SubwOperation_drop_carry_bool",
+        "SyscallAddrOperation_drop_stack_guard",
+        "SP1FieldWord_drop_zero_low",
+        "EvalFieldOp_drop_witness_u16"
+      ]
+    },
+    "correspondence_targets": {
+      "expected_ids": [
+        "LtChip",
+        "MulOperation",
+        "DivRemChip",
+        "LoadByteChip",
+        "LoadHalfChip",
+        "StoreByteChip",
+        "StoreHalfChip",
+        "AddwOperation / SubwOperation / SubOperation",
+        "SyscallAddrOperation / SP1FieldWordRangeChecker",
+        "FieldLtCols / EvalFieldOp / FieldSqrtCols"
+      ]
+    },
+    "sat_control_witnesses_28": {
+      "expected_ids": [
+        "MulOperation|mul_stage1_neg_drop_bhi_u8|drop=bhi_u8|sat",
+        "MulOperation|mul_stage1_neg_drop_b_msb|drop=b_msb|sat",
+        "MulOperation|mul_stage2_neg_drop_k0_u16|drop=k0_u16|sat",
+        "MulOperation|mul_stage2_neg_drop_p0_u8|drop=p0_u8|sat",
+        "LoadByteChip|dual|u16=True|drop=byte_u8|sat",
+        "LoadByteChip|dual|u16=True|drop=msb_range|sat",
+        "LoadByteChip|dual|u16=True|drop=addr_align_range13|sat",
+        "LoadHalfChip|dual|u16=True|drop=half_select|sat",
+        "LoadHalfChip|dual|u16=True|drop=msb_range|sat",
+        "LoadHalfChip|dual|u16=True|drop=addr_align_range13|sat",
+        "StoreByteChip|dual|u16=True|drop=reg_u8|sat",
+        "StoreByteChip|dual|u16=True|drop=mem_u8|sat",
+        "StoreByteChip|dual|u16=True|drop=addr_align_range13|sat",
+        "StoreHalfChip|dual|u16=True|drop=store_eq|sat",
+        "StoreHalfChip|dual|u16=True|drop=addr_align_range13|sat",
+        "AddwOperation|dual|caller=u16_True|drop=carry_bool|sat",
+        "AddwOperation|dual|caller=u16_True|drop=msb_range|sat",
+        "SubwOperation|dual|caller=u16_True|drop=carry_bool|sat",
+        "SubOperation|dual|caller=u16_True|drop=carry_bool|sat",
+        "SyscallAddrOperation|bounds|caller=u16_True|drop=range13|sat",
+        "SyscallAddrOperation|bounds|caller=u16_True|drop=stack_guard|sat",
+        "SP1FieldWordRangeChecker|spec|caller=u16_True|drop=zero_low|sat",
+        "SP1FieldWordRangeChecker|spec|caller=u16_True|drop=upper_zero|sat",
+        "FieldLtCols_Ed25519_32B|spec|caller=u8_True|drop=ltu_byte|sat",
+        "FieldOpCols_EvalFieldOp|spec|caller=u16_wit|drop=witness_u16|sat",
+        "FieldSqrtCols|a=4|is_odd=0|drop=lsb_eq|sat",
+        "FieldSqrtCols|a=1|is_odd=0|drop=range_lt_M|sat",
+        "FieldSqrtCols|a=4|is_odd=0|drop=and_lsb|sat"
+      ]
+    },
+    "divrem_runs_184": {
+      "expected_ids": [
+        "DivRemChip|spec|div|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|div|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|div|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|rem|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|rem|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remu|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|divuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|divuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x7|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x7fff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x8000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0xffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x10000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x7fffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0xffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x100000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x7fffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|spec|remuw|c=0xffffffffffffffff|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0x0|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0x1|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0x2|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0x3|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0x80000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0x8000000000000000|u16=True|drop=None|unsat",
+        "DivRemChip|dual|remuw|c=0xffffffffffffffff|u16=True|drop=None|unsat"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "SP1-HEADLINE-BOUNDED",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "No incorrect-output or non-uniqueness counterexample was found within the specified SMT queries and modeled caller contracts across all 9 audited target groups.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Headline \\(`(?P<status>COMPUTED)` / `REVIEWED`\\):\\*\\* No incorrect-output or non-uniqueness counterexample was found within the specified historical SMT queries and modeled caller contracts across all `9` audited target groups \\(`Z3 4\\.8\\.12` `QF_LIA` with exact integer quotient-remainder arithmetic `expr = q\\*p \\+ r`, zero bit-width truncation, and 32-bit `QF_BV`, paired with fresh pure-Python reduced-polynomial evaluation\\):"
+        },
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Active-Row & Parametric Coverage \\(`(?P<status>COMPUTED)` / `REVIEWED`\\):\\*\\*\n  - Exhaustive symbolic `QF_LIA` `dual` and `spec` proofs returned `UNSAT` over all valid `u16`/`u8` inputs on `LtChip`[^\\n]+`FieldLtCols` \\(`14` active-row \\+ `3` weakened `dual` across ops/field\\), plus `7/7` freshly re-executed `LtChip` Python reference traces \\(`scripts/gadget_spec\\.py`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "No incorrect-output or non-uniqueness counterexample was found within the specified historical SMT queries and modeled caller contracts across `LtChip` and `8` multi-chip/operation target groups \\(`9` audited targets total\\)\\. `QF_LIA` encodings use exact integer quotient-remainder arithmetic \\(`expr = q\\*p \\+ r`, zero bit-width truncation\\)\\. Active-row `dual` and `spec` checks returned `UNSAT` in Z3 `4\\.8\\.12` \\(exhaustive over all valid `u16`/`u8` inputs on `LtChip`, load/store chips, `AddwOperation`/`SubwOperation`/`SubOperation`, `SyscallAddrOperation` at `len=32`, `SP1FieldWordRangeChecker`, and 32-byte `FieldLtCols`; parametric/concrete on `DivRemChip` \\[`16` fixed divisors \u00d7 symbolic `b`, `184` `UNSAT` runs\\], `MulOperation` \\[2-stage decoupled `dual`\\], `EvalFieldOp` \\[`4` limbs, `NB_WIT = 6`\\], and `FieldSqrtCols` \\[`5` concrete `QF_BV` inputs\\]\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 3\\. SMT & Reduced-Polynomial Verification Results \\(`(?P<status>COMPUTED)` / `REVIEWED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Active-row checks:\\*\\* `step_B0_selector_exclusivity` `UNSAT`[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`MulOperation` \\(`QF_LIA` decoupled two-stage `dual` proof; no `QF_NIA` bilinear `b \\* c` `spec` proof\\):\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`AddwOperation`:\\*\\*[^\\n]+\\n- \\*\\*`SubwOperation`:\\*\\*[^\\n]+\\n- \\*\\*`SubOperation`:\\*\\*[^\\n]+\\n- \\*\\*`SyscallAddrOperation` \\(`len = 32`\\):\\*\\*[^\\n]+\\n- \\*\\*`SP1FieldWordRangeChecker`:\\*\\*[^\\n]+\\n- \\*\\*`FieldLtCols` \\(32-byte Ed25519 \\$M = 2\\^\\{255\\} - 19\\$\\):\\*\\*[^\\n]+\\n- \\*\\*`EvalFieldOp` \\(`util_air\\.rs` / `FieldOpCols`, checked at `NB_LIMBS = 4`, `NB_WIT = 6`, `\\|v_k\\| <= 600000`\\):\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`FieldSqrtCols` \\(16-bit prime \\$M = 65519\\$, abstracted `QF_BV` uniqueness check; no symbolic `spec` check\\):\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Independent Pure-Python Reduced-Polynomial Evaluators[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "no incorrect-output or non-uniqueness counterexample was found within the specified historical SMT queries and modeled caller contracts \\(\\\\texttt\\{(?P<status>COMPUTED)\\}\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "audited_target_groups",
+          "direction": "==",
+          "endpoint": "9",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "across all `(?P<val>9)` audited target groups"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\(`(?P<val>9)` audited targets total\\)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/smt_scan_results.json",
+        "data_checks": [
+          {
+            "path": "checks.step_B1_true_system_dual_witness.status",
+            "equals": "unsat"
+          },
+          {
+            "path": "checks.step_B2_spec_equivalence.status",
+            "equals": "unsat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-KOALABEAR-PRIME",
+      "status": "COMPUTED",
+      "statement": "KoalaBear field modulus p = 2^31 - 2^24 + 1 = 2130706433.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "p = 2\\^\\{31\\} - 2\\^\\{24\\} \\+ 1 = 2130706433"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "p = 2\\^\\{31\\} - 2\\^\\{24\\} \\+ 1 = 2130706433"
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "p = 2\\^\\{31\\} - 2\\^\\{24\\} \\+ 1 = 2130706433"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "koalabear_p",
+          "direction": "==",
+          "endpoint": "2130706433",
+          "data_file": "data/smt_scan_results.json",
+          "data_path": "meta.p",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "2\\^\\{24\\} \\+ 1 = (?P<val>\\d+)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "2\\^\\{24\\} \\+ 1 = (?P<val>\\d+)"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "2\\^\\{24\\} \\+ 1 = (?P<val>\\d+)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/smt_scan_results.json",
+        "data_checks": [
+          {
+            "path": "meta.p",
+            "equals": 2130706433
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-DIVREM-184-RUNS",
+      "status": "COMPUTED",
+      "statement": "DivRemChip returns UNSAT across 184 fixed-divisor runs on 8 distinct opcodes (128 spec + 56 dual): signed word opcodes (divw/remw) satisfy |c_32 * q_32| <= 2^62 < 2^63 inside [-2^63, 2^63 - 1], while unsigned word opcodes (divuw/remuw) satisfy 0 <= c_32 * q_32 <= (2^32 - 1)^2 < 2^64 (zero attainable), lying within [0, 2^64 - 1].",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`DivRemChip` \\(`184` divisor runs `UNSAT`: `8` opcodes \u00d7 `16` fixed critical divisors `spec` = `128` \\+ `8` opcodes \u00d7 `7` fixed boundary divisors `dual` = `56`, plus `4` weakened `dual` at `c = 3`; for the `4` word opcodes `divw`/`remw`/`divuw`/`remuw`, disabling `c_times_quotient_upper` introduces no 64-bit wraparound[^\\n]+lies within \\$\\[0, 2\\^\\{64\\}-1\\]\\$\\), `MulOperation` \\(`3` decoupled two-stage `dual` checks\\), `EvalFieldOp` \\(`4` limbs / `6` witness limbs[^\\n]+\\), and `FieldSqrtCols` \\(`5` concrete `\\(a, is_odd\\)` `QF_BV` uniqueness checks[^\\n]+\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`DivRemChip` \\(`8` distinct opcodes \u00d7 `16` fixed critical divisors = `128` `spec` \\+ `8` \u00d7 `7` fixed boundary divisors = `56` `dual`, `128 \\+ 56 = 184` solver runs; proving within the extracted SMT model at each fixed divisor that both quotient `q` and remainder `r` match RV64M across all \\$2\\^\\{64\\}\\$ symbolic dividends `b`\\):\\*\\*"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Distinct opcodes `div`, `divu`, `rem`, `remu`, `divw`, `remw`, `divuw`, `remuw`: all `16/16` `spec` and `7/7` `dual` runs `UNSAT` \\(`128` \\+ `56` = `184` `UNSAT` runs\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Word-opcode structural finding \\(`divw`/`remw`/`divuw`/`remuw`\\):\\*\\*[^\\n]+yield `16/16` `spec` and `7/7` `dual` `UNSAT`\\."
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "\\\\texttt\\{184\\} \\\\code\\{DivRemChip\\} fixed-divisor runs across \\\\texttt\\{8\\} distinct opcodes"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "divrem_total_runs",
+          "direction": "==",
+          "endpoint": "184",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`DivRemChip` \\(`(?P<val>\\d+)` divisor runs `UNSAT`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`128` \\+ `56` = `(?P<val>\\d+)` `UNSAT` runs"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>\\d+)\\} \\\\code\\{DivRemChip\\} fixed-divisor runs"
+            }
+          ]
+        },
+        {
+          "id": "word_signed_product_exp",
+          "direction": "==",
+          "endpoint": "62",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "\\|c_\\{32\\} q_\\{32\\}\\| \\\\le 2\\^\\{(?P<val>\\d+)\\} < 2\\^\\{63\\}"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\|c_\\{32\\} \\\\cdot q_\\{32\\}\\| \\\\le 2\\^\\{(?P<val>\\d+)\\} < 2\\^\\{63\\}"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "\\|c_\\{32\\} q_\\{32\\}\\| \\\\le 2\\^\\{(?P<val>\\d+)\\} < 2\\^\\{63\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/divrem_results.json",
+        "data_checks": [
+          {
+            "path": "divrem_checks.5.opcode",
+            "equals": "div"
+          },
+          {
+            "path": "divrem_checks.6.opcode",
+            "equals": "divu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-NEGATIVE-CONTROLS-45",
+      "status": "COMPUTED",
+      "statement": "45 planted negative controls (8 offline re-executed pure-Python reduced-polynomial controls + 37 historical Z3 controls: 4 LtChip witness checks, 5 DivRemChip output-discrepancy checks, and 28 multi-chip controls in data/sat_control_witnesses.json verified for archived smt2_sha256 query integrity and non-empty witness presence without offline SAT re-evaluation).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*Planted Negative Controls \\(`45` total\\):\\*\\* In the `8` pure-Python reduced-polynomial controls[^\\n]+without evaluating Z3 `SAT` assignments against SMT assertions\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Across `45` planted negative controls \\(`8` pure-Python reduced-polynomial controls re-executed offline[^\\n]+verified without offline SAT evaluation\\), dropping the guarded constraint produced `SAT` / accepted witnesses while the un-dropped system returned `UNSAT` / rejected\\."
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "Across \\\\texttt\\{45\\} planted negative controls \\(\\\\texttt\\{8\\} reduced-polynomial controls re-executed offline[^\\n]+without offline \\\\code\\{SAT\\} evaluation\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- `5/5` planted negative controls \\(`SAT` with stored witness outputs checked for discrepancy against RV64M `riscv_divrem_spec` \u2014 output comparison, distinct from full weakened-model constraint satisfaction \u2014 paired with full-system `UNSAT`\\):"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "total_planted_controls",
+          "direction": "==",
+          "endpoint": "45",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "Planted Negative Controls \\(`(?P<val>\\d+)` total\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "Across `(?P<val>\\d+)` planted negative controls"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "Across \\\\texttt\\{(?P<val>\\d+)\\} planted negative controls"
+            }
+          ]
+        },
+        {
+          "id": "poly_eval_count",
+          "direction": "==",
+          "endpoint": "8",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "In the `(?P<val>\\d+)` pure-Python reduced-polynomial controls"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "planted negative controls \\(`(?P<val>\\d+)` pure-Python reduced-polynomial controls"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "planted negative controls \\(\\\\texttt\\{(?P<val>\\d+)\\} reduced-polynomial controls"
+            }
+          ]
+        },
+        {
+          "id": "z3_controls_count",
+          "direction": "==",
+          "endpoint": "37",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "Across the `(?P<val>\\d+)` historical Z3 negative controls"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "plus `(?P<val>\\d+)` historical Z3 controls"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "plus \\\\texttt\\{(?P<val>\\d+)\\} historical Z3 controls"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/poly_eval_results.json",
+        "data_checks": [
+          {
+            "path": "0.control",
+            "equals": "LoadByteChip_drop_byte_u8"
+          },
+          {
+            "path": "0.full_accepts",
+            "equals": false
+          },
+          {
+            "path": "0.dropped_accepts",
+            "equals": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-BOUNDARY-PROBES",
+      "status": "COMPUTED",
+      "statement": "Caller-boundary probes confirm external u16/u8 invariants are load-bearing on LtChip step_B3c (SAT), SyscallAddrOperation (SAT), and FieldLtCols (SAT), while StoreByteChip without u16 returned timeout (30.0076s).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*Caller-Boundary Probes \\(`(?P<status>COMPUTED)` / `REVIEWED`\\):\\*\\* Weakened-caller Z3 probes directly confirmed external `u16`/`u8` invariants are load-bearing on `LtChip` \\(`step_B3c` `SAT`\\), `SyscallAddrOperation` \\(`SAT`\\), and `FieldLtCols` \\(`SAT`\\); full `StoreByteChip` without `u16` returned `timeout` at `30\\.0076s` \\(distinct from `UNSAT`\\), while algebraic inspection \\(`REVIEWED`\\) of `AddrAddOperation` \\(`scripts/mem_chips_scan\\.py:93-106`\\) shows non-`u16` input `c0 = 65536` satisfies `b0 \\+ c0 - addr0 - 65536\\*nc = 0` with `b0 = 0, addr0 = 0, nc = 1`\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 2\\. Caller-Contract Dependency Matrix \\(`(?P<status>COMPUTED)` / `REVIEWED` / `OPEN`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| `LtChip` \\| `slt`/`sltu`[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| `LoadByteChip` \\|[^\\n]+\n\\| `LoadHalfChip` \\|[^\\n]+\n\\| `StoreByteChip` \\|[^\\n]+\n\\| `StoreHalfChip` \\|[^\\n]+\n\\| `AddwOp`[^\\n]+\n\\| `SyscallAddrOperation` \\|[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| `FieldLtCols` \\(Ed25519\\) \\|[^\\n]+\n\\| `EvalFieldOp` \\|[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Boundary probes:\\*\\* Padding row[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- Weakened caller \\(`dual` with `assume_u16_b = False`, `c = 3`, where `div_eq_check` pins `b < 65536` when `is_ov = 0`\\)[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "`StoreByteChip weakened \\(no u16, off 0,1\\)` returned \\*\\*`timeout`\\*\\* at `30\\.0076s` \\(`2` sub-runs both `timeout`, distinct from `UNSAT`\\); by direct algebraic inspection \\(`REVIEWED`\\) of `AddrAddOperation` \\(`scripts/mem_chips_scan\\.py:93-106`\\), omitting caller `u16` bounds admits `b0 = 0, c0 = 65536, addr0 = 0, nc = 1` \\(`b0 \\+ c0 - addr0 - 65536\\*nc = 0`\\)"
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "while algebraic inspection \\(\\\\texttt\\{REVIEWED\\}\\) shows non-\\\\code\\{u16\\} \\\\code\\{c0=65536\\} satisfies \\\\code\\{AddrAddOperation\\}\\."
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "full \\\\code\\{StoreByteChip\\} without \\\\code\\{u16\\} timed out at \\\\texttt\\{30\\.0076\\\\,s\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "storebyte_timeout_s",
+          "direction": "==",
+          "endpoint": "30.0076",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "returned `timeout` at `(?P<val>30\\.0076)s`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "returned \\*\\*`timeout`\\*\\* at `(?P<val>30\\.0076)s`"
+            },
+            {
+              "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+              "pattern": "timed out at \\\\texttt\\{(?P<val>30\\.0076)\\\\,s\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/smt_scan_results.json",
+        "data_checks": [
+          {
+            "path": "checks.step_B3c_non_u16_input_accepted_by_chip_alone.status",
+            "equals": "sat"
+          },
+          {
+            "path": "checks.step_B3c_non_u16_input_accepted_by_chip_alone.witness.b.3",
+            "equals": 1065385986
+          },
+          {
+            "path": "checks.step_B3_probe_padding_row_is_real_0.status",
+            "equals": "sat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-EVALFIELDOP-LIFT",
+      "status": "PROVED-WRITTEN",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "EvalFieldOp bounded modular-to-integer lift: for k = 0..6 (NB_LIMBS = 4, NB_WIT = 6) with endpoint carries w_{-1} - 32768 = 0 and w_6 - 32768 = 0, |v_k| <= 600000 and 0 <= w_i < 65536 (offset 32768), |v_k - ((w_{k-1} - 32768) - 256*(w_k - 32768))| <= 600000 + 257*32768 = 9021376 < p = 2130706433, so modular congruences lift to exact integer identities and vanish at x = 256.",
+      "locations": [
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Analytical Lemma \\(`(?P<status>PROVED-WRITTEN)` \u2014 Bounded Modular-to-Integer Lift\\):\\*\\*.*?over \\$\\\\mathbb\\{Z\\}\\$\\."
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "\\\\begin\\{lemma\\}\\[Bounded modular-to-integer lift for \\\\code\\{EvalFieldOp\\}, \\\\texttt\\{(?P<status>PROVED-WRITTEN)\\}\\].*?9\\{,\\}021\\{,\\}376 < p = 2\\{,\\}130\\{,\\}706\\{,\\}433.*?\\\\end\\{lemma\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "eval_field_lift_bound",
+          "direction": "==",
+          "endpoint": "9021376",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "(?P<val>9021376) < p = 2130706433"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "written_proof": "REPORT.md Section 3.4 Analytical Lemma + paper lemma"
+      }
+    },
+    {
+      "id": "SP1-OPEN-BOUNDARIES",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL",
+        "PROVED-WRITTEN"
+      ],
+      "statement": "ByteOpcode lookup soundness, MemoryGlobalChip/MemoryLocalChip u16 enforcement, upstream .rs SHA-256 digests and automated Rust-to-Python equivalence, QF_NIA MulOperation spec, FieldSqrtCols Rust-to-model correspondence and symbolic spec beyond M=65519, absent syscall/precompile dirs, and compiled PDF rendering remain OPEN / outside verified boundary.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "## Summary \\(`COMPUTED` / `REVIEWED` / `CITED` / `(?P<status>OPEN)`\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*Open scope \\(`OPEN`\\):\\*\\* `ByteOpcode` lookups and `MemoryGlobalChip` / `MemoryLocalChip` \\(`u16` range enforcement\\) are modeled as external source-contract invariants \\(`(?P<status>OPEN)` outside these chips\\); upstream Rust `\\.rs` files are cited by path/line \\(`CITED`\\) and not redistributed inside this deposit, so `data/constraint_correspondence_ledger\\.json`[^\\n]+"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*PDF Boundary Disclosure:\\*\\* [^\\n]* outside `verify\\.py`'s semantic verification boundary\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Verdict \\(`COMPUTED` / `REVIEWED` / `(?P<status>OPEN)`\\):\\*\\*"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| `DivRemChip` \\+ `MulOperation` \\|[^\\n]+`QF_NIA` `(?P<status>OPEN)` \\|"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| `SP1FieldWordRangeChecker` \\|[^\\n]+`(?P<status>OPEN)` if omitted\\) \\|"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| `FieldSqrtCols` \\|[^\\n]+symbolic `spec` `(?P<status>OPEN)`\\) \\|"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 4\\. Open Boundaries \\(`(?P<status>OPEN)`\\)\n\n1\\. \\*\\*External Bus & Memory Chips:\\*\\*[^\\n]+\n2\\. \\*\\*Upstream Rust Authentication:\\*\\*[^\\n]+\n3\\. \\*\\*Parametric & Compositional Scope:\\*\\*[^\\n]+\n4\\. \\*\\*Checkout Surface:\\*\\*[^\\n]+\n5\\. \\*\\*PDF Rendering:\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "\\\\item \\\\textbf\\{Open boundaries:\\}[^\\n]+The compiled PDF is a rendering outside \\\\code\\{verify\\.py\\}'s semantic boundary\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\(`FieldSqrtCols` Rust-to-model correspondence and symbolic `spec` remain `(?P<status>OPEN)`\\.\\)"
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "\\\\emph\\{Scope note:\\} Rust-to-model correspondence for \\\\code\\{FieldSqrtCols\\} remains \\\\texttt\\{(?P<status>OPEN)\\}\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/constraint_correspondence_ledger.json",
+        "data_checks": [
+          {
+            "path": "upstream.upstream_files_redistributed",
+            "equals": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-UPSTREAM-CITED",
+      "status": "CITED",
+      "statement": "Upstream Succinct Labs SP1 v6.10.0 at commit 92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e (MIT / Apache-2.0).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*Subject \\(`(?P<status>CITED)`\\):\\*\\* Succinct SP1 `v6\\.10\\.0` [^\\n]*? `92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e`"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Upstream target \\(`(?P<status>CITED)`\\):\\*\\* Succinct Labs SP1 `v6\\.10\\.0` [^\\n]*? `92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e`"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\| # \\| Chip / Operation \\| Upstream Rust Source \\(`(?P<status>CITED)` 1-based lines\\) \\| Python Model Files \\| Caller / Lookup Invariants \\|\n\\|---\\|---\\|---\\|---\\|---\\|\n(?:\\| [1-9] \\| [^\\n]+\n)+"
+        },
+        {
+          "file": "NOTICE.md",
+          "pattern": "## 2\\. Upstream Subject & Credits \\(Succinct Labs SP1 `v6\\.10\\.0`\\)"
+        },
+        {
+          "file": "NOTICE.md",
+          "pattern": "- \\*\\*Pinned Commit:\\*\\* `92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e`"
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e"
+        }
+      ],
+      "evidence": {
+        "data_file": "data/constraint_correspondence_ledger.json",
+        "data_checks": [
+          {
+            "path": "upstream.commit",
+            "equals": "92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP1-FIELDSQRT-UNIQUE-WRITTEN",
+      "status": "PROVED-WRITTEN",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Odd-prime canonical square-root uniqueness (mathematical specification lemma proving at-most-one uniqueness, <= 1 canonical root per (a, b), without asserting root existence for arbitrary residue/parity; FieldSqrtCols Rust-to-model correspondence remains OPEN): for odd prime M > 2, a in [0, M-1], b in {0, 1}, at most one s in [0, M-1] satisfies s^2 == a (mod M) and s mod 2 == b.",
+      "locations": [
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Analytical Lemma \\(`(?P<status>PROVED-WRITTEN)` \u2014 Odd-Prime Canonical Square-Root Uniqueness\\):\\*\\*.*?matches \\$\\(a, b\\)\\$\\."
+        },
+        {
+          "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+          "pattern": "\\\\begin\\{lemma\\}\\[Odd-prime canonical square-root uniqueness, \\\\texttt\\{(?P<status>PROVED-WRITTEN)\\}\\].*?\\\\end\\{lemma\\}"
+        }
+      ],
+      "evidence": {
+        "written_proof": "REPORT.md Section 3.4 Analytical Lemma + paper Lemma 2"
+      }
+    }
+  ],
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.1.11` (8 December 2026, `DRAFT`)",
+      "reason": "Package version header and draft tag",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version Note:** `v1.1.11: verification hardening.`",
+      "reason": "Package patch version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": ", MIT / Apache-2.0)",
+      "reason": "Upstream license identifiers in subject header",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "32-byte Ed25519 $M = 2^{255}-19$",
+      "reason": "Ed25519 modulus and byte length",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "16-bit prime $M = 65519$, `QF_BV`",
+      "reason": "16-bit prime modulus for FieldSqrtCols",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "all `7` pre-recorded historical Z3 JSON receipt datasets (including `184` individual DivRem `smt2_sha256` receipts and `28` `data/sat_control_witnesses.json` `smt2_sha256`/non-empty-model records without invoking Z3 or evaluating Z3 `SAT` assignments offline)",
+      "reason": "Offline verifier dataset boundary without Z3",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Python 3 standard library modules only, contains zero AST `assert` statements",
+      "reason": "Python stdlib version",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(version `1.1.11`, 8 December 2026, `DRAFT`)",
+      "reason": "Report version header and draft tag",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Version Note:** `v1.1.11: verification hardening.`",
+      "reason": "Report patch version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "2026-12-06T00:15:47Z`; multi-chip scan `2026-12-06T02:55:21Z`",
+      "reason": "Run-log UTC metadata timestamps",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`crates/primitives/src/lib.rs:28`, `slop/crates/koala-bear/src/lib.rs:2`)",
+      "reason": "KoalaBear upstream Rust file line references",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "MIT / Apache-2.0",
+      "reason": "Upstream license identifiers",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**source extraction (`CITED` line mapping)** is kept explicitly distinct from **the Python SMT and reduced-polynomial translations (`scripts/*.py`)**: `data/constraint_correspondence_ledger.json` records a constraint-by-constraint mapping from each cited Rust line range to its Python translation function and receipt ID together with a **commit-pinned reproducible correspondence procedure** (`git clone https://github.com/succinctlabs/sp1.git`, `git checkout 92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e`, inspect cited `crates/core/machine/src/<path>` line ranges vs `scripts/*.py` functions and `data/*.json` SAT/UNSAT witnesses), while upstream `.rs` SHA-256 digests and automated Rust-to-Python equivalence remain `OPEN`.",
+      "reason": "Section 1 source-extraction boundary and correspondence ledger description",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "all `7` pre-recorded JSON receipt datasets (including `184` individual DivRem `smt2_sha256` receipts and `28` `data/sat_control_witnesses.json` `smt2_sha256`/non-empty-model records without invoking Z3 or evaluating Z3 `SAT` assignments offline)",
+      "reason": "Offline verifier dataset check without invoking Z3",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "1. Audited Targets, Extraction Boundary & Correspondence Ledger (`CITED` / `REVIEWED`)",
+      "reason": "Section 1 heading",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "zero upstream build scripts were run",
+      "reason": "Extraction boundary note on upstream build scripts",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "3.1 `LtChip`",
+      "reason": "Subsection 3.1 numbering",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "3.2 `DivRemChip`",
+      "reason": "Subsection 3.2 numbering",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "3.3 Memory Load/Store",
+      "reason": "Subsection 3.3 numbering",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "3.4 Arithmetic, Address",
+      "reason": "Subsection 3.4 numbering",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+      "match": "eight core chip/operation families",
+      "reason": "Count of core target groups in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+      "match": "two-stage \\code{MulOperation} \\code{dual}, 4-limb \\code{EvalFieldOp}, and \\texttt{5} concrete \\code{FieldSqrtCols}",
+      "reason": "Decoupled MulOperation check count",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+      "match": "\\code{bounds} \\code{SAT} without \\code{u16} \\\\\n\\code{SP1FieldWordRangeChecker} & \\texttt{2 UNSAT} (dual, spec) & \\texttt{2/2 SAT} & \\code{u16} assumed per contract \\\\\n\\code{FieldLtCols} (Ed25519) & \\texttt{2 UNSAT} (dual, spec) & \\texttt{1/1 SAT} & \\code{spec} \\code{SAT} without \\code{u8} \\\\\n\\code{EvalFieldOp} (\\texttt{4} limbs) & \\texttt{2 UNSAT} (dual, spec) & \\texttt{1/1 SAT} & \\code{u16} witness checked \\\\",
+      "reason": "Negated caller-assumption summary rows in LaTeX table",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "All SMT results reported below come from `7` pre-recorded historical `Z3 4.8.12` (`QF_LIA` and `QF_BV`) receipt files in `data/*.json` (captured `2026-12-06` UTC; `verify.py` checks their canonical query inventory without re-invoking Z3), whereas `verify.py` freshly re-executes offline the `8` pure-Python reduced-polynomial negative controls and `7/7` `LtChip` Python reference traces",
+      "reason": "Historical Z3 receipt vs fresh offline pure-Python replay disclosure",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "All SMT results in this report come from `7` pre-recorded historical `Z3 4.8.12` receipt datasets in `data/*.json` (validated offline without re-invoking Z3), paired with `8` reduced-polynomial negative controls and `7/7` `LtChip` reference traces freshly re-executed offline by `verify.py`.",
+      "reason": "Verdict prefix clarifying pre-recorded historical Z3 receipts vs offline validation",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+      "match": "\\texttt{7} pre-recorded historical \\code{Z3 4.8.12} (\\code{QF\\_LIA} and \\code{QF\\_BV}) receipt datasets (\\nolinkurl{data/*.json}, without re-invoking \\code{Z3}) while freshly re-executing \\texttt{8} pure-Python reduced-polynomial negative controls and \\texttt{7/7} \\code{LtChip} reference traces (endpoint tree snapshot invariance).",
+      "reason": "Abstract disclosure distinguishing historical Z3 receipts from fresh offline pure-Python replay",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Check the archive SHA-256 against the published value",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Check the archive SHA-256 against the published value",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "refuse direct execution with exit 2",
+      "reason": "B13-R9.4 single authenticated entrypoint exit code note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "hardlinks `st_nlink != 1`",
+      "reason": "B13-R9.2 link-count check reference",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "refuse direct execution with exit 2",
+      "reason": "B13-R9.4 single authenticated entrypoint exit code note in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Success requires both exit code `0` and the exact final receipt line `PASS` (a silent exit `0` without `PASS` is a failure).",
+      "reason": "B13-R11.5 exact terminal receipt line requirement",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Success requires both exit code `0` and the exact final receipt line `PASS` (a silent exit `0` without `PASS` is a failure).",
+      "reason": "B13-R11.5 exact terminal receipt line requirement in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive SHA-256",
+      "reason": "B13-R13 trusted channel archive SHA-256 digest note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "on exit `0` and the exact terminal",
+      "reason": "B13-R12 exit status 0 criterion",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`SP1-R17-03`: this lemma establishes uniqueness \u2014 at most `1` canonical root per `(a, b)` \u2014 rather than root existence for arbitrary residue/parity.)",
+      "reason": "SP1-R17-03 uniqueness vs existence clarification in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex",
+      "match": "Lemma~2 shows at-most-one uniqueness ($\\le 1$ canonical root per $(a,b)$) rather than root existence for arbitrary residue/parity.",
+      "reason": "SP1-R17-03 uniqueness vs existence clarification in TeX",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "omitting `-I` or `-S` exits `3`",
+      "reason": "B13-R13 fail-closed exit 3 policy in Threat Model",
+      "occurrences": 1
+    }
+  ],
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "verification_scope": {
+    "lean_invoked": false,
+    "z3_invoked": false,
+    "historical_z3_executed": true,
+    "offline_python_replayed": true
+  },
+  "allowed_free_prose": [],
+  "approved_text_digests": {
+    "README.md": "e51231f3abc9f31190965215fffd95db9004b85831452e4efa9c46cf3e41cf20",
+    "CITATION.cff": "d0886da2c46ef83f0617e0abb6352e2c0e879d499deb5e6ef493d7ba5edff79f",
+    "REPORT.md": "68092233800c4e5bd61b3fda663bc0f782a0890c8115fa82cf59fadbb3eee5cf",
+    "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex": "2af3258f47d724bf759abdaddee57c5215793c87e08cc630b4b7893bbae97def",
+    "FINDINGS-CLOSURE.md": "95cd6a8b76643a78c19d759da89ba6ffea10444a03d798a6da0fcc548449c099",
+    "NOTICE.md": "4fcbd37343230c0f45316e77f27e2432e5cc8570459e8968f38c01113362fb76",
+    "REVIEW-ALLOWLIST.md": "b470de8a91cd78427e6bf3f49d9ddcf60522f475d2fbe9a242a87f5cb5b5d4fc"
+  },
+  "text_files": [
+    "README.md",
+    "CITATION.cff",
+    "REPORT.md",
+    "NOTICE.md",
+    "FINDINGS-CLOSURE.md",
+    "REVIEW-ALLOWLIST.md",
+    "paper/gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.tex"
+  ],
+  "toolchain": {
+    "python_version": "3.14.10",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  }
+}

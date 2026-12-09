@@ -1,0 +1,425 @@
+[
+  {
+    "chip": "LoadByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 6.5184,
+    "label": "LoadByteChip dual (u16)"
+  },
+  {
+    "chip": "LoadByteChip",
+    "mode": "spec_8_offsets",
+    "assume_u16": true,
+    "drop": null,
+    "runs": [
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0147
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0138
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0135
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0132
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0119
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0117
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0138
+      },
+      {
+        "chip": "LoadByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0124
+      }
+    ],
+    "label": "LoadByteChip spec (u16, 8 offsets)",
+    "status": "unsat",
+    "time_s": 0.105
+  },
+  {
+    "chip": "LoadByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "byte_u8",
+    "status": "sat",
+    "time_s": 0.044,
+    "label": "LoadByteChip neg drop byte_u8"
+  },
+  {
+    "chip": "LoadByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "msb_range",
+    "status": "sat",
+    "time_s": 0.0333,
+    "label": "LoadByteChip neg drop msb_range"
+  },
+  {
+    "chip": "LoadByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "addr_align_range13",
+    "status": "sat",
+    "time_s": 0.0184,
+    "label": "LoadByteChip neg drop addr_align_range13"
+  },
+  {
+    "chip": "LoadByteChip",
+    "mode": "dual",
+    "assume_u16": false,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 6.8872,
+    "label": "LoadByteChip weakened (no u16)"
+  },
+  {
+    "chip": "LoadHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0791,
+    "label": "LoadHalfChip dual (u16)"
+  },
+  {
+    "chip": "LoadHalfChip",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0277,
+    "label": "LoadHalfChip spec (u16)"
+  },
+  {
+    "chip": "LoadHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "half_select",
+    "status": "sat",
+    "time_s": 0.0353,
+    "label": "LoadHalfChip neg drop half_select"
+  },
+  {
+    "chip": "LoadHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "msb_range",
+    "status": "sat",
+    "time_s": 0.0247,
+    "label": "LoadHalfChip neg drop msb_range"
+  },
+  {
+    "chip": "LoadHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "addr_align_range13",
+    "status": "sat",
+    "time_s": 0.0229,
+    "label": "LoadHalfChip neg drop addr_align_range13"
+  },
+  {
+    "chip": "LoadHalfChip",
+    "mode": "dual",
+    "assume_u16": false,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.1639,
+    "label": "LoadHalfChip weakened (no u16)"
+  },
+  {
+    "chip": "StoreByteChip",
+    "mode": "dual_8_offsets",
+    "assume_u16": true,
+    "drop": null,
+    "runs": [
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.8737
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 1.1091
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.8667
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 1.0915
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.9368
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 1.1473
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.8534
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 1.2226
+      }
+    ],
+    "label": "StoreByteChip dual (u16, 8 offsets)",
+    "status": "unsat",
+    "time_s": 8.1011
+  },
+  {
+    "chip": "StoreByteChip",
+    "mode": "spec_8_offsets",
+    "assume_u16": true,
+    "drop": null,
+    "runs": [
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0139
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0122
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0146
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0145
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0133
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0133
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0144
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "spec",
+        "assume_u16": true,
+        "drop": null,
+        "status": "unsat",
+        "time_s": 0.0167
+      }
+    ],
+    "label": "StoreByteChip spec (u16, 8 offsets)",
+    "status": "unsat",
+    "time_s": 0.1129
+  },
+  {
+    "chip": "StoreByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "reg_u8",
+    "status": "sat",
+    "time_s": 0.1984,
+    "label": "StoreByteChip neg drop reg_u8"
+  },
+  {
+    "chip": "StoreByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "mem_u8",
+    "status": "sat",
+    "time_s": 0.0886,
+    "label": "StoreByteChip neg drop mem_u8"
+  },
+  {
+    "chip": "StoreByteChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "addr_align_range13",
+    "status": "sat",
+    "time_s": 0.0195,
+    "label": "StoreByteChip neg drop addr_align_range13"
+  },
+  {
+    "chip": "StoreByteChip",
+    "mode": "weakened_off_0_1",
+    "assume_u16": false,
+    "drop": null,
+    "runs": [
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": false,
+        "drop": null,
+        "status": "timeout",
+        "time_s": 15.0035
+      },
+      {
+        "chip": "StoreByteChip",
+        "mode": "dual",
+        "assume_u16": false,
+        "drop": null,
+        "status": "timeout",
+        "time_s": 15.0041
+      }
+    ],
+    "label": "StoreByteChip weakened (no u16, off 0,1)",
+    "status": "timeout",
+    "time_s": 30.0076
+  },
+  {
+    "chip": "StoreHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0756,
+    "label": "StoreHalfChip dual (u16)"
+  },
+  {
+    "chip": "StoreHalfChip",
+    "mode": "spec",
+    "assume_u16": true,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.0164,
+    "label": "StoreHalfChip spec (u16)"
+  },
+  {
+    "chip": "StoreHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "store_eq",
+    "status": "sat",
+    "time_s": 0.0208,
+    "label": "StoreHalfChip neg drop store_eq"
+  },
+  {
+    "chip": "StoreHalfChip",
+    "mode": "dual",
+    "assume_u16": true,
+    "drop": "addr_align_range13",
+    "status": "sat",
+    "time_s": 0.0183,
+    "label": "StoreHalfChip neg drop addr_align_range13"
+  },
+  {
+    "chip": "StoreHalfChip",
+    "mode": "dual",
+    "assume_u16": false,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 0.1195,
+    "label": "StoreHalfChip weakened (no u16)"
+  }
+]

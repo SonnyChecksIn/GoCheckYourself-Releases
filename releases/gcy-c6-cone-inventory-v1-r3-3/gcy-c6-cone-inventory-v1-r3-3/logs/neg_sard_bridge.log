@@ -1,0 +1,6 @@
+# paths normalized: host workspace prefix normalized to <WORKDIR>/
+=== 3. Negative control ===
+<WORKDIR>/lean/C6SardBridgeNeg.lean:33:34: error(lean.invalidField): Invalid field `contDiffAt`: The environment does not contain `Continuous.contDiffAt`, so it is not possible to project the field `contDiffAt` from an expression
+  _hf
+of type `Continuous f`
+NEG_SARD_RC=1

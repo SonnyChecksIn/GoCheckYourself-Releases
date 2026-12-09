@@ -1,0 +1,1230 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-anthropic-isp-audit-v1.1.11",
+  "version": "1.1.11",
+  "verification_scope": {
+    "lean_invoked": true,
+    "tools": {
+      "lean": true
+    },
+    "historical_execution": {
+      "lean_invoked": true,
+      "kernel_replayed": true,
+      "full_kernel_replayed": true,
+      "executed_utc": "2026-12-06T03:19:44Z",
+      "tools": [
+        "lake",
+        "leanchecker",
+        "nanoda_bin",
+        "lean4lean",
+        "lean4export"
+      ]
+    },
+    "current_offline_verifier": {
+      "lean_invoked": false,
+      "kernel_replayed": false,
+      "full_kernel_replayed": false,
+      "offline_only": true,
+      "endpoint_snapshot": true
+    }
+  },
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "NOTICE.md",
+    "README.md",
+    "REPORT.md",
+    "REPRODUCE.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "data/INTAKE-SUMMARY.json",
+    "data/STAGE-RECEIPTS.json",
+    "lean/GcyIspNegControl.lean",
+    "lean/GcyIspNonClosedNegation.lean",
+    "lean/GcyIspWrapper.lean",
+    "logs/lake_build.log",
+    "logs/lean4lean_run.log",
+    "logs/nanoda_clean.log",
+    "logs/nanoda_planted_control.log",
+    "logs/neg_control.log",
+    "logs/nonclosed_negation.log",
+    "logs/wrapper_census.log",
+    "logs/wsl_replay.log",
+    "paper/gcy-anthropic-isp-audit-v1.1.11.pdf",
+    "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "verify.py"
+  ],
+  "receipts": {
+    "replay_stages": {
+      "expected_ids": [
+        "stage_1_lake_build",
+        "stage_2_wrapper_census",
+        "stage_3_neg_control",
+        "stage_4_leanchecker",
+        "stage_5_lean4export",
+        "stage_6_nanoda_clean",
+        "stage_7_nanoda_planted_control",
+        "stage_8_lean4lean_fresh",
+        "standalone_nonclosed_negation"
+      ]
+    },
+    "wrapper_print_axioms": {
+      "expected_ids": [
+        "Solution.onL2",
+        "Solution.not_ISP",
+        "Solution.hilbert_space_form",
+        "IspMinimal.exists_no_invariant_subspace",
+        "IspMinimal.theorem",
+        "GcyAudit.gcy_onL2",
+        "GcyAudit.gcy_not_ISP",
+        "GcyAudit.gcy_hilbert_space_form"
+      ]
+    },
+    "nanoda_pp_decls": {
+      "expected_ids": [
+        "Solution.onL2",
+        "Solution.not_ISP",
+        "Solution.hilbert_space_form",
+        "GcyAudit.gcy_onL2",
+        "GcyAudit.gcy_not_ISP",
+        "GcyAudit.gcy_hilbert_space_form"
+      ]
+    },
+    "intake_static_scan_tokens": {
+      "expected_ids": [
+        "sorry",
+        "axiom",
+        "opaque",
+        "partial",
+        "native_decide",
+        "unsafe",
+        "implemented_by",
+        "extern",
+        "set_option",
+        "Lean.ofReduceBool",
+        "Lean.trustCompiler"
+      ]
+    }
+  },
+  "lean": {
+    "source_declarations": {
+      "lean/GcyIspWrapper.lean": [
+        "GcyOnL2",
+        "GcyISP",
+        "GcyHilbertSpaceForm",
+        "gcy_onL2",
+        "gcy_not_ISP",
+        "gcy_hilbert_space_form"
+      ],
+      "lean/GcyIspNegControl.lean": [
+        "GcyStrongerNoClosed",
+        "neg_control_must_fail"
+      ],
+      "lean/GcyIspNonClosedNegation.lean": [
+        "GcyStrongerNoClosed",
+        "span_range_not_top",
+        "not_GcyStrongerNoClosed"
+      ]
+    },
+    "logs": {
+      "logs/nonclosed_negation.log": {
+        "expected_decls": [
+          "GcyNegProof.not_GcyStrongerNoClosed"
+        ],
+        "allowed_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "require_leanchecker_pass": false
+      }
+    }
+  },
+  "claims": [
+    {
+      "id": "ISP-UPSTREAM-PIN",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Intake pins anthropics/formal-math isp-hilbert-spaces at commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b, Lean v4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, 16 Lean files, 3,753 total lines, and 0 flagged tokens across the 15 non-Challenge files.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "commit `6bb031d7ecd6f25331359cd20e5d4333f389da9b`"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Source Pin, Toolchain Match & Static Quarantine Scan \\(`(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "Source Pin and Static Quarantine Scan \\(\\\\texorpdfstring\\{\\\\texttt\\{(?P<status>COMPUTED)\\}\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "isp_lean_files",
+          "direction": "==",
+          "endpoint": "16",
+          "data_file": "data/INTAKE-SUMMARY.json",
+          "data_path": "isp_lean_files",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "`isp-hilbert-spaces/` Lean files \\| `(?P<val>\\d+)` `\\.lean` files"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>\\d+)\\} total \\\\code\\{\\.lean\\} files"
+            }
+          ]
+        },
+        {
+          "id": "isp_lean_total_lines",
+          "direction": "==",
+          "endpoint": "3753",
+          "data_file": "data/INTAKE-SUMMARY.json",
+          "data_path": "isp_lean_total_lines",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "`16` `\\.lean` files, `(?P<val>[\\d,]+)` total lines"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "total \\\\code\\{\\.lean\\} files, \\\\texttt\\{(?P<val>[\\d,]+)\\} lines"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/INTAKE-SUMMARY.json",
+        "data_checks": [
+          {
+            "path": "head_sha",
+            "equals": "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+          },
+          {
+            "path": "lean_toolchain",
+            "equals": "leanprover/lean4:v4.34.1"
+          },
+          {
+            "path": "isp_lean_files",
+            "equals": 16
+          },
+          {
+            "path": "isp_lean_total_lines",
+            "equals": 3753
+          },
+          {
+            "path": "upstream_pins.mathlib_rev",
+            "equals": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+          },
+          {
+            "path": "upstream_pins.all_9_lake_manifest_revs_match_replay",
+            "equals": true
+          },
+          {
+            "path": "upstream_pins.local_nanoda_commit_matches_upstream_pin",
+            "equals": true
+          }
+        ]
+      },
+      "conditional": false
+    },
+    {
+      "id": "ISP-STATEMENT-HILBERT",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Anthropic's Lean 4.34.1 formalization genuinely constructs a bounded linear operator on separable infinite-dimensional complex Hilbert space (l^2) with no nontrivial closed invariant subspace (Statement.OnL2, Statement.ISP, Statement.HilbertSpaceForm, and pure-Mathlib wrapper GcyAudit); higher-universe ULift transfer is noted informally.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Statement check \\(`REVIEWED`\\):\\*\\* Unfolding every binder in `Statement\\.OnL2`, `Statement\\.ISP`, and `Statement\\.HilbertSpaceForm`[^\\n]+Transfer to higher Lean universes \\(`Type u` via `ULift\\.\\{u, 0\\} L2`\\) is noted as an informal mathematical consequence"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Exact Statement Check & Unfolding \\(`REVIEWED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Universe note \\(informal mathematical consequence, `REVIEWED`\\):"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "Statement Unfolding and Pure-Mathlib Parity \\(\\\\texorpdfstring\\{\\\\texttt\\{REVIEWED\\}\\}\\{REVIEWED\\} / \\\\texorpdfstring\\{\\\\texttt\\{(?P<status>PROVED)\\}\\}.{1,1200}?informal mathematical consequence"
+        },
+        {
+          "file": "lean/GcyIspWrapper.lean",
+          "strip_lean_comments": true,
+          "pattern": "theorem gcy_onL2 : GcyOnL2 := Solution\\.onL2"
+        },
+        {
+          "file": "README.md",
+          "pattern": "Verdict \\(`(?P<status>PROVED)` / `COMPUTED` / `REVIEWED`\\):\\*\\* This clean-room audit confirms that \\*\\*Anthropic, PBC\\*\\*\\'s Lean `4\\.34\\.1` formalization genuinely constructs a bounded linear operator on separable infinite-dimensional complex Hilbert space"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "GcyAudit.gcy_onL2",
+          "GcyAudit.gcy_not_ISP",
+          "GcyAudit.gcy_hilbert_space_form"
+        ]
+      },
+      "conditional": false,
+      "assumptions": [
+        "Soundness of Lean 4.34.1 type theory, [propext, Classical.choice, Quot.sound], and Mathlib definitions"
+      ]
+    },
+    {
+      "id": "ISP-THREE-KERNEL-REPLAY",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Clean-room replay passes lake build (8,941 jobs), leanchecker, lean4export (394,382,141 B / 7,338,917 lines), nanoda_bin (56,579 decls), lean4lean --fresh (785,092 decls), and 55,855-constant BFS cone census with strictly [propext, Classical.choice, Quot.sound], 0 upstream axioms/opaques, and 0 sorryAx.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Three-kernel clean-room replay \\(`(?P<status>COMPUTED)`\\):\\*\\*[^\\n]+passing \\*\\*three distinct kernel implementations \\(Lean\\x27s own leanchecker, nanoda, lean4lean\\)\\*\\*"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`(?P<status>COMPUTED)` \\(replay\\) / `PROVED` \\(formalization & Baire proof\\):\\*\\*[^\\n]+pass \\*\\*three distinct kernel implementations \\(Lean\\x27s own leanchecker, nanoda, lean4lean\\)\\*\\*"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "Three-Kernel Clean-Room Replay \\(\\\\texorpdfstring\\{\\\\texttt\\{(?P<status>COMPUTED)\\}\\}\\{COMPUTED\\}\\), Controls, and General Banach Lemma"
+        },
+        {
+          "file": "README.md",
+          "pattern": "verify\\.py` verifies `26/26` sealed files \\(`0` AST `assert`s\\) and rejects all negative test cases\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "checks `SHA256SUMS\\.txt` 1-to-1 across all `26/26` sealed files"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`(?P<status>COMPUTED)` \\(replay\\) / `PROVED` \\(formalization & Baire proof\\):\\*\\* The Lean `4\\.34\\.1` formalization"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "checks `26/26` sealed files \\(`0` AST `assert`s\\) and rejects all negative test cases\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 3\\. Clean-Room Multi-Kernel Replay \\(`(?P<status>COMPUTED)`\\), Controls & General Banach Lemma \\(`PROVED` / `COMPUTED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Offline self-verification \\(`verify\\.py`\\) \\| `26/26` sealed SHA-256 files"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "offline verifier \\\\code\\{verify\\.py\\} confirms \\\\texttt\\{26/26\\} sealed files"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Non-closed transfer guard \\(`(?P<status>COMPUTED)`\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "lake_build_jobs",
+          "direction": "==",
+          "endpoint": "8941",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "stages.0.jobs",
+          "locations": [
+            {
+              "file": "README.md",
+              "min_matches": 1,
+              "pattern": "`lake build` \\(`(?P<val>[\\d,]+)` jobs, `exit 0`\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 2,
+              "pattern": "(?:build cleanly|GcyIspWrapper`) \\(`(?P<val>[\\d,]+)` jobs"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "min_matches": 2,
+              "pattern": "(?:compiles cleanly|\\\\texttt\\{exit 0\\}) \\(\\\\texttt\\{(?P<val>[\\d,]+)\\} jobs"
+            }
+          ]
+        },
+        {
+          "id": "cone_total",
+          "direction": "==",
+          "endpoint": "55855",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.total",
+          "locations": [
+            {
+              "file": "README.md",
+              "min_matches": 1,
+              "pattern": "full `(?P<val>[\\d,]+)`-constant `ConstantInfo` BFS cone census"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 2,
+              "pattern": "(?:full `|BFS census \\(`)(?P<val>[\\d,]+)(?:`-constant `ConstantInfo`|` constants)"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 1,
+              "pattern": "`total=(?P<val>\\d+)`: `ax=3`"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "min_matches": 3,
+              "pattern": "(?:draws on |cone of \\\\texttt\\{6\\} root theorems & |Whereas the BFS census \\()\\\\texttt\\{(?P<val>[\\d,]+)\\}"
+            }
+          ]
+        },
+        {
+          "id": "cone_upstream_ax",
+          "direction": "==",
+          "endpoint": "0",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.upstream_ax",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>\\d+)` upstream axioms \\(`3` core Mathlib axioms\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>\\d+)` upstream axioms \\(`3` core Mathlib axioms\\)"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>\\d+)\\} upstream axioms,"
+            }
+          ]
+        },
+        {
+          "id": "cone_upstream_op",
+          "direction": "==",
+          "endpoint": "0",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.upstream_op",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>\\d+)` upstream opaques \\(`43` Mathlib/core opaques\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>\\d+)` upstream opaques \\(`43` Mathlib/core opaques\\)"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>\\d+)\\} upstream opaques,"
+            }
+          ]
+        },
+        {
+          "id": "cone_sorry_ax",
+          "direction": "==",
+          "endpoint": "0",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.sorryAx",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>\\d+)` `sorryAx`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>\\d+)` `sorryAx`"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>\\d+)\\} \\\\code\\{sorryAx\\}"
+            }
+          ]
+        },
+        {
+          "id": "cone_thm",
+          "direction": "==",
+          "endpoint": "42468",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.thm",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>[\\d,]+)` theorems,"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`thm=(?P<val>\\d+)`"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>[\\d,]+)\\} theorems,"
+            }
+          ]
+        },
+        {
+          "id": "cone_def",
+          "direction": "==",
+          "endpoint": "10981",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.def",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>[\\d,]+)` defs,"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`def=(?P<val>\\d+)`"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{(?P<val>[\\d,]+)\\} defs,"
+            }
+          ]
+        },
+        {
+          "id": "nanoda_decls",
+          "direction": "==",
+          "endpoint": "56579",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "stages.5.checked_declarations",
+          "locations": [
+            {
+              "file": "README.md",
+              "min_matches": 2,
+              "pattern": "`nanoda_bin`(?: on `| \\(`)(?P<val>[\\d,]+)`"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 3,
+              "pattern": "`nanoda_bin` \\(`(?P<val>[\\d,]+)`"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 1,
+              "pattern": "Checked (?P<val>\\d+) declarations with no errors"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "min_matches": 4,
+              "pattern": "\\\\code\\{nanoda_bin\\}(?: on | \\(\\\\code\\{0da9f98f\\}\\) & Exported cone \\(| \\()\\\\texttt\\{(?P<val>[\\d,]+)\\}"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "min_matches": 1,
+              "pattern": "& \\\\texttt\\{(?P<val>[\\d,]+)\\} decls, \\\\texttt\\{0\\} errors"
+            }
+          ]
+        },
+        {
+          "id": "lean4lean_decls",
+          "direction": "==",
+          "endpoint": "785092",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "stages.7.checked_declarations",
+          "locations": [
+            {
+              "file": "README.md",
+              "min_matches": 2,
+              "pattern": "`lean4lean --fresh`(?: on `| \\(`)(?P<val>[\\d,]+)`"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 2,
+              "pattern": "`lean4lean --fresh` \\(`(?P<val>[\\d,]+)`"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 1,
+              "pattern": "Mathlib environment \\(`(?P<val>[\\d,]+)`"
+            },
+            {
+              "file": "REPORT.md",
+              "min_matches": 1,
+              "pattern": "`checked (?P<val>\\d+) declarations`"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "min_matches": 3,
+              "pattern": "\\\\code\\{lean4lean --fresh\\}(?: on | \\()\\\\texttt\\{(?P<val>[\\d,]+)\\}"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "min_matches": 2,
+              "pattern": "Mathlib environment (?:& |\\()\\\\texttt\\{(?P<val>[\\d,]+)\\}"
+            }
+          ]
+        },
+        {
+          "id": "export_bytes",
+          "direction": "==",
+          "endpoint": "394382141",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "export_artifact.bytes",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lean4export` \\(`7,338,917` lines, `(?P<val>[\\d,]+)` bytes"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>[\\d,]+)` bytes, `7,338,917` lines"
+            },
+            {
+              "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+              "pattern": "\\\\texttt\\{7,338,917\\} lines \\(\\\\texttt\\{(?P<val>[\\d,]+)\\} B\\)"
+            }
+          ]
+        },
+        {
+          "id": "cone_core_op",
+          "direction": "==",
+          "endpoint": "43",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.core_mathlib_op",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "`op=(?P<val>\\d+)` \\(`core_mathlib=43`, `upstream=0`\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`op=43` \\(`core_mathlib=(?P<val>\\d+)`, `upstream=0`\\)"
+            }
+          ]
+        },
+        {
+          "id": "cone_ind",
+          "direction": "==",
+          "endpoint": "992",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.ind",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>[\\d,]+)` inductives,"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`ind=(?P<val>\\d+)`"
+            }
+          ]
+        },
+        {
+          "id": "cone_ctor",
+          "direction": "==",
+          "endpoint": "1088",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.ctor",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>[\\d,]+)` constructors,"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`ctor=(?P<val>\\d+)`"
+            }
+          ]
+        },
+        {
+          "id": "cone_rec",
+          "direction": "==",
+          "endpoint": "276",
+          "data_file": "data/STAGE-RECEIPTS.json",
+          "data_path": "cone_census.rec",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>[\\d,]+)` recursors,"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`rec=(?P<val>\\d+)`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/STAGE-RECEIPTS.json",
+        "data_checks": [
+          {
+            "path": "toolchain",
+            "equals": "leanprover/lean4:v4.34.1"
+          },
+          {
+            "path": "mathlib_rev",
+            "equals": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+          },
+          {
+            "path": "nanoda_commit",
+            "equals": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929"
+          },
+          {
+            "path": "export_artifact.sha256",
+            "equals": "e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3"
+          }
+        ]
+      },
+      "conditional": false
+    },
+    {
+      "id": "ISP-NONCLOSED-CONTROLS",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Standalone GcyIspNonClosedNegation.lean establishes general Banach lemma GcyNegProof.span_range_not_top and refutes not_GcyStrongerNoClosed via Baire Category Theorem (PROVED); execution rejects GcyIspNegControl.lean (exit 1) when IsClosed is omitted and passes GcyIspNonClosedNegation.lean (exit 0) under strictly [propext, Classical.choice, Quot.sound] (COMPUTED).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Non-closed variant controls & general Banach lemma \\(`(?P<status>PROVED)` / `COMPUTED` / `REVIEWED`\\):"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Compiled General Banach-Space Lemma \\(`GcyNegProof\\.span_range_not_top`, `(?P<status>PROVED)` / `REVIEWED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Non-closed variant refutation \\(`(?P<status>PROVED)`\\) & execution \\(`COMPUTED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "The underlying argument is classical \\(Baire 1899\\)[^\\n]+no separate general-`E` operator theorem was added or separately compiled\\)\\."
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "compiled lemma \\\\code\\{GcyNegProof\\.span_range_not_top\\} establishes \\(\\\\texttt\\{(?P<status>PROVED)\\}"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "Execution \\(\\\\texttt\\{COMPUTED\\}\\) rejects \\\\code\\{GcyIspNegControl\\.lean\\} \\(\\\\texttt\\{exit 1\\}\\) when \\\\code\\{IsClosed\\} is omitted, and a standalone pure-Mathlib file \\(\\\\code\\{GcyIspNonClosedNegation\\.lean\\}, zero upstream imports\\) compiles \\(\\\\texttt\\{exit 0\\}, \\\\texttt\\{COMPUTED\\}\\) the general Banach-space lemma \\\\code\\{span_range_not_top\\} and refutes \\(\\\\texttt\\{PROVED\\}\\) the false non-closed"
+        },
+        {
+          "file": "lean/GcyIspNegControl.lean",
+          "strip_lean_comments": true,
+          "pattern": "theorem neg_control_must_fail : GcyStrongerNoClosed := by\\s+exact Solution\\.onL2"
+        },
+        {
+          "file": "lean/GcyIspNonClosedNegation.lean",
+          "strip_lean_comments": true,
+          "pattern": "theorem not_GcyStrongerNoClosed : \u00ac GcyStrongerNoClosed"
+        }
+      ],
+      "evidence": {
+        "data_file": "data/STAGE-RECEIPTS.json",
+        "data_checks": [
+          {
+            "path": "stages.2.exit_code",
+            "equals": 1
+          },
+          {
+            "path": "stages.8.exit_code",
+            "equals": 0
+          },
+          {
+            "path": "stages.8.theorem",
+            "equals": "GcyNegProof.not_GcyStrongerNoClosed"
+          },
+          {
+            "path": "stages.8.helper_lemma",
+            "equals": "GcyNegProof.span_range_not_top"
+          }
+        ]
+      },
+      "conditional": false
+    },
+    {
+      "id": "ISP-LITERATURE-INCOMPATIBILITY",
+      "status": "CONDITIONAL",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Over complex scalars C, Anthropic's formalized theorem and the 2023 positive claims of Enflo (arXiv:2305.15442v2) and Neville (arXiv:2307.08176v2) are logically incompatible, conditional on faithful statement correspondence, authentic replay evidence, and soundness of the formal verification environment.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Enflo \\(`arXiv:2305\\.15442v2`\\) and Neville \\(`arXiv:2307\\.08176v2`\\) are logically incompatible, \\*\\*conditional on\\*\\* faithful statement correspondence, authentic replay evidence, and soundness of the formal verification environment \\(`(?P<status>CONDITIONAL)` / `REVIEWED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "logically incompatible over complex scalars \\$\\\\mathbb\\{C\\}\\$, \\*\\*conditional on\\*\\* faithful statement correspondence, authentic replay evidence, and the soundness of the formal verification environment"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "Enflo~\\\\cite\\{Enflo23\\} \\(\\\\code\\{arXiv:2305\\.15442v2\\}[^\\n]+Neville~\\\\cite\\{Neville23\\} \\(\\\\code\\{arXiv:2307\\.08176v2\\}[^\\n]+logically incompatible over \\$\\\\mathbb\\{C\\}\\$, conditional on faithful statement correspondence, authentic replay evidence, and the soundness of the formal verification environment"
+        }
+      ],
+      "evidence": {
+        "cited_preprints": [
+          "arXiv:2305.15442v2",
+          "arXiv:2307.08176v2"
+        ]
+      },
+      "conditional": true,
+      "assumptions": [
+        "Faithful statement correspondence",
+        "Authentic replay evidence",
+        "Soundness of Lean 4.34.1 and Mathlib"
+      ]
+    },
+    {
+      "id": "ISP-OPEN-BOUNDARIES",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "No port to another proof assistant, journal refereeing of paper.pdf remains OPEN, con-leche/con-ron not installed locally, and compiled PDF sits outside verify.py's automated semantic boundary.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "full semantic verification of the rendered PDF sits outside `verify\\.py`'s automated boundary[^\\n]+Journal refereeing of Anthropic's `paper\\.pdf` remains `(?P<status>OPEN)`"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Scope & Open Boundaries \\(`(?P<status>OPEN)`\\)[^#]+outside `verify\\.py`'s automated boundary"
+        },
+        {
+          "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+          "pattern": "journal refereeing of \\\\code\\{paper\\.pdf\\} remains \\\\texttt\\{(?P<status>OPEN)\\}[^\\n]+the compiled PDF rendering \\\\code\\{paper/gcy-anthropic-isp-audit-v1\\.1\\.11\\.pdf\\} is scanned by \\\\code\\{gcy-claims-v2\\.5\\} for pre-release stamps while full semantic rendering sits outside \\\\code\\{verify\\.py\\}'s automated boundary"
+        },
+        {
+          "file": "README.md",
+          "pattern": "Scope, literature, PDF boundary & open boundaries \\(`CITED` / `CONDITIONAL` / `OPEN`\\):\\*\\*[^\\n]+Journal refereeing of Anthropic's `paper\\.pdf` remains `(?P<status>OPEN)`[^\\n]+not installed on the local replay host \\(`OPEN`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Optional additional checkers `con-leche` and `con-ron` \\(reported as passing in Anthropic's `paper\\.tex`, `CITED`\\) were not installed on the local replay host \\(`(?P<status>OPEN)`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Proof-assistant scope \\(`(?P<status>OPEN)`\\):[^\\n]+\\n[^\\n]+Journal refereeing \\(`OPEN`\\):[^\\n]+\\n[^\\n]+Additional external checkers \\(`OPEN`\\):[^\\n]+"
+        }
+      ],
+      "evidence": {
+        "scope_boundary": "alternative proof assistant, journal refereeing, con-leche/con-ron, compiled PDF rendering"
+      },
+      "conditional": false,
+      "open_boundary": "No port to another proof assistant, journal refereeing of paper.pdf remains OPEN, con-leche/con-ron not installed locally, and compiled PDF sits outside verify.py's automated semantic boundary."
+    }
+  ],
+  "generated_blocks": [
+    {
+      "id": "readme_summary",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "claim_ids": [
+        "ISP-STATEMENT-HILBERT",
+        "ISP-THREE-KERNEL-REPLAY",
+        "ISP-NONCLOSED-CONTROLS",
+        "ISP-LITERATURE-INCOMPATIBILITY",
+        "ISP-OPEN-BOUNDARIES"
+      ]
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "REPORT.md",
+        "mode": "abstract_and_theorems"
+      },
+      {
+        "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ],
+    "v2_2": true
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "# Clean-Room Audit of Anthropic `isp-hilbert-spaces` (`gcy-anthropic-isp-audit-v1.1.11`)",
+      "reason": "Document title with package slug identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.1.11` (`release_state: DRAFT`, `publication_authorized: false`)",
+      "reason": "Package version header and release date",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v1.1.11: verification hardening.`",
+      "reason": "Version 1.1.11 release note summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Apache License 2.0",
+      "reason": "Upstream repository license version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "## Summary (`PROVED` / `COMPUTED` / `REVIEWED` / `CONDITIONAL` / `OPEN`)",
+      "reason": "Section heading listing status tags used in summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Baire 1899",
+      "reason": "Historical bibliographic citation year",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "Apache License~2.0",
+      "reason": "Upstream repository license version",
+      "occurrences": 3
+    },
+    {
+      "file": "REPORT.md",
+      "match": "WSL2 Ubuntu 24.04",
+      "reason": "OS environment version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "of all `6` root theorems",
+      "reason": "Root theorem count already anchored in census",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`GcyIspNegControl.lean:15:2: error: Type mismatch`",
+      "reason": "Lean compiler line:column diagnostic coordinate",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "SHA-256 `e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3`",
+      "reason": "Export file cryptographic hash algorithm and digest",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`27s`",
+      "reason": "Wall-clock replay duration in log summary",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`1,983s`",
+      "reason": "Wall-clock replay duration in log summary",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(lines 38\u201367)",
+      "reason": "Lean source file line range reference",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "fun n : \u2115 => (T ^ n) x\u2080",
+      "reason": "Lean lambda arrow syntax in mathematical expression",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`16s`",
+      "reason": "Wall-clock replay duration in log summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "zero upstream imports (`import Mathlib` only, historical executed proof hash `c82be5986b0342988df0f2b3078b6a68cf9be5c4f1007447fe8a3802655bf690` prior to `v1.1.3` line-80 comment clarification `e7614ce0a77fb9c599ad4bd6d60473bae4ac7d83be3b901dbbed18518f132a65`; external Stage 1\u20139 reproduction commands are documented as plain text in `REPRODUCE.md` with no executable shell script shipped): compiles (`NONCLOSED_NEGATION_RC=0`, `COMPUTED`) both the general infinite-dimensional complex Banach-space lemma `GcyNegProof.span_range_not_top` (`Submodule.span \u2102 (Set.range f) \u2260 \u22a4` for any `f : \u2115 \u2192 E` in an infinite-dimensional complex Banach space `E`, `PROVED`) and the $\\ell^2$ refutation `GcyNegProof.not_GcyStrongerNoClosed : \u00ac GcyStrongerNoClosed` (`PROVED`, strictly `[propext, Classical.choice, Quot.sound]`).",
+      "reason": "Anchored historical vs current hash distinction (ISP-R12-03), REPRODUCE.md Stage 9 note (ISP-R16-02), and PROVED/COMPUTED separation (ISP-R12-07)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(Stages 1\u20138 from `2026-12-06`): `logs/wsl_replay.log`; structured stage manifest: `data/STAGE-RECEIPTS.json`. The standalone Baire file (`lean/GcyIspNonClosedNegation.lean`, zero upstream imports) was originally compiled separately (`2026-12-06`, historical executed proof hash `c82be5986b0342988df0f2b3078b6a68cf9be5c4f1007447fe8a3802655bf690` prior to the `v1.1.3` line-80 doc-comment clarification yielding current release hash `e7614ce0a77fb9c599ad4bd6d60473bae4ac7d83be3b901dbbed18518f132a65`, both preserved in `data/STAGE-RECEIPTS.json`; captured log: `logs/nonclosed_negation.log`). `REPRODUCE.md` documents external Stages 1\u20139 using a fresh external `mktemp -d` workspace and pre-build commit/hash verification against `data/INTAKE-SUMMARY.json`, while keeping the captured `2026-12-06` replay logs intact.",
+      "reason": "Explicit replay date, historical vs release hash attribution (ISP-R12-03), and external REPRODUCE.md disclosure (ISP-R16-02..04)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`lean/GcyIspNegControl.lean` (`COMPUTED`):",
+      "reason": "Execution COMPUTED tag separated from PROVED Baire claim (ISP-R12-07)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`lean/GcyIspNonClosedNegation.lean` (`PROVED` / `COMPUTED`):",
+      "reason": "PROVED/COMPUTED separation label for non-closed negation (ISP-R12-07)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Check the archive SHA-256 against the external trusted value before running",
+      "reason": "External archive SHA-256 verification boundary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`scripts/gcy_claims.py` `v2.5` + `scripts/gcy_receipts.py` `v1.2` + `claims.json`, `gcy-claims-v2.5`",
+      "reason": "B13-R10.1 canonical module versions in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "refuse direct execution with exit `2` before imports",
+      "reason": "B13-R10.1 direct-execution refusal description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`PASS: gcy-anthropic-isp-audit-v1.1.11 verified (26/26 sealed files, 5/5 dirs, 5-page PDF)`",
+      "reason": "B13-R11.5 exact terminal receipt line",
+      "occurrences": 3
+    },
+    {
+      "file": "README.md",
+      "match": "exit code `0`",
+      "reason": "B13-R11.5 exit-zero requirement",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "fail-fast Stage 0 exact directory/file inventory",
+      "reason": "B13-R11.2 Stage 0 bootstrap description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "root PDF page-tree `/Count` (`5` pages)",
+      "reason": "ISP-R16-05 PDF root page-tree check in verify.py summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "B13-R12 / B13-R13 -I -S -B shadow, PYTHONPATH, entry-flags, and ISP-R16-05 PDF page-tree tests",
+      "reason": "B13-R11.6 and ISP-R16-05 R2 test references",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`5`-page root PDF page-tree check",
+      "reason": "ISP-R16-05 PDF page count in Section 3 table",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**`PASS: gcy-anthropic-isp-audit-v1.1.11 verified (26/26 sealed files, 5/5 dirs, 5-page PDF)`**",
+      "reason": "B13-R11.5 exact terminal receipt line in Section 3 table",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`B13-R13` `-B -O -I -S` isolated entrypoint + trusted-start re-exec",
+      "reason": "B13-R11 bootstrap reference in Section 3 table",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "automated + domain + R2 kill tests",
+      "reason": "Stage 4 controls description in Section 3 table",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "5-page compiled PDF presentation",
+      "reason": "ISP-R16-05 PDF page count in paper intro",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "root page-tree \\code{/Count} (\\texttt{5} pages)",
+      "reason": "ISP-R16-05 PDF root page-tree check in paper intro",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "v1.1.11: verification hardening.",
+      "reason": "Version 1.1.11 note in paper intro",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive SHA-256 digest from a trusted channel (Zenodo record or `.sha256` sidecar)",
+      "reason": "B13-R13 trusted channel archive SHA-256 digest note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "on exit `0` and the exact terminal",
+      "reason": "B13-R12 exit status 0 criterion",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`ISP-R17-04`: `upstream=0` and `core_mathlib=43` reflect `lean/GcyIspWrapper.lean`'s `isUpstreamName` namespace-prefix heuristic rather than source-module provenance; module-file origin remains `OPEN`, while the `3`-axiom kernel receipt `[propext, Classical.choice, Quot.sound]` stands independently)",
+      "reason": "ISP-R17-04 namespace-prefix heuristic disclosure in README",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`ISP-R17-04`: In the `ConstantInfo` BFS census above, `upstream=0` vs `core_mathlib` counts follow `lean/GcyIspWrapper.lean`'s `isUpstreamName` namespace-prefix heuristic `IspMinimal`/`Statement`/`Solution` rather than source-module file provenance; module-file origin remains `OPEN`, while the exact `[propext, Classical.choice, Quot.sound]` kernel receipt stands independently.",
+      "reason": "ISP-R17-04 namespace-prefix heuristic disclosure in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "omitting `-I` or `-S` exits `3`",
+      "reason": "B13-R13 fail-closed exit 3 policy in Threat Model",
+      "occurrences": 1
+    }
+  ],
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "allowed_free_prose": [
+    {
+      "file": "README.md",
+      "match": "**three distinct kernel implementations (Lean's own leanchecker, nanoda, lean4lean)** (`leanchecker`",
+      "reason": "Kernel checker count summary in README verdict",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Headline verdict (`PROVED` / `COMPUTED` / `REVIEWED` / `CONDITIONAL` / `OPEN`)",
+      "reason": "Section heading listing evidence tags",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "proves (`PROVED`) the general infinite-dimensional complex Banach-space lemma `GcyNegProof.span_range_not_top`",
+      "reason": "Description of Lean-checked theorem GcyNegProof.span_range_not_top",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Minimal/Main.lean` proves `IspMinimal.\u21132_separable",
+      "reason": "Description of upstream Lean theorem",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "proves `gcy_onL2`, `gcy_not_ISP`, and `gcy_hilbert_space_form`",
+      "reason": "Description of pure-Mathlib wrapper theorems",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "three distinct kernel implementations (\\code{leanchecker}, \\code{nanoda}, \\code{lean4lean})",
+      "reason": "Kernel checker count in paper abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "Verdict (\\texttt{PROVED} / \\texttt{COMPUTED} / \\texttt{REVIEWED} / \\texttt{CONDITIONAL}):",
+      "reason": "Introduction verdict tag heading",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "Every claim in this deposit is labelled by evidence status: \\texttt{PROVED}",
+      "reason": "Evidence status legend sentence",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "proves \\code{gcy_onL2}, \\code{gcy_not_ISP}, and \\code{gcy_hilbert_space_form}",
+      "reason": "Description of pure-Mathlib wrapper theorems in paper",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "(\\texorpdfstring{\\texttt{PROVED}}{PROVED} / \\texorpdfstring{\\texttt{COMPUTED}}{COMPUTED})",
+      "reason": "Section 4 title status tag",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "match": "Open boundaries: (1)~this deposit does not port Anthropic's operator construction to another proof assistant (e.g.\\ Rocq or Isabelle/HOL) (\\texttt{OPEN}), though the Lean~\\code{4.34.1} proof term is already verified outside Lean's C++ kernel",
+      "reason": "Explicit open-boundary qualification for proof assistant port vs distinct-kernel replay",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "on all three modules",
+      "reason": "Module count for leanchecker check in Section 3 table",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "across **three distinct kernel implementations (Lean's own leanchecker, nanoda, lean4lean)**.",
+      "reason": "Kernel checker count in Section 3 summary note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "and the $\\ell^2$ non-closed refutation `GcyNegProof.not_GcyStrongerNoClosed` via the Baire Category Theorem",
+      "reason": "Headline summary reference to GcyNegProof.not_GcyStrongerNoClosed",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "and proves `GcyNegProof.not_GcyStrongerNoClosed` on $\\ell^2$ via the Baire Category Theorem",
+      "reason": "Description of Lean-checked theorem GcyNegProof.not_GcyStrongerNoClosed in Section 3 table",
+      "occurrences": 1
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "738a6dcd54afb64cf557db7ae762fb80597cd335098024e142123fc3a44f0495",
+    "CITATION.cff": "8cee2860aed7e7c8a4e21bf748f124684d816894054c28e34de42b4fa91c26c9",
+    "REPORT.md": "769edb9b17a47c05c756dace29415848a7cda5e86ad4fbd93b26f207f49f30e1",
+    "paper/gcy-anthropic-isp-audit-v1.1.11.tex": "15bac5d84e9f6fe43b55064569c448a70e23c7ae3442ad397cf692d761908cb0",
+    "FINDINGS-CLOSURE.md": "a5c9bc3e9805efb4cdf7ccad0a2b5abc6a0fd753cbcb0185bc67a30439976fbe",
+    "NOTICE.md": "07e96069b3e2ec6386cf98c70733994abf1884bc339e2f51fb59a1ac5ec1afa9",
+    "REPRODUCE.md": "7a23710e034da4477df3c3d32d63338735e29da0cdce4059f6b8694af1c2f346",
+    "REVIEW-ALLOWLIST.md": "fb5bcfe316a845152c4276489852532338c9e97a15d9e01f1b4b4020b64e33f3"
+  },
+  "toolchain": {
+    "python_version": "3.14.10",
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "nanoda_commit": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  }
+}

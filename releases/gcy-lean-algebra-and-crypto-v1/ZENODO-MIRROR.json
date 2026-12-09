@@ -1,0 +1,904 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-lean-algebra-and-crypto-v1",
+  "version": "1.0.0",
+  "title": "Zero-Mathlib FIPS 180-4 SHA-256 Reductions, Sparse-Polynomial Hitting Sets, Zarankiewicz Certificates, and Brent FMM Checks (Lean 4 Formal Library)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-11-29",
+  "mirrored_utc": "2026-12-09T01:48:56Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24641230",
+    "version_doi": "10.5281/zenodo.24641230",
+    "concept_doi": "10.5281/zenodo.24641229",
+    "record_url": "https://zenodo.org/records/24641230",
+    "doi_url": "https://doi.org/10.5281/zenodo.24641230",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24641230.svg"
+  },
+  "archive": {
+    "filename": "gcy-lean-algebra-and-crypto-v1.zip",
+    "size_bytes": 434462,
+    "sha256": "75205df2792bdd100a652d1d4c1415c1fe5b5d640c158301e05c0f85d2990b7b",
+    "md5": "0233c54c8a0cddd53b19b22cc9bba3a4",
+    "download_url": "https://zenodo.org/records/24641230/files/gcy-lean-algebra-and-crypto-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-lean-algebra-and-crypto-v1",
+    "manuscript_relpath": "README.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_library.py",
+    "total_files": 120,
+    "sha256sums_entries": 119,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 115,
+    "module_files": [
+      "lean/FmmBrent/CBH2011.lean",
+      "lean/FmmBrent/FMMCore.lean",
+      "lean/FmmBrent/FMMCore2.lean",
+      "lean/FmmBrent/FMMCore3.lean",
+      "lean/FmmBrent/Laderman.lean",
+      "lean/FmmBrent/M01run.lean",
+      "lean/FmmBrent/M02run.lean",
+      "lean/FmmBrent/Matrix/M00_v1.lean",
+      "lean/FmmBrent/Matrix/M01_v1.lean",
+      "lean/FmmBrent/Matrix/M01_v1_r2.lean",
+      "lean/FmmBrent/Matrix/M02_v1_r2.lean",
+      "lean/FmmBrent/Strassen.lean",
+      "lean/FmmBrent/ae/K_alpha_evolve_2x4x7_m45_mod0.lean",
+      "lean/FmmBrent/ae/K_alpha_evolve_4x4x5_m61_mod0.lean",
+      "lean/FmmBrent/ae/K_alpha_evolve_5x5x5_m93_mod0.lean",
+      "lean/FmmBrent/ae/Ring_alpha_evolve_2x4x7_m45_mod0.lean",
+      "lean/FmmBrent/ae/Ring_alpha_evolve_4x4x5_m61_mod0.lean",
+      "lean/FmmBrent/ae/Ring_alpha_evolve_5x5x5_m93_mod0.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x2x2_m7_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x2x3_m11_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x2x4_m14_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x2x5_m18_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x3x3_m15_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x3x4_m20_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x3x5_m25_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_2x4x4_m26_ZT.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_3x3x3_m23_Z.lean",
+      "lean/FmmBrent/pub/R_alpha_tensor_3x3x4_m29_Z.lean",
+      "lean/FmmBrent/pub/R_results_ZT_2x4x4_m26_ZT.lean",
+      "lean/FmmBrent/ring/RKron44.lean",
+      "lean/FmmBrent/ring/RKron66.lean",
+      "lean/FmmBrent/ring/Ring2_alpha_tensor_3x3x3_m23_Z.lean",
+      "lean/FmmBrent/ring/Ring2_alpha_tensor_3x3x4_m29_Z.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x2_m7_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x3_m11_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x4_m14_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x5_m18_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x3_m15_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x4_m20_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x5_m25_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_2x4x4_m26_ZT.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_3x3x3_m23_Z.lean",
+      "lean/FmmBrent/ring/Ring_alpha_tensor_3x3x4_m29_Z.lean",
+      "lean/FmmBrent/ring/Ring_results_ZT_2x4x4_m26_ZT.lean",
+      "lean/FmmBrent/ring/Ring_untransposed_2x3x4.lean",
+      "lean/FmmBrent/tests/Kron44.lean",
+      "lean/FmmBrent/tests/Kron66.lean",
+      "lean/FmmBrent/tests/Kron66b.lean",
+      "lean/FmmBrent/v2/C2Kron44.lean",
+      "lean/FmmBrent/v2/C2Strassen.lean",
+      "lean/FmmBrent/v3/C3Kron44.lean",
+      "lean/FmmBrent/v3/C3Strassen.lean",
+      "lean/HittingSetsMathlib/P02Certificates.lean",
+      "lean/HittingSetsMathlib/P02Classification.lean",
+      "lean/HittingSetsMathlib/P02Defs.lean",
+      "lean/HittingSetsMathlib/P02FiveTerm.lean",
+      "lean/HittingSetsMathlib/P02Proof.lean",
+      "lean/HittingSetsMathlib/P03Defs.lean",
+      "lean/HittingSetsMathlib/P03Exclusion.lean",
+      "lean/HittingSetsMathlib/P03ExclusionCoverageDefs.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData00.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData01.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData02.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData03.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData04.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData05.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData06.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData07.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData08.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData09.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData10.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData11.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData12.lean",
+      "lean/HittingSetsMathlib/P03ExclusionData13.lean",
+      "lean/HittingSetsMathlib/P03ExclusionDefs.lean",
+      "lean/HittingSetsMathlib/P03ExclusionFast.lean",
+      "lean/HittingSetsMathlib/P03ExclusionTransport.lean",
+      "lean/HittingSetsMathlib/P03ExtensionData.lean",
+      "lean/HittingSetsMathlib/P03Extensions.lean",
+      "lean/HittingSetsMathlib/P03Failure.lean",
+      "lean/HittingSetsMathlib/P03Minimum.lean",
+      "lean/HittingSetsMathlib/P03OutcomeClassification.lean",
+      "lean/HittingSetsMathlib/P03Prelaunch.lean",
+      "lean/HittingSetsMathlib/P03Rational.lean",
+      "lean/HittingSetsMathlib/P03RationalData.lean",
+      "lean/HittingSetsMathlib/P03Repair.lean",
+      "lean/HittingSetsZeroM/Hitting.lean",
+      "lean/HittingSetsZeroM/HittingCore.lean",
+      "lean/HittingSetsZeroM/LowerLimits.lean",
+      "lean/HittingSetsZeroM/P02IntegerData.lean",
+      "lean/HittingSetsZeroM/P02IntegerGcdData.lean",
+      "lean/HittingSetsZeroM/P02v2.lean",
+      "lean/Sha256/BooleanLayer.lean",
+      "lean/Sha256/CircuitEvaluation.lean",
+      "lean/Sha256/CircuitReduction.lean",
+      "lean/Sha256/CodecBase.lean",
+      "lean/Sha256/ControlFacts.lean",
+      "lean/Sha256/Discharged.lean",
+      "lean/Sha256/Encoding.lean",
+      "lean/Sha256/EncodingFaithful.lean",
+      "lean/Sha256/Main.lean",
+      "lean/Sha256/NistOneProof.lean",
+      "lean/Sha256/NistTwoProof.lean",
+      "lean/Sha256/NistVectors.lean",
+      "lean/Sha256/NumericView.lean",
+      "lean/Sha256/RowFF.lean",
+      "lean/Sha256/RowFT.lean",
+      "lean/Sha256/RowTF.lean",
+      "lean/Sha256/RowTT.lean",
+      "lean/Sha256/ShaReference.lean",
+      "lean/Sha256/SourceCodec.lean",
+      "lean/Zarankiewicz/F2_3.lean",
+      "lean/Zarankiewicz/F2_4.lean",
+      "lean/Zarankiewicz/Z_16_18_137_v1_block_rebuild.lean",
+      "lean/Zarankiewicz/Z_18_18_150_v1_block_rebuild.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-lean-algebra-and-crypto-v1/gcy-lean-algebra-and-crypto-v1 && python -O -I scripts/verify_library.py",
+    "verifier_relpath": "scripts/verify_library.py",
+    "skip_lean_command": "cd releases/gcy-lean-algebra-and-crypto-v1/gcy-lean-algebra-and-crypto-v1 && python -O -I scripts/verify_library.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 119,
+    "total_inner_files": 120,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "LIBRARY-INDEX.json",
+      "size_bytes": 160681,
+      "sha256": "70080eb9879785ac42bd2422eb38db1a8fb835141aab36322b5bada8994c3f73",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 8888,
+      "sha256": "63fde9d425a3be6dfb607cb8ca5c44d526a4144cab789fa7373e52a256b71a51",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 12685,
+      "sha256": "049bbea46723575a74b42c5cdbeb0e5b02512faca4909d2f97890d1cb879987e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/CBH2011.lean",
+      "size_bytes": 3146,
+      "sha256": "02e6fe1282a3fe3b848da17e0936235d7008b0463c9d14d848b2f329eb07eddb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/FMMCore.lean",
+      "size_bytes": 4381,
+      "sha256": "d4165a9a84e235f836beff13910a237a58739896cac725a0083cc54be5e31833",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/FMMCore2.lean",
+      "size_bytes": 3127,
+      "sha256": "c79f5fd2524d0ca78da459b47ce340d377d4304d0c2a8ddbb2a5b61eeef9b353",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/FMMCore3.lean",
+      "size_bytes": 2053,
+      "sha256": "c93bc4c1d9efbea396eea139088e1cdb87794e95e5ae2245f3cb04460ab6206b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/Laderman.lean",
+      "size_bytes": 3138,
+      "sha256": "093dba1f77d3fbf0decebd7796189b1d34172b1dc2a802c53ac5ff2e0461af04",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/M01run.lean",
+      "size_bytes": 2188,
+      "sha256": "b991739e06b9a1d75a1d1c6490382093ac6e119dae7dff1cc92e04a88253a9bd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/M02run.lean",
+      "size_bytes": 3141,
+      "sha256": "a3bc6475445e5beddce2843b95f657e849fb5548b747e9d85f0826c780abaa1c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/Matrix/M00_v1.lean",
+      "size_bytes": 2224,
+      "sha256": "c3a82babec9419d18a63f4d01c4d8b1b26672cab8b3b98dec2aa4547b45918f5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/Matrix/M01_v1.lean",
+      "size_bytes": 3490,
+      "sha256": "c4e8105dbfe4297b73526cc23cab28ee2b171c57606fcb10542db841e1c6689f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/Matrix/M01_v1_r2.lean",
+      "size_bytes": 2536,
+      "sha256": "05a894c75b3cb39447dc771333a4cbe4183fc465b32e18a58112d874a103c019",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/Matrix/M02_v1_r2.lean",
+      "size_bytes": 3611,
+      "sha256": "c7b3df074fe8589ab2b5735a6cb94a79455147ec5dd1ae99a2ab48801051dfb2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/Strassen.lean",
+      "size_bytes": 1195,
+      "sha256": "2c426d375d700cfc35a4712b48184dbaaf47c4470cfd6bb367a6d76f852f9a3d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ae/K_alpha_evolve_2x4x7_m45_mod0.lean",
+      "size_bytes": 8731,
+      "sha256": "7118c49c74a909582cb5a628bd9e81295c84a4270df0d97cfbb2a17ad685c5d5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ae/K_alpha_evolve_4x4x5_m61_mod0.lean",
+      "size_bytes": 12616,
+      "sha256": "ccac1994149bf364eff44a08346057a69b42c85e8e3076a8d7c390d39e794d9f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ae/K_alpha_evolve_5x5x5_m93_mod0.lean",
+      "size_bytes": 24093,
+      "sha256": "a79044612007dbfd42e1fba27adb73c799a63318853baac9e4aa489b028a5e78",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ae/Ring_alpha_evolve_2x4x7_m45_mod0.lean",
+      "size_bytes": 6904,
+      "sha256": "e3f4d246dec98a644b40e519fc85c87331661addc0ce1a86f352cd605645af6c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ae/Ring_alpha_evolve_4x4x5_m61_mod0.lean",
+      "size_bytes": 9304,
+      "sha256": "04aee266698f0b993d79db2462fe4039bdadd096ff4fa5de881792f098a8ab27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ae/Ring_alpha_evolve_5x5x5_m93_mod0.lean",
+      "size_bytes": 14768,
+      "sha256": "11e456babfa27dcb7ea26ee8bf96532a8fc4a4a47edce7e58598251b13d41212",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x2_m7_ZT.lean",
+      "size_bytes": 1271,
+      "sha256": "762a28cc17eef7df9e1e3931b4e950324fd5873cb6758b8d5236243f2b867b99",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x3_m11_ZT.lean",
+      "size_bytes": 1628,
+      "sha256": "df8f509f22a39649ec7e974b47692a69149206320499221e57ee9c56be4ca7a9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x4_m14_ZT.lean",
+      "size_bytes": 2002,
+      "sha256": "8459f75f8dbb77b30f2d7932b269088ae42ad2ffa28ae91955073ad7d90db58b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x2x5_m18_ZT.lean",
+      "size_bytes": 2548,
+      "sha256": "cbffda4feb519c211be9cbd641959fb851859517d9a295e1cd9f734e5dc71bb3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x3x3_m15_ZT.lean",
+      "size_bytes": 2135,
+      "sha256": "d495f77c97e6292a80881699757b5586289386adb93eab716f3933b772aaea57",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x3x4_m20_ZT.lean",
+      "size_bytes": 2865,
+      "sha256": "7326c7bc4c9f553716a90ec522137f1e71e37692b75108d5d25b7e05530a32ad",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x3x5_m25_ZT.lean",
+      "size_bytes": 3721,
+      "sha256": "452b26d7158fff0cefee56abfe24529bb2837b3cf862de8ece34674e06633b14",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_2x4x4_m26_ZT.lean",
+      "size_bytes": 3913,
+      "sha256": "b5c02f36e03c57a9eeb8d1ffc4fa7e5d184960f7fb968288087f52d1ec306be7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_3x3x3_m23_Z.lean",
+      "size_bytes": 3220,
+      "sha256": "5968909041413734254d11747289379a2ffd02ead14a6afd6189bf7d97da564b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_alpha_tensor_3x3x4_m29_Z.lean",
+      "size_bytes": 4353,
+      "sha256": "4a648e3b6d5e6bd43f4ba3bdbe2f7f7a815b25ea220312c74b633a4ac49b1ca0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/pub/R_results_ZT_2x4x4_m26_ZT.lean",
+      "size_bytes": 3937,
+      "sha256": "2c9ba4afc678f6c3d9c4516afead5e98c170f2dd07af1a7305833d4fa745e1b8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/RKron44.lean",
+      "size_bytes": 7111,
+      "sha256": "1ed511bf794de64466030cbd1aadbbf51117cc0e63c628310a5379adbae7cc68",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/RKron66.lean",
+      "size_bytes": 24789,
+      "sha256": "febd770fbee92edb6c5df53ffb33ffbacdc7dcfb24ef7131c83a8effa078d0e7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring2_alpha_tensor_3x3x3_m23_Z.lean",
+      "size_bytes": 3715,
+      "sha256": "6b1afab5d90475474d43edf375679f8a156fb57d02bd9581cadcabee2209104e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring2_alpha_tensor_3x3x4_m29_Z.lean",
+      "size_bytes": 4459,
+      "sha256": "fb673bec9c3cc503bb9ed0c062428b4ca9a9e389b9341e4a9442e767853c1833",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x2_m7_ZT.lean",
+      "size_bytes": 1876,
+      "sha256": "3c704d0f94daa88b083e0d8ca47a6ef217e6f802fc86a95999b02301cb3a2193",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x3_m11_ZT.lean",
+      "size_bytes": 2178,
+      "sha256": "dc3185b1a643d246a58ed887b3e00e8cf54770ab940d9a498ff5c4d9c67726c1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x4_m14_ZT.lean",
+      "size_bytes": 2593,
+      "sha256": "5c96804241acb9b04f4f88682154d566338fcb5cb312085c2abcb96677649e86",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x2x5_m18_ZT.lean",
+      "size_bytes": 3031,
+      "sha256": "037087c2aa4aada33f2ef516111efec29b181111c5525bb5e8b6ccab3c60d30d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x3_m15_ZT.lean",
+      "size_bytes": 2704,
+      "sha256": "f7976a046402a42a04822816de671cdc078ba0d332baa9831a7f8209c86e21e4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x4_m20_ZT.lean",
+      "size_bytes": 3295,
+      "sha256": "d3bee2a8792d7ca538f3461f4f0d82688493055b212a7e20f13bb83c8d7d8525",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x3x5_m25_ZT.lean",
+      "size_bytes": 3846,
+      "sha256": "6a7f4638bf24ca7145b735e37c6625d3e540a9004e65578e0a4f13137e4bc7f7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_2x4x4_m26_ZT.lean",
+      "size_bytes": 3954,
+      "sha256": "912efefc0b8996ae794776507fe04427499c1986429a6476e1ed9ef1bfbc3535",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_3x3x3_m23_Z.lean",
+      "size_bytes": 3679,
+      "sha256": "9d356d8190b3c63e95e3f096e8e59ec7b0cd4212e03882e724a373113f6aa790",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_alpha_tensor_3x3x4_m29_Z.lean",
+      "size_bytes": 4443,
+      "sha256": "2b79e29702aaf0e122bbdf1948e597132868737ff43fbc694c97d13bc28cc971",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_results_ZT_2x4x4_m26_ZT.lean",
+      "size_bytes": 4206,
+      "sha256": "8b9a26bc3cdfd39a0517d8cd5d163d32f013115cc970cd08bd933873c14f4e71",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/ring/Ring_untransposed_2x3x4.lean",
+      "size_bytes": 3267,
+      "sha256": "fe44563a31aea45b9ad29d924a0ff94abaf8d6d5c931e265c58a5f14820a5afb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/tests/Kron44.lean",
+      "size_bytes": 8863,
+      "sha256": "5e8e5577ece86fa691a24a124a0c26270c84987f756041174a1f890bb64c229f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/tests/Kron66.lean",
+      "size_bytes": 56559,
+      "sha256": "ed19733a80269b4de0f453b274de6a13b6f2b4a4198b79fd09f4635651392c43",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/tests/Kron66b.lean",
+      "size_bytes": 56627,
+      "sha256": "17ed35bc4683eef5ac9e3747aa3e58fedcd09532a28830ea24c648a94e9d4c39",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/v2/C2Kron44.lean",
+      "size_bytes": 3516,
+      "sha256": "d36a28f14e5b50ab6a020d1e68fd45cdf0cda54267800f5e7e302cba5b216418",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/v2/C2Strassen.lean",
+      "size_bytes": 963,
+      "sha256": "99d918de0cf93beffcd5b6efc93ad694a0aeafc0a2668e84f3a9828434d02a22",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/v3/C3Kron44.lean",
+      "size_bytes": 2576,
+      "sha256": "1e1ab5d2c7bbbee97e86e0f3cf489593e810e6f67fe3960146c8a0bb00fa2de0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/FmmBrent/v3/C3Strassen.lean",
+      "size_bytes": 1006,
+      "sha256": "a15cacf0f870ee40b0af74f39cbd3a0802c97e7be3f3c405712e86d632f4d2d1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P02Certificates.lean",
+      "size_bytes": 63844,
+      "sha256": "1de76289f1aa682c9de86f63de30beace9d28a54d60a28a269ff7d48e4975c67",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P02Classification.lean",
+      "size_bytes": 3536,
+      "sha256": "c2d24f2cdaf3301f048d09b9e28df2a49f6878c19ac0490ac7d0648d6b1a487d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P02Defs.lean",
+      "size_bytes": 2217,
+      "sha256": "c0120d15372e22471f8e3fa0a1508c5134f102e3694b4b09c29367821baa6dca",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P02FiveTerm.lean",
+      "size_bytes": 1149,
+      "sha256": "caa46415992ae43b9c03c5b7386334196b57c029950c74139dcee187a137018f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P02Proof.lean",
+      "size_bytes": 4552,
+      "sha256": "bfbbdc44d9078b0cadedd8487129c8e750afc29841458c214c73c7d61685db07",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Defs.lean",
+      "size_bytes": 1681,
+      "sha256": "0835c45ec12fc6abdae221abd47f051686eeb33848007b5773e49d1663ab6557",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Exclusion.lean",
+      "size_bytes": 2840,
+      "sha256": "3fb6c47007c23e0344d555c346e6e1f5dbf6b32a5e7451f12d86a8f142520a5c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionCoverageDefs.lean",
+      "size_bytes": 3884,
+      "sha256": "2a88fa0f3bd394af9936ac6fc76df97e1a155e3f5da0a4c951fc988e8e100576",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData00.lean",
+      "size_bytes": 96372,
+      "sha256": "6baa5ff43e3bfe4373a5a6861aaf1e1e97ea130226fde1e9014c2983e48169ec",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData01.lean",
+      "size_bytes": 96680,
+      "sha256": "ddc9775f3a99cfef35262c4223bdad931732122d6c4d6543b8b66a542fc3c2fa",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData02.lean",
+      "size_bytes": 97288,
+      "sha256": "69f9bdfe69418d638b99f8c1b3c12d9e7173e5774b8ff3d1ec4a40c1ed13036d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData03.lean",
+      "size_bytes": 96613,
+      "sha256": "cf03b1cce9deffff08f7e64050816282f7d3c8df99efd12da5c0e800c589e4d1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData04.lean",
+      "size_bytes": 97257,
+      "sha256": "ac18a665a19c0c6332f7f2cb33ea394da36341ceb72a57c36a3c1979db1fe594",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData05.lean",
+      "size_bytes": 96605,
+      "sha256": "8a25335618f43f10d50ed440cb50805d29a290bbd20810f2311e0e18d01486b6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData06.lean",
+      "size_bytes": 97063,
+      "sha256": "1d8cb0b2c4788b4e4398692108e9c1dc16ada77cf397fb66b63bd31e7d5e23bd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData07.lean",
+      "size_bytes": 97007,
+      "sha256": "8e1586c1e810a316fb49289ad56542ef508a4adefbbc6192a38adda909e9207c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData08.lean",
+      "size_bytes": 97207,
+      "sha256": "4090f6f82f53470da4194476653bb87219a9d5872c25d671eac6bd1c76fc6d36",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData09.lean",
+      "size_bytes": 97003,
+      "sha256": "4c67232553eb63f5520f3d4db4dcc14a3f3f6a2951cfdd9306db9cd0d4c00a81",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData10.lean",
+      "size_bytes": 97346,
+      "sha256": "be2dee19684f11c783bf1b4c0cf35891927d5e29e82b49b879e47352516d5779",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData11.lean",
+      "size_bytes": 97943,
+      "sha256": "849ffb265690e89334de24cd95a5800965b8eb1aa9467460647c4b169ad8a5f9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData12.lean",
+      "size_bytes": 97977,
+      "sha256": "287b27e0c4b3fe1e71700add6a148fbacf0c2d3b17921d08e94483e9da11a8c1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionData13.lean",
+      "size_bytes": 31690,
+      "sha256": "4848dc25a87274da3c49b2a0712e1e538b3bccead43a7fa724d97b625338a46f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionDefs.lean",
+      "size_bytes": 3203,
+      "sha256": "cdb105f1b23533fe82f8a04f69161dda5bd03fb15d206ea79383544ab4c4e05a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionFast.lean",
+      "size_bytes": 2204,
+      "sha256": "17a798ef75538b60264e64ed90c160c02afbee9b30065db0d6287edce4ad2663",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExclusionTransport.lean",
+      "size_bytes": 1420,
+      "sha256": "1b770a7137c8baa0ab7b128e76ffad65c3baae403a2848cd17735872de2b3cf0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03ExtensionData.lean",
+      "size_bytes": 70389,
+      "sha256": "2d6ba8ad095ee629df5b7b055e0e8fbf62da965946ef86103e82b16b52ef4a9e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Extensions.lean",
+      "size_bytes": 2651,
+      "sha256": "d49881118356281080270458f862d25e2356b7772ff21ac62f6a80cd80d02dc6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Failure.lean",
+      "size_bytes": 1373,
+      "sha256": "39e47b8c7eefbc314a59627854697dd4388cde894e98dbb3bc1f6002efffcd5e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Minimum.lean",
+      "size_bytes": 1771,
+      "sha256": "8d5ebeaa729f69c85896c6d0fcbf9f08dc3e06b189603e0d8f2cbf5d2a45035b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03OutcomeClassification.lean",
+      "size_bytes": 5990,
+      "sha256": "6ba81c08ded347aa581de82d29e18999b2f1e0443a9cebf472ae1f569a8abc4d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Prelaunch.lean",
+      "size_bytes": 10840,
+      "sha256": "c3294b5ca17ded599009f1d9a6309a1e06a4699becde097a10779c77b5798bbd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Rational.lean",
+      "size_bytes": 2412,
+      "sha256": "6672fbfc24ff613fe3be15ad09ea09d63929ecf5240b739a7ddc7a414f8cefdb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03RationalData.lean",
+      "size_bytes": 49123,
+      "sha256": "9dfd62ef36837493af4aa7864107ea852004aec183cca4d9edc21ada85bd3eb2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsMathlib/P03Repair.lean",
+      "size_bytes": 7096,
+      "sha256": "41ab4dce65c2e8d27f9bc70e0231d69a9d435a9ee9f1b5659c037522058c008e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsZeroM/Hitting.lean",
+      "size_bytes": 75476,
+      "sha256": "93b7a463fb420c96e047055426d59607f1c2fe39b818adce4ad05e497335df23",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsZeroM/HittingCore.lean",
+      "size_bytes": 10208,
+      "sha256": "8e0ae1005ff6304bd412df39bb1ac1263b04293f4b1108949965e246e9f32e83",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsZeroM/LowerLimits.lean",
+      "size_bytes": 14596,
+      "sha256": "4e22a9b1cdff87f0ffb78af34ebbd1e81c9d437fd3471339aacc770008bf5e85",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsZeroM/P02IntegerData.lean",
+      "size_bytes": 11930,
+      "sha256": "6d9abee9c2345899778d4064d6370fba6c385a72dac3401fb6b0e889fe50aea8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsZeroM/P02IntegerGcdData.lean",
+      "size_bytes": 10136,
+      "sha256": "9e3ee0789f5343ef418c6e112a12b31e90a001cbc72204248c2c62d5fe31f34d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/HittingSetsZeroM/P02v2.lean",
+      "size_bytes": 155677,
+      "sha256": "b7b63e74a0bf75ac69f229b532e92ef3dff731a9b5655c034e78672e757cd56d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/BooleanLayer.lean",
+      "size_bytes": 10407,
+      "sha256": "57357e3b36f62aababa0a349e08793e853e6b04dd801aa03c18f4c8ac9d8b33e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/CircuitEvaluation.lean",
+      "size_bytes": 2884,
+      "sha256": "2d211ef09616e4e2227d43f7cb279d3100d127ec5174ad88eb9b5a26cef7bd18",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/CircuitReduction.lean",
+      "size_bytes": 5182,
+      "sha256": "7f4fbe4b92c78e8de4b07afe4f613d51fbce585afb2b7885c59497293531cd56",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/CodecBase.lean",
+      "size_bytes": 3578,
+      "sha256": "ce8f37ae1ba576a0b7aee112930a94b7a7947e33691f2b2814021a9c9c7a62d8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/ControlFacts.lean",
+      "size_bytes": 2572,
+      "sha256": "4b41da80552db09a36f9d9cd7bdda03e195aad0a1bd4b2d1647aa6cbab581a5a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/Discharged.lean",
+      "size_bytes": 1026,
+      "sha256": "ad29dbb989a48acedfa74f715a469bd9226a01d0976dd32e40a60b254eadfc5d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/Encoding.lean",
+      "size_bytes": 5266,
+      "sha256": "5293b0e2640f83617d008cfa1218cb49da20eaf856dbab5d52018ac32622e379",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/EncodingFaithful.lean",
+      "size_bytes": 3202,
+      "sha256": "455d94c7b10478ceaa53fac26ed1eda4afd40f57bec4205e79bf5285700a6726",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/Main.lean",
+      "size_bytes": 1563,
+      "sha256": "2ad2115defb33a9361c52582ceb2a6cde567b5f0b36c9ae25f5b59c2bb1f4f73",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/NistOneProof.lean",
+      "size_bytes": 314,
+      "sha256": "25295b5aee5aa7e0c1ced52eae037fdfbdfe0e1da5ad526a04b1a02557869835",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/NistTwoProof.lean",
+      "size_bytes": 298,
+      "sha256": "a3bccf7a70a851d49a8995c103e1762488dacd7acdac61d1eeb3a9c6a1a5ddbb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/NistVectors.lean",
+      "size_bytes": 809,
+      "sha256": "7b14fea0c5055c5e636add9ff4d5bd90ca6701b4e84eb9eb05a8a4346ab311ae",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/NumericView.lean",
+      "size_bytes": 4076,
+      "sha256": "9c5d1fee24f6343964b7d4c85ef50ed2e7df4f87b5f27aefae800ded9faf9c0e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/RowFF.lean",
+      "size_bytes": 343,
+      "sha256": "70a6503155a0bba851477cf6ea6bf6f30b5a56639bd408ae4e05897d61d9d945",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/RowFT.lean",
+      "size_bytes": 341,
+      "sha256": "e2c62545e84c369352ace4cfc2d8078d9b77aa8dd060c10c2a873878c84d76a7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/RowTF.lean",
+      "size_bytes": 341,
+      "sha256": "b3f196fe5fb572c0a1a9d0b32b399835dc5bee63df66b53cd134182787f0b872",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/RowTT.lean",
+      "size_bytes": 339,
+      "sha256": "3642f889b4ecc8a7ed4b18ffd3c5941724523f43b663c8afc64d591c6bf9fee9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/ShaReference.lean",
+      "size_bytes": 3929,
+      "sha256": "570d2f8410c73eb3ae79cc9aadd64f776c510f5f75e2973f6b1046943427db25",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Sha256/SourceCodec.lean",
+      "size_bytes": 5151,
+      "sha256": "f0a92ab2194963c6ded54cb23c459d9c11a4eb2e7a9d5dbe2bc9638893939b7b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Zarankiewicz/F2_3.lean",
+      "size_bytes": 4346,
+      "sha256": "361524a6a9b8cc79fd29e7ddd600c2e0e1f1abae2f17c431c1068b1270fda979",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Zarankiewicz/F2_4.lean",
+      "size_bytes": 4425,
+      "sha256": "8f75587601748cc1acaed8291818dd3477c88dc690aa5c63f6f692845e29c1cb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Zarankiewicz/Z_16_18_137_v1_block_rebuild.lean",
+      "size_bytes": 5479,
+      "sha256": "c3598b9ad1cf2a679a8204ea95190ff5cd948f023666d6fee407f1b3f8190bbf",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/Zarankiewicz/Z_18_18_150_v1_block_rebuild.lean",
+      "size_bytes": 5608,
+      "sha256": "73a57159126148696d5275e2e24de1a3b982141d2268dcf819e8b5db4b86c586",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_library.py",
+      "size_bytes": 22242,
+      "sha256": "c1b54077166788530a6999938ab5539578707645298b3b55ec3bacbf459ae4ea",
+      "line_ending": "LF"
+    }
+  ]
+}

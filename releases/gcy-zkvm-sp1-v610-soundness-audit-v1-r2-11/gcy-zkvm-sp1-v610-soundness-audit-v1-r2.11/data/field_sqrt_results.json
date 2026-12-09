@@ -1,0 +1,82 @@
+[
+  {
+    "chip": "FieldSqrtCols",
+    "a": 4,
+    "is_odd": 0,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 8.5111,
+    "vals": {},
+    "label": "FieldSqrtCols a=4 odd=0"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 4,
+    "is_odd": 1,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 13.3127,
+    "vals": {},
+    "label": "FieldSqrtCols a=4 odd=1"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 0,
+    "is_odd": 0,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 9.5517,
+    "vals": {},
+    "label": "FieldSqrtCols a=0 odd=0"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 9,
+    "is_odd": 1,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 12.15,
+    "vals": {},
+    "label": "FieldSqrtCols a=9 odd=1"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 1,
+    "is_odd": 0,
+    "drop": null,
+    "status": "unsat",
+    "time_s": 15.4787,
+    "vals": {},
+    "label": "FieldSqrtCols a=1 odd=0"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 4,
+    "is_odd": 0,
+    "drop": "lsb_eq",
+    "status": "sat",
+    "time_s": 0.6867,
+    "vals": {},
+    "label": "FieldSqrtCols neg drop lsb_eq"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 1,
+    "is_odd": 0,
+    "drop": "range_lt_M",
+    "status": "sat",
+    "time_s": 1.5529,
+    "vals": {},
+    "label": "FieldSqrtCols neg drop range_lt_M"
+  },
+  {
+    "chip": "FieldSqrtCols",
+    "a": 4,
+    "is_odd": 0,
+    "drop": "and_lsb",
+    "status": "sat",
+    "time_s": 0.6763,
+    "vals": {},
+    "label": "FieldSqrtCols neg drop and_lsb"
+  }
+]

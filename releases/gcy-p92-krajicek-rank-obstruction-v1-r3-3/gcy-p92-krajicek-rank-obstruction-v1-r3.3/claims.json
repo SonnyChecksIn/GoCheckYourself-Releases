@@ -1,0 +1,1998 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-p92-krajicek-rank-obstruction-v1-r3.3",
+  "version": "1.2.3",
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE-CC-BY-4.0.txt",
+    "MANUSCRIPT.md",
+    "NOTICE.md",
+    "README.md",
+    "REPORT.md",
+    "REVIEW-ALLOWLIST.md",
+    "SHA256SUMS.txt",
+    "claims.json",
+    "data/claims.json",
+    "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.log",
+    "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.pdf",
+    "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "scripts/supplementary/php_rank_check-OUTPUT.txt",
+    "scripts/supplementary/php_rank_check.py",
+    "scripts/supplementary/php_rank_check_rref-OUTPUT.txt",
+    "scripts/supplementary/php_rank_check_rref.py",
+    "scripts/supplementary/r1_param_checks-OUTPUT.txt",
+    "scripts/supplementary/r1_param_checks.py",
+    "scripts/supplementary/second_read_params-OUTPUT.txt",
+    "scripts/supplementary/second_read_params.py",
+    "scripts/supplementary/second_read_rank1_hunt-OUTPUT.txt",
+    "scripts/supplementary/second_read_rank1_hunt.py",
+    "scripts/supplementary/second_read_rank_attack-EXTRA-OUTPUT.txt",
+    "scripts/supplementary/second_read_rank_attack-OUTPUT.txt",
+    "scripts/supplementary/second_read_rank_attack.py",
+    "scripts/verify_bundle.py",
+    "verify.py"
+  ],
+  "receipts": {
+    "stage2_design_cases": {
+      "expected_ids": [
+        "rand-2CNF n=4 seed=3/F2/d2",
+        "rand-2CNF n=4 seed=3/F3/d2",
+        "rand-2CNF n=5 seed=8/F2/d2",
+        "rand-2CNF n=5 seed=8/F3/d2",
+        "rand-2CNF n=4 seed=11/F2/d2",
+        "rand-2CNF n=4 seed=11/F3/d2",
+        "PHP^3_2/F2/d2",
+        "PHP^3_2/F2/d3",
+        "PHP^3_2/F3/d2",
+        "PHP^3_2/F3/d3",
+        "K5 perfect matching/F3/d2"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "P92-RANK-FLOOR",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Under H(d) (d >= 2), rank_{F_p} B >= 2 over F_2 (and when all a_i in {0,1}) and >= 1 over odd F_p (uniform bound sharp, witnessed over F_3).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Lemma 3\\.2 \\(rank floor; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Lemma 3\\.2 \\(rank floor; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{lemma\\}\\[Rank floor; \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\]\\\\label\\{lem:rank\\}.*?\\\\end\\{lemma\\}"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:P92-RANK-FLOOR\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:P92-RANK-FLOOR\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Lemma 3\\.1 \\(Boolean reduction; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Example 3\\.3 \\(uniform odd-characteristic bound is sharp, witnessed over \\$\\\\mathbf F_3\\$; (?P<status>[A-Z-]+) by hand, COMPUTED\\)\\.\\*\\*.*?\\(COMPUTED in `second_read_rank1_hunt\\.py` and verified in `scripts/verify_bundle\\.py` Stage 3; the hand computation above agrees\\.\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Specifically, under the hypothesis that the axioms of degree \\$\\\\le d\\$ have no common \\$0/1\\$ root \\(with \\$d\\\\ge 2\\$\\), every degree-\\$d\\$ design has a \\\"multiplication-defect\\\" matrix of rank at least \\$2\\$ over \\$\\\\mathbf F_2\\$ and at least \\$1\\$ over \\$\\\\mathbf F_p\\$ for odd \\$p\\$\\. The uniform odd-characteristic bound is sharp, witnessed over \\$\\\\mathbf F_3\\$ \\(Example 3\\.3\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Lemma 3\\.1 \\(Boolean reduction; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Example 3\\.3 \\(uniform odd-characteristic bound is sharp, witnessed over \\$\\\\mathbf F_3\\$; (?P<status>[A-Z-]+) by hand, COMPUTED\\)\\.\\*\\*.*?\\(COMPUTED in `second_read_rank1_hunt\\.py` and verified in `scripts/verify_bundle\\.py` Stage 3; the hand computation above agrees\\.\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Specifically, under the hypothesis that the axioms of degree \\$\\\\le d\\$ have no common \\$0/1\\$ root \\(with \\$d\\\\ge 2\\$\\), every degree-\\$d\\$ design has a \\\"multiplication-defect\\\" matrix of rank at least \\$2\\$ over \\$\\\\mathbf F_2\\$ and at least \\$1\\$ over \\$\\\\mathbf F_p\\$ for odd \\$p\\$\\. The uniform odd-characteristic bound is sharp, witnessed over \\$\\\\mathbf F_3\\$ \\(Example 3\\.3\\)\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{lemma\\}\\[Boolean reduction; \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\].*?\\\\end\\{lemma\\}"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{example\\}\\[Sharpness of uniform odd-characteristic bound, witnessed over \\$\\\\F_3\\$; \\\\texttt\\{(?P<status>[A-Z-]+)\\} and \\\\texttt\\{COMPUTED\\}\\].*?\\\\end\\{example\\}"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "Specifically, under the hypothesis \\$H\\(d\\)\\$ that the axioms of degree \\$\\\\le d\\$ have no common \\$0/1\\$ root \\(with \\$d \\\\ge 2\\$\\), every degree-\\$d\\$ design has a multiplication-defect matrix of rank at least \\$2\\$ over \\$\\\\F_2\\$ and at least \\$1\\$ over \\$\\\\F_p\\$ for odd \\$p\\$; the uniform odd-characteristic bound is sharp, witnessed over \\$\\\\F_3\\$\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/claims.json",
+        "data_checks": [
+          {
+            "path": "f_2",
+            "equals": "5/8"
+          },
+          {
+            "path": "f_p_odd",
+            "equals": "(2p-1)/p^2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P92-THM-A-SLOPES",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Theorem A: at [K24, Thm 3.2] parameters (d >= 2, e^{h/p} >= 2S^2), no pseudo-solutions exist for any prime p; at p = 2, tree slope <= 2.9496 < 3.7725 <= allowed slope (rank-1 slope ~4.819 fails at S = 8).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Theorem A \\((?P<status>[A-Z-]+); exact comparison COMPUTED\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Theorem A \\((?P<status>[A-Z-]+); exact comparison COMPUTED\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{theorem\\}\\[Parameters of \\{\\[K24, Thm\\.~3\\.2\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, arithmetic \\\\texttt\\{COMPUTED\\}\\].*?\\\\end\\{theorem\\}"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:P92-THM-A-SLOPES\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:P92-THM-A-SLOPES\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*The case \\$d\\\\le 1\\$ \\((?P<status>[A-Z-]+)\\)\\.\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*The case \\$d\\\\le 1\\$ \\((?P<status>[A-Z-]+)\\)\\.\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{remark\\}\\[Scope and rank-\\$2\\$ necessity; \\\\texttt\\{(?P<status>[A-Z-]+)\\} / \\\\texttt\\{COMPUTED\\}\\].*?\\\\end\\{remark\\}"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{proposition\\}\\[Automatic \\$H\\(d\\)\\$ in Theorem 3\\.2; \\\\texttt\\{(?P<status>[A-Z-]+)\\} given \\\\texttt\\{CITED\\} \\{\\[K24, \\\\S2\\]\\}\\].*?\\\\end\\{proposition\\}"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "We rule out pseudo-solutions at the parameters of \\[K24, Thm 3\\.2\\] for every prime \\$p\\$ and all \\$d\\\\ge 2\\$"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\(i\\) at the parameters of \\[K24, Thm 3\\.2\\], pseudo-solutions do not exist, for every prime \\$p\\$"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "We rule out pseudo-solutions at the parameters of \\[K24, Thm 3\\.2\\] for every prime \\$p\\$ and all \\$d\\\\ge 2\\$"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\(i\\) at the parameters of \\[K24, Thm 3\\.2\\], pseudo-solutions do not exist, for every prime \\$p\\$"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "We rule out pseudo-solutions at the parameters of \\[K24, Thm\\.~3\\.2\\] for every prime \\$p\\$ and all \\$d \\\\ge 2\\$"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\(i\\)~at the parameters of \\[K24, Thm\\.~3\\.2\\], pseudo-solutions do not exist for every prime \\$p\\$"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "slope_tree_p2",
+          "direction": "<=",
+          "endpoint": "2.9496",
+          "data_file": "data/claims.json",
+          "data_path": "slope_tree_p2",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\\\frac\\{2\\}\\{\\\\log_2\\(8/5\\)\\}\\\\ \\\\le\\\\ (?P<val>[0-9.]+)"
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "2/\\\\log_2\\(8/5\\) \\\\le (?P<val>[0-9.]+)"
+            }
+          ]
+        },
+        {
+          "id": "slope_allowed_p2",
+          "direction": ">=",
+          "endpoint": "3.7725",
+          "data_file": "data/claims.json",
+          "data_path": "slope_allowed_p2",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "(?P<val>[0-9.]+)\\\\ \\\\le\\\\ 4\\\\ln 2\\+1"
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "(?P<val>[0-9.]+) \\\\le 4\\\\ln 2 \\+ 1"
+            }
+          ]
+        },
+        {
+          "id": "slope_rank1_p2",
+          "direction": "==",
+          "endpoint": "4.819",
+          "data_file": "data/claims.json",
+          "data_path": "slope_rank1_p2",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "2/\\\\log_2\\(4/3\\)\\\\approx (?P<val>[0-9.]+)"
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "2/\\\\log_2\\(4/3\\) \\\\approx (?P<val>[0-9.]+)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/claims.json",
+        "data_checks": [
+          {
+            "path": "slope_tree_p2",
+            "equals": "2.9496"
+          },
+          {
+            "path": "slope_allowed_p2",
+            "equals": "3.7725"
+          },
+          {
+            "path": "slope_rank1_p2",
+            "equals": "4.819"
+          },
+          {
+            "path": "rank1_first_failure_S",
+            "equals": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "P92-SURVIVAL-CONSTANTS",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Under H(d) (d >= 2), two adaptive queries decide each tensor test with miss probability at most f_2 = 5/8 (p = 2, R >= 2) and f_p = (2p-1)/p^2 (odd p, R >= 1); when all degree-1 moments are Boolean (a_i in {0,1}) with minimal discrepant set I, design-specific bound f(omega) <= 1/p + (1 - 1/p)p^{-|I|}.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Theorem 5\\.1 \\((?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+\\n\\$\\$\\\\Pr_\\{\\\\omega\\\\sim\\\\mu\\}\\\\big\\[T_\\\\mu\\(\\\\omega\\)\\\\text\\{ is not a conflict pair for \\}\\\\omega\\\\big\\]\\\\ \\\\le\\\\ f_p\\^\\{\\\\,K\\}\\.\\$\\$"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Theorem 5\\.1 \\((?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+\\n\\$\\$\\\\Pr_\\{\\\\omega\\\\sim\\\\mu\\}\\\\big\\[T_\\\\mu\\(\\\\omega\\)\\\\text\\{ is not a conflict pair for \\}\\\\omega\\\\big\\]\\\\ \\\\le\\\\ f_p\\^\\{\\\\,K\\}\\.\\$\\$"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Corollary 4\\.1a \\(design-specific bound; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+\\n\\$\\$f\\(\\\\omega\\)\\\\ \\\\le\\\\ \\\\frac1p\\+\\\\Big\\(1-\\\\frac1p\\\\Big\\)p\\^\\{-\\|I\\|\\}\\.\\$\\$"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Corollary 4\\.1a \\(design-specific bound; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+\\n\\$\\$f\\(\\\\omega\\)\\\\ \\\\le\\\\ \\\\frac1p\\+\\\\Big\\(1-\\\\frac1p\\\\Big\\)p\\^\\{-\\|I\\|\\}\\.\\$\\$"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[Design-specific survival bound; \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\].*?\\\\end\\{corollary\\}"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:P92-SURVIVAL-CONSTANTS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:P92-SURVIVAL-CONSTANTS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Lemma 4\\.1 \\(bilinear survival; (?P<status>[A-Z-]+); the standard tensor-test computation\\)\\.\\*\\*.*?\\$\\$f_2=\\\\tfrac58\\\\quad\\(p=2,\\\\ R\\\\ge 2\\),\\\\qquad f_p=\\\\tfrac\\{2p-1\\}\\{p\\^2\\}\\\\quad\\(p\\\\text\\{ odd\\},\\\\ R\\\\ge 1\\)\\.\\$\\$"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Lemma 4\\.2 \\(two adaptive queries decide one test; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Lemma 4\\.1 \\(bilinear survival; (?P<status>[A-Z-]+); the standard tensor-test computation\\)\\.\\*\\*.*?\\$\\$f_2=\\\\tfrac58\\\\quad\\(p=2,\\\\ R\\\\ge 2\\),\\\\qquad f_p=\\\\tfrac\\{2p-1\\}\\{p\\^2\\}\\\\quad\\(p\\\\text\\{ odd\\},\\\\ R\\\\ge 1\\)\\.\\$\\$"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Lemma 4\\.2 \\(two adaptive queries decide one test; (?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{lemma\\}\\[Two-query tensor test; \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\].*?\\\\end\\{lemma\\}"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{theorem\\}\\[Distribution-dependent deterministic tree bound \\(\\$?\\\\forall\\\\mu\\\\,\\\\exists T_\\\\mu\\$?\\); \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\].*?\\\\end\\{theorem\\}"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "A random linear form times a random polynomial of degree \\$\\\\le d-1\\$ then exposes a conflict pair with constant probability, and two adaptive queries suffice to check it\\. Repeating the test gives, for every probability distribution \\$\\\\mu\\$ on designs, a deterministic tree \\$T_\\\\mu\\$ \\(which may depend on \\$\\\\mu\\$; quantifier order \\$\\\\forall\\\\mu\\\\,\\\\exists T_\\\\mu\\$, existence by averaging, not efficient uniform construction\\) of height \\$2\\(K-1\\)\\$ that misses with probability at most \\$f_p\\^K\\$, where \\$f_2=5/8\\$ and \\$f_p=\\(2p-1\\)/p\\^2\\$ for odd \\$p\\$ \\(and, when all degree-1 moments \\$a_i\\\\in\\\\\\{0,1\\\\\\}\\$, design-specific bound \\$f\\(\\\\omega\\)\\\\le 1/p\\+\\(1-1/p\\)p\\^\\{-\\|I\\|\\}\\$ via \\$R\\\\ge \\|I\\|\\$ for an inclusion-minimal discrepant set \\$I\\$\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "A random linear form times a random polynomial of degree \\$\\\\le d-1\\$ then exposes a conflict pair with constant probability, and two adaptive queries suffice to check it\\. Repeating the test gives, for every probability distribution \\$\\\\mu\\$ on designs, a deterministic tree \\$T_\\\\mu\\$ \\(which may depend on \\$\\\\mu\\$; quantifier order \\$\\\\forall\\\\mu\\\\,\\\\exists T_\\\\mu\\$, existence by averaging, not efficient uniform construction\\) of height \\$2\\(K-1\\)\\$ that misses with probability at most \\$f_p\\^K\\$, where \\$f_2=5/8\\$ and \\$f_p=\\(2p-1\\)/p\\^2\\$ for odd \\$p\\$ \\(and, when all degree-1 moments \\$a_i\\\\in\\\\\\{0,1\\\\\\}\\$, design-specific bound \\$f\\(\\\\omega\\)\\\\le 1/p\\+\\(1-1/p\\)p\\^\\{-\\|I\\|\\}\\$ via \\$R\\\\ge \\|I\\|\\$ for an inclusion-minimal discrepant set \\$I\\$\\)\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "A random linear form times a random polynomial of degree \\$\\\\le d-1\\$ then exposes a conflict pair with constant probability, and two adaptive queries suffice to check it\\. Repeating the test gives, for every probability distribution \\$\\\\mu\\$ on designs, a deterministic tree \\$T_\\\\mu\\$ \\(which may depend on \\$\\\\mu\\$; quantifier order \\$\\\\forall\\\\mu\\\\,\\\\exists T_\\\\mu\\$, existence by averaging, not efficient uniform construction\\) of height \\$2\\(K-1\\)\\$ that misses with probability at most \\$f_p\\^K\\$, where \\$f_2 = 5/8\\$ and \\$f_p = \\(2p-1\\)/p\\^2\\$ for odd \\$p\\$ \\(and, when all degree-1 moments \\$a_i\\\\in\\\\\\{0,1\\\\\\}\\$, design-specific bound \\$f\\(\\\\omega\\)\\\\le 1/p\\+\\(1-1/p\\)p\\^\\{-\\|I\\|\\}\\$ via \\$R\\\\ge \\|I\\|\\$\\)\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "f_2_exact",
+          "direction": "==",
+          "endpoint": "5/8",
+          "data_file": "data/claims.json",
+          "data_path": "f_2",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "f_2 (?P<op>=) (?P<val>[0-9/]+)"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "f_2(?P<op>=)(?P<val>[0-9/]+)"
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "f_2 (?P<op>=) (?P<val>[0-9/]+)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/claims.json",
+        "data_checks": [
+          {
+            "path": "f_2",
+            "equals": "5/8"
+          },
+          {
+            "path": "f_p_odd",
+            "equals": "(2p-1)/p^2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P92-COR-B-THRESHOLDS",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Corollary B: conditional on the CITED formulation and definitions of [K24], negative answer to [K24, Problem 3.5] for primes p >= 11 (base-2 log) and p >= 17 (natural log).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Corollary B \\((?P<status>[A-Z-]+); thresholds COMPUTED\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Corollary B \\((?P<status>[A-Z-]+); thresholds COMPUTED\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:P92-COR-B-THRESHOLDS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:P92-COR-B-THRESHOLDS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "answer \\[K24, Problem 3\\.5\\] negatively for all primes \\$p\\\\ge 11\\$ \\(base-2 logarithms; \\$p\\\\ge 17\\$ with natural logarithms\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\(ii\\) \\[K24, Problem 3\\.5\\] has a negative answer for every prime \\$p\\\\ge 11\\$ \\(base-2 logarithms; \\$p\\\\ge 17\\$ with natural logarithms\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "answer \\[K24, Problem 3\\.5\\] negatively for all primes \\$p\\\\ge 11\\$ \\(base-2 logarithms; \\$p\\\\ge 17\\$ with natural logarithms\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\(ii\\) \\[K24, Problem 3\\.5\\] has a negative answer for every prime \\$p\\\\ge 11\\$ \\(base-2 logarithms; \\$p\\\\ge 17\\$ with natural logarithms\\)"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{corollary\\}\\[\\{\\[K24, Problem~3\\.5\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\}, thresholds \\\\texttt\\{COMPUTED\\}\\].*?pseudo-solution\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "answer \\[K24, Problem~3\\.5\\] negatively for all primes \\$p \\\\ge 11\\$ \\(base-2 logarithms; \\$p \\\\ge 17\\$ with natural logarithms\\)"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\(ii\\)~\\[K24, Problem~3\\.5\\] has a negative answer for every prime \\$p \\\\ge 11\\$ \\(base-2 logarithms; \\$p \\\\ge 17\\$ with natural logarithms\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "problem35_threshold_base2",
+          "direction": "==",
+          "endpoint": "11",
+          "data_file": "data/claims.json",
+          "data_path": "problem35_threshold_base2",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "primes p >= (?P<val>\\d+) \\(base-2"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\*\\*Corollary B[^\\n]*Let \\$p\\\\ge (?P<val>\\d+)\\$ be prime"
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "Let \\$p \\\\ge (?P<val>\\d+)\\$ be prime \\(base-2"
+            }
+          ]
+        },
+        {
+          "id": "problem35_threshold_natural",
+          "direction": "==",
+          "endpoint": "17",
+          "data_file": "data/claims.json",
+          "data_path": "problem35_threshold_natural",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "and p >= (?P<val>\\d+) \\(natural log\\)"
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "With natural logarithms[^.\\n]+every prime \\$p\\\\ge (?P<val>\\d+)\\$\\."
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "or \\$p \\\\ge (?P<val>\\d+)\\$ \\(natural logarithms\\)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/claims.json",
+        "data_checks": [
+          {
+            "path": "problem35_threshold_base2",
+            "equals": 11
+          },
+          {
+            "path": "problem35_threshold_natural",
+            "equals": 17
+          }
+        ]
+      }
+    },
+    {
+      "id": "P92-PROP-C-PRIME",
+      "status": "PROVED",
+      "statement": "Proposition C': direct binary-search extraction for [K26, Thm 6.1] (2 <= d <= n/2, n >= 4, k >= n^3/2), conditional on CITED [K26, Cor. 4.2, Def. 4.3, Lemma 5.2].",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Proposition C\\$\\'\\$\\s+\\(direct extraction, no Lemma 4\\.4; (?P<status>[A-Z-]+), conditional on the CITED Lemma 5\\.2.*?\\n2\\. if \\$k\\\\ge 4\\(n\\+1\\)\\^4\\$, then \\$f_p\\^K\\\\le k\\^\\{-c_p d\\}\\$ with \\$c_p=\\\\tfrac14\\\\log\\(1/f_p\\)\\$\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Proposition C\\$\\'\\$\\s+\\(direct extraction, no Lemma 4\\.4; (?P<status>[A-Z-]+), conditional on the CITED Lemma 5\\.2.*?\\n2\\. if \\$k\\\\ge 4\\(n\\+1\\)\\^4\\$, then \\$f_p\\^K\\\\le k\\^\\{-c_p d\\}\\$ with \\$c_p=\\\\tfrac14\\\\log\\(1/f_p\\)\\$\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{proposition\\}\\[\\{\\[K26, Thm\\.~6\\.1\\]\\} via direct binary-search extraction; \\\\texttt\\{(?P<status>[A-Z-]+)\\} conditional on \\\\texttt\\{CITED\\}.*?\\\\end\\{proposition\\}"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:P92-PROP-C-PRIME\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\begin\\{remark\\}\\[Quantifier in \\{\\[K26, Thm\\.~6\\.1\\(3\\)\\]\\}; \\\\texttt\\{(?P<status>[A-Z-]+)\\} from \\\\texttt\\{CITED\\} definitions\\].*?\\\\end\\{remark\\}"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\(iii\\) for \\[K26, Thm 6\\.1\\].*?intended quantifier needs confirmation from the author\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Padding \\((?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Proposition C \\(via Lemma 4\\.4; (?P<status>[A-Z-]+), conditional on the CITED Lemmas 4\\.4 and 5\\.2\\)\\.\\*\\*[^\\n]+\\n\\$\\$[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Corollary C \\((?P<status>[A-Z-]+), conditional as in Propositions C and C\\$\\'\\$\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Remark 6\\.5 \\(a literal \\\"every tree\\\" reading makes \\(3\\) fail for trivial reasons; (?P<status>[A-Z-]+) from the CITED definitions\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\(iii\\) for \\[K26, Thm 6\\.1\\].*?intended quantifier needs confirmation from the author\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Padding \\((?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Proposition C \\(via Lemma 4\\.4; (?P<status>[A-Z-]+), conditional on the CITED Lemmas 4\\.4 and 5\\.2\\)\\.\\*\\*[^\\n]+\\n\\$\\$[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Corollary C \\((?P<status>[A-Z-]+), conditional as in Propositions C and C\\$\\'\\$\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Remark 6\\.5 \\(a literal \\\"every tree\\\" reading makes \\(3\\) fail for trivial reasons; (?P<status>[A-Z-]+) from the CITED definitions\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\(iii\\)~for \\[K26, Thm\\.~6\\.1\\].*?quantifier requires author confirmation\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "prove the existence \\(by averaging over the design distribution, not efficient uniform construction\\) of \\$\\(d,\\\\lfloor d\\\\log k\\\\rfloor\\)\\$-trees over \\$\\\\neg\\\\mathcal\\{PHP\\}_n\\$ with error \\$k\\^\\{-\\\\Omega\\(d\\)\\}\\$ relevant to \\[K26, Thm 6\\.1\\]\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Padding \\((?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Proposition C \\(via Lemma 4\\.4; (?P<status>[A-Z-]+), conditional on the CITED Lemmas 4\\.4 and 5\\.2\\)\\.\\*\\*[^\\n]+\\n\\$\\$[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Corollary C \\((?P<status>[A-Z-]+), conditional as in Propositions C and C\\$\\'\\$\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Remark 6\\.5 \\(a literal \\\"every tree\\\" reading makes \\(3\\) fail for trivial reasons; (?P<status>[A-Z-]+) from the CITED definitions\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "prove the existence \\(by averaging over the design distribution, not efficient uniform construction\\) of \\$\\(d,\\\\lfloor d\\\\log k\\\\rfloor\\)\\$-trees over \\$\\\\neg\\\\mathcal\\{PHP\\}_n\\$ with error \\$k\\^\\{-\\\\Omega\\(d\\)\\}\\$ relevant to \\[K26, Thm 6\\.1\\]\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Padding \\((?P<status>[A-Z-]+)\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Proposition C \\(via Lemma 4\\.4; (?P<status>[A-Z-]+), conditional on the CITED Lemmas 4\\.4 and 5\\.2\\)\\.\\*\\*[^\\n]+\\n\\$\\$[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Corollary C \\((?P<status>[A-Z-]+), conditional as in Propositions C and C\\$\\'\\$\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Remark 6\\.5 \\(a literal \\\"every tree\\\" reading makes \\(3\\) fail for trivial reasons; (?P<status>[A-Z-]+) from the CITED definitions\\)\\.\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "prove the existence \\(by averaging, not efficient uniform construction\\) of \\$\\(d,\\\\lfloor d\\\\log k\\\\rfloor\\)\\$-trees over \\$\\\\neg\\\\PHP_n\\$ with error \\$k\\^\\{-\\\\Omega\\(d\\)\\}\\$ relevant to \\[K26, Thm\\.~6\\.1\\]\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "propC_prime_n_from",
+          "direction": "==",
+          "endpoint": "4",
+          "data_file": "data/claims.json",
+          "data_path": "propC_prime_n_from",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "if \\$k\\\\ge n\\^3/2\\$ \\(the range used in \\[K26, Thm 6\\.1\\]\\) and \\$n\\\\ge (?P<val>\\d+)\\$"
+            },
+            {
+              "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+              "pattern": "for \\$n\\\\ge (?P<val>\\d+)\\$ and \\$k\\\\ge n\\^3/2\\$"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/claims.json",
+        "data_checks": [
+          {
+            "path": "propC_prime_n_from",
+            "equals": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "P92-OPEN-WALLS",
+      "status": "OPEN",
+      "statement": "Problem 3.5 for p in {2,3,5,7} (base-2) / p <= 13 (natural log), minor localization, verbatim LaTeX / Proc. AMS 152 (2024) reconciliation, and AC0[p]-Frege lower bounds remain OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "152 \\(2024\\) text of `\\[K24\\]` remains `(?P<status>[A-Z-]+)`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*(?P<status>[A-Z-]+)\\.\\*\\* For \\$p\\\\in\\\\\\{2,3,5,7\\\\\\}\\$ \\(base 2\\), respectively \\$p\\\\le 13\\$ \\(natural logarithms\\), this method does not decide Problem 3\\.5\\. Sub-linear minor/variable localization over arbitrary unknown distributions on designs \\(Remark 4\\.1b\\) also remains OPEN; a better test, localization strategy, or sharper rank bound might decide Problem 3\\.5, and this remains OPEN here\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*(?P<status>[A-Z-]+)\\.\\*\\* For \\$p\\\\in\\\\\\{2,3,5,7\\\\\\}\\$ \\(base 2\\), respectively \\$p\\\\le 13\\$ \\(natural logarithms\\), this method does not decide Problem 3\\.5\\. Sub-linear minor/variable localization over arbitrary unknown distributions on designs \\(Remark 4\\.1b\\) also remains OPEN; a better test, localization strategy, or sharper rank bound might decide Problem 3\\.5, and this remains OPEN here\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "152 \\(2024\\) text reconciliation remains \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\."
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:P92-OPEN-WALLS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:P92-OPEN-WALLS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "152 \\(2024\\) text of \\[K24\\] remains `(?P<status>[A-Z-]+)`\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "152 \\(2024\\) text of \\[K24\\] remains `(?P<status>[A-Z-]+)`\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "\\\\emph\\{Proc\\. AMS\\} 152 \\(2024\\) text remains \\\\texttt\\{(?P<status>[A-Z-]+)\\}\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "and remains open by this method for \\$p\\\\in\\\\\\{2,3,5,7\\\\\\}\\$ \\(respectively \\$p\\\\le 13\\$\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "and remains open by this method for \\$p\\\\in\\\\\\{2,3,5,7\\\\\\}\\$ \\(respectively \\$p\\\\le 13\\$\\)"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "For \\$p\\\\in\\\\\\{2,3,5,7\\\\\\}\\$ \\(base-2\\) and \\$p\\\\le 13\\$ \\(natural log\\), Problem~3\\.5 remains \\\\texttt\\{(?P<status>[A-Z-]+)\\} by this method, and sub-linear minor localization across unknown design distributions \\(Remark~\\\\ref\\{rem:localminor\\}\\) also remains \\\\texttt\\{OPEN\\}\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "remaining \\\\texttt\\{(?P<status>[A-Z-]+)\\} by this method for \\$p \\\\in \\\\\\{2,3,5,7\\\\\\}\\$ \\(respectively \\$p \\\\le 13\\$\\)"
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "For \\$p\\\\in\\\\\\{2,3,5,7\\\\\\}\\$ \\(base-2\\) and \\$p\\\\le 13\\$ \\(natural log\\), Problem~3\\.5 remains \\\\texttt\\{(?P<status>[A-Z-]+)\\} by this method, and sub-linear minor localization across unknown design distributions \\(Remark~\\\\ref\\{rem:localminor\\}\\) also remains \\\\texttt\\{OPEN\\}\\."
+        },
+        {
+          "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+          "pattern": "remaining \\\\texttt\\{(?P<status>[A-Z-]+)\\} by this method for \\$p \\\\in \\\\\\{2,3,5,7\\\\\\}\\$ \\(respectively \\$p \\\\le 13\\$\\)"
+        }
+      ],
+      "evidence": {
+        "note": "Primary-source Proc. AMS text not checked directly; small-prime Problem 3.5 remains OPEN"
+      }
+    }
+  ],
+  "tex_logs": [
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.log"
+    }
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets",
+      "marker_style": "html",
+      "claim_ids": [
+        "P92-RANK-FLOOR",
+        "P92-THM-A-SLOPES",
+        "P92-SURVIVAL-CONSTANTS",
+        "P92-COR-B-THRESHOLDS",
+        "P92-PROP-C-PRIME",
+        "P92-OPEN-WALLS"
+      ]
+    },
+    {
+      "id": "citation_abstract",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "marker_style": "yaml",
+      "claim_ids": [
+        "P92-RANK-FLOOR",
+        "P92-THM-A-SLOPES",
+        "P92-SURVIVAL-CONSTANTS",
+        "P92-COR-B-THRESHOLDS",
+        "P92-OPEN-WALLS"
+      ]
+    }
+  ],
+  "doc_coverage": {
+    "docs": [
+      "README.md",
+      "CITATION.cff",
+      "MANUSCRIPT.md",
+      {
+        "file": "REPORT.md",
+        "mode": "abstract_and_theorems"
+      },
+      "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex"
+    ],
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "**Primary-source dependency (`CITED` / `OPEN`):** All `[K24]` and `[K26]` consequences below are conditional on the `CITED` quotations extracted from `arXiv:2301.10617v3` and `arXiv:2609.35927v2`",
+      "occurrences": 1,
+      "reason": "Primary-source dependency note"
+    },
+    {
+      "file": "README.md",
+      "match": "11 cases: 9 exhaustive, 2 sampled at 60 tuples each; 176 designs total; 10 exact survival enumerations; general odd-prime rank-1 system/design witness pairs for `3 <= p <= 19`, exact nonzero-sampling rectangular/local-minor formulas, plus Example 3.3 including the $\\mathbf F_3$ $(2,2)$ rank-1 regression control and the H(2) failure control), verifies 155,490 exact rational comparisons, outward slope bounds ($\\le 2.9496 < 3.7725 \\le$), and integer parameter bounds for 4 ≤ n ≤ 200000 (n = 2, 3 handled separately)",
+      "occurrences": 1,
+      "reason": "Offline verifier suite counts"
+    },
+    {
+      "file": "README.md",
+      "match": "verbatim reconciliation against the LaTeX sources and the published *Proc. AMS*",
+      "occurrences": 1,
+      "reason": "Primary-source dependency disclosure for published Proc. AMS text"
+    },
+    {
+      "file": "README.md",
+      "match": "Scope: an obstruction to one sufficient condition.",
+      "occurrences": 1,
+      "reason": "Expository scope statement"
+    },
+    {
+      "file": "README.md",
+      "match": "Krajíček (`arXiv:2301.10617`, *Proc. AMS* 2024)",
+      "occurrences": 1,
+      "reason": "Citation metadata"
+    },
+    {
+      "file": "README.md",
+      "match": "Lemmas 3.1–4.2 including Lemma 3.3a, Lemma 4.1a, Remark 4.1b, Corollary 4.1a, Theorem 5.1, Theorem A, Corollary B, Propositions C and C', Remark 6.5, Appendix A).",
+      "occurrences": 1,
+      "reason": "Index of results"
+    },
+    {
+      "file": "README.md",
+      "match": "Verification boundary disclosure for PDF:",
+      "occurrences": 1,
+      "reason": "Section lead"
+    },
+    {
+      "file": "README.md",
+      "match": "**Version Note (`1.2.3`):**",
+      "occurrences": 1,
+      "reason": "Bundle version note header"
+    },
+    {
+      "file": "README.md",
+      "match": "`arXiv:2609.35927`",
+      "occurrences": 1,
+      "reason": "Citation identifier"
+    },
+    {
+      "file": "README.md",
+      "match": "`0` overfull boxes",
+      "occurrences": 1,
+      "reason": "Tectonic log hygiene invariant"
+    },
+    {
+      "file": "README.md",
+      "match": "version `1.2.3`",
+      "occurrences": 1,
+      "reason": "Bundle version tag"
+    },
+    {
+      "file": "README.md",
+      "match": "gcy-claims-v2.5",
+      "occurrences": 1,
+      "reason": "Schema identifier"
+    },
+    {
+      "file": "README.md",
+      "match": "CC-BY-4.0",
+      "occurrences": 3,
+      "reason": "License identifier"
+    },
+    {
+      "file": "README.md",
+      "match": "1-to-1",
+      "occurrences": 1,
+      "reason": "Checksum prose"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "All [K24] and [K26] consequences below are conditional on \\texttt{CITED} quotations extracted from arXiv \\code{2301.10617v3} and \\code{2609.35927v2}; verbatim LaTeX",
+      "occurrences": 1,
+      "reason": "Primary-source dependency disclosure in TeX abstract"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "Consequences (\\texttt{PROVED}, conditional on the \\texttt{CITED} statements as quoted):",
+      "occurrences": 1,
+      "reason": "Abstract lead-in phrase for anchored consequence list"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "Consequences are proved at the parameters of [K24, Thm.~3.2]",
+      "occurrences": 1,
+      "reason": "Scope sentence referencing Theorem A"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "texts were not checked for alternate formulations.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "It is an obstruction to one sufficient condition",
+      "occurrences": 1,
+      "reason": "Abstract scope statement"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "it examines one sufficient condition for them.",
+      "occurrences": 1,
+      "reason": "Abstract scope statement"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "and published \\emph{Proc. AMS}",
+      "occurrences": 1,
+      "reason": "Reference to Krajicek's published Proc. AMS 2024 article in abstract"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "and the published",
+      "occurrences": 2,
+      "reason": "Reference to Krajicek's published Proc. AMS 2024 article in thanks/scope"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Run the $2(K-1)$ levels of the tree of Theorem 5.1, which ends at a leaf carrying a pair $(g_t,h_t)$ with $g_t$ linear and $\\deg h_t\\le d-1$. Continue with the binary search on $(g_t,h_t)$, label the final leaf by the $(i,j)$ found (by any pair if the search runs into $g=0$), and pad with queries $0=?$ to length $e'$; this is possible since $2(K-1)+X\\le e'$. If $(g_t,h_t)$ is a conflict pair for $\\omega$, then $D_{h_t}(g_t)\\ne0$ and $T'(\\omega)\\in D^\\rho\\times R^\\rho$. So $T'$ errs only where the pair is not a conflict pair, which has probability $\\le f_p^K$ over the random coefficients for each fixed $\\omega$; averaging over the uniform distribution on $\\Omega(n,d)$ and fixing the best coefficients, as in Theorem 5.1, gives $\\mathrm{Prob}_\\omega[T'\\text{ errs}]\\le f_p^K$. Lemma 5.2 gives the bound on $\\chi$.",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Choose independent uniform coefficient vectors $(u^{(t)},v^{(t)})$, $t=1,\\dots,K$, giving pairs $(g_t,h_t)$. The tree runs the two-query test of Lemma 4.2 for $t=1,\\dots,K-1$ in sequence, always running all $K-1$ tests so that every path has length $2(K-1)$. A leaf is labelled $(g_t,h_t)$ for the least $t\\le K-1$ whose test returned $b\\neq 0$, and $(g_K,h_K)$ if none did. For a fixed $\\omega$ the $K$ events \"test $t$ misses\" are independent, each of probability at most $f_p$ (Lemmas 3.2 and 4.1). So the leaf label is a non-conflict with probability at most $f_p^K$. Averaging over $\\omega\\sim\\mu$ and exchanging expectations shows that some fixed choice of coefficients (and hence a deterministic tree $T_\\mu$ depending on $\\mu$) achieves at most $f_p^K$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "We write $C$ for the constant hidden in Lemma 4.4's $O(d\\log n)$, and $K$ for the number of tests (to avoid a clash with the step bound $k=k(n)$). We take the elements of $\\Omega(n,d)$ to be degree-$d$ $\\neg\\mathcal{PHP}_n$-designs, as [K26, Thm 3.3] requires. The axioms of $\\neg\\mathcal{PHP}_n$ have degree $\\le 2$ and no $0/1$ root, so H(d) holds for every $d\\ge 2$. Since $d=(\\log k)^{O(\\ell)}$, the requirement $d\\le n/2$ restricts $k$: for $k=2^{n^\\delta}$ and $d=(\\log k)^{a}$ it reads $n^{a\\delta}\\le n/2$, i.e. $\\delta<1/a$ (and $n$ large); this is consistent with Krajíček's \"sufficiently small $\\delta$\".",
+      "occurrences": 1,
+      "reason": "Notation bridge linking [K26] parameters to H(d)"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* The hypothesis says \"for a $(d,e')$-tree $T'$\". The proof runs by contraposition through [K26, Thm 3.3]: a short refutation yields (via [K24, Thm 3.2]) *some* tree $T$ that finds conflict pairs, Lemma 4.4 turns it into some $T'$, and the hypothesis must apply to that $T'$, which is not known in advance. An existential reading would let the hypothesis be met by a tree chosen to behave badly, and the literal for-all reading is trivial by Remark 6.5. If the author intends another reading, Corollary C must be restated; Propositions C and C$'$ (bounds on specific trees) do not depend on the reading.",
+      "occurrences": 1,
+      "reason": "Expository quantifier discussion following Remark 6.5"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Let $g=\\sum_{(i,j)\\in U}\\gamma_{ij}x_{ij}$ with $D_h(g)\\ne0$. Split $U=U_1\\sqcup U_2$ into halves and let $g_{U_1}$ be the part of $g$ on $U_1$. Query $g_{U_1}=?$, receive $a$, then query $g_{U_1}h-ah=?$, receive $b=D_h(g_{U_1})$ (Lemma 4.2; both queries have degree $\\le d$). If $b\\neq0$ keep $U_1$, else keep $U_2$; in the second case $D_h(g_{U_2})=D_h(g)-b\\neq0$. After $\\lceil\\log_2|U|\\rceil\\le\\lceil\\log_2N\\rceil$ rounds, i.e. at most $X$ queries, $U=\\{(i,j)\\}$ with $\\gamma_{ij}D_h(x_{ij})\\neq0$, so $(i,j)\\in D^\\rho\\times R^\\rho$ by the Claim.",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Put $d=(\\log n)^r$ and $e=r\\log n$; H(d) holds by §2. Take $K=\\lfloor e/2\\rfloor+1$, so $2(K-1)\\le e$ and $K>e/2$. Then $f_p^K<f_p^{e/2}=n^{-\\frac r2\\log(1/f_p)}\\le n^{-r}$ as soon as $\\log_2(1/f_p)\\ge 2$, i.e. $p^2\\ge 4(2p-1)$, i.e. $p^2-8p+4\\ge 0$, i.e. $p\\ge 4+2\\sqrt3\\approx 7.46$. Among primes this means $p\\ge 11$; at $p=7$, $1/f_7=49/13\\approx3.77<4$. With natural logarithms the condition is $1/f_p\\ge e^2\\approx 7.39$: $1/f_{13}=6.76$ falls short and $1/f_{17}\\approx 8.76$ does not. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " By linearity, $\\omega(gh)=\\sum_{i,m}u_iv_m\\,\\omega(x_im)$ and $\\omega(g)\\omega(h)=\\sum_{i,m}u_ia_iv_m\\,\\omega(m)$; subtract. The map $u\\mapsto u^{\\top}B$ is linear onto the row space of $B$, so $u^{\\top}B$ is uniform on that $R$-dimensional space. It is $0$ with probability $p^{-R}$; otherwise $u^{\\top}Bv$ is uniform on $\\mathbf F_p$ and is $0$ with probability $1/p$. Then substitute $R\\ge 2$ at $p=2$ ($\\tfrac12+\\tfrac12\\cdot\\tfrac14$) or $R\\ge 1$ at odd $p$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* For $2\\le d\\le n/2$, [K26, Cor. 4.2] constructs maps $L:S(n,d)\\to\\mathbf F_p$ satisfying conditions 1 and 2 of Definition 3.1; they are $\\mathbf F_p$-linear with $L(1)=1$ and vanish on $V(n,d)$ (designs). \"For $2\\le d\\le n/2$ let $\\Omega(n,d)$ be the set of all maps $\\omega\\in\\mathsf{Des}(n,d)$\" given by a restriction $\\rho$ with $n_\\rho=2d$ and $L\\in\\mathsf{Des}(n,d)^\\rho$, with $\\omega(g):=L(g^\\rho)$. **So everything below assumes $2\\le d\\le n/2$",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Apply Theorem 5.1 to the uniform distribution on $\\Omega(n,d)$ (nonempty by Corollary 4.2) to get a $(d,2(K-1))$-tree $T$ that misses a conflict pair with probability $\\le f_p^K$. Lemma 4.4 gives $T'$ of height $\\le 2(K-1)+Cd\\log n\\le e'$ that errs only where $T$ misses. Pad to $T''$ and apply Lemma 5.2. Finally $K\\ge(e'-Cd\\log n)/2\\ge (d\\log k-1-Cd\\log n)/2\\ge (d\\,n^\\delta-d(C\\log n+1))/2\\ge d\\,n^\\delta/4$, so $f_p^K\\le k^{-c_pd}$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " $K\\ge(e'-X+1)/2\\ge(d\\log k-X)/2$. (1) For $n\\ge4$, $\\lceil\\log_2(n(n+1))\\rceil\\le 3\\log_2n-1\\le\\log_2 k$ (for $n\\ge5$ because $\\log_2 n\\ge 2+\\log_2(1+1/n)$; $n=4$ by direct check; COMPUTED for $4\\le n\\le 2\\cdot10^5$ in `r1_param_checks.py`), so $X\\le 2\\log k$, $e'\\ge X$ for $d\\ge2$, and $K\\ge (d-2)\\log k/2$. (2) $X\\le 2\\log_2(n(n+1))+2\\le 4\\log_2(n+1)+2\\le\\log_2 k$, so $d\\log k-X\\ge(d-1)\\log k\\ge (d/2)\\log k$ and $K\\ge (d/4)\\log k$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* \"Let $\\ell\\ge 2$. Assume that for a $(d,e')$-tree $T'$ with $d=(\\log k)^{O(\\ell)}$ and $e'=O(\\log n)+O(d\\log n)=d(\\log k)$ it holds that: $\\mathrm{Prob}_{\\rho,P}[\\chi(P,\\rho)=1]\\ge k^{-O(1)}$ (3) … Then for all $n\\gg1$ any $F_\\ell(MOD_p)$-refutation of $\\neg\\mathcal{PHP}_n$ requires at least $k(n)$ steps.\" The estimate $e'\\le d\\log k$ uses \"$k\\ge n^3/2$ as any refutation of $\\neg\\mathcal{PHP}_n$ must use all polynomials $Q_{i_1,i_2;j}$\".",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Suppose $\\omega(x_J)=a^J$ for every squarefree $x_J$ with $|J|\\le d$. With Lemma 3.1, linearity and $\\omega(1)=1$, $\\omega$ agrees with evaluation at $a$ on all of $\\mathbf F_p^{\\le d}[\\bar x]$. Item 3 with $g=1$ gives $f(a)=\\omega(f)=0$ for every axiom of degree $\\le d$, contradicting H(d). So there is an inclusion-minimal $I$, $|I|\\le d$, with $\\delta:=\\omega(x_I)-a^I\\neq 0$. Since $\\omega(1)=1$ and $\\omega(x_i)=a_i$, $|I|\\ge 2$.",
+      "occurrences": 1,
+      "reason": "Case split inside Lemma 3.2 proof"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- Off-diagonal ($i\\ne j$): $i\\in I\\setminus j$, so $x_ix_{I\\setminus j}=x_i^2x_{I\\setminus\\{i,j\\}}$, which has degree $|I|\\le d$. By Lemma 3.1 and minimality, $\\omega(x_ix_{I\\setminus j})=\\omega(x_{I\\setminus j})=a^{I\\setminus j}$. Hence $B(i,x_{I\\setminus j})=(1-a_i)\\,a^{I\\setminus j}$. This is $0$, because $a_i$ divides $a^{I\\setminus j}$ and $a_i(1-a_i)=0$.",
+      "occurrences": 1,
+      "reason": "Matrix minor cases inside Lemma 3.2 proof"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* A path $P$ runs from the root to a leaf; $A(P)$ is the set of all $g-a$ such that $g=?$ is queried on $P$ and $P$ follows the edge $g=a$; $W(P):=\\mathrm{Span}(V(n,d)\\cup A(P))$. $\\chi(P,\\rho)=1$ iff $\\mathrm{lab}(P)\\notin D^\\rho\\times R^\\rho$ and $1\\notin\\mathrm{Span}(W(P)^\\rho)$. \"$T'$ errs on $\\omega=(\\rho,L)$\" means $T'(\\omega)\\notin D^\\rho\\times R^\\rho$.",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* \"Let $T$ be a $(d,e)$-tree over $S(n,d)$. Then there is $(d,e')$-tree $T'$ with $e'\\le e+O(d\\log n)$ such that for any $\\omega=(\\rho,L)\\in\\Omega(n,d)$ if $T(\\omega)$ is a conflict pair for $\\omega$ then $T'(\\omega)$ is a pair $(i,j)\\in D^\\rho\\times R^\\rho$.\" (The proof is only sketched in [K26], by a binary search, with a reference.)",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "[K26] works with $\\neg\\mathcal{PHP}_n$: $n+1$ pigeons, $n$ holes, variables $x_{ij}$ with $i\\in[n+1]$, $j\\in[n]$, so $N:=n(n+1)$ variables, and trees over $S(n,d):=\\mathbf F_p^{\\le d}[\\mathrm{Var}(\\neg\\mathcal{PHP}_n)]$ (CITED). The relevant definitions and statements, as extracted (CITED; to be checked verbatim):",
+      "occurrences": 1,
+      "reason": "CITED setup from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Let $K$ be least with $f_p^K<1/S$. Theorem 5.1 (uniform $\\mu$ on a candidate $\\Omega$) gives a tree with miss probability $<1/S$, so it remains to check $2(K-1)\\le h+\\log S$. Minimality gives $f_p^{K-1}\\ge 1/S$, so $2(K-1)\\le \\dfrac{2}{\\log(1/f_p)}\\log S$. On the other side,",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**Primary-source dependency (`CITED` / `OPEN`):** all [K24] and [K26] consequences below are conditional on the `CITED` quotations extracted from arXiv `2301.10617v3` and `2609.35927v2`; verbatim reconciliation against the LaTeX source and the published *Proc. AMS*",
+      "occurrences": 1,
+      "reason": "Primary-source dependency disclosure in abstract"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "The comparison was also checked with rigorous rational bounds for every prime $p<120$, every $S\\le 4999$, and $S=2^t$ for $t$ up to $196$ ($155{,}490$ exact cases), with no failure; $S=1$ is trivial ($K=1$, height $0$) (COMPUTED",
+      "occurrences": 1,
+      "reason": "Stage 4 summary sentence"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Fix $\\omega=(\\rho,L)\\in\\Omega(n,d)$ and $h$ with $\\deg h\\le d-1$. For linear $g$ (no constant term) put $D_h(g):=\\omega(gh)-\\omega(g)\\omega(h)$. By items 1–2 of Definition 2.1, $D_h$ is $\\mathbf F_p$-linear in $g$.",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* \"Assume that every path in $T'$ has the length $e'$. Then $\\mathrm{Prob}_\\omega[T'\\text{ errs on }\\omega]\\ge\\mathrm{Prob}_{\\rho,P}[\\chi(P,\\rho)=1]$\", with $\\omega,\\rho$ and the path $P$ of $T'$ chosen uniformly.",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "* \"Let $(h,\\mathcal E,L)$ be an ENS- or UENS-refutation of $\\mathcal F$ of degree $d$. Let $S:=|\\mathcal E|$ and assume $e^{h/p}\\ge 2S^2$. Then there is no $(d,h+\\log S,S^{-1})$ pseudo-solution of $\\mathcal F$.\"",
+      "occurrences": 1,
+      "reason": "Verbatim CITED quotation of Krajicek [K24, Thm 3.2]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " If $\\mu=x_i^2\\mu'$ with $\\deg\\mu'\\le d-2$, then $\\deg((x_i^2-x_i)\\mu')\\le d$, so $\\omega(x_i^2\\mu')=\\omega(x_i\\mu')$ by item 3 with $g=\\mu'$. Induct on $\\deg\\mu-\\deg\\mathrm{ml}(\\mu)$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Fix a degree-$d$ design $\\omega$, $d\\ge 2$. Put $a_i=\\omega(x_i)$. Let $\\mathcal M$ be the set of squarefree monomials of degree $1,\\dots,d-1$, and define the $n\\times|\\mathcal M|$ matrix",
+      "occurrences": 1,
+      "reason": "Notation setup for defect matrix"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " *Case 1: some $a_i\\notin\\{0,1\\}$* (possible only for odd $p$). The column $m=x_i$ lies in $\\mathcal M$ since $d\\ge 2$, and by Lemma 3.1 $B(i,x_i)=\\omega(x_i^2)-a_i^2=a_i-a_i^2\\neq 0$.",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "This note does not bear on whether $\\mathrm{AC}^0[p]$-Frege lower bounds hold; it examines one sufficient condition for them.",
+      "occurrences": 1,
+      "reason": "Abstract scope closing sentence"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- Diagonal ($i=j$): $B(i,x_{I\\setminus i})=\\omega(x_I)-a_i\\,\\omega(x_{I\\setminus i})=\\omega(x_I)-a^I=\\delta$, by minimality.",
+      "occurrences": 1,
+      "reason": "Matrix minor cases inside Lemma 3.2 proof"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Consequences (`PROVED`, conditional on the `CITED` statements as quoted from arXiv `2301.10617v3` and `2609.35927v2`):",
+      "occurrences": 1,
+      "reason": "Abstract lead-in phrase for anchored consequence list"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Propositions C, C': Thm 6.1 of [K26], trees with error k^-Omega(d) — PROVED given CITED Lemma 5.2 (and 4.4 for C)",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "So this $|I|\\times|I|$ minor equals $\\delta\\cdot\\mathrm{Id}$, and $\\operatorname{rank}B\\ge|I|\\ge 2$. $\\square$",
+      "occurrences": 1,
+      "reason": "Concluding line of Lemma 3.2 proof"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "$$B(i,m)\\;=\\;\\omega(x_i m)-a_i\\,\\omega(m),\\qquad 1\\le i\\le n,\\ m\\in\\mathcal M .$$",
+      "occurrences": 1,
+      "reason": "Defect matrix equation definition"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Theorem 5.1: height 2(K-1), miss prob <= f_p^K, any distribution — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Every statement carries one label: PROVED (written proof given here)",
+      "occurrences": 1,
+      "reason": "Evidence status legend"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "A line-by-line comparison with the published version is outstanding.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Theorem A: no pseudo-solution at Thm 3.2 parameters, all p — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Corollary B: Problem 3.5 negative for p >= 11 — PROVED; p <= 7 OPEN",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Lemma 4.1: one test survives w.p. 1/p + (1-1/p)p^-R — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "(PROVED, using the CITED extension property of [K24, §2])",
+      "occurrences": 1,
+      "reason": "Remark on automatic H(d)"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "published Proc. AMS text of [K24] was **not** checked",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Lemma 3.2: rank B >= 2 (F2), >= 1 (odd p) — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "published Proc. AMS text of [K24] was not checked.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "one route to $\\mathrm{AC}^0[p]$-Frege lower bounds",
+      "occurrences": 1,
+      "reason": "Scope sentence in Section 7"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Lemma 4.2: two adaptive queries per test — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "ECCC TR23-007 and PAMS texts were not checked",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": " Items 1 and 2 of Definition 2.1. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "compiled 2026-10-04; not peer reviewed",
+      "occurrences": 1,
+      "reason": "Disclaimer for informal TomzxCode repo"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**Theorem 2.4 ([K24, Thm 3.2], CITED)",
+      "occurrences": 1,
+      "reason": "Verbatim CITED quotation of Krajicek [K24, Thm 3.2]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- **Corollary 4.2 and Definition 4.3",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "published text not checked directly.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "It is an obstruction to one method.",
+      "occurrences": 1,
+      "reason": "Scope sentence in Section 1"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "The note has not been refereed.",
+      "occurrences": 1,
+      "reason": "Peer-review status disclosure"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "(CITED/PROVED) For Problem 2.5",
+      "occurrences": 1,
+      "reason": "Remark on H(d) for Problem 3.5"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "*Case 2: all $a_i\\in\\{0,1\\}$",
+      "occurrences": 1,
+      "reason": "Case split inside Lemma 3.2 proof"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**Reading of the quantifier",
+      "occurrences": 1,
+      "reason": "Expository quantifier discussion following Remark 6.5"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "### Theorem 6.1 of [K26]",
+      "occurrences": 1,
+      "reason": "Subsection heading referencing [K26, Thm 6.1]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "(PROVED) H(d) is needed.",
+      "occurrences": 1,
+      "reason": "Remark on H(d) necessity"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- **Theorem 6.1",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "*Binary search",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- **Lemma 4.4",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- **Lemma 5.2",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "*Parameters",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "- **Paths",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "*Proof",
+      "occurrences": 13,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "*Tree",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Run the $2(K-1)$ levels of the tree of Theorem 5.1, which ends at a leaf carrying a pair $(g_t,h_t)$ with $g_t$ linear and $\\deg h_t\\le d-1$. Continue with the binary search on $(g_t,h_t)$, label the final leaf by the $(i,j)$ found (by any pair if the search runs into $g=0$), and pad with queries $0=?$ to length $e'$; this is possible since $2(K-1)+X\\le e'$. If $(g_t,h_t)$ is a conflict pair for $\\omega$, then $D_{h_t}(g_t)\\ne0$ and $T'(\\omega)\\in D^\\rho\\times R^\\rho$. So $T'$ errs only where the pair is not a conflict pair, which has probability $\\le f_p^K$ over the random coefficients for each fixed $\\omega$; averaging over the uniform distribution on $\\Omega(n,d)$ and fixing the best coefficients, as in Theorem 5.1, gives $\\mathrm{Prob}_\\omega[T'\\text{ errs}]\\le f_p^K$. Lemma 5.2 gives the bound on $\\chi$.",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Choose independent uniform coefficient vectors $(u^{(t)},v^{(t)})$, $t=1,\\dots,K$, giving pairs $(g_t,h_t)$. The tree runs the two-query test of Lemma 4.2 for $t=1,\\dots,K-1$ in sequence, always running all $K-1$ tests so that every path has length $2(K-1)$. A leaf is labelled $(g_t,h_t)$ for the least $t\\le K-1$ whose test returned $b\\neq 0$, and $(g_K,h_K)$ if none did. For a fixed $\\omega$ the $K$ events \"test $t$ misses\" are independent, each of probability at most $f_p$ (Lemmas 3.2 and 4.1). So the leaf label is a non-conflict with probability at most $f_p^K$. Averaging over $\\omega\\sim\\mu$ and exchanging expectations shows that some fixed choice of coefficients (and hence a deterministic tree $T_\\mu$ depending on $\\mu$) achieves at most $f_p^K$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "We write $C$ for the constant hidden in Lemma 4.4's $O(d\\log n)$, and $K$ for the number of tests (to avoid a clash with the step bound $k=k(n)$). We take the elements of $\\Omega(n,d)$ to be degree-$d$ $\\neg\\mathcal{PHP}_n$-designs, as [K26, Thm 3.3] requires. The axioms of $\\neg\\mathcal{PHP}_n$ have degree $\\le 2$ and no $0/1$ root, so H(d) holds for every $d\\ge 2$. Since $d=(\\log k)^{O(\\ell)}$, the requirement $d\\le n/2$ restricts $k$: for $k=2^{n^\\delta}$ and $d=(\\log k)^{a}$ it reads $n^{a\\delta}\\le n/2$, i.e. $\\delta<1/a$ (and $n$ large); this is consistent with Krajíček's \"sufficiently small $\\delta$\".",
+      "occurrences": 1,
+      "reason": "Notation bridge linking [K26] parameters to H(d)"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* The hypothesis says \"for a $(d,e')$-tree $T'$\". The proof runs by contraposition through [K26, Thm 3.3]: a short refutation yields (via [K24, Thm 3.2]) *some* tree $T$ that finds conflict pairs, Lemma 4.4 turns it into some $T'$, and the hypothesis must apply to that $T'$, which is not known in advance. An existential reading would let the hypothesis be met by a tree chosen to behave badly, and the literal for-all reading is trivial by Remark 6.5. If the author intends another reading, Corollary C must be restated; Propositions C and C$'$ (bounds on specific trees) do not depend on the reading.",
+      "occurrences": 1,
+      "reason": "Expository quantifier discussion following Remark 6.5"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Let $g=\\sum_{(i,j)\\in U}\\gamma_{ij}x_{ij}$ with $D_h(g)\\ne0$. Split $U=U_1\\sqcup U_2$ into halves and let $g_{U_1}$ be the part of $g$ on $U_1$. Query $g_{U_1}=?$, receive $a$, then query $g_{U_1}h-ah=?$, receive $b=D_h(g_{U_1})$ (Lemma 4.2; both queries have degree $\\le d$). If $b\\neq0$ keep $U_1$, else keep $U_2$; in the second case $D_h(g_{U_2})=D_h(g)-b\\neq0$. After $\\lceil\\log_2|U|\\rceil\\le\\lceil\\log_2N\\rceil$ rounds, i.e. at most $X$ queries, $U=\\{(i,j)\\}$ with $\\gamma_{ij}D_h(x_{ij})\\neq0$, so $(i,j)\\in D^\\rho\\times R^\\rho$ by the Claim.",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Put $d=(\\log n)^r$ and $e=r\\log n$; H(d) holds by §2. Take $K=\\lfloor e/2\\rfloor+1$, so $2(K-1)\\le e$ and $K>e/2$. Then $f_p^K<f_p^{e/2}=n^{-\\frac r2\\log(1/f_p)}\\le n^{-r}$ as soon as $\\log_2(1/f_p)\\ge 2$, i.e. $p^2\\ge 4(2p-1)$, i.e. $p^2-8p+4\\ge 0$, i.e. $p\\ge 4+2\\sqrt3\\approx 7.46$. Among primes this means $p\\ge 11$; at $p=7$, $1/f_7=49/13\\approx3.77<4$. With natural logarithms the condition is $1/f_p\\ge e^2\\approx 7.39$: $1/f_{13}=6.76$ falls short and $1/f_{17}\\approx 8.76$ does not. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " By linearity, $\\omega(gh)=\\sum_{i,m}u_iv_m\\,\\omega(x_im)$ and $\\omega(g)\\omega(h)=\\sum_{i,m}u_ia_iv_m\\,\\omega(m)$; subtract. The map $u\\mapsto u^{\\top}B$ is linear onto the row space of $B$, so $u^{\\top}B$ is uniform on that $R$-dimensional space. It is $0$ with probability $p^{-R}$; otherwise $u^{\\top}Bv$ is uniform on $\\mathbf F_p$ and is $0$ with probability $1/p$. Then substitute $R\\ge 2$ at $p=2$ ($\\tfrac12+\\tfrac12\\cdot\\tfrac14$) or $R\\ge 1$ at odd $p$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* For $2\\le d\\le n/2$, [K26, Cor. 4.2] constructs maps $L:S(n,d)\\to\\mathbf F_p$ satisfying conditions 1 and 2 of Definition 3.1; they are $\\mathbf F_p$-linear with $L(1)=1$ and vanish on $V(n,d)$ (designs). \"For $2\\le d\\le n/2$ let $\\Omega(n,d)$ be the set of all maps $\\omega\\in\\mathsf{Des}(n,d)$\" given by a restriction $\\rho$ with $n_\\rho=2d$ and $L\\in\\mathsf{Des}(n,d)^\\rho$, with $\\omega(g):=L(g^\\rho)$. **So everything below assumes $2\\le d\\le n/2$",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Apply Theorem 5.1 to the uniform distribution on $\\Omega(n,d)$ (nonempty by Corollary 4.2) to get a $(d,2(K-1))$-tree $T$ that misses a conflict pair with probability $\\le f_p^K$. Lemma 4.4 gives $T'$ of height $\\le 2(K-1)+Cd\\log n\\le e'$ that errs only where $T$ misses. Pad to $T''$ and apply Lemma 5.2. Finally $K\\ge(e'-Cd\\log n)/2\\ge (d\\log k-1-Cd\\log n)/2\\ge (d\\,n^\\delta-d(C\\log n+1))/2\\ge d\\,n^\\delta/4$, so $f_p^K\\le k^{-c_pd}$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " $K\\ge(e'-X+1)/2\\ge(d\\log k-X)/2$. (1) For $n\\ge4$, $\\lceil\\log_2(n(n+1))\\rceil\\le 3\\log_2n-1\\le\\log_2 k$ (for $n\\ge5$ because $\\log_2 n\\ge 2+\\log_2(1+1/n)$; $n=4$ by direct check; COMPUTED for $4\\le n\\le 2\\cdot10^5$ in `r1_param_checks.py`), so $X\\le 2\\log k$, $e'\\ge X$ for $d\\ge2$, and $K\\ge (d-2)\\log k/2$. (2) $X\\le 2\\log_2(n(n+1))+2\\le 4\\log_2(n+1)+2\\le\\log_2 k$, so $d\\log k-X\\ge(d-1)\\log k\\ge (d/2)\\log k$ and $K\\ge (d/4)\\log k$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* \"Let $\\ell\\ge 2$. Assume that for a $(d,e')$-tree $T'$ with $d=(\\log k)^{O(\\ell)}$ and $e'=O(\\log n)+O(d\\log n)=d(\\log k)$ it holds that: $\\mathrm{Prob}_{\\rho,P}[\\chi(P,\\rho)=1]\\ge k^{-O(1)}$ (3) … Then for all $n\\gg1$ any $F_\\ell(MOD_p)$-refutation of $\\neg\\mathcal{PHP}_n$ requires at least $k(n)$ steps.\" The estimate $e'\\le d\\log k$ uses \"$k\\ge n^3/2$ as any refutation of $\\neg\\mathcal{PHP}_n$ must use all polynomials $Q_{i_1,i_2;j}$\".",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Suppose $\\omega(x_J)=a^J$ for every squarefree $x_J$ with $|J|\\le d$. With Lemma 3.1, linearity and $\\omega(1)=1$, $\\omega$ agrees with evaluation at $a$ on all of $\\mathbf F_p^{\\le d}[\\bar x]$. Item 3 with $g=1$ gives $f(a)=\\omega(f)=0$ for every axiom of degree $\\le d$, contradicting H(d). So there is an inclusion-minimal $I$, $|I|\\le d$, with $\\delta:=\\omega(x_I)-a^I\\neq 0$. Since $\\omega(1)=1$ and $\\omega(x_i)=a_i$, $|I|\\ge 2$.",
+      "occurrences": 1,
+      "reason": "Case split inside Lemma 3.2 proof"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- Off-diagonal ($i\\ne j$): $i\\in I\\setminus j$, so $x_ix_{I\\setminus j}=x_i^2x_{I\\setminus\\{i,j\\}}$, which has degree $|I|\\le d$. By Lemma 3.1 and minimality, $\\omega(x_ix_{I\\setminus j})=\\omega(x_{I\\setminus j})=a^{I\\setminus j}$. Hence $B(i,x_{I\\setminus j})=(1-a_i)\\,a^{I\\setminus j}$. This is $0$, because $a_i$ divides $a^{I\\setminus j}$ and $a_i(1-a_i)=0$.",
+      "occurrences": 1,
+      "reason": "Matrix minor cases inside Lemma 3.2 proof"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* A path $P$ runs from the root to a leaf; $A(P)$ is the set of all $g-a$ such that $g=?$ is queried on $P$ and $P$ follows the edge $g=a$; $W(P):=\\mathrm{Span}(V(n,d)\\cup A(P))$. $\\chi(P,\\rho)=1$ iff $\\mathrm{lab}(P)\\notin D^\\rho\\times R^\\rho$ and $1\\notin\\mathrm{Span}(W(P)^\\rho)$. \"$T'$ errs on $\\omega=(\\rho,L)$\" means $T'(\\omega)\\notin D^\\rho\\times R^\\rho$.",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* \"Let $T$ be a $(d,e)$-tree over $S(n,d)$. Then there is $(d,e')$-tree $T'$ with $e'\\le e+O(d\\log n)$ such that for any $\\omega=(\\rho,L)\\in\\Omega(n,d)$ if $T(\\omega)$ is a conflict pair for $\\omega$ then $T'(\\omega)$ is a pair $(i,j)\\in D^\\rho\\times R^\\rho$.\" (The proof is only sketched in [K26], by a binary search, with a reference.)",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "[K26] works with $\\neg\\mathcal{PHP}_n$: $n+1$ pigeons, $n$ holes, variables $x_{ij}$ with $i\\in[n+1]$, $j\\in[n]$, so $N:=n(n+1)$ variables, and trees over $S(n,d):=\\mathbf F_p^{\\le d}[\\mathrm{Var}(\\neg\\mathcal{PHP}_n)]$ (CITED). The relevant definitions and statements, as extracted (CITED; to be checked verbatim):",
+      "occurrences": 1,
+      "reason": "CITED setup from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Let $K$ be least with $f_p^K<1/S$. Theorem 5.1 (uniform $\\mu$ on a candidate $\\Omega$) gives a tree with miss probability $<1/S$, so it remains to check $2(K-1)\\le h+\\log S$. Minimality gives $f_p^{K-1}\\ge 1/S$, so $2(K-1)\\le \\dfrac{2}{\\log(1/f_p)}\\log S$. On the other side,",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Primary-source dependency (`CITED` / `OPEN`):** all [K24] and [K26] consequences below are conditional on the `CITED` quotations extracted from arXiv `2301.10617v3` and `2609.35927v2`; verbatim reconciliation against the LaTeX source and the published *Proc. AMS*",
+      "occurrences": 1,
+      "reason": "Primary-source dependency disclosure in abstract"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "The comparison was also checked with rigorous rational bounds for every prime $p<120$, every $S\\le 4999$, and $S=2^t$ for $t$ up to $196$ ($155{,}490$ exact cases), with no failure; $S=1$ is trivial ($K=1$, height $0$) (COMPUTED",
+      "occurrences": 1,
+      "reason": "Stage 4 summary sentence"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Fix $\\omega=(\\rho,L)\\in\\Omega(n,d)$ and $h$ with $\\deg h\\le d-1$. For linear $g$ (no constant term) put $D_h(g):=\\omega(gh)-\\omega(g)\\omega(h)$. By items 1–2 of Definition 2.1, $D_h$ is $\\mathbf F_p$-linear in $g$.",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* \"Assume that every path in $T'$ has the length $e'$. Then $\\mathrm{Prob}_\\omega[T'\\text{ errs on }\\omega]\\ge\\mathrm{Prob}_{\\rho,P}[\\chi(P,\\rho)=1]$\", with $\\omega,\\rho$ and the path $P$ of $T'$ chosen uniformly.",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "* \"Let $(h,\\mathcal E,L)$ be an ENS- or UENS-refutation of $\\mathcal F$ of degree $d$. Let $S:=|\\mathcal E|$ and assume $e^{h/p}\\ge 2S^2$. Then there is no $(d,h+\\log S,S^{-1})$ pseudo-solution of $\\mathcal F$.\"",
+      "occurrences": 1,
+      "reason": "Verbatim CITED quotation of Krajicek [K24, Thm 3.2]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " If $\\mu=x_i^2\\mu'$ with $\\deg\\mu'\\le d-2$, then $\\deg((x_i^2-x_i)\\mu')\\le d$, so $\\omega(x_i^2\\mu')=\\omega(x_i\\mu')$ by item 3 with $g=\\mu'$. Induct on $\\deg\\mu-\\deg\\mathrm{ml}(\\mu)$. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Fix a degree-$d$ design $\\omega$, $d\\ge 2$. Put $a_i=\\omega(x_i)$. Let $\\mathcal M$ be the set of squarefree monomials of degree $1,\\dots,d-1$, and define the $n\\times|\\mathcal M|$ matrix",
+      "occurrences": 1,
+      "reason": "Notation setup for defect matrix"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " *Case 1: some $a_i\\notin\\{0,1\\}$* (possible only for odd $p$). The column $m=x_i$ lies in $\\mathcal M$ since $d\\ge 2$, and by Lemma 3.1 $B(i,x_i)=\\omega(x_i^2)-a_i^2=a_i-a_i^2\\neq 0$.",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "This note does not bear on whether $\\mathrm{AC}^0[p]$-Frege lower bounds hold; it examines one sufficient condition for them.",
+      "occurrences": 1,
+      "reason": "Abstract scope closing sentence"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- Diagonal ($i=j$): $B(i,x_{I\\setminus i})=\\omega(x_I)-a_i\\,\\omega(x_{I\\setminus i})=\\omega(x_I)-a^I=\\delta$, by minimality.",
+      "occurrences": 1,
+      "reason": "Matrix minor cases inside Lemma 3.2 proof"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Consequences (`PROVED`, conditional on the `CITED` statements as quoted from arXiv `2301.10617v3` and `2609.35927v2`):",
+      "occurrences": 1,
+      "reason": "Abstract lead-in phrase for anchored consequence list"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Propositions C, C': Thm 6.1 of [K26], trees with error k^-Omega(d) — PROVED given CITED Lemma 5.2 (and 4.4 for C)",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "So this $|I|\\times|I|$ minor equals $\\delta\\cdot\\mathrm{Id}$, and $\\operatorname{rank}B\\ge|I|\\ge 2$. $\\square$",
+      "occurrences": 1,
+      "reason": "Concluding line of Lemma 3.2 proof"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "$$B(i,m)\\;=\\;\\omega(x_i m)-a_i\\,\\omega(m),\\qquad 1\\le i\\le n,\\ m\\in\\mathcal M .$$",
+      "occurrences": 1,
+      "reason": "Defect matrix equation definition"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Theorem 5.1: height 2(K-1), miss prob <= f_p^K, any distribution — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Every statement carries one label: PROVED (written proof given here)",
+      "occurrences": 1,
+      "reason": "Evidence status legend"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "A line-by-line comparison with the published version is outstanding.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Theorem A: no pseudo-solution at Thm 3.2 parameters, all p — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Corollary B: Problem 3.5 negative for p >= 11 — PROVED; p <= 7 OPEN",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Lemma 4.1: one test survives w.p. 1/p + (1-1/p)p^-R — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(PROVED, using the CITED extension property of [K24, §2])",
+      "occurrences": 1,
+      "reason": "Remark on automatic H(d)"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "published Proc. AMS text of [K24] was **not** checked",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Lemma 3.2: rank B >= 2 (F2), >= 1 (odd p) — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "published Proc. AMS text of [K24] was not checked.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "one route to $\\mathrm{AC}^0[p]$-Frege lower bounds",
+      "occurrences": 1,
+      "reason": "Scope sentence in Section 7"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Lemma 4.2: two adaptive queries per test — PROVED",
+      "occurrences": 1,
+      "reason": "Mermaid overview diagram label"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "ECCC TR23-007 and PAMS texts were not checked",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "REPORT.md",
+      "match": " Items 1 and 2 of Definition 2.1. $\\square$",
+      "occurrences": 1,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "compiled 2026-10-04; not peer reviewed",
+      "occurrences": 1,
+      "reason": "Disclaimer for informal TomzxCode repo"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Theorem 2.4 ([K24, Thm 3.2], CITED)",
+      "occurrences": 1,
+      "reason": "Verbatim CITED quotation of Krajicek [K24, Thm 3.2]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **Corollary 4.2 and Definition 4.3",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "published text not checked directly.",
+      "occurrences": 1,
+      "reason": "Pinned negative verification disclosure"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "It is an obstruction to one method.",
+      "occurrences": 1,
+      "reason": "Scope sentence in Section 1"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "The note has not been refereed.",
+      "occurrences": 1,
+      "reason": "Peer-review status disclosure"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(CITED/PROVED) For Problem 2.5",
+      "occurrences": 1,
+      "reason": "Remark on H(d) for Problem 3.5"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "*Case 2: all $a_i\\in\\{0,1\\}$",
+      "occurrences": 1,
+      "reason": "Case split inside Lemma 3.2 proof"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Reading of the quantifier",
+      "occurrences": 1,
+      "reason": "Expository quantifier discussion following Remark 6.5"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "### Theorem 6.1 of [K26]",
+      "occurrences": 1,
+      "reason": "Subsection heading referencing [K26, Thm 6.1]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(PROVED) H(d) is needed.",
+      "occurrences": 1,
+      "reason": "Remark on H(d) necessity"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **Theorem 6.1",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "*Binary search",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **Lemma 4.4",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **Lemma 5.2",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "*Parameters",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **Paths",
+      "occurrences": 1,
+      "reason": "Verbatim CITED definitions and lemmas extracted from [K26]"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "*Proof",
+      "occurrences": 13,
+      "reason": "Written mathematical proof steps for anchored lemmas/theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "*Tree",
+      "occurrences": 1,
+      "reason": "Written proof steps for Proposition C'"
+    },
+    {
+      "file": "CITATION.cff",
+      "match": "published Proc. AMS text",
+      "occurrences": 1,
+      "reason": "Reference to Krajicek's published Proc. AMS 2024 article"
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "GCY proves the existence (by averaging over the distribution, not an efficient uniform construction) of deterministic adaptive search trees $T_\\mu$ finding conflict pairs for *any* distribution $\\mu$ on designs under hypothesis H(d) (which is a proved consequence of the extension property in the setting of [K24, Thm 3.2] when $d\\ge 2$), while crediting the tensor (multiplication) test from Hadamard-code PCPs (`CITED`) and Krajíček's framework [K24, K26]. GCY proved the defect-matrix rank lower bound (Lemma 3.2, with the rank-$2$ floor over $\\mathbf F_2$ making the comparison with [K24, Thm 3.2] close; Remark 6.3), Theorem A (no pseudo-solutions at [K24, Thm 3.2] parameters for any prime $p$), Corollary B (negative answer to [K24, Problem 3.5] for $p\\ge 11$ base 2, $p\\ge 17$ natural log), and Propositions C and C$'$ ($k^{-\\Omega(d)}$-error trees over $\\neg\\mathcal{PHP}_n$ via binary-search extraction).",
+      "occurrences": 1,
+      "reason": "Introduction summary of GCY rank-floor, search-tree, and parameter-exclusion theorems"
+    },
+    {
+      "file": "REPORT.md",
+      "match": "GCY proves the existence (by averaging over the distribution, not an efficient uniform construction) of deterministic adaptive search trees $T_\\mu$ finding conflict pairs for *any* distribution $\\mu$ on designs under hypothesis H(d) (which is a proved consequence of the extension property in the setting of [K24, Thm 3.2] when $d\\ge 2$), while crediting the tensor (multiplication) test from Hadamard-code PCPs (`CITED`) and Krajíček's framework [K24, K26]. GCY proved the defect-matrix rank lower bound (Lemma 3.2, with the rank-$2$ floor over $\\mathbf F_2$ making the comparison with [K24, Thm 3.2] close; Remark 6.3), Theorem A (no pseudo-solutions at [K24, Thm 3.2] parameters for any prime $p$), Corollary B (negative answer to [K24, Problem 3.5] for $p\\ge 11$ base 2, $p\\ge 17$ natural log), and Propositions C and C$'$ ($k^{-\\Omega(d)}$-error trees over $\\neg\\mathcal{PHP}_n$ via binary-search extraction).",
+      "occurrences": 1,
+      "reason": "Introduction summary of GCY rank-floor, search-tree, and parameter-exclusion theorems"
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "Crediting Kraj\\'{\\i}\\v{c}ek's framework [K24, K26] and the tensor (multiplication) test from Hadamard-code PCPs [ALMSS98, AB09], GCY proves the existence (by averaging over the distribution, not an efficient uniform construction) of deterministic adaptive search trees $T_\\mu$ that find conflict pairs for any distribution $\\mu$ on designs under hypothesis $H(d)$ (a proved consequence of the extension property in [K24, Thm.~3.2] when $d \\ge 2$). GCY proved the defect-matrix rank-$2$ floor over $\\F_2$ and rank-$1$ floor over odd $\\F_p$ (Lemma~\\ref{lem:rank}, closing $p=2$ against [K24, Thm.~3.2]), Theorem~\\ref{thm:A} (excluding pseudo-solutions at [K24, Thm.~3.2] parameters for every prime $p$), Corollary~\\ref{cor:B} (negative answer to [K24, Problem~3.5] for $p \\ge 11$ base~2, $p \\ge 17$ base~$e$), and Proposition~\\ref{prop:Cprime} ($k^{-\\Omega(d)}$-error trees over $\\neg\\PHP_n$ via binary-search extraction).",
+      "occurrences": 1,
+      "reason": "Introduction summary of GCY theorems and upstream Tensor Test credit in LaTeX source"
+    },
+    {
+      "file": "README.md",
+      "match": "and the randomized test step invokes the tensor test from Hadamard-code PCPs (`CITED`).",
+      "occurrences": 1,
+      "reason": "Tensor test attribution in README"
+    },
+    {
+      "file": "README.md",
+      "match": "Under the axiom-unsolvability hypothesis $H(d)$ ($d \\ge 2$), GCY proved the defect-matrix rank floor ($\\operatorname{rank}_{\\mathbf{F}_2} B \\ge 2$ and $\\operatorname{rank}_{\\mathbf{F}_p} B \\ge 1$ for odd $p$, sharp for every odd prime $p$ via the general rank-1 witness of Lemma 3.3a and over $\\mathbf{F}_3$ in Example 3.3), proved exact adaptive 2-query survival bounds ($",
+      "occurrences": 1,
+      "reason": "GCY original mathematical contributions in README (split around anchored claim spans)"
+    },
+    {
+      "file": "README.md",
+      "match": "$, $f_p = (2p-1)/p^2$, nonzero-sampling formula $1 - \\frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)}$ specializing to $(p^{r-1}-1)/(p^r-1)$ on local $r \\times r$ minors while minor localization stays `OPEN`, design-specific $f(\\omega) \\le 1/p + (1-1/p)p^{-|I|}$ when all degree-1 moments $a_i \\in \\{0,1\\}$), ruled out pseudo-solutions at `[K24, Thm 3.2]` parameters for every prime $p$, answered `[K24, Problem 3.5]` negatively (conditional on the `CITED` formulation and definitions) for $p \\ge 11$ (base-2) and $p \\ge 17$ (natural log), and proved the existence (by averaging over the design distribution, not an efficient uniform construction) of $(d, e')$-trees over $\\neg\\mathcal{PHP}_n$ with $k^{-\\Omega(d)}$ error for `[K26, Thm 6.1]` (while proving trivial constant-query trees refute a literal \"every tree\" reading of `[K26, Thm 6.1(3)]`).",
+      "occurrences": 1,
+      "reason": "GCY original mathematical contributions in README (split around anchored claim spans)"
+    },
+    {
+      "file": "README.md",
+      "match": "(rejecting `.pyc`/`__pycache__`)",
+      "reason": "Archive hygiene check description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "via `scripts/gcy_claims.py` v2.5 and `scripts/gcy_receipts.py` v1.2",
+      "reason": "Claim verifier version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Verification hardening (`r3.3`, `B13-R13` / `P92-R18-01`): sole supported command is `python3 -B -O -I -S verify.py` on a clean interpreter, with entry-flag enforcement exiting `3` on missing `-I` or `-S`, rebuilt environment-independent `PYTHONPATH` / startup-hook control (`P29`), new entry-flag exit-`3` control (`P30`), updated threat-model scope boundary, recompiled 6-page PDF, and updated `FINDINGS-CLOSURE.md`.",
+      "reason": "B13-R13 / Round 18 version note in README",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Verification hardening (`r3.3`, `B13-R13` / `P92-R18-01`): sole supported command is `python3 -B -O -I -S verify.py` on a clean interpreter, with entry-flag enforcement exiting `3` on missing `-I` or `-S`, rebuilt environment-independent `PYTHONPATH` / startup-hook control (`P29`), new entry-flag exit-`3` control (`P30`), updated threat-model scope boundary, recompiled 6-page PDF, and updated `FINDINGS-CLOSURE.md`.",
+      "reason": "B13-R13 / Round 18 version note in MANUSCRIPT",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Verification hardening (`r3.3`, `B13-R13` / `P92-R18-01`): sole supported command is `python3 -B -O -I -S verify.py` on a clean interpreter, with entry-flag enforcement exiting `3` on missing `-I` or `-S`, rebuilt environment-independent `PYTHONPATH` / startup-hook control (`P29`), new entry-flag exit-`3` control (`P30`), updated threat-model scope boundary, recompiled 6-page PDF, and updated `FINDINGS-CLOSURE.md`.",
+      "reason": "B13-R13 / Round 18 version note in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Separately, Lemma 3.3a establishes a general rank-$1$ witness for every odd prime $p$, and Lemma 4.1a / Remark 4.1b record the exact nonzero-sampling formula $1-\\frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)}$, reducing to $(p^{r-1}-1)/(p^r-1)$ on a known local $r\\times r$ minor, while sub-linear localization of an unknown minor remains `OPEN`.",
+      "reason": "Abstract summary of Lemma 3.3a, Lemma 4.1a, Remark 4.1b, and OPEN localization",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Separately, Lemma 3.3a establishes a general rank-$1$ witness for every odd prime $p$, and Lemma 4.1a / Remark 4.1b record the exact nonzero-sampling formula $1-\\frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)}$, reducing to $(p^{r-1}-1)/(p^r-1)$ on a known local $r\\times r$ minor, while sub-linear localization of an unknown minor remains `OPEN`.",
+      "reason": "Abstract summary of Lemma 3.3a, Lemma 4.1a, Remark 4.1b, and OPEN localization",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Lemma 3.3a below extends this sharpness construction to every odd prime $p$.",
+      "reason": "Cross-reference to Lemma 3.3a",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Lemma 3.3a below extends this sharpness construction to every odd prime $p$.",
+      "reason": "Cross-reference to Lemma 3.3a",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**Lemma 3.3a (general odd-prime rank-one witness; PROVED, COMPUTED for odd $3 \\le p \\le 19$):** For every odd prime $p$ and every $a \\in \\{2,\\dots,p-1\\}$, take variables $x, y$, $d = 2$, and the axiom $f(x,y) = xy - (a+1)y + 1$ together with $x^2 - x$ and $y^2 - y$ over $\\mathbf F_p$. Then $H(2)$ holds, and the degree-$2$ design determined by $\\omega(x) = a$, $\\omega(y) = 1$, and $\\omega(xy) = a$ satisfies $\\omega(f) = 0$ and has defect matrix $B = \\bigl(\\begin{smallmatrix}a(1-a) & 0\\\\ 0 & 0\\end{smallmatrix}\\bigr)$ of rank $1$. Hence $\\operatorname{rank}_{\\mathbf F_p} B \\ge 1$ is sharp for every odd prime $p$ (yielding $p - 2$ explicit system/design witness pairs per odd prime as $a$ varies).",
+      "reason": "Lemma 3.3a general odd-prime rank-one witness statement",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Lemma 3.3a (general odd-prime rank-one witness; PROVED, COMPUTED for odd $3 \\le p \\le 19$):** For every odd prime $p$ and every $a \\in \\{2,\\dots,p-1\\}$, take variables $x, y$, $d = 2$, and the axiom $f(x,y) = xy - (a+1)y + 1$ together with $x^2 - x$ and $y^2 - y$ over $\\mathbf F_p$. Then $H(2)$ holds, and the degree-$2$ design determined by $\\omega(x) = a$, $\\omega(y) = 1$, and $\\omega(xy) = a$ satisfies $\\omega(f) = 0$ and has defect matrix $B = \\bigl(\\begin{smallmatrix}a(1-a) & 0\\\\ 0 & 0\\end{smallmatrix}\\bigr)$ of rank $1$. Hence $\\operatorname{rank}_{\\mathbf F_p} B \\ge 1$ is sharp for every odd prime $p$ (yielding $p - 2$ explicit system/design witness pairs per odd prime as $a$ varies).",
+      "reason": "Lemma 3.3a general odd-prime rank-one witness statement",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "On $(x,y) \\in \\{0,1\\}^2$, $f$ takes the values $f(0,0) = 1$, $f(1,0) = 1$, $f(0,1) = -a$, and $f(1,1) = 1 - a$, all nonzero modulo $p$ because $a \\in \\{2,\\dots,p-1\\}$; hence $H(2)$ holds. Over the $d = 2$ monomials with Boolean reduction $x^2=x$, $y^2=y$, any choice of $(\\omega(x),\\omega(y),\\omega(xy))$ with $\\omega(xy) = (a+1)\\omega(y) - 1$ defines a valid degree-$2$ design annihilating $f(x,y)g$ (for $\\deg g = 0$) and $(x^2-x)$, $(y^2-y)$. Taking $\\omega(x)=a$, $\\omega(y)=1$, $\\omega(xy)=a$ gives $\\omega(f) = a - (a+1) + 1 = 0$, off-diagonal entry $\\omega(xy)-ab = a - a\\cdot 1 = 0$, bottom-right diagonal entry $1 - 1^2 = 0$, and top-left diagonal entry $a - a^2 = a(1-a) \\not\\equiv 0 \\pmod p$. Thus $\\operatorname{rank}_{\\mathbf F_p} B = 1$. (`COMPUTED` across all $p \\in \\{3,5,7,11,13,17,19\\}$ in `scripts/verify_bundle.py` Stage 3) $\\square$",
+      "reason": "Lemma 3.3a proof and Stage 3 check citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "On $(x,y) \\in \\{0,1\\}^2$, $f$ takes the values $f(0,0) = 1$, $f(1,0) = 1$, $f(0,1) = -a$, and $f(1,1) = 1 - a$, all nonzero modulo $p$ because $a \\in \\{2,\\dots,p-1\\}$; hence $H(2)$ holds. Over the $d = 2$ monomials with Boolean reduction $x^2=x$, $y^2=y$, any choice of $(\\omega(x),\\omega(y),\\omega(xy))$ with $\\omega(xy) = (a+1)\\omega(y) - 1$ defines a valid degree-$2$ design annihilating $f(x,y)g$ (for $\\deg g = 0$) and $(x^2-x)$, $(y^2-y)$. Taking $\\omega(x)=a$, $\\omega(y)=1$, $\\omega(xy)=a$ gives $\\omega(f) = a - (a+1) + 1 = 0$, off-diagonal entry $\\omega(xy)-ab = a - a\\cdot 1 = 0$, bottom-right diagonal entry $1 - 1^2 = 0$, and top-left diagonal entry $a - a^2 = a(1-a) \\not\\equiv 0 \\pmod p$. Thus $\\operatorname{rank}_{\\mathbf F_p} B = 1$. (`COMPUTED` across all $p \\in \\{3,5,7,11,13,17,19\\}$ in `scripts/verify_bundle.py` Stage 3) $\\square$",
+      "reason": "Lemma 3.3a proof and Stage 3 check citation",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "**Lemma 4.1a (exact nonzero-sampling survival formula; PROVED, COMPUTED):** Let $B \\in \\mathbf F_p^{n \\times m}$ have rank $r = \\operatorname{rank}_{\\mathbf F_p} B \\ge 1$. When $u \\in \\mathbf F_p^n \\setminus \\{0\\}$ and $v \\in \\mathbf F_p^m \\setminus \\{0\\}$ are sampled uniformly and independently over nonzero vectors,\n$$\\Pr_{u\\neq 0,\\,v\\neq 0}\\big[u^{\\top}Bv=0\\big]\\ =\\ 1 - \\frac{(p^n - p^{n-r})(p^m - p^{m-1})}{(p^n - 1)(p^m - 1)}.$$\nIn particular, on a square full-rank $r \\times r$ matrix ($n = m = r$), the nonzero-sampling survival probability simplifies to $(p^{r-1} - 1)/(p^r - 1)$ (giving $0$ for $r = 1$, $1/3 < 5/8$ for $p = 2, r = 2$, and $1/4 < 5/9$ for $p = 3, r = 2$).",
+      "reason": "Lemma 4.1a exact nonzero-sampling survival statement",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Lemma 4.1a (exact nonzero-sampling survival formula; PROVED, COMPUTED):** Let $B \\in \\mathbf F_p^{n \\times m}$ have rank $r = \\operatorname{rank}_{\\mathbf F_p} B \\ge 1$. When $u \\in \\mathbf F_p^n \\setminus \\{0\\}$ and $v \\in \\mathbf F_p^m \\setminus \\{0\\}$ are sampled uniformly and independently over nonzero vectors,\n$$\\Pr_{u\\neq 0,\\,v\\neq 0}\\big[u^{\\top}Bv=0\\big]\\ =\\ 1 - \\frac{(p^n - p^{n-r})(p^m - p^{m-1})}{(p^n - 1)(p^m - 1)}.$$\nIn particular, on a square full-rank $r \\times r$ matrix ($n = m = r$), the nonzero-sampling survival probability simplifies to $(p^{r-1} - 1)/(p^r - 1)$ (giving $0$ for $r = 1$, $1/3 < 5/8$ for $p = 2, r = 2$, and $1/4 < 5/9$ for $p = 3, r = 2$).",
+      "reason": "Lemma 4.1a exact nonzero-sampling survival statement",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Among the $p^n - 1$ nonzero vectors $u \\in \\mathbf F_p^n \\setminus \\{0\\}$, the condition $u^{\\top} B = 0$ cuts out a subspace of dimension $n - r$ (containing $0$), leaving exactly $p^n - p^{n-r}$ vectors $u \\neq 0$ with $w := u^{\\top} B \\neq 0$. For each such nonzero $w \\in \\mathbf F_p^m \\setminus \\{0\\}$, the linear map $v \\mapsto w^{\\top} v$ has kernel of size $p^{m-1}$ (which contains $0$), so exactly $p^m - p^{m-1}$ nonzero vectors $v \\in \\mathbf F_p^m \\setminus \\{0\\}$ satisfy $w^{\\top} v \\neq 0$. Dividing by $(p^n - 1)(p^m - 1)$ and subtracting from $1$ gives the stated formula; substituting $n = m = r$ cancels $(p^r - 1)$ and yields $1 - (p^r - p^{r-1})/(p^r - 1) = (p^{r-1} - 1)/(p^r - 1)$. (`COMPUTED` by exact enumeration across finite rectangular and full-rank cases in `scripts/verify_bundle.py` Stage 1) $\\square$\n\n**Remark 4.1b (local minor test vs `OPEN` localization):** If a fixed $r \\times r$ invertible submatrix (minor) of $B$ is known in advance (e.g., the $1 \\times 1$ entry of Lemma 3.2 Case 1 or the $|I| \\times |I|$ diagonal minor $\\delta \\cdot \\mathrm{Id}$ of Case 2) and nonzero test vectors $(u, v)$ are restricted to its rows and columns, Lemma 4.1a gives exact two-query miss probability $(p^{r-1}-1)/(p^r-1)$ ($0$ for $r=1$, $1/3$ for $p=2, r=2$). Because the support of the invertible minor varies with an unknown design $\\omega$, the distribution-dependent deterministic trees $T_\\mu$ ($\\forall\\mu\\,\\exists T_\\mu$, Theorem 5.1) still sample globally over all coordinates; whether sub-linear variable/minor localization across arbitrary unknown distributions $\\mu$ can sharpen Theorem A or Corollary B remains `OPEN`.",
+      "reason": "Lemma 4.1a proof and Remark 4.1b local minor vs OPEN localization",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Among the $p^n - 1$ nonzero vectors $u \\in \\mathbf F_p^n \\setminus \\{0\\}$, the condition $u^{\\top} B = 0$ cuts out a subspace of dimension $n - r$ (containing $0$), leaving exactly $p^n - p^{n-r}$ vectors $u \\neq 0$ with $w := u^{\\top} B \\neq 0$. For each such nonzero $w \\in \\mathbf F_p^m \\setminus \\{0\\}$, the linear map $v \\mapsto w^{\\top} v$ has kernel of size $p^{m-1}$ (which contains $0$), so exactly $p^m - p^{m-1}$ nonzero vectors $v \\in \\mathbf F_p^m \\setminus \\{0\\}$ satisfy $w^{\\top} v \\neq 0$. Dividing by $(p^n - 1)(p^m - 1)$ and subtracting from $1$ gives the stated formula; substituting $n = m = r$ cancels $(p^r - 1)$ and yields $1 - (p^r - p^{r-1})/(p^r - 1) = (p^{r-1} - 1)/(p^r - 1)$. (`COMPUTED` by exact enumeration across finite rectangular and full-rank cases in `scripts/verify_bundle.py` Stage 1) $\\square$\n\n**Remark 4.1b (local minor test vs `OPEN` localization):** If a fixed $r \\times r$ invertible submatrix (minor) of $B$ is known in advance (e.g., the $1 \\times 1$ entry of Lemma 3.2 Case 1 or the $|I| \\times |I|$ diagonal minor $\\delta \\cdot \\mathrm{Id}$ of Case 2) and nonzero test vectors $(u, v)$ are restricted to its rows and columns, Lemma 4.1a gives exact two-query miss probability $(p^{r-1}-1)/(p^r-1)$ ($0$ for $r=1$, $1/3$ for $p=2, r=2$). Because the support of the invertible minor varies with an unknown design $\\omega$, the distribution-dependent deterministic trees $T_\\mu$ ($\\forall\\mu\\,\\exists T_\\mu$, Theorem 5.1) still sample globally over all coordinates; whether sub-linear variable/minor localization across arbitrary unknown distributions $\\mu$ can sharpen Theorem A or Corollary B remains `OPEN`.",
+      "reason": "Lemma 4.1a proof and Remark 4.1b local minor vs OPEN localization",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "Separately, Lemma~\\ref{lem:oddwitness} gives a general rank-$1$ witness over $\\F_p$ for every odd prime $p$, and Lemma~\\ref{lem:nonzero} and Remark~\\ref{rem:localminor} establish the exact nonzero-sampling formula $1 - \\frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)}$ specializing to $(p^{r-1}-1)/(p^r-1)$ on a known $r\\times r$ minor, while sub-linear localization of an unknown minor remains \\texttt{OPEN}.",
+      "reason": "TeX abstract summary of Lemma 3.3a, Lemma 4.1a, Remark 4.1b, and OPEN localization",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "Lemma~\\ref{lem:oddwitness} extends this sharpness construction to every odd prime $p$.",
+      "reason": "TeX cross-reference to Lemma lem:oddwitness",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "\\begin{lemma}[General odd-prime rank-one witness; \\texttt{PROVED}, \\texttt{COMPUTED} for $3\\le p\\le 19$]\\label{lem:oddwitness}\nFor every odd prime $p$ and every $a \\in \\{2,\\dots,p-1\\}$, take variables $x,y$, $d=2$, and the axiom $f(x,y)=xy-(a+1)y+1$ (plus $x^2-x$, $y^2-y$) over $\\F_p$. Then $H(2)$ holds, and the design $\\omega(x)=a$, $\\omega(y)=1$, $\\omega(xy)=a$ satisfies $\\omega(f)=0$ and has defect matrix $B = \\bigl(\\begin{smallmatrix}a(1-a) & 0\\\\ 0 & 0\\end{smallmatrix}\\bigr)$ of rank~$1$ ($p-2$ explicit system/design witness pairs per odd prime as $a$ varies).\n\\end{lemma}\n\\begin{proof}\nOn $\\{0,1\\}^2$, $f$ evaluates to $1,1,-a,1-a \\not\\equiv 0 \\pmod p$ since $a\\in\\{2,\\dots,p-1\\}$, so $H(2)$ holds. Substituting $\\omega(x)=a$, $\\omega(y)=1$, $\\omega(xy)=a$ gives $\\omega(f)=a-(a+1)+1=0$, $\\omega(xy)-ab=0$, $b-b^2=0$, and $a-a^2=a(1-a)\\not\\equiv 0\\pmod p$. Verified in exact arithmetic for $p\\in\\{3,5,7,11,13,17,19\\}$ in \\code{scripts/verify_bundle.py} Stage~3.\n\\end{proof}",
+      "reason": "TeX statement and proof of general odd-prime witness Lemma lem:oddwitness",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "\\begin{lemma}[Exact nonzero-sampling survival; \\texttt{PROVED}, \\texttt{COMPUTED}]\\label{lem:nonzero}\nLet $B \\in \\F_p^{n\\times m}$ have rank $r \\ge 1$. When $u\\in\\F_p^n\\setminus\\{0\\}$ and $v\\in\\F_p^m\\setminus\\{0\\}$ are uniform nonzero,\n\\[\n\\Pr_{u\\ne 0,\\,v\\ne 0}\\bigl[u^\\top B v = 0\\bigr] = 1 - \\frac{(p^n-p^{n-r})(p^m-p^{m-1})}{(p^n-1)(p^m-1)},\n\\]\nspecializing on a square full-rank $r\\times r$ matrix ($n=m=r$) to $(p^{r-1}-1)/(p^r-1)$ ($0$ for $r=1$, $1/3$ for $p=2,r=2$, $1/4$ for $p=3,r=2$).\n\\end{lemma}\n\\begin{proof}\nAmong the $p^n-1$ nonzero vectors $u$, $u^\\top B = 0$ cuts out a subspace of dimension $n-r$, leaving $p^n-p^{n-r}$ vectors $u$ with $w:=u^\\top B \\ne 0$; for each such $w$, $\\ker(v\\mapsto w^\\top v)$ has size $p^{m-1}$, leaving $p^m-p^{m-1}$ nonzero $v$ with $w^\\top v\\ne 0$. Verified by exact enumeration in \\code{scripts/verify_bundle.py} Stage~1.\n\\end{proof}\n\n\\begin{remark}[Local minor test vs \\texttt{OPEN} localization; \\texttt{PROVED}]\\label{rem:localminor}\nRestricting nonzero sampling to a fixed $r\\times r$ invertible minor of $B$ yields exact miss probability $(p^{r-1}-1)/(p^r-1)$ ($0$ on a $1\\times 1$ minor). Because the invertible minor varies with an unknown design $\\omega$, the distribution-dependent deterministic trees $T_\\mu$ ($\\forall\\mu\\,\\exists T_\\mu$, Theorem~\\ref{thm:tree}) still sample globally; whether sub-linear minor localization across unknown distributions can improve Theorem~\\ref{thm:A} or Corollary~\\ref{cor:B} remains \\texttt{OPEN}.\n\\end{remark}",
+      "reason": "TeX statements and proof of nonzero-sampling survival and local minor remark",
+      "occurrences": 1
+    },
+    {
+      "file": "REVIEW-ALLOWLIST.md",
+      "match": "the published *Proc. AMS*",
+      "reason": "Quoted upstream Proc. AMS bibliographic phrase in signed-off allowlist entry",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "trust-root SHA-256 digests",
+      "reason": "Offline verification SHA-256 description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "trust-root SHA-256 pinning",
+      "reason": "PDF verification boundary SHA-256 description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "obtain the external archive SHA-256 digest from a trusted channel (the Zenodo record or sidecar) and check the downloaded archive against it, because `verify.py` resides inside the archive and root cannot authenticate itself.",
+      "reason": "Trusted-channel external archive checksum reminder in Offline Verification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "refuse direct execution before imports with exit 2",
+      "reason": "B13-R9.4 single authenticated entrypoint exit code note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "single-link regular files (`st_nlink == 1`)",
+      "reason": "B13-R9.2 link-count check reference",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Quantifier order for Theorem 5.1: $\\forall\\mu\\,\\exists T_\\mu$ (existence by averaging, not efficient uniform construction; the deterministic tree $T_\\mu$ may depend on the distribution $\\mu$).",
+      "reason": "P92-R14-06 quantifier order note in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "enforces exact canonical `SHA256SUMS.txt` grammar (`B13-R10.3`: LF only, lowercase 64-hex, two spaces, sorted unique canonical paths, no tabs/`*`/`./`/trailing spaces)",
+      "reason": "B13-R10.3 exact manifest grammar description in README",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "with endpoint tree snapshot invariance (identical paths, directories, and file hashes before and after the run; transient writes during the run are not monitored)",
+      "reason": "B13-R9.5 / P92-R15-04 endpoint snapshot qualification in TeX verification summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Threat model (`B13-R13`):** **In scope:** a clean Python 3 interpreter (tested on Python `3.13` and `3.14`) invoked with `-B -O -I -S` (sole supported command: `python3 -B -O -I -S verify.py`), together with verifying the external archive SHA-256 digest obtained from a trusted channel (the Zenodo record or sidecar), because root cannot authenticate itself. **Out of scope:** invocation without `-I -S` and a modified interpreter. Startup hooks (including `sitecustomize.py`, `usercustomize.py`, and `site-packages` `.pth` files) are only excluded when `-S` is given with `-I`. If `verify.py` is launched without both `-I` and `-S`, it exits with status `3` (exit `3` means wrong interpreter or flags and names the exact retry command: `INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter`). As defense in depth, `verify.py` retains `_trusted_start()` re-execution under `-I -S -B` (preserving `-O` if given) with a `PYTHON*`-free environment and preset-guard refusal (exit `1` with `TRUSTED_START_FAILED`), and prints `INTERPRETER: <version> <executable> flags=I,S,B[,O]` before Stage 0 and in the receipt preamble. Success means exit `0` AND `ALL_STAGES_PASSED` followed by the exact terminal receipt line `PASS` (the fast self-test flag `--stage0-only` checks Stage 0 only and emits `STAGE0_ONLY_OK: gcy-p92-krajicek-rank-obstruction-v1-r3.3`, not the full receipt).",
+      "reason": "B13-R13 threat-model boundary and interpreter flags paragraph in README",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Startup hooks (such as `sitecustomize.py`, `usercustomize.py`, and `.pth` files) are only excluded when `-S` is given with `-I`; exit `3` means wrong interpreter or flags and names the exact retry command (`INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter`).",
+      "reason": "B13-R13 startup-hook exclusion and exit-3 statement in MANUSCRIPT",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Startup hooks (such as `sitecustomize.py`, `usercustomize.py`, and `.pth` files) are only excluded when `-S` is given with `-I`; exit `3` means wrong interpreter or flags and names the exact retry command (`INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter`).",
+      "reason": "B13-R13 startup-hook exclusion and exit-3 statement in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "Startup hooks (\\code{sitecustomize.py}, \\code{usercustomize.py}, and \\code{.pth} files) are only excluded when \\texttt{-S} is given with \\texttt{-I}; exit~3 means wrong interpreter or flags and names the exact retry command.",
+      "reason": "B13-R13 startup-hook exclusion and exit-3 statement in TeX verification summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "rejects all 30 planted negative controls with non-vacuity kill tests (preserving per-control diagnostics, cache-independent external-sentinel shadow checks `P28`, environment-independent `PYTHONPATH` + `sitecustomize.py`/`usercustomize.py` control `P29`, and entry-flag exit-`3` control `P30`).",
+      "reason": "B13-R13 Stage 6 30-control verification summary in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`49` finding IDs: `P92-01`..`P92-06`, `P92-R3-01`..`P92-R3-09`, `P92-R12-01`..`P92-R12-08`, `P92-R14-01`..`P92-R14-06`, `B13-R9`, `P92-R15-01`..`P92-R15-06`, `B13-R10`, `P92-R16-01`..`P92-R16-03`, `B13-R11`, `P92-R17-01`..`P92-R17-04`, `B13-R12`, `P92-R17-B12-5`, plus `P92-R18-01` and `B13-R13` closures) for release `r3.3`.",
+      "reason": "FINDINGS-CLOSURE.md 49-ID ledger inventory summary in README",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "with 30 planted negative controls, non-vacuity kill tests, and canonical `claims.json` verification via `scripts/gcy_claims.py` and `scripts/gcy_receipts.py`; run `python3 -B -O -I -S verify.py` on a clean interpreter after obtaining the archive SHA-256 digest from a trusted channel (the Zenodo record or sidecar), because root cannot authenticate itself.",
+      "reason": "B13-R13 Stage 6 30-control and trusted-channel digest reminder in MANUSCRIPT Appendix A",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "with 30 planted negative controls, non-vacuity kill tests, and canonical `claims.json` verification via `scripts/gcy_claims.py` and `scripts/gcy_receipts.py`; run `python3 -B -O -I -S verify.py` on a clean interpreter after obtaining the archive SHA-256 digest from a trusted channel (the Zenodo record or sidecar), because root cannot authenticate itself.",
+      "reason": "B13-R13 Stage 6 30-control and trusted-channel digest reminder in REPORT Appendix A",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "(after verifying the archive SHA-256 digest obtained from a trusted channel---the Zenodo record or sidecar---because root cannot authenticate itself)",
+      "reason": "B13-R13 trusted-channel archive digest note in TeX verification section",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex",
+      "match": "(6)~30 planted negative controls with non-vacuity kill tests, all rejected.",
+      "reason": "B13-R13 Stage 6 30-control count in TeX verification section",
+      "occurrences": 1
+    }
+  ],
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "approved_text_digests": {
+    "README.md": "755699341a4c6d43a3258f4b50fb2e47f1cb5ab4823bfeb4d29e8d79ed3e8265",
+    "CITATION.cff": "aef9170798e7a9fa77ddf436d2d9a8fd525b6dc18f4bdbec800bb7ff2134c3f4",
+    "MANUSCRIPT.md": "a8280b482566883780dbd415cc8bdd8b20f90777ba371386840ebdb07029ab85",
+    "REPORT.md": "a8280b482566883780dbd415cc8bdd8b20f90777ba371386840ebdb07029ab85",
+    "paper/gcy-p92-krajicek-rank-obstruction-v1-r3.3.tex": "b491a628d9380337f16f5954ff3fe24576f68402d4aba6954e1ad5925d3aae3d",
+    "FINDINGS-CLOSURE.md": "eb23f57f9a78debd3c6d8803786217314e9d86d79ee0490c5ea8ccb21c0d8f92",
+    "NOTICE.md": "791b38436e66950a01db6183ed1c60e21793a4c6bf99fce14a225bd86f220173",
+    "REVIEW-ALLOWLIST.md": "83c87425e25a815b70ed5aeee7ddfb75788e6d3a8e12564cc835d2a2c1d5101d"
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Horizon-v0.1 Episode Schema (v4)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "task_id",
+    "stratum",
+    "arm",
+    "task_source",
+    "domain",
+    "horizon_hours",
+    "instruction_graph",
+    "model_versions",
+    "fault_injection_rate",
+    "planted_faults_injected",
+    "planted_faults_caught",
+    "missed_faults",
+    "false_done_interceptions",
+    "seat_disagreements",
+    "human_interventions",
+    "approvals_staged",
+    "wall_clock_sec",
+    "compute_usd",
+    "ground_truth_method",
+    "verified_outcome",
+    "license",
+    "consent"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 4
+    },
+    "task_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 4
+    },
+    "stratum": {
+      "type": "string",
+      "enum": [
+        "stratum_a",
+        "stratum_b"
+      ]
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "a_single_nogate",
+        "b_single_gate",
+        "c_dual_gate",
+        "d_dual_gate_faults",
+        "production"
+      ]
+    },
+    "task_source": {
+      "type": "string",
+      "enum": [
+        "gcy_public_archive",
+        "external",
+        "self_chosen"
+      ]
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "math_formal_replay",
+        "physical_engineering_qa",
+        "ci_verification_gate",
+        "optimization_search"
+      ]
+    },
+    "horizon_hours": {
+      "type": "number",
+      "minimum": 0
+    },
+    "instruction_graph": {
+      "type": "object"
+    },
+    "model_versions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "fault_injection_rate": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "planted_faults_injected": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "planted_faults_caught": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "missed_faults": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "false_done_interceptions": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seat_disagreements": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "human_interventions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "approvals_staged": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "wall_clock_sec": {
+      "type": "number",
+      "minimum": 0
+    },
+    "compute_usd": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ground_truth_method": {
+      "type": "string",
+      "enum": [
+        "independent_replay",
+        "external_acceptance",
+        "official_evaluator"
+      ]
+    },
+    "verified_outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "receipt_sha256",
+        "pass_bool",
+        "terminal_status"
+      ],
+      "properties": {
+        "receipt_sha256": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pass_bool": {
+          "type": "boolean"
+        },
+        "terminal_status": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "FAIL",
+            "TIMEOUT",
+            "BUDGET_HALT",
+            "ABANDONED"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "pass_bool": {
+              "const": true
+            },
+            "terminal_status": {
+              "const": "PASS"
+            }
+          }
+        },
+        {
+          "properties": {
+            "pass_bool": {
+              "const": false
+            },
+            "terminal_status": {
+              "enum": [
+                "FAIL",
+                "TIMEOUT",
+                "BUDGET_HALT",
+                "ABANDONED"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "consent": {
+      "type": "string",
+      "enum": [
+        "scrubbed_horizon_episode",
+        "self_benchmark"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "stratum": {
+            "const": "stratum_a"
+          }
+        },
+        "required": [
+          "stratum"
+        ]
+      },
+      "then": {
+        "properties": {
+          "arm": {
+            "enum": [
+              "a_single_nogate",
+              "b_single_gate",
+              "c_dual_gate",
+              "d_dual_gate_faults"
+            ]
+          },
+          "task_id": {
+            "type": "string",
+            "minLength": 12,
+            "maxLength": 12,
+            "pattern": "^hrz-task-a(0[1-9]|1[0-5])$",
+            "enum": [
+              "hrz-task-a01",
+              "hrz-task-a02",
+              "hrz-task-a03",
+              "hrz-task-a04",
+              "hrz-task-a05",
+              "hrz-task-a06",
+              "hrz-task-a07",
+              "hrz-task-a08",
+              "hrz-task-a09",
+              "hrz-task-a10",
+              "hrz-task-a11",
+              "hrz-task-a12",
+              "hrz-task-a13",
+              "hrz-task-a14",
+              "hrz-task-a15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "arm": {
+            "enum": [
+              "a_single_nogate",
+              "b_single_gate",
+              "c_dual_gate",
+              "d_dual_gate_faults"
+            ]
+          }
+        },
+        "required": [
+          "arm"
+        ]
+      },
+      "then": {
+        "properties": {
+          "stratum": {
+            "const": "stratum_a"
+          },
+          "task_id": {
+            "type": "string",
+            "minLength": 12,
+            "maxLength": 12,
+            "pattern": "^hrz-task-a(0[1-9]|1[0-5])$",
+            "enum": [
+              "hrz-task-a01",
+              "hrz-task-a02",
+              "hrz-task-a03",
+              "hrz-task-a04",
+              "hrz-task-a05",
+              "hrz-task-a06",
+              "hrz-task-a07",
+              "hrz-task-a08",
+              "hrz-task-a09",
+              "hrz-task-a10",
+              "hrz-task-a11",
+              "hrz-task-a12",
+              "hrz-task-a13",
+              "hrz-task-a14",
+              "hrz-task-a15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stratum": {
+            "const": "stratum_b"
+          }
+        },
+        "required": [
+          "stratum"
+        ]
+      },
+      "then": {
+        "properties": {
+          "arm": {
+            "const": "production"
+          }
+        }
+      }
+    }
+  ]
+}

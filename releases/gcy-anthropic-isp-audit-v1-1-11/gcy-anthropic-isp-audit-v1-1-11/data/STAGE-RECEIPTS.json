@@ -1,0 +1,177 @@
+{
+  "schema_version": "gcy-isp-stage-receipts-v1",
+  "bundle_id": "gcy-anthropic-isp-audit-v1.1.11",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "upstream_head_sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "nanoda_commit": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+  "source_pins": {
+    "lean/GcyIspWrapper.lean": "d6064bc4c786665c6602916fde58552bbae19f5f88134b2c6de221b103817351",
+    "lean/GcyIspNegControl.lean": "9cd37126e1465f84166b694b0f5bc878807584e6d37b893003ad62591561e844",
+    "lean/GcyIspNonClosedNegation.lean": "e7614ce0a77fb9c599ad4bd6d60473bae4ac7d83be3b901dbbed18518f132a65"
+  },
+  "v1_1_3_docstring_note": "v1.1.3 updated only the line-80 doc-comment in lean/GcyIspNonClosedNegation.lean (ISP-02); executable Lean proof term unchanged from historical WSL2 replay c82be5986b0342988df0f2b3078b6a68cf9be5c4f1007447fe8a3802655bf690.",
+  "export_artifact": {
+    "tool": "lean4export v3.1.0",
+    "file": "gcy_isp_wrapper.export",
+    "bytes": 394382141,
+    "lines": 7338917,
+    "sha256": "e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3",
+    "roots": [
+      "Solution.onL2",
+      "Solution.not_ISP",
+      "Solution.hilbert_space_form",
+      "GcyAudit.gcy_onL2",
+      "GcyAudit.gcy_not_ISP",
+      "GcyAudit.gcy_hilbert_space_form"
+    ]
+  },
+  "cone_census": {
+    "total": 55855,
+    "ax": 3,
+    "core_mathlib_ax": 3,
+    "upstream_ax": 0,
+    "op": 43,
+    "core_mathlib_op": 43,
+    "upstream_op": 0,
+    "thm": 42468,
+    "def": 10981,
+    "ind": 992,
+    "ctor": 1088,
+    "rec": 276,
+    "quot": 4,
+    "sorryAx": 0,
+    "Lean.ofReduceBool": 0,
+    "Lean.trustCompiler": 0,
+    "core_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "wrapper_print_axioms_decls": [
+    "Solution.onL2",
+    "Solution.not_ISP",
+    "Solution.hilbert_space_form",
+    "IspMinimal.exists_no_invariant_subspace",
+    "IspMinimal.theorem",
+    "GcyAudit.gcy_onL2",
+    "GcyAudit.gcy_not_ISP",
+    "GcyAudit.gcy_hilbert_space_form"
+  ],
+  "nanoda_pp_decls": [
+    "Solution.onL2",
+    "Solution.not_ISP",
+    "Solution.hilbert_space_form",
+    "GcyAudit.gcy_onL2",
+    "GcyAudit.gcy_not_ISP",
+    "GcyAudit.gcy_hilbert_space_form"
+  ],
+  "stages": [
+    {
+      "stage_id": "stage_1_lake_build",
+      "stage_number": 1,
+      "status": "PASS",
+      "exit_code": 0,
+      "jobs": 8941,
+      "log_file": "logs/lake_build.log",
+      "master_log_section": "STAGE 1: lake build"
+    },
+    {
+      "stage_id": "stage_2_wrapper_census",
+      "stage_number": 2,
+      "status": "PASS",
+      "exit_code": 0,
+      "log_file": "logs/wrapper_census.log",
+      "master_log_section": "STAGE 2: wrapper #print axioms + ConstantInfo BFS census",
+      "source_file": "lean/GcyIspWrapper.lean",
+      "source_sha256": "d6064bc4c786665c6602916fde58552bbae19f5f88134b2c6de221b103817351",
+      "exact_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "stage_id": "stage_3_neg_control",
+      "stage_number": 3,
+      "status": "EXPECTED_REJECT",
+      "exit_code": 1,
+      "log_file": "logs/neg_control.log",
+      "master_log_section": "STAGE 3: planted negative control (must fail with exit 1)",
+      "source_file": "lean/GcyIspNegControl.lean",
+      "source_sha256": "9cd37126e1465f84166b694b0f5bc878807584e6d37b893003ad62591561e844",
+      "expected_error": "GcyIspNegControl.lean:15:2: error: Type mismatch",
+      "expected_has_type": "Statement.OnL2",
+      "expected_expected_type": "GcyStrongerNoClosed"
+    },
+    {
+      "stage_id": "stage_4_leanchecker",
+      "stage_number": 4,
+      "status": "PASS",
+      "exit_code": 0,
+      "modules": [
+        "Statement",
+        "Solution",
+        "GcyIspWrapper"
+      ],
+      "master_log_section": "STAGE 4: lake env leanchecker"
+    },
+    {
+      "stage_id": "stage_5_lean4export",
+      "stage_number": 5,
+      "status": "PASS",
+      "exit_code": 0,
+      "export_sha256": "e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3",
+      "export_bytes": 394382141,
+      "export_lines": 7338917,
+      "master_log_section": "STAGE 5: lean4export"
+    },
+    {
+      "stage_id": "stage_6_nanoda_clean",
+      "stage_number": 6,
+      "status": "PASS",
+      "exit_code": 0,
+      "checked_declarations": 56579,
+      "log_file": "logs/nanoda_clean.log",
+      "export_sha256": "e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3",
+      "master_log_section": "STAGE 6: nanoda_bin"
+    },
+    {
+      "stage_id": "stage_7_nanoda_planted_control",
+      "stage_number": 7,
+      "status": "EXPECTED_REJECT",
+      "exit_code": 1,
+      "log_file": "logs/nanoda_planted_control.log",
+      "export_sha256": "e1098eb87b5ae0dfd25e60d90da756dc67ecd53e1a7ae8e94adeb39a7a7ef7e3",
+      "master_log_section": "STAGE 7: nanoda_bin planted negative control"
+    },
+    {
+      "stage_id": "stage_8_lean4lean_fresh",
+      "stage_number": 8,
+      "status": "PASS",
+      "exit_code": 0,
+      "checked_declarations": 785092,
+      "log_file": "logs/lean4lean_run.log",
+      "master_log_section": "STAGE 8: lean4lean --fresh"
+    },
+    {
+      "stage_id": "standalone_nonclosed_negation",
+      "stage_number": null,
+      "status": "PASS",
+      "exit_code": 0,
+      "log_file": "logs/nonclosed_negation.log",
+      "source_file": "lean/GcyIspNonClosedNegation.lean",
+      "source_sha256": "e7614ce0a77fb9c599ad4bd6d60473bae4ac7d83be3b901dbbed18518f132a65",
+      "prior_historical_source_sha256": "c82be5986b0342988df0f2b3078b6a68cf9be5c4f1007447fe8a3802655bf690",
+      "theorem": "GcyNegProof.not_GcyStrongerNoClosed",
+      "helper_lemma": "GcyNegProof.span_range_not_top",
+      "statement_fingerprint": "¬ GcyStrongerNoClosed (omits IsClosed on Submodule ℂ L2)",
+      "exact_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p95-omega94-circuit-bridge-v1",
+  "version": "1.0.0",
+  "title": "GCY Clean-Room Lean 4 Bridge & Non-Vacuity Witness: Fan-In-2 Boolean Circuit Element Distinctness Lower Bound from OpenAI BatchDescent.Hard",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-05",
+  "mirrored_utc": "2026-12-09T01:49:27Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24877967",
+    "version_doi": "10.5281/zenodo.24877967",
+    "concept_doi": "10.5281/zenodo.24877966",
+    "record_url": "https://zenodo.org/records/24877967",
+    "doi_url": "https://doi.org/10.5281/zenodo.24877967",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24877967.svg"
+  },
+  "archive": {
+    "filename": "gcy-p95-omega94-circuit-bridge-v1.zip",
+    "size_bytes": 263311,
+    "sha256": "5719d7b2bd4aa9c194a5560ec19af4432fb193d6d35eccb44b9e5a36e7290928",
+    "md5": "4d63febcb1416cc02daa8b4a22fc5cfc",
+    "download_url": "https://zenodo.org/records/24877967/files/gcy-p95-omega94-circuit-bridge-v1.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p95-omega94-circuit-bridge-v1",
+    "manuscript_relpath": "DEFINITIONS-AUDIT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 21,
+    "sha256sums_entries": 20,
+    "crlf_preserved_files": [
+      "logs/negative_control.log"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 2,
+    "module_files": [
+      "lean/GcyCircuitBridge.lean",
+      "lean/GcyCircuitUpperBound.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p95-omega94-circuit-bridge-v1/gcy-p95-omega94-circuit-bridge-v1 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 20,
+    "total_inner_files": 21,
+    "crlf_preserved_files": 1
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 1253,
+      "sha256": "4e077e0260b784a97809818199d685239dd60b1ee6d7c2d25227b89623b889ca",
+      "line_ending": "LF"
+    },
+    {
+      "path": "DEFINITIONS-AUDIT.md",
+      "size_bytes": 13938,
+      "sha256": "2254cacd6a63d4bdd50a46ab4544d42d1e9a1cb4a8efe335ea3a2dcd7e098aec",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MILESTONE-1.md",
+      "size_bytes": 8303,
+      "sha256": "219486d0a320ded78b1e8ca16e112668075d768c60330ed0701ab980a66fc0f7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MILESTONE-2.md",
+      "size_bytes": 6013,
+      "sha256": "a78af4d76b8007b9ea4d29dae262a045308b5b03ecd02cffb097aedce4c57231",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PAPER-BRIDGE.md",
+      "size_bytes": 8404,
+      "sha256": "488e1a025eebfa6666945ff9705a595654756815094e252c7038015c61483a55",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5271,
+      "sha256": "0714ee1fb41aa336ce6d103275ba4315192cf31b16865335e5bb556b9d945dd3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "RELEASE-CHECKLIST.md",
+      "size_bytes": 2863,
+      "sha256": "cbc85d401cac9a69adddcfbc3233116293a0f0d738b335476a85cfecc3db15fe",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1771,
+      "sha256": "604da1a061ecd7c6d66c0e4ab010762e6e2deaa57ba78f0f9969399ea4a9abf2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "VERDICT.md",
+      "size_bytes": 6867,
+      "sha256": "153c3e93d5a20069993127c060d5209e2316df6a63880a46ed37f0813547ce30",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyCircuitBridge.lean",
+      "size_bytes": 21422,
+      "sha256": "f9c9f25b2f8af798a867db9950d3404ab3209fce8c5dbf3dac55d33461bcd3f1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyCircuitUpperBound.lean",
+      "size_bytes": 23630,
+      "sha256": "a275afda47cddb3423c44b4705c221c1d6c6300673a1575fc54fb4fb1f22dd0d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/WSL-LEAN-RECEIPT.txt",
+      "size_bytes": 645,
+      "sha256": "d552324307d4458bcc1a1c26f4fa1517a424e186cf825b51e9f1422a56f7b03a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/nanoda.log",
+      "size_bytes": 3271,
+      "sha256": "3966da5162c6d0ccc942969a261eff200a93d2fd40d6d3d41e66ec45c7a201ec",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/nanoda_bridge.log",
+      "size_bytes": 2440,
+      "sha256": "c1ca7dd2a3b1b2abbaf3266daff97248d32e608123bbd614441b5853a972ff71",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/nanoda_upper_bound.log",
+      "size_bytes": 2595,
+      "sha256": "7075a68cd13755d08817c004816106e7859cedc0534c6fdf579c0f53232ac100",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/negative_control.log",
+      "size_bytes": 550,
+      "sha256": "cbee0c39d64751e4f5e65ea6a1d4e529a360f47b8ad4007d83a1d1cd858332f7",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "logs/upper_bound_leanchecker.log",
+      "size_bytes": 2563,
+      "sha256": "9df3cf9850f2a2d51781fae2ca5ed01e979985efa12c5726b567cef4e6150050",
+      "line_ending": "LF"
+    },
+    {
+      "path": "manifests/batch_descent_hard_manifest.sha256",
+      "size_bytes": 43638,
+      "sha256": "7c43b9c70e67d42eafcfa69801de3e9e0c87a4b3b7da7bcc04f49adbb9958927",
+      "line_ending": "LF"
+    },
+    {
+      "path": "manifests/exact_exponent_manifest.sha256",
+      "size_bytes": 84317,
+      "sha256": "61618faf8fbd6b09d050dc36aae41d5d760eb61505d84f761cf5d25f8d53a013",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 18963,
+      "sha256": "66f75acf892788556bff04938ad07d24684cdbd40d1fd2ad822a8be00248f124",
+      "line_ending": "LF"
+    }
+  ]
+}

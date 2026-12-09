@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "GCY Clean-Room Lean 4 Bridge & Non-Vacuity Witness: Fan-In-2 Boolean Circuit Element Distinctness Lower Bound from OpenAI BatchDescent.Hard"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "circuit complexity"
+  - "element distinctness"
+  - "boolean circuits"
+  - "tensor networks"
+  - "matrix multiplication exponent"
+  - "Lean 4"
+  - "formal verification"
+preferred-citation:
+  type: report
+  title: "GCY Clean-Room Lean 4 Bridge & Non-Vacuity Witness: Fan-In-2 Boolean Circuit Element Distinctness Lower Bound from OpenAI BatchDescent.Hard"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Clean-room Lean 4.34.1 bridge and non-vacuity witness (GCY bundle gcy-p95-omega94-circuit-bridge-v1), conditional on upstream openai/math commit 231fff3d84657fd4e36282e32c099d048bbe6b68."
+references:
+  - type: report
+    title: "The matrix multiplication exponent is nine fourths"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    url: "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68"

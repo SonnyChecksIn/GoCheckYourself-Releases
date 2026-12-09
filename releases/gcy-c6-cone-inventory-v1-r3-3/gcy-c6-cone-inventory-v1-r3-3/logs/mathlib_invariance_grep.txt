@@ -1,0 +1,34 @@
+# paths normalized: host workspace prefix normalized to <WORKDIR>/
+# Mathlib pinned commit d13f23b723b8a846827a245b89c10fc7d3f11612 Invariance-of-Domain grep
+# Command: grep -rnEi "invariance.{0,12}domain|isOpenMap.{0,30}inj|isOpen_image.{0,30}injOn" $MATHLIB/Mathlib $MATHLIB/Wanted
+<WORKDIR>/.lake/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.lean:259:lemma stalkMap_injective_of_isOpenMap_of_injective [CompactSpace X]
+<WORKDIR>/.lake/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.lean:260:    (hfopen : IsOpenMap f) (hfinj₁ : Function.Injective f)
+<WORKDIR>/.lake/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/FlatDescent.lean:109:    have : IsHomeomorph g.base := ⟨g.continuous, g.isOpenMap, g.injective, g.surjective⟩
+<WORKDIR>/.lake/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.lean:55:  have hhomeo : IsHomeomorph f.base := ⟨f.continuous, f.isOpenMap, f.injective, f.surjective⟩
+<WORKDIR>/.lake/packages/mathlib/Mathlib/AlgebraicGeometry/Gluing.lean:416:  .of_continuous_injective_isOpenMap (by fun_prop) 𝒰.fromGlued_injective 𝒰.isOpenMap_fromGlued
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Geometry/RingedSpace/OpenImmersion.lean:320:                  simp only [IsOpenMap.functor, op_inj_iff, Opens.map,
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Homeomorph/Lemmas.lean:579:      hf.connectedComponentsMap.isOpenMap_of_injective hbij.injective, hbij⟩
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Homeomorph/Defs.lean:462:    IsOpenEmbedding.of_continuous_injective_isOpenMap h₁ e.injective h₂ |>.toIsInducing
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/SeparatedMap.lean:157:    ⟨IsOpenEmbedding.isOpenMap, .of_continuous_injective_isOpenMap
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Constructions/SumProd.lean:787:  .of_continuous_injective_isOpenMap continuous_inl inl_injective isOpenMap_inl
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Constructions/SumProd.lean:790:  .of_continuous_injective_isOpenMap continuous_inr inr_injective isOpenMap_inr
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Algebra/Constructions.lean:170:lemma isOpenMap_map {f : M →* N} (hf_inj : Function.Injective f) (hf : IsOpenMap f) :
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean:1270:  .of_continuous_injective_isOpenMap continuous_sigmaMk sigma_mk_injective isOpenMap_sigmaMk
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Sets/Closeds.lean:524:    simp [h.isOpenMap.preimage_closure_image h.injective h.continuous _ V.isClosed]
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Connected/Clopen.lean:50:    exact ⟨i, Sigma.mk i ⁻¹' s, hs.preimage_of_isOpenMap sigma_mk_injective isOpenMap_sigmaMk this,
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Connected/Clopen.lean:73:      · exact hs.preimage_of_isOpenMap Sum.inl_injective isOpenMap_inl h
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Connected/Clopen.lean:78:      · exact hs.preimage_of_isOpenMap Sum.inr_injective isOpenMap_inr h
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Connected/Basic.lean:381:  ⟨hs.nonempty.preimage' hsf, hs.isPreconnected.preimage_of_isOpenMap hinj hf hsf⟩
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Connected/LocallyConnected.lean:145:    (fun x s hxs ↦ hxs.1.2.2.isPreconnected.preimage_of_isOpenMap h.injective h.isOpenMap hxs.2)
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Bases.lean:419:theorem _root_.IsOpenMap.separableSpace_of_injective [TopologicalSpace β] [SeparableSpace β]
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Bases.lean:420:    {f : α → β} (h : IsOpenMap f) (h' : Function.Injective f) : SeparableSpace α :=
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Bases.lean:426:  h.isOpenMap.separableSpace_of_injective h.injective
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Compactification/OnePoint/Basic.lean:273:  .of_continuous_injective_isOpenMap continuous_coe coe_injective isOpenMap_coe
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Maps/Basic.lean:313:lemma isOpenMap_of_injective (hf : IsCoinducing f) (hf' : Injective f) : IsOpenMap f := by
+<WORKDIR>/.lake/packages/mathlib/Mathlib/Topology/Maps/Basic.lean:460:lemma preimage_closure_image (h₁ : IsOpenMap f) (h₂ : Function.Injective f)
+
+# Secondary check: grep -rnE "open_eqdim|InvarianceOfDomain|isOpen_of_continuous_injOn" $MATHLIB/Mathlib $MATHLIB/Wanted
+(grep_exit=1)
+
+# Check Mathlib Analysis/Topology/Geometry/Manifold for isOpenMap + injective/Finrank:
+(grep_exit=1)

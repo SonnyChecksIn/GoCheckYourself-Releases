@@ -1,0 +1,73 @@
+{
+  "verdict": "KEEP-LEMMA-PARK-TRANSFER",
+  "upstream_repo": "https://github.com/lsernau/grh-lean",
+  "head_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "upstream_toolchain": "leanprover/lean4:v4.35.0",
+  "upstream_mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "v4341_test_toolchain": "leanprover/lean4:v4.34.1",
+  "v4341_test_mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "extracted_lean": {
+    "file": "lean/H1AuxLemma.lean",
+    "lines": 1248,
+    "source_sha256": "bfdc99651981b82de532ec3ab867fa7a3515106457889b6710f4a37afd4ce511",
+    "key_declarations": [
+      "H1Aux.stepanov_count",
+      "H1Aux.TwistingData.auxPoly",
+      "H1Aux.TwistingData.excessWeight",
+      "H1Aux.TwistingData.root_lemma"
+    ],
+    "stepanov_count_v4341_status": "KERNEL-CHECKED",
+    "stepanov_count_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "stepanov_count_receipt_log": "logs/v4341_stepanov_replay.log",
+    "stepanov_count_slice_sha256": "4795473595b654dd09cc331d97fdf6d540104def44eb802a8af5a1429f679519",
+    "stepanov_count_raw_slice_lines_sha256": "a61d1ee18430167080273551619e4f90fbce82d396d7c1e04166bc581d06e8ac",
+    "reconstructed_slice_file": "lean/H1AuxStepanovSlice.lean",
+    "reconstructed_slice_sha256": "d9d46d2b7c12e596aa44f7ea9bfd7f34bf5c2a6abf796a258f2e24011fb04aa9",
+    "slice_replay_scope": "Compiled live on v4.34.1 from extracted lines 1-24 and 91-120 of lean/H1AuxLemma.lean (deterministic reconstruction bundled in lean/H1AuxStepanovSlice.lean; historical ephemeral /tmp wrapper sha256 recorded as slice_sha256; not full 1,248-line H1AuxLemma.lean or full v4.35.0 grh-compact); adapts upstream lsernau/grh-lean RootLemma.lean",
+    "unit_separated_theorem_status": "PROVED",
+    "unit_separated_lean_formalization": "OPEN",
+    "finite_ring_check_scope": "multiplicity-one special case (E_i = 1; 14,336 unit-separated root subsets over Z/4Z, Z/8Z, Z/9Z)",
+    "root_lemma_v4341_port_status": "OPEN",
+    "full_grh_compact_v4350_status": "OPEN"
+  },
+  "zhang_zagier_82a_barrier": {
+    "source_note": "CITED from GCY Zhang-Zagier (82a) companion Zenodo deposits (p77 DOI 10.5281/zenodo.24638084, p79 DOI 10.5281/zenodo.24640795, p81 DOI 10.5281/zenodo.24651446); outer rational inequality verified by verify.py",
+    "companion_82a_artifacts": [
+      {
+        "slug": "gcy-p77-zhang-zagier-82a-v1",
+        "doi": "10.5281/zenodo.24638084",
+        "zip_bytes": 96370,
+        "zip_sha256": "b808ca8ac21eb63ddb3873b0e07373152723871095fdf7a48aa215374db3ca95"
+      },
+      {
+        "slug": "gcy-p79-zhang-zagier-limit-v1",
+        "doi": "10.5281/zenodo.24640795",
+        "zip_bytes": 103398,
+        "zip_sha256": "22f9a5e015da381bcbfb90611a2575bb08a4db58be466dc4f2fbfcab7293735e"
+      },
+      {
+        "slug": "gcy-p81-zhang-zagier-82a-upper-v1",
+        "doi": "10.5281/zenodo.24651446",
+        "zip_bytes": 87857,
+        "zip_sha256": "5120f26eed6d60118265100b1a578021e8ca79b2e92558a7adc422ac1cffb505"
+      }
+    ],
+    "v5_lower_num": 999329,
+    "v5_lower_den": 4000000,
+    "v5_upper_num": 249835,
+    "v5_upper_den": 1000000,
+    "quarter_num": 1,
+    "quarter_den": 4,
+    "v5_integral_upper_decimal": "0.2498349137",
+    "c82a_upper_decimal": "0.251873024384",
+    "b_star_upper_decimal": "0.88347859",
+    "c_tau_tilde_upper_decimal": "1.625512",
+    "h_cap_interval": ["0.3263959853", "0.3263959937"],
+    "place": "Archimedean (complex plane C, logarithmic capacity cap(Omega_-) <= 1, |Delta(Q)| >= 1)"
+  },
+  "root_lemma_domain": {
+    "place": "Non-Archimedean (w^2 = p, finite residue field q = (p^o0)^N, 5 <= p^o0)",
+    "output_bound": "Finsupp.weight (T.excessWeight i a a') alpha <= 0"
+  },
+  "transfer_verdict": "NO_DIRECT_TRANSFER_IDENTIFIED"
+}

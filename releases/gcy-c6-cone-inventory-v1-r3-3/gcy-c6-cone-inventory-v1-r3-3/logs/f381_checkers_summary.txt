@@ -1,0 +1,69 @@
+=== 0. SmoothPoincare BFS Reachability Check ===
+REACH_RC=0
+SMOOTH_POINCARE_BFS_SIZE=132902
+IN_SP_CONE OAI.GeometricTopology.InvarianceOfDomain.open_eqdim = true
+IN_SP_CONE OAI.GeometricTopology.InvarianceOfDomain.image_mem_nhds = true
+IN_SP_CONE OAI.GeometricTopology.Schoenflies.interior_homeomorphic_of_double = true
+IN_SP_CONE OAI.GeometricTopology.Schoenflies.ProperQuotient.homeomorphic_of_one_fiber = true
+IN_SP_CONE OAI.Analysis.Sard.measure_criticalValues = true
+IN_SP_CONE OAI.AlgebraicTopology.VanKampen.StarCover.mapping = false
+IN_SP_CONE OAI.Yamabe.Uhlenbeck.Compactness.compact_fixed = true
+IN_SP_CONE OAI.Yamabe.Uhlenbeck.Compactness.compact = true
+IN_SP_CONE OAI.DifferentialTopology.hadamard_lemma = true
+IN_SP_CONE OAI.DifferentialTopology.SmoothAt.morse_lemma = true
+IN_SP_CONE OAI.Analysis.Fredholm.isFredholm_of_parametrices = true
+IN_SP_CONE OAI.Yamabe.Dirac.weitzenbock = true
+IN_SP_CONE OAI.Yamabe.Dirac.lichnerowicz = true
+IN_SP_CONE OAI.AlgebraicTopology.AugmentedSingular.excision = true
+IN_SP_CONE OAI.GeometricTopology.Shrinking.BingCondition.approximable = true
+IN_SP_CONE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 = true
+IN_SP_CONE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler = true
+IN_SP_CONE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy = true
+=== 1. Individual lean4export + nanoda_bin sub-cone checks ===
+--- [schoenflies_double] OAI.GeometricTopology.Schoenflies.interior_homeomorphic_of_double ---
+  EXP_RC=0 bytes=213488564 | NANODA_RC=0 | Checked 36576 declarations with no errors 
+--- [sard] OAI.Analysis.Sard.measure_criticalValues ---
+  EXP_RC=0 bytes=282448323 | NANODA_RC=0 | Checked 44858 declarations with no errors 
+--- [vankampen] OAI.AlgebraicTopology.VanKampen.StarCover.mapping ---
+  EXP_RC=0 bytes=64862047 | NANODA_RC=0 | Checked 15302 declarations with no errors 
+--- [uhlenbeck_fixed] OAI.Yamabe.Uhlenbeck.Compactness.compact_fixed ---
+  EXP_RC=0 bytes=503966777 | NANODA_RC=0 | Checked 62822 declarations with no errors 
+--- [hadamard] OAI.DifferentialTopology.hadamard_lemma ---
+  EXP_RC=0 bytes=261281719 | NANODA_RC=0 | Checked 42721 declarations with no errors 
+--- [morse] OAI.DifferentialTopology.SmoothAt.morse_lemma ---
+  EXP_RC=0 bytes=323111422 | NANODA_RC=0 | Checked 48883 declarations with no errors 
+--- [fredholm] OAI.Analysis.Fredholm.isFredholm_of_parametrices ---
+  EXP_RC=0 bytes=126737815 | NANODA_RC=0 | Checked 25703 declarations with no errors 
+--- [weitzenbock] OAI.Yamabe.Dirac.weitzenbock ---
+  EXP_RC=0 bytes=278244541 | NANODA_RC=0 | Checked 40526 declarations with no errors 
+--- [lichnerowicz] OAI.Yamabe.Dirac.lichnerowicz ---
+  EXP_RC=0 bytes=278927626 | NANODA_RC=0 | Checked 40483 declarations with no errors 
+--- [excision] OAI.AlgebraicTopology.AugmentedSingular.excision ---
+  EXP_RC=0 bytes=77396208 | NANODA_RC=0 | Checked 17395 declarations with no errors 
+--- [bing] OAI.GeometricTopology.Shrinking.BingCondition.approximable ---
+  EXP_RC=0 bytes=51313830 | NANODA_RC=0 | Checked 13433 declarations with no errors 
+--- [sphere_H2] OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 ---
+  EXP_RC=0 bytes=639989007 | NANODA_RC=0 | Checked 74262 declarations with no errors 
+--- [sphere_euler] OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler ---
+  EXP_RC=0 bytes=646130992 | NANODA_RC=0 | Checked 74709 declarations with no errors 
+--- [nv_witnesses] C6NonVacuityF381.witness_vankampen_real ---
+  EXP_RC=0 bytes=69188715 | NANODA_RC=0 | Checked 16114 declarations with no errors 
+=== 2. lean4lean --fresh C6NonVacuityF381 ===
+L4L_NV_RC=0
+C6NonVacuityF381:thmDecl Submodule.pow_induction_on_left': lean4lean took 1167
+C6NonVacuityF381:thmDecl Polynomial.iterate_derivative_derivative_mul_X: lean4lean took 28350
+C6NonVacuityF381:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.coe_valueGroupEquiv: lean4lean took 1528
+C6NonVacuityF381:thmDecl Unitary.conjStarAlgAut_symm_unitaryLinearIsometryEquiv: lean4lean took 1784
+C6NonVacuityF381:thmDecl LinearMap.lTensor_tensor: lean4lean took 1073
+checked 499115 declarations
+
+real	16m53.259s
+user	16m9.494s
+sys	0m7.661s
+=== 3. leanchecker --fresh C6NonVacuityF381 ===
+LC_NV_RC=0
+
+real	13m10.188s
+user	12m40.541s
+sys	0m6.444s
+ALL_F381_CHECKERS_DONE

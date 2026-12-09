@@ -1,0 +1,64 @@
+# Five Verified Covering Array Upper-Bound Improvements with Full Upstream Credit and Equivariant Extension Obstruction
+
+- **Author:** Sonny (`Go Check Yourself`, `https://gocheckyourself.org`)
+- **Bundle:** `gcy-c1-covering-arrays-v1-r3.3` (GCY Standard, version `1.2.3`)
+- **Version Note:** `v1.2.3`: verification hardening.
+- **Release Status:** Release version (`2026-12-08`; `publication_authorized=true`)
+- **License:** CC-BY-4.0
+
+## 1. Summary of Verified Improvements (`COMPUTED` vs `CITED`)
+
+GCY constructed five verified covering-array upper-bound witnesses in `data/` (our upper bounds `COMPUTED`), audited against timestamped upstream incumbents (`CITED`; not independently confirmed as current world records) from a pinned snapshot of `chrispbsmolen/ca-tools` (`ca_table.csv.gz`, SHA-256 `434ec30d367944eced4adea5b0b8d915b36899f68a2180d60c47eb04cd11e88a`, `2026-12-06T06:01:33Z`), cited `ca-tools` pull requests through `PR #176` (`2026-12-06T06:57:32Z`) and open PRs `#157..#161, #177..#179` (`2026-12-06T07:38:00Z`), and a timestamped live re-check of `chrispbsmolen/ca-tools` (`ca_table.csv.gz` SHA-256 `52cbbb740c221677313d7300ff441cb8ef9ad092846252fe16e2083ac7581bbf`, `MANIFEST.csv`, `EXTERNAL.csv`, `derived.csv`, `ca_frame.csv`, closed PRs through `#212`, open PRs `#203, #206, #208, #213`) at `2026-12-07T12:27:36Z`, recorded in `data/INCUMBENT-LEDGER.json`. Upstream `ca-tools` array files are `CITED` and not redistributed; zero search or solver code is included in this archive.
+
+| Array | Verified Upper Bound `N` (`COMPUTED`) | Timestamped Cited Incumbent `N_curr` (`CITED`) | Margin | Pinned Table `N_old` (`CITED`) | Column Combinations Checked | Required Interactions | Array SHA-256 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| `CA(195; 4, 14, 3)` | `195` | `200` (`PR #176`, Craig Vander Galien) | `-5` | `231` | `1,001` | `81,081` | `e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210` |
+| `CA(214; 4, 15, 3)` | `214` | `219` (`PR #176`, Craig Vander Galien, `k=16` proj.) | `-5` | `231` | `1,365` | `110,565` | `2c9c4d75935413119fe48cb0f7821e04d65c34ca06203e49734e07fb73ed8438` |
+| `CA(477; 5, 12, 3)` | `477` | `483` (`S1` TJ-IM / `PR #169` Scott Swingle) | `-6` | `483` | `792` | `192,456` | `e6daed281223a4fa0ab588bde0573e82f754335d4681c854b3a0f023fac48e8e` |
+| `CA(94; 5, 17, 2)` | `94` | `98` (`S7` Christopher P. B. Smolen) | `-4` | `98` | `6,188` | `198,016` | `c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143` |
+| `CA(324; 3, 34, 5)` | `324` | `325` (`S7` Mickaël Bergeron, `k=36` proj.) | `-1` | `325` | `5,984` | `748,000` | `8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677` |
+
+- **Projection Consequence (`COMPUTED` vs `CITED`):** Projecting `data/CA_477_5_12_3.txt` onto columns `0..10` (`r[:11]`, explicitly checked in `scripts/verify_bundle.py`, and valid for any single-column deletion since every `5`-subset of `11` columns is already covered in the `12`-column array) yields a verified `CA(477; 5, 11, 3)` (`462` column combinations, `112,266` interactions), establishing the upper bound `CAN(5, 11, 3) <= 477` (`COMPUTED`), a `6`-row improvement over the timestamped cited incumbent `483` (`CITED`, inherited at `k=11` from `k=12` in `ca-tools`; not independently confirmed as a current world record).
+
+## 2. Upstream Attribution & Credit (`CITED`)
+
+1. **`CA(195; 4, 14, 3)` and `CA(214; 4, 15, 3)` — Craig Vander Galien (`PR #167`, `PR #176`):**
+   - Columns `0..12` of `data/CA_195_4_14_3.txt` preserve Craig Vander Galien's `CA_195_4_13_3.txt` (`PR #167`, merged `2026-12-05T21:13:52Z`, CC BY 4.0) **entry-for-entry** (canonical 13-column projection SHA-256 `1e0dc9f35b17fa7a70833d562663a92cbcc034b7b8d89882154c11b4a345f5da`; raw upstream file not redistributed; projection verification matches the pinned canonical digest; it is not an independent comparison with the original upstream file).
+   - Craig Vander Galien also established the cited `N_curr = 200` (`CA_200_4_14_3.txt`) and `N_curr = 219` (`CA_219_4_16_3.txt`, spanning `k=16` and inherited at `k=15` by column projection) incumbents in `PR #176` (`2026-12-06T06:57:32Z`).
+   - GCY constructed `CA(195; 4, 14, 3)` by solving the non-equivariant 14th-column extension on `CA_195_4_13_3.txt`, and constructed `CA(214; 4, 15, 3)` by chaining from `CA(195; 4, 14, 3)` with row-deletion tabu repair.
+2. **`CA(477; 5, 12, 3)` — Scott Swingle (`PR #169`) & Torres-Jiménez / Izquierdo-Márquez:**
+   - GCY constructed `CA(477; 5, 12, 3)` by row-deletion tabu repair of Scott Swingle's `CA_483_5_12_3.txt` (`PR #169`, merged `2026-12-05T23:36:29Z`; prior `CITED` bound `483` by Torres-Jiménez and Izquierdo-Márquez), which also establishes `CAN(5, 11, 3) <= 477` by column projection (`k=11` lowered from `483` to `477`).
+3. **`CA(94; 5, 17, 2)` — Christopher P. B. Smolen:**
+   - GCY constructed `CA(94; 5, 17, 2)` by extending and reducing Christopher P. B. Smolen's `CA_84_5_16_2.txt`, improving on his incumbent `CA_98_5_17_2.txt` (`98` rows).
+4. **`CA(324; 3, 34, 5)` — Mickaël Bergeron:**
+   - GCY constructed `CA(324; 3, 34, 5)` by projecting and reducing Mickaël Bergeron's `CA_325_3_36_5.txt` (`325` rows, inherited at `k=34` by column projection).
+5. **Table Maintainers (`CITED`):**
+   - Christopher P. B. Smolen (`ca-tools`, CC BY 4.0), building on Charles J. Colbourn's covering array tables and Ulrike Grömping's `CAs` package.
+
+## 3. Exact Non-Equivariant Extension Proof & Inclusion-Minimal Hypergraph Obstruction Certificate on `CA_195_4_13_3.txt` (`COMPUTED`)
+
+Replaying the column group action `G_col = <x -> x+1, x -> 3x mod 13>` and symbol shift `s -> s + 1 (mod 3)` directly on columns `0..12` of `data/CA_195_4_14_3.txt`:
+- The `195` rows partition into `15` `G_col`-orbits of size `13`, grouped into `5` triples (the five `39`-row orbits of `PR #167`: `(0,14,8)`, `(1,7,11)`, `(2,5,13)`, `(3,6,12)`, `(4,10,9)`).
+- Constructing both the row-multiplicity histogram and orbit-multiplicity histogram across all `286 * 27 = 7,722` `(3-col, 3-pat)` interactions (`data/CA_195_4_14_3.OBSTRUCTION.json`): these generate exactly `194` distinct hyperedges, exactly `39` interactions have exact row multiplicity `3` (all supported on Orbit triple 4 `(4, 9, 10)`), and of the `1,989` interactions with row multiplicity `6`, exactly `78` have orbit multiplicity `3` (`39` supported on `(4, 9, 10)` and `39` on `(3, 6, 12)`), yielding `117` `(triple, pat3)` pairs with orbit multiplicity `3`.
+
+### Standalone Combinatorial Result: Inclusion-Minimal 8-Hyperedge Obstruction Certificate (`COMPUTED`)
+
+- **Equivariance & Symmetry Class Definitions:** Let `(o_0, o_1, o_2)` index each of the `5` `Z_3`-orbit triples. An assignment `x in Z_3^15` (constant on each `13`-row `G_col`-orbit) is **sub-orbit-constant** (`3^15 = 14,348,907` candidates). It is **global-`(G_col x Z_3)`-equivariant** (`729 = 3 * 3^5` candidates) when `x` takes the form `(a_i, a_i + delta, a_i + 2*delta) mod 3` across the `5` triples for `5` base values `a_i in Z_3` and a common shift `delta in {0, 1, 2}`; the **orbit-constant** class (`243 = 3^5` candidates) is the `delta = 0` subset. The unrestricted 14th-column assignment space has size `3^195`, and unrestricted extensions are not implied to lie in the sub-orbit-constant class.
+- **Inclusion-Minimal Hypergraph Obstruction Certificate (`data/CA_195_4_14_3.OBSTRUCTION.json`):** Independently of the five upper-bound arrays, GCY identified and certified an explicit **`8`-hyperedge obstruction certificate** (`[(0,5,7,10), (0,3,4,5,9), (3,6,12), (0,1,2,3,10), (0,1,2,7,9), (0,1,4,5,11), (0,1,4,5,8), (0,6,7,10,13)]`) over the `15` column-action sub-orbits, where each `(3-col, 3-pat)` interaction requires its realizing sub-orbits to receive all `3` symbols `{0, 1, 2}`. The `3`-hyperedge `(3, 6, 12)` immediately rules out all `243` orbit-constant assignments, and the `8`-hyperedge certificate excludes all `729` global-`(G_col x Z_3)`-equivariant assignments. Deleting any single edge from the `8`-hyperedge certificate leaves `36, 12, 72, 18, 18, 12, 6, 6` surviving equivariant assignments, certifying **inclusion-minimality** (`COMPUTED`), while minimum cardinality (`< 8` hyperedges among `194` distinct hyperedges) remains `OPEN`.
+- **Complete `3^15` Sub-Orbit-Constant Enumeration (`COMPUTED`):** Exhaustive testing establishes **`0 / 243`** orbit-constant and **`0 / 729`** global-`(G_col x Z_3)`-equivariant 14th-column extensions exist on `CA_195_4_13_3.txt`. Complete constraint-pruned enumeration over the full `3^15 = 14,348,907` sub-orbit-constant assignment space certifies **`54`** valid sub-orbit-constant 14th-column extensions (**`9`** up to free `S_3` symbol relabeling), none globally equivariant, and `data/CA_195_4_14_3.txt` realizes one (`(0,0,0), (1,2,1), (2,1,2), (2,1,0), (2,1,0)`).
+
+## 4. Explicit Scope and `OPEN` Wall
+
+- **Scope:** This deposit provides explicit covering-array witnesses and exact finite verification receipts for the five `(N; t, k, v)` parameter sets above, the `CAN(5, 11, 3) <= 477` projection bound, and the `CA_195_4_13_3` sub-orbit obstruction and inclusion-minimality analysis.
+- **OPEN:** This deposit does not establish optimality (`CAN(t, k, v) = N`), lower bounds for any parameter set, or minimum cardinality (`< 8` hyperedges) of the equivariant obstruction; whether smaller run counts or smaller obstruction subhypergraphs exist remains `OPEN`. External `ca-tools` files are `CITED` and not redistributed.
+- **PDF Verification Boundary:** `verify.py` verifies `paper/gcy-c1-covering-arrays-v1-r3.3.tex` for registered claim/evidence/prose consistency (anchored claims, numerical bounds, evidence tags, and approved-text digests) via `gcy_claims.py` — not arbitrary mathematical semantics — and verifies `%PDF-` header, `%%EOF` trailer, decompressed page count, compile `.log` cleanliness and completion marker, and PDF digest integrity on `paper/gcy-c1-covering-arrays-v1-r3.3.pdf`; visual PDF layout lies outside automated checks.
+
+## 5. Offline Verification (`COMPUTED`)
+
+**Threat Model & External Trust Root (`B13-R13`):** **In scope:** a clean Python 3 interpreter (`Python >= 3.10`, standard library only) invoked with `-I` and `-S`, plus the archive SHA-256 obtained from a trusted channel (Zenodo record or sidecar; authenticate `gcy-c1-covering-arrays-v1-r3.3.zip` against that trusted archive SHA-256 prior to running `verify.py`, because the root verifier `verify.py` and `SHA256SUMS.txt` cannot authenticate themselves and are not authenticated by in-package pins). **Out of scope:** invocation without `-I` or `-S`, and a modified interpreter. Startup hooks (such as `.pth` files, `sitecustomize.py`, and `usercustomize.py`) are only excluded when `-S` is given (with `-I`). At entry, missing `-I` or `-S` prints `INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter` and exits `3` (wrong interpreter or flags, naming the clean retry). As defense in depth, `verify.py` retains `_trusted_start()` (re-execing with `-I -S -B` and a `PYTHON*`-free environment, refusing preset `GCY_TRUSTED_START=1` with exit `1`). From the unpacked `gcy-c1-covering-arrays-v1-r3.3/` root (sole supported command):
+
+```bash
+python3 -B -O -I -S verify.py
+```
+
+Success means exit status `0` AND the exact terminal receipt line `ALL_STAGES_PASSED` (preceded by `INTERPRETER: <version> <executable> flags=I,S,B[,O]`). Pure Python 3 standard library only, zero AST `assert` statements, entry flag check (exit `3` on missing `-I`/`-S`) plus defense-in-depth `_trusted_start()` re-exec, B13-R11 bootstrap `sys.path` sanitization and explicit-path module loading (never adding `scripts/` to `sys.path`), trust-root byte pinning, exact directory inventory, hardlink (`st_nlink == 1`) and symlink/non-regular object rejection in `verify.py` (sole authenticated entrypoint; subordinate scripts refuse direct execution pre-import with exit 2), strict canonical `SHA256SUMS.txt` grammar, strict JSON and pinned receipt/inventory verification via `scripts/gcy_receipts.py`, declared planted negative controls rejected (`automated + 14/14 isolated domain controls + 20/20 R2 non-vacuity kill tests` across `B13-R7`/`B13-R9`/`B13-R10`/`B13-R11`/`B13-R12`/`B13-R13`). Authentication is by content pins. The path used to reach the package root, including any symlinked alias of the root or its parent folders, is not authenticated. The verifier checks that the package tree (paths, directories and file hashes) is identical before and after the run. This is an endpoint snapshot; it does not monitor transient writes during the run. This endpoint snapshot check is distinct from an OS-enforced read-only filesystem or mount such as `mount -o ro`; discretionary permissions set via `chmod -R a-w` are reversible by the file owner or root and are not equivalent to an OS-enforced read-only mount.

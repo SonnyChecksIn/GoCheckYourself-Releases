@@ -1,0 +1,99 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={Independent Audit and Attributed Standalone Extraction of TwistingData.root_lemma from lsernau/grh-lean},
+  pdfcreator={Sonny},
+  pdfsubject={Lean 4 GRH root_lemma audit and Zhang-Zagier 82a transfer boundary}
+}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title[Audit and extraction of TwistingData.root\_lemma]{Independent audit and attributed standalone extraction of \code{TwistingData.root\_lemma} from \code{lsernau/grh-lean} and Zhang--Zagier \code{82a} transfer boundary}
+
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\thanks{Independent audit and attributed standalone extraction by Go Check Yourself, 8~Dec~2026 (version~\code{1.2.3}; \code{gcy-claims-v2.5} and \code{gcy\_receipts} v1.2 strict receipt checks, authenticated Stage 0 bootstrap, Zhang 1992 / Zagier 1993 citations, cross-polynomial vs within-$Q$ separation, multiplicity-one finite-check qualification, deterministic 54-line slice file, \code{KERNEL-CHECKED} vs \code{PROVED} split). Upstream repository \code{lsernau/grh-lean} (commit \code{72fead102f66}, Apache License~2.0, Copyright 2026 Anthropic, PBC, based on Levent Alp\"oge's formalization). Companion archive: \code{gcy-grh-lean-root-lemma-audit-v1-r3.3.zip}.}
+
+\date{8 December 2026 (v1.2.3)}
+
+\begin{document}
+
+\begin{abstract}
+Crediting \code{lsernau/grh-lean}~\cite{LSernau} (commit \nolinkurl{72fead102f663d5c7a407964a13dc0cf9d977207}, Lean~\code{v4.35.0}, Apache License~2.0, Copyright 2026 Anthropic, PBC, based on Levent Alp\"oge's formalization), GCY pinned the upstream tree and extracted \code{auxPoly}, \code{excessWeight}, \code{stepanov\_count}, and \code{TwistingData.root\_lemma} from \nolinkurl{grh-compact/src/New/TwistedHecke/RootLemma.lean} and \code{TwistingData.lean} (\texttt{796} \code{.lean} files, \texttt{112,854} lines) into the standalone \texttt{1,248}-line file \code{H1AuxLemma.lean} (\texttt{0} literal \code{sorry}/\code{axiom}/\code{opaque}/\code{unsafe}/\code{native\_decide} tokens by comment-stripped source scan). Adapted from upstream \code{RootLemma.lean}, an extracted 54-line slice (lines~\texttt{1--24} and \texttt{91--120} of \code{H1AuxLemma.lean}, raw slice SHA-256 \nolinkurl{a61d1ee184301670}, deterministic bundle file \nolinkurl{lean/H1AuxStepanovSlice.lean}) records that \code{H1Aux.stepanov\_count} is kernel-verified (\texttt{KERNEL-CHECKED}) as a historical attribution on an unarchived wrapper (deterministically reconstructed in bundled \nolinkurl{lean/H1AuxStepanovSlice.lean}; fresh replay \texttt{OPEN}) on Lean~\code{v4.34.1} (Mathlib~\code{d13f23b7}, receipt \nolinkurl{logs/v4341_stepanov_replay.log}) with strictly \texttt{[propext, Classical.choice, Quot.sound]} for local commutative rings (nontrivial multiplicity bound when the residue field is finite; vacuous $0 \le \Phi.\mathrm{natDegree}$ via \nolinkurl{Nat.card_eq_zero_of_infinite} in Lean while arbitrarily large finite residue sets yield $E=0$), whereas full \code{H1AuxLemma.lean} compilation, porting \code{TwistingData.root\_lemma} to \code{v4.34.1} (failed compilation, \code{sorryAx}) and building the full \texttt{796}-file \code{grh-compact} tree on \code{v4.35.0} remain \texttt{OPEN}. For general commutative unital rings $R$, unit-separated roots satisfy $\sum E_i \le \deg \Phi$ (\texttt{PROVED} mathematically; \texttt{14,336} multiplicity-one $E_i=1$ finite-ring checks over $\mathbb{Z}/4\mathbb{Z},\mathbb{Z}/8\mathbb{Z},\mathbb{Z}/9\mathbb{Z}$ in \code{verify.py}, \texttt{COMPUTED}; Lean formalization \texttt{OPEN}). GCY further identified and documented a direct structural domain-mismatch boundary against GCY's Zhang--Zagier (\code{82a}) $1/4$ auxiliary-function stall~\cite{Zha92,Zag93,GCY77,GCY79,GCY81} (\texttt{DIAGNOSTIC}; status \nolinkurl{NO_DIRECT_TRANSFER_IDENTIFIED}, verdict \code{KEEP-LEMMA-PARK-TRANSFER}; not an impossibility theorem, resultant valuation bridge strictly speculative/\texttt{OPEN}): \code{root\_lemma} is a non-Archimedean $w$-adic ($w^2 = p$) root-counting bound over a finite residue field $\mathbb{F}_q$ ($q = P^N$) bounding a monomial exponent via $\mathrm{weight}(\mathrm{excessWeight}_i(a,a'), \alpha) \le 0$, whereas the \code{82a} $1/4$ stall ($0.24983225 < V_5 \le 0.2498349137 < 1/4$, \texttt{CITED}; outer rational bracket \texttt{COMPUTED}) is governed by an Archimedean complex-plane logarithmic-capacity obstruction $\operatorname{cap}(\overline{\Omega_-}) \le 1$ and integer discriminant integrality $|\Delta(Q)|_\infty \ge 1$.
+\end{abstract}
+
+\maketitle
+
+\section{Upstream Pin, Attribution, and Extraction (\texorpdfstring{\texttt{COMPUTED}}{COMPUTED} / \texorpdfstring{\texttt{CITED}}{CITED})}
+
+The pinned checkout of \url{https://github.com/lsernau/grh-lean}~\cite{LSernau} (\code{HEAD} \nolinkurl{72fead102f663d5c7a407964a13dc0cf9d977207}, tree \nolinkurl{5eb1240f03e791edd3fc7aa84a3a7d8dc3997b7f}, toolchain \code{leanprover/lean4:v4.35.0}, Mathlib \nolinkurl{56a005855ea17e0b0958f73ec801ae140b0a1679}) comprises \code{grh-compact/} (\texttt{796} \code{.lean} files, \texttt{112,854} total lines, \texttt{95,050} nonblank lines) and \code{grh/} (\texttt{805} \code{.lean} files, \texttt{477,151} total lines, \texttt{432,547} nonblank lines). Upstream credits \code{lsernau}, colleagues at Anthropic, PBC (Apache License~2.0, Copyright 2026), Levent Alp\"oge~\cite{Alpoge}, and mathematical work of Pritsker~\cite{Pri99}, Granville--Stark~\cite{GS00}, Bombieri~\cite{Bom76}, van~Frankenhuijsen~\cite{vF02}, Weil~\cite{Wei48}, Ghate--Jana, and Imai--Koskivirta, alongside Mathlib4 contributors listed in \code{ATTRIBUTION.md}.
+
+The standalone transcription \code{lean/H1AuxLemma.lean} (\texttt{1,248} lines, namespace \code{H1Aux}) isolates:
+\begin{itemize}
+\item \code{TwistingData N W R}: a local commutative ring $W$ with residue cardinality $q = (p^{o_0})^N = P^N$ ($5 \le p^{o_0}$, $p$ prime, $N \neq 0$), a commutative ring $R$ with $w^2 = p$, alternating sign map \code{isEven : ZMod N -> Bool} encoding the Levi action of $g$ and $(g^{-1})^T$, and cyclic homomorphisms $\iota_s : W \to R$ obeying $p \mid \iota_{s+1}(x) - \iota_s(x)^{p^{o_0}}$;
+\item \code{auxPoly}: the univariate quotient polynomial in $(R / (w^{l+1}))[t]$ built from the simultaneous variable-merging and pole/zero splitting substitution \code{mainSubst - crossSubst};
+\item \code{TwistingData.root\_lemma}: assuming every $\tau$-Levi translate $g^{-1}\cdot f$ lies in the real-indexed $w$-adic Gauss filtration (\code{IsRealFiltration}, \code{adicFiltration}, \code{gaussFiltration}) at level $l + w_c(\alpha)$ where $w_c(\alpha) := \operatorname{weight}(c,\alpha)$, $\neg\, w^{l+1} \mid f_\alpha$, $\tau(a)=\tau(a')$ ($a \neq a'$), and $\forall s : \mathbb{Z}/N\mathbb{Z}$, $c(u_s) - c(\bar{u}_s) \in [2/5, 8/5]$ with $u_s := \mathrm{rootVar}(a,a',s)$ and $\bar{u}_s := \mathrm{rootVar}(a',a,s)$, concludes $\mathrm{weight}(\mathrm{excessWeight}_i(a,a'), \alpha) \le 0$.
+\end{itemize}
+
+\section{Verification Scope and Separately Documented Component (\texorpdfstring{\texttt{KERNEL-CHECKED}}{KERNEL-CHECKED} / \texorpdfstring{\texttt{PROVED}}{PROVED} / \texorpdfstring{\texttt{OPEN}}{OPEN})}
+
+Table~\ref{tab:scope} records the exact verification standing. Adapted from upstream \code{lsernau/grh-lean} \code{RootLemma.lean}, the extracted \texttt{54}-line slice (lines~\texttt{1--24} and \texttt{91--120} of \code{lean/H1AuxLemma.lean}, raw slice SHA-256 \nolinkurl{a61d1ee184301670}, bundled deterministically as \nolinkurl{lean/H1AuxStepanovSlice.lean}) establishing \code{H1Aux.stepanov\_count} (\code{E * Nat.card (ResidueField W) <= Phi.natDegree}) holds a historical \texttt{KERNEL-CHECKED} receipt on Lean~\code{v4.34.1} (Mathlib~\code{d13f23b7}, raw replay in \code{logs/v4341\_stepanov\_replay.log}, historical ephemeral wrapper \nolinkurl{4795473595b654dd}, reconstructed into bundled \code{H1AuxStepanovSlice.lean}; fresh replay of the exact bundled file remains \texttt{OPEN}) for local commutative rings $W$ and unital homomorphisms $\iota : W \to R$, independently of \code{TwistingData} and $w^2 = p$; the nontrivial multiplicity bound holds for finite residue fields, while infinite residue fields reduce vacuously to $0 \le \Phi.\mathrm{natDegree}$ via \code{Nat.card\_eq\_zero\_of\_infinite}. Crucially, that historical live Lean execution (at \code{2026-12-07T03:58:41Z}) covers only the extracted slice rather than full \code{H1AuxLemma.lean} or full \code{grh-compact}, and offline \code{verify.py} checks the pinned receipt log and slice bytes without invoking Lean locally. More generally, over a commutative unital ring $R$, finite points $a_1, \dots, a_m \in R$ with pairwise unit differences $a_i - a_j \in R^\times$ ($i \neq j$) and $(X - a_i)^{E_i} \mid \Phi$ ($\Phi \neq 0$) have pairwise comaximal factors whose monic product divides $\Phi$, giving $\sum E_i \le \deg \Phi$ even over zero divisors (\texttt{PROVED} mathematically; \texttt{14,336} multiplicity-one $E_i=1$ checks over $\mathbb{Z}/4\mathbb{Z},\mathbb{Z}/8\mathbb{Z},\mathbb{Z}/9\mathbb{Z}$ in \code{verify.py}, \texttt{COMPUTED}; Lean formalization beyond \code{stepanov\_count} remains \texttt{OPEN}), so choosing arbitrarily large finite residue sets in an infinite residue field yields $N \cdot E \le \deg \Phi$ and forces $E = 0$. This deposit does not claim that classical Stepanov, Bombieri, or Schmidt constructions~\cite{Ste69,Bom76,Sch76} lack an analogous filtration mechanism (\texttt{OPEN}), nor does it execute a full \code{v4.35.0} build of \code{grh-compact} (\texttt{OPEN}, upstream \code{README.md} specifies 24\,GB RAM and 1--2 hours on 12 cores). Direct inspection (\texttt{REVIEWED}) confirms upstream \code{RootLemma.lean} contains no literal \code{sorry}; \code{TwistingData.lean}, the remaining \texttt{6} modules in the \code{Main.lean} chain, and the \texttt{9} Lake dependencies were not compiled or audited for axioms.
+
+\begin{table}[ht]
+\centering
+\caption{Verification standing across extracted and upstream modules.}
+\label{tab:scope}
+\footnotesize
+\begin{tabular}{@{}l l p{6.2cm}@{}}
+\toprule
+Target & Status & Details \\
+\midrule
+\code{H1Aux.stepanov\_count} (\code{v4.34.1} slice) & \texttt{KERNEL-CHECKED} & Historical receipt on unarchived wrapper; bundled \code{H1AuxStepanovSlice.lean} (\code{1--24}+\texttt{91--120}, fresh replay \texttt{OPEN}); \code{[propext, Classical.choice, Quot.sound]} \\
+Unit-sep.\ $\sum E_i \le \deg \Phi$ \& $E=0$ & \texttt{PROVED} / \texttt{OPEN} & Mathematical proof in package; \texttt{14,336} $E_i=1$ checks (\texttt{COMPUTED}); Lean formalization \texttt{OPEN} \\
+\code{TwistingData.root\_lemma} (\code{v4.34.1}) & \texttt{OPEN} & Full \code{H1AuxLemma.lean} uncompiled; Mathlib \code{d13f23b7} tactic mismatches (\code{sorryAx}) \\
+Full \code{grh-compact} (\code{v4.35.0}) & \texttt{OPEN} & \code{RootLemma.lean} \code{sorry}-free (\texttt{REVIEWED}); chain unbuilt \\
+Classical Stepanov / Bombieri / Schmidt & \texttt{OPEN} & No uniqueness/impossibility theorem claimed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Transfer Boundary to the Zhang--Zagier \texorpdfstring{\code{82a} $1/4$}{82a 1/4} Barrier (\texorpdfstring{\texttt{DIAGNOSTIC}}{DIAGNOSTIC} / \texorpdfstring{\texttt{CITED}}{CITED})}
+
+In the primary height/potential framework of Zhang~\cite{Zha92} and Zagier~\cite{Zag93} as developed in GCY's Zhang--Zagier (\code{82a}) companion deposits~\cite{GCY77,GCY79,GCY81} ($T(z) = z(1-z)$, $g(z) = \log^+|z| + \log^+|1-z|$), \code{gcy-p77}~\cite{GCY77} establishes the lower bound (\code{data/lower\_record\_K1600.cert}), Proposition~4.1 (conditional off-circle support reduction on $\mathbb{T}\cup(1-\mathbb{T})$), and Theorem~4.2 (asymptotic univariate obstruction $d^{-1}\int\log|Q(T(z))|\,d\mu^*(z) \ge I(\mu^*) - (\log(2d)+2C)/(2d)$ for squarefree primitive $Q\in\mathbb{Z}[w]$, $Q(1/4)\neq 0$, assuming $|\mu^*|(B(z,r))\le C r$ and $I(\mu^*)\ge 0$); \code{gcy-p79}~\cite{GCY79} (\code{MANUSCRIPT.md} \S\S2--4: Theorems~A1--A2, Corollary~A3, Theorems~B2, C1) discharges those four Proposition~4.1 hypotheses unconditionally via $B^* \le 0.883478590017 < 1$, certifies the \texttt{150}-bin \texttt{6}-arc primal ceiling $V_5$ with effective $w$-plane mollifier bound ($C_{\tilde{\tau}} \le 1.6255113059 < 1.6256$ for $d \ge 4$, removing $Q(1/4)\neq 0$), and locates $H_{\mathrm{cap}}$ ($\operatorname{cap}(E_{1/4}) < 1$); and \code{gcy-p81}~\cite{GCY81} narrows the upper bound using $5$ degree-\texttt{112} denominators and $19$ coprime numerators. Together, the external companion certificates (strictly \texttt{CITED}, not bundled or independently replayed here; outer rational inequality $999329/4000000 < 249835/1000000 < 1/4$ \texttt{COMPUTED} in \code{verify.py}) yield the cited 5-polynomial LP bracket
+\begin{align*}
+  0.24983225 = \frac{999329}{4000000} &< V_5 \le \int g\,d\tilde{\mu}_5 \le 0.2498349137 < \frac{249835}{1000000} < \frac{1}{4}, \\
+  C_{82a} &\le 0.251873024384 \quad (\texttt{CITED}).
+\end{align*}
+Improving this bound beyond $Q_1, \dots, Q_5$ requires a primitive irreducible $Q \in \mathbb{Z}[w] \setminus \{Q_1, \dots, Q_5\}$ with negative potential average $\int \log|Q(T(z))|\,d\mu_5^*(z) < 0$. By the cited disk-mollified obstruction ($C_{\tilde{\tau}} \le 1.625512$, $B^* \le 0.88347859 < 1$, $H_{\mathrm{cap}} \in [0.3263959853, 0.3263959937]$), the negative-potential pocket $\Omega_- = \{w : U_{\tau_5^*}(w) < 0\}$ obeys $\operatorname{cap}(\overline{\Omega_-}) \le 1$, and cited searches across at least \texttt{44,829} tested candidates ($d \le 160$) and \texttt{125,911} factored integer vectors ($d \le 56$) found \texttt{0} violators (\texttt{CITED}).
+
+\textbf{Structural mismatch (\texttt{DIAGNOSTIC}):} \code{TwistingData.root\_lemma} acts at a \emph{non-Archimedean} place ($w^2 = p$, finite residue field $\mathbb{F}_q$) via $w$-adic divisibility $\neg\, w^{l+1} \mid f_\alpha$ to bound a single monomial exponent via $\mathrm{weight}(\mathrm{excessWeight}_i(a,a'), \alpha) \le 0$, whereas the \code{82a} $1/4$ barrier acts at the \emph{Archimedean} place $\infty$ on $\mathbb{C}$ using logarithmic energy and transfinite diameter $\operatorname{cap}(\overline{\Omega_-}) \le 1$, where the generic arithmetic constraint on any admissible primitive $Q \in \mathbb{Z}[w]$ in \code{gcy-p77} Theorem~4.2 and \code{gcy-p79} Theorem~B2 is discriminant/resultant integrality ($\Delta(Q) \in \mathbb{Z}\setminus\{0\} \Rightarrow |\Delta(Q)|_\infty \ge 1$ and $\operatorname{Res}(Q,Q_k) \in \mathbb{Z}\setminus\{0\}$ for $Q\nmid Q_k$), whereas $|\operatorname{Res}(R_j,Q_k)| = 1$ ($k \in \{1,2,4,5\}$) is specifically a constructed candidate-factor independence criterion in \code{gcy-p81}~\cite{GCY81} rather than a general necessity. Pairwise unit differences among roots of $Q$ alone do not ensure $\operatorname{Res}(Q,A)$ is a $p$-adic unit or control $v_p(\operatorname{Res}(Q,A))$: e.g.\ $Q(X)=X(X-1)$ and $A(X)=X+p$ have within-$Q$ unit root difference $-1 \in \mathbb{Z}_p^\times$ yet $\operatorname{Res}(Q,A)=p(p+1)$ has $v_p \ge 1$; resultant valuation control requires cross-polynomial root separation between $Q$ and $A$. An indirect resultant product-formula bridge---writing $\log|D| = \sum_i \log|A(\gamma_i)| = \sum_p v_p(D)\log p$ for nonzero integer resultant $D = \operatorname{Res}(Q,A)$---remains strictly speculative (\texttt{OPEN}, lacking a lemma tying local $w$-adic multiplicities to useful valuations). Accordingly, on present evidence this deposit finds no direct transfer identified (\code{NO\_DIRECT\_TRANSFER\_IDENTIFIED}, verdict \code{KEEP-LEMMA-PARK-TRANSFER}; not an impossibility theorem), and offline verification (sole entrypoint \code{verify.py}, \code{-I}-isolated execution (sole entrypoint \code{python3 -B -O -I -S verify.py}, retaining defense-in-depth \code{\_trusted\_start()} \code{-I -S -B} re-exec with \code{PYTHON*} scrubbed) and authenticated Stage 0 bootstrap, \code{gcy-claims-v2.5}, \code{gcy\_receipts} v1.2, canonical \code{SHA256SUMS.txt} grammar, endpoint tree snapshot check, and \code{\_\_pycache\_\_}/\code{.pyc}, symlink, and hardlink rejection) checks all manifest correspondence deterministically.
+
+{\raggedright
+\begin{thebibliography}{99}
+\bibitem{LSernau} \texttt{lsernau} and colleagues at Anthropic, PBC, \emph{\texttt{grh-lean}: Lean 4 formalization of conditional/effective GRH bounds} (commit \code{72fead102f663d5c7a407964a13dc0cf9d977207}, Apache License~2.0, 2026), \url{https://github.com/lsernau/grh-lean}.
+\bibitem{Alpoge} L.~Alp\"oge, \emph{Remark on Lean formalization of GRH bounds}, \url{https://alpo.ge/remark.pdf}.
+\bibitem{GCY77} Sonny (Go Check Yourself), \emph{GCY Zhang--Zagier (\code{82a}) 5-polynomial LP bracket and companion deposit} (\code{gcy-p77-zhang-zagier-82a-v1}, DOI \code{10.5281/zenodo.24638084}, 2026).
+\bibitem{GCY79} Sonny (Go Check Yourself), \emph{GCY Zhang--Zagier (\code{82a}) limit measure and disk-mollified capacity obstruction} (\code{gcy-p79-zhang-zagier-limit-v1}, DOI \code{10.5281/zenodo.24640795}, 2026).
+\bibitem{GCY81} Sonny (Go Check Yourself), \emph{GCY Zhang--Zagier (\code{82a}) upper bound and candidate search audit} (\code{gcy-p81-zhang-zagier-82a-upper-v1}, DOI \code{10.5281/zenodo.24651446}, 2026).
+\bibitem{Zha92} S.~Zhang, \emph{Positive line bundles on arithmetic surfaces}, Ann.\ of Math.\ (2) \textbf{136} (1992), no.~3, 569--587.
+\bibitem{Zag93} D.~Zagier, \emph{Algebraic numbers close to both $0$ and $1$}, Math.\ Comp.\ \textbf{61} (1993), no.~203, 485--491.
+\bibitem{Ste69} S.~A.~Stepanov, \emph{On the number of points of a hyperelliptic curve over a finite prime field}, Izv.\ Akad.\ Nauk SSSR Ser.\ Mat.\ \textbf{33} (1969), 1171--1181.
+\bibitem{Bom76} E.~Bombieri, \emph{Counting points on curves over finite fields (d'apr\`es S.~A.~Stepanov)}, S\'eminaire Bourbaki, exp.~430 (1972/73), Lecture Notes in Math.\ \textbf{383}, Springer, 1974.
+\bibitem{Sch76} W.~M.~Schmidt, \emph{Equations over Finite Fields: An Elementary Approach}, Lecture Notes in Math.\ \textbf{536}, Springer, 1976.
+\bibitem{Wei48} A.~Weil, \emph{Sur les courbes alg\'ebriques et les vari\'et\'es qui s'en d\'eduisent}, Hermann, Paris, 1948.
+\bibitem{Pri99} I.~E.~Pritsker, \emph{Chebyshev polynomials with integer coefficients}, Analytic and Geometric Inequalities and Applications, Kluwer, 1999, pp.~335--348.
+\bibitem{GS00} A.~Granville and H.~M.~Stark, \emph{$abc$ implies no ``Siegel zeros'' for $L$-functions of characters with negative discriminant}, Invent.\ Math.\ \textbf{139} (2000), 509--523.
+\bibitem{vF02} M.~van~Frankenhuijsen, \emph{A lower bound in the $abc$ conjecture}, J.\ Number Theory \textbf{95} (2002), 289--302.
+\end{thebibliography}
+}
+
+\end{document}

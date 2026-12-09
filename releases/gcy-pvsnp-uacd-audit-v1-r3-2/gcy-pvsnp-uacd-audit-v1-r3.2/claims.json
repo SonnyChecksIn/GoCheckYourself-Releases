@@ -1,0 +1,820 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-pvsnp-uacd-audit-v1-r3.2",
+  "version": "1.0.13",
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract"
+    }
+  ],
+  "doc_coverage": {
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "REPORT.md",
+        "mode": "full"
+      },
+      {
+        "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ],
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true
+  },
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE-CC-BY-4.0.txt",
+    "NOTICE.md",
+    "README.md",
+    "REPORT.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "data/uacd_demo_results.json",
+    "logs/lean_audit_log.txt",
+    "logs/lean_decls_print.txt",
+    "logs/uacd_demo_log.txt",
+    "paper/gcy-pvsnp-uacd-audit-v1.pdf",
+    "paper/gcy-pvsnp-uacd-audit-v1.tex",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "scripts/run_uacd_suite.py",
+    "verify.py"
+  ],
+  "receipts": {
+    "lean_audited_decls_60": {
+      "expected_ids": [
+        "Closure4.buildClosure_cost_le",
+        "Closure4.buildClosure_length_le",
+        "Closure4.buildClosure_WF",
+        "Closure4.BasisWF_length_le",
+        "Closure4.reduce_fuel_sufficient",
+        "Closure4.reduce_mons_length_sufficient",
+        "Closure4.leadMono_split",
+        "Closure4.Nodup_split_unique",
+        "Closure4.coeffAt_pivot_cancel",
+        "Closure4.combine_zero_on_post",
+        "Closure4.new_lead_in_pre",
+        "Closure4.checkMembership",
+        "Closure4.buildClosure",
+        "PCTight.Derives.sound",
+        "PCTight.k4_tight",
+        "PCTight.join_tight",
+        "PCTight.built_tight",
+        "PCTight.built_refuted",
+        "PCTight.chain_refuted",
+        "PCMerge.merge_tight",
+        "PCMerge.tightU_of_tight",
+        "PCJoin.joinU_tight",
+        "PCJoin.joinU_cherries",
+        "PCJoin.k4_tightU",
+        "PCJoin.builtJ_props",
+        "PCMergeCherry.WeakCherry",
+        "PCMergeCherry.cherries_of_tightU",
+        "PCMergeCherry.weak_of_cherry",
+        "PCMergeCherry.merge_tight_weak",
+        "PCMergeCherry.merge_step3",
+        "PCMergeCherry.builtJ_tight3",
+        "PCMergeCherry.builtJ_cherries4",
+        "PCMergeCherry.join_merge3",
+        "PCMergeCherry.k4_join_merge3",
+        "PCHajosBudget.refuted_of_tightU",
+        "PCHajosBudget.rename_tight",
+        "PCHajosBudget.merge_costs_one",
+        "PCHajosBudget.pair_of_tightU",
+        "PCHajosBudget.builtM_tight",
+        "PCHajosBudget.builtM_merges",
+        "PCHajosBudget.builtM1_refuted",
+        "PCHajosBudget.builtM1_answer",
+        "PCHajosBudget.builtM1_not_colorable",
+        "PCHajosBudget.builtJ_merges4",
+        "PCHajosBudget.k4_join_free_merge",
+        "PCHajosThm.base_tight",
+        "PCHajosThm.k4_or_col",
+        "PCHajosThm.hajos_rec",
+        "PCHajosThm.fold_step",
+        "PCHajosThm.rec_tight",
+        "PCHajosThm.refuted_some_degree",
+        "PCCert.check_sound",
+        "PCCert.answer_sound",
+        "PCCertSize.certifyT_size",
+        "PCCertSize.answerT_sound",
+        "PCCertSize.answerT_checkWork",
+        "PCLink.answerT_complete",
+        "PCLink.answerT_complete'",
+        "PCEdgeRes.ER.derives",
+        "PCEdgeRes.er_answerT"
+      ]
+    },
+    "demo_records_28": {
+      "expected_ids": [
+        "4reg_k4free_unsat:10:60003",
+        "4reg_k4free_unsat:14:64013",
+        "4reg_k4free_unsat:18:68066",
+        "4reg_k4free_unsat:22:72009",
+        "4reg_k4free_unsat:26:77222",
+        "4reg_k4free_unsat:30:80574",
+        "4reg_k4free_unsat:34:84543",
+        "brinkmann_girth5:21",
+        "5reg_k4free_unsat:12:92005",
+        "5reg_k4free_unsat:16:96004",
+        "5reg_k4free_unsat:20:100001",
+        "5reg_k4free_unsat:24:104000",
+        "5reg_k4free_unsat:28:328000",
+        "5reg_k4free_unsat:32:332004",
+        "5reg_k4free_unsat:36:336002",
+        "5reg_k4free_unsat:40:340000",
+        "5reg_k4free_unsat:44:344004",
+        "5reg_k4free_unsat:48:348000",
+        "4reg_sat:14:701401",
+        "4reg_sat:18:701800",
+        "4reg_sat:22:702200",
+        "fphp_3col:2:2:21",
+        "fphp_3col:3:2:36",
+        "fphp_3col:4:3:99",
+        "tseitin_4reg_ilp:Tseitin_K44",
+        "tseitin_4reg_ilp:Tseitin_K55_minus_M",
+        "tseitin_4reg_ilp:Tseitin_Bip66_4reg",
+        "5reg_k4free_unsat_extended_300s:36:336002"
+      ]
+    },
+    "lean_decls_print": {
+      "expected_ids": [
+        "Closure4.natPow",
+        "Closure4.monosUpTo",
+        "Closure4.numMonos",
+        "Closure4.numMonos_le",
+        "Closure4.buildClosure_length_le",
+        "Closure4.buildClosure_cost_le",
+        "PCTight.Derives",
+        "PCHajosBudget.BuiltM",
+        "PCHajosBudget.builtM1_refuted",
+        "PCHajosBudget.builtM1_answer",
+        "PCCertSize.answerT",
+        "PCHajosThm.refuted_some_degree"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "PVSNP-AUDIT-VERDICT",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "zizorobotics/pvsnp's P = NP claim remains unestablished (CLAIMED), and this deposit does not claim to establish or refute P = NP or P != NP; third-party Lean kernels and external peer review remain OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Audit verdict:\\*\\* \\*\\*`CLAIMED`\\*\\* \\(`P = NP` and `P != NP` remain open\\. Archived computational counterexamples to the inspected degree-4 solver's decision claim, together with a separately scoped syntactic Polynomial Calculus analysis\\. By a mod-2 parity contradiction[^\\n]+verified `UNSAT` over all \\$2\\^\\{16\\} = 65\\{,\\}536\\$ assignments\\], yet inspected concrete syntactic operations of unconditioned degree-4 UACD over GF\\(3\\) are simulated by degree-4 Polynomial Calculus over GF\\(3\\) and return `UNDECIDED` at fixed-point completion\\)\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "This deposit does not claim to establish or refute `P = NP` or `P != NP`\\. Third-party Lean kernels \\(`nanoda_bin`, `lean4lean`\\) have not yet been run \\(`(?P<status>[A-Z]+)`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Overall verdict \\(`CLAIMED` / `REVIEWED` / `COMPUTED`\\):\\*\\* \\*\\*`CLAIMED`\\*\\* \\(`P = NP` and `P != NP` remain open\\. Archived computational counterexamples to the inspected degree-4 solver's decision claim, together with a separately scoped syntactic Polynomial Calculus analysis\\. Starting from a mod-2 parity contradiction[^\\n]+verified `UNSAT` over all \\$2\\^\\{16\\} = 65\\{,\\}536\\$ assignments\\], while \u2014 as historically reported WSL2 Lean 4\\.31\\.0 build/leanchecker session results, with archived axiom/declaration logs in `logs/` and complete build receipts not separately archived \u2014 the inspected formalization certifies soundness, termination, and polynomial basis length `<= 5\\(n\\+1\\)\\^4` for bounded-degree closure plus unbounded-degree completeness via Haj\u00f3s depth, and the inspected concrete syntactic operations of unconditioned degree-4 closure are simulated by degree-4 Polynomial Calculus over \\$\\\\mathbb\\{F\\}_3\\$ and return `UNDECIDED` at fixed-point completion\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Scope statement:\\*\\* This deposit does not claim to establish or refute `P = NP` or `P != NP`\\. Third-party alternative Lean kernels \\(`nanoda_bin`, `lean4lean`\\) have not yet been run on this repository \\(`(?P<status>[A-Z]+)`\\), the top-level `GuardedPooling` target in `lean/lakefile\\.lean` fails its import check \\(`COMPUTED`\\), and this audit report has not undergone external peer review \\(nor is any peer-reviewed validation of `zizorobotics/pvsnp`'s `P = NP` claim documented here, `OPEN`\\)\\."
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "The repository's \\$\\\\mathrm\\{P\\}=\\\\mathrm\\{NP\\}\\$ claim remains \\\\texttt\\{CLAIMED\\} \\(unestablished\\)\\. Archived computational counterexamples to the inspected degree-4 solver's decision claim, together with a separately scoped syntactic Polynomial Calculus analysis\\. Leading with a mod-\\$2\\$ parity contradiction[^\\n]+refuting completeness of the inspected solver implementation \\(an empirical implementation counterexample, separate from the conditional syntactic degree-\\$4\\$ Polynomial Calculus lower-bound argument\\)\\."
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "Third-party alternative Lean kernels \\(\\\\code\\{nanoda\\\\_bin\\}, \\\\code\\{lean4lean\\}\\) have not yet been run \\(\\\\texttt\\{(?P<status>[A-Z]+)\\}\\)"
+        }
+      ],
+      "evidence": {
+        "data_file": "data/uacd_demo_results.json",
+        "data_checks": [
+          {
+            "path": "quartic_bridge_SAT_sha256",
+            "equals": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25"
+          },
+          {
+            "path": "quartic_bridge_sha256",
+            "equals": "db164cda29360a58381112a98353a88eaae1f02ec53b05ba94e6452674a7834b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVSNP-LEAN-AUDIT",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Historical reported WSL2 session results state all 25 active Lean 4.31.0 library targets built and passed lake env leanchecker (exit 0); archived logs pin 0 unsafe and 0 non-standard axioms across 2,757 audited declarations.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Lean 4\\.31\\.0 kernel audit \\(`(?P<status>[A-Z]+)`\\):\\*\\* As historical reported results from the isolated WSL2 audit session \\(`2026-12-05T21:29:12Z`; full `lake build`/`leanchecker` logs are not archived in `logs/`\\), `25` active library targets passed `lake build` and `lake env leanchecker` \\(`exit 0`\\); archived `logs/lean_audit_log\\.txt` and `logs/lean_decls_print\\.txt` pin `0 sorry`, `0 unsafe`, `0 @\\[implemented_by\\]`, and `0` non-standard axioms across `2,757` audited declarations[^\\n]+"
+        },
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Exact Lean theorem scope \\(`REVIEWED`\\):\\*\\* `Closure4\\.buildClosure_length_le` \\+ `numMonos_le` bound the output basis length by `<= 5\\(n\\+1\\)\\^4`[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 3\\. Historical Lean 4\\.31\\.0 Kernel Acceptance Record \\(`(?P<status>[A-Z]+)` / `REVIEWED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*`lake build` & `lake env leanchecker` \\(`(?P<status>[A-Z]+)` \u2014 historical reported results\\):\\*\\* As historical reported results from the isolated WSL2 audit session \\(`2026-12-05T21:29:12Z`; full `lake build` and `leanchecker` logs are not separately archived in `logs/`\\), all \\*\\*25\\*\\* active library targets passed[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Environment-wide axiom & safety scan \\(`Lean\\.collectAxioms`\\):\\*\\* Across `2,757` audited declarations checked by `GcyAuditFullScan\\.lean` \\(archived in `logs/lean_audit_log\\.txt`\\):[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*What the Lean theorems establish \\(`PROVED` / `REVIEWED`, pinned in `logs/lean_decls_print\\.txt`; full build/leanchecker replay historically reported, fresh Lean replay not run\\):\\*\\*"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "  - `Closure4\\.buildClosure_cost_le`[^\\n]+\\n  - `PCHajosBudget\\.builtM1_refuted`[^\\n]+\\n  - `PCHajosThm\\.refuted_some_degree`[^\\n]+\\n  - \\*\\*No theorem in `lean/` proves `P = NP` or fixed-degree completeness for all graphs \\(`REVIEWED`\\)\\.\\*\\*"
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "As historical reported results from the isolated WSL2 session, all \\$25\\$ active Lean~\\\\code\\{4\\.31\\.0\\} library targets compile and pass \\\\code\\{lake env leanchecker\\} \\(exit~\\$0\\$\\), while archived logs pin \\$0\\$ \\\\code\\{sorry\\}, \\$0\\$ \\\\code\\{unsafe\\}, and \\$0\\$ non-standard axioms across \\$2\\{,\\}757\\$ audited declarations\\. However, the Lean theorems certify bounded-degree closure soundness \\(\\\\code\\{DPoly\\}\\), output basis length \\$\\\\le 5\\(n\\+1\\)\\^4\\$ \\(\\\\code\\{buildClosure\\\\_length\\\\_le\\} via \\\\code\\{numMonos\\\\_le\\}; \\\\code\\{buildClosure\\\\_cost\\\\_le\\} is a standalone arithmetic inequality\\), degree-\\$4\\$ refutation on \\\\code\\{BuiltM 1\\}, and unbounded-degree Haj\\\\'os completeness \\(\\\\code\\{PCHajosThm\\.refuted\\\\_some\\\\_degree\\}\\)\\."
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "\\\\item \\\\textbf\\{Lean build and axiom scan \\(\\\\texttt\\{(?P<status>[A-Z]+)\\}\\):\\} As historical reported results from \\\\code\\{leanprover/lean4:v4\\.31\\.0\\} \\(zero Mathlib; full \\\\code\\{lake build\\}/\\\\code\\{leanchecker\\} outputs unarchived in \\\\code\\{logs/\\}\\), all \\$25\\$ active modules pass \\\\code\\{lake build\\} and \\\\code\\{lake env leanchecker\\} \\(exit~\\$0\\$\\)\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "lean_checked_decls",
+          "direction": "==",
+          "endpoint": "2757",
+          "locations": [
+            {
+              "file": "logs/lean_audit_log.txt",
+              "pattern": "^Checked declarations:\\s*(?P<val>\\d+)\\s*$"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "lean_audit_log": "logs/lean_audit_log.txt",
+        "lean_decls_print": "logs/lean_decls_print.txt"
+      }
+    },
+    {
+      "id": "PVSNP-TSEITIN-COUNTEREXAMPLES",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "By mod-2 parity contradiction (Tseitin_K44 also exhaustive 2^16 = 65,536 UNSAT), Tseitin_K44, Tseitin_K55_minus_M, and Tseitin_Bip66_4reg are UNSAT, yet stabilize in historical EquationClosure (verify_closed = True) and return UNDECIDED in quartic_bridge_SAT.py.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Concrete Tseitin counterexamples \\(`PROVED` / `(?P<status>COMPUTED)`\\):\\*\\* Leading from the mod-2 parity contradiction[^\\n]+pairs with \\*\\*historical archived solver outcomes\\*\\*[^\\n]+directly refuting completeness of the inspected solver implementation \\(an empirical implementation counterexample, separate from the conditional syntactic degree-4 Polynomial Calculus lower-bound argument\\)\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "`verify\\.py` uses Python 3 standard library only[^\\n]+rejects all planted negative controls with fault-specific diagnostics, `run_kill_test` non-vacuity checks, cache-independent `B13-R12` shadow-module controls, the environment-independent `B13-R13` `-I -S` `PYTHONPATH`/`sitecustomize\\.py`/`usercustomize\\.py` control, and the entry-flag exit-3 control \\(`PASS: gcy-pvsnp-uacd-audit-v1-r3\\.2 \\(version 1\\.0\\.13\\)`, `exit 0`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 4\\. Reproducible Solver Demonstrations \\(`(?P<status>COMPUTED)` / `PROVED`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Independently re-established in `verify\\.py` \\(`PROVED` / `(?P<status>COMPUTED)`\\):\\*\\* 9-point \\$\\\\mathbb\\{F\\}_3\\$ encoding equivalence; exhaustive \\$2\\^\\{16\\} = 65\\{,\\}536\\$-assignment `UNSAT` for `Tseitin_K44` plus mod-2 parity `UNSAT` for all 3 Tseitin instances[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Archived upstream solver outcomes \\(`(?P<status>COMPUTED)` \u2014 historical evidence, authenticated root `--extended-n36` replay provided\\):\\*\\*[^\\n]+`4,124 x 4,573` up to `14,946 x 19,875`[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*Mod-2 parity contradiction \\(`PROVED`\\):\\*\\* Summing every vertex's mod-2 edge-incidence equation[^\\n]+checked exhaustively across all \\$2\\^\\{16\\} = 65\\{,\\}536\\$ assignments for `Tseitin_K44` in `verify\\.py`\\)\\. Both solver checks are kept separate as historical archived outcomes \\(`COMPUTED`\\):"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\|\\ `Tseitin_K44`\\ \\|\\ 8\\ \\|\\ 16\\ \\|\\ `UNSAT`\\ \\|\\ `4,124\\ /\\ 4,573`\\ \\(`True`\\)\\ \\|\\ \\*\\*`UNDECIDED`\\*\\*\\ \\(`2`\\ /\\ `3`\\ /\\ `20,204`\\)\\ \\|\\ `greedy\\ prefix\\ cannot\\ be\\ extended;\\ no\\ backtracking`\\ \\|\\ `0\\.977s`\\ \\|"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\|\\ `Tseitin_K55_minus_M`\\ \\|\\ 10\\ \\|\\ 20\\ \\|\\ `UNSAT`\\ \\|\\ `8,405\\ /\\ 10,206`\\ \\(`True`\\)\\ \\|\\ \\*\\*`UNDECIDED`\\*\\*\\ \\(`2`\\ /\\ `3`\\ /\\ `31,592`\\)\\ \\|\\ `greedy\\ prefix\\ cannot\\ be\\ extended;\\ no\\ backtracking`\\ \\|\\ `1\\.179s`\\ \\|"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\|\\ `Tseitin_Bip66_4reg`\\ \\|\\ 12\\ \\|\\ 24\\ \\|\\ `UNSAT`\\ \\|\\ `14,946\\ /\\ 19,875`\\ \\(`True`\\)\\ \\|\\ \\*\\*`UNDECIDED`\\*\\*\\ \\(`3`\\ /\\ `4`\\ /\\ `64,774`\\)\\ \\|\\ `greedy\\ prefix\\ cannot\\ be\\ extended;\\ no\\ backtracking`\\ \\|\\ `4\\.313s`\\ \\|"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*4-regular \\$K_4\\$-free `UNSAT` \\(`n = 10\\.\\.34`\\) & Brinkmann graph \\(`n = 21`\\):\\*\\* UACD refuted in `0\\.048s\u20136\\.513s` \\(DSATUR decided all archived graph instances in `<= 0\\.009s`, max `0\\.00894s` on `4reg_k4free_unsat` `n = 34`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*5-regular \\$K_4\\$-free `UNSAT` \\(`n = 12\\.\\.48`\\):\\*\\*[^\\n]+completed `UNSAT` in `71\\.487s` \\(`194,506` mults\\), whereas exact DSATUR decided each 5-regular and FPHP instance in `<= 0\\.007s` \\(`0\\.00657s` max at `n = 44`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*FPHP-to-3-colouring gadgets:\\*\\* `FPHP\\(2 -> 2\\)` \\(`n = 21`, `SAT`\\) took `1\\.297s`; `FPHP\\(3 -> 2\\)` \\(`n = 36`, `UNSAT`\\) took `3\\.829s`; `FPHP\\(4 -> 3\\)` \\(`n = 99`, `UNSAT`\\) hit the `20s` cap \\(DSATUR `0\\.0004s`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Before executing `verify\\.py`, authenticate the release archive's SHA-256 digest externally[^\\n]+Running `python3 -B -O -I -S verify\\.py`[^\\n]+non-Tseitin `UNSAT` records[^\\n]+in `data/uacd_demo_results\\.json`[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "\\\\code\\{Tseitin\\\\_K44\\} & 8 & 16 & \\$4\\{,\\}124 / 4\\{,\\}573\\$ \\(\\\\code\\{True\\}\\) & \\\\code\\{UNDECIDED\\} \\(\\$2\\$ / \\$20\\{,\\}204\\$\\) & \\$0\\.977\\\\,\\\\mathrm\\{s\\}\\$ \\\\\\\\"
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "\\\\code\\{Tseitin\\\\_K55\\\\_minus\\\\_M\\} & 10 & 20 & \\$8\\{,\\}405 / 10\\{,\\}206\\$ \\(\\\\code\\{True\\}\\) & \\\\code\\{UNDECIDED\\} \\(\\$2\\$ / \\$31\\{,\\}592\\$\\) & \\$1\\.179\\\\,\\\\mathrm\\{s\\}\\$ \\\\\\\\"
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "\\\\code\\{Tseitin\\\\_Bip66\\\\_4reg\\} & 12 & 24 & \\$14\\{,\\}946 / 19\\{,\\}875\\$ \\(\\\\code\\{True\\}\\) & \\\\code\\{UNDECIDED\\} \\(\\$3\\$ / \\$64\\{,\\}774\\$\\) & \\$4\\.313\\\\,\\\\mathrm\\{s\\}\\$ \\\\\\\\"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "k44_cli_wall_s",
+          "direction": "==",
+          "endpoint": "0.977",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "\\|\\ `Tseitin_K44`\\ \\|[^|\\n]+\\|[^|\\n]+\\|[^|\\n]+\\|[^|\\n]+\\|[^|\\n]+\\|[^|\\n]+\\|\\s*`(?P<val>[0-9.]+)s`\\s*\\|"
+            }
+          ]
+        },
+        {
+          "id": "ext_n36_wall_s",
+          "direction": "==",
+          "endpoint": "71.487",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "completed\\ `UNSAT`\\ in\\ `(?P<val>[0-9.]+)s`\\ \\(`194,506`\\ mults\\)"
+            },
+            {
+              "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+              "pattern": "completed\\ \\\\code\\{UNSAT\\}\\ at\\ \\$n=36\\$\\ in\\ \\$(?P<val>[0-9.]+)\\\\,\\\\mathrm\\{s\\}\\$"
+            }
+          ]
+        },
+        {
+          "id": "dsatur_exec_count",
+          "direction": "==",
+          "endpoint": "21",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "exact\\ DSATUR\\ on\\ all\\ `(?P<val>\\d+)`\\ of\\ the\\ `21`\\ non-Tseitin\\ `UNSAT`"
+            },
+            {
+              "file": "README.md",
+              "pattern": "exact\\ DSATUR\\ on\\ all\\ `(?P<val>\\d+)`\\ of\\ the\\ `21`\\ non-Tseitin\\ `UNSAT`"
+            },
+            {
+              "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+              "pattern": "DSATUR\\ on\\ all\\ \\$(?P<val>\\d+)\\$\\ non-Tseitin\\ \\\\code\\{UNSAT\\}"
+            }
+          ]
+        },
+        {
+          "id": "dsatur_distinct_unsat_count",
+          "direction": "==",
+          "endpoint": "20",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "exact\\ DSATUR\\ on\\ all\\ `21`\\ of\\ the\\ `21`\\ non-Tseitin\\ `UNSAT`\\ records\\ \\(`(?P<val>\\d+)`\\ distinct\\ graphs"
+            },
+            {
+              "file": "README.md",
+              "pattern": "exact\\ DSATUR\\ on\\ all\\ `21`\\ of\\ the\\ `21`\\ non-Tseitin\\ `UNSAT`\\ records\\ \\(`(?P<val>\\d+)`\\ distinct\\ graphs"
+            },
+            {
+              "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+              "pattern": "DSATUR\\ on\\ all\\ \\$21\\$\\ non-Tseitin\\ \\\\code\\{UNSAT\\}\\ records\\ \\(\\$(?P<val>\\d+)\\$\\ distinct\\ graphs"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/uacd_demo_results.json",
+        "data_checks": [
+          {
+            "path": "records.24.name",
+            "equals": "Tseitin_K44"
+          },
+          {
+            "path": "records.24.verdict",
+            "equals": "UNDECIDED"
+          },
+          {
+            "path": "records.24.multiplications",
+            "equals": 20204
+          },
+          {
+            "path": "records.25.name",
+            "equals": "Tseitin_K55_minus_M"
+          },
+          {
+            "path": "records.25.verdict",
+            "equals": "UNDECIDED"
+          },
+          {
+            "path": "records.25.multiplications",
+            "equals": 31592
+          },
+          {
+            "path": "records.26.name",
+            "equals": "Tseitin_Bip66_4reg"
+          },
+          {
+            "path": "records.26.verdict",
+            "equals": "UNDECIDED"
+          },
+          {
+            "path": "records.26.multiplications",
+            "equals": 64774
+          },
+          {
+            "path": "records.27.verdict",
+            "equals": "UNSAT"
+          },
+          {
+            "path": "records.27.multiplications",
+            "equals": 194506
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVSNP-LITERATURE-CITED",
+      "status": "CITED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Lauria-Nordstrom (CCC 2017, Thm 4.1/Cor 4.2), Conneryd et al. (FOCS 2023, Thms 1.1-1.2), and Buss-Grigoriev-Impagliazzo-Pitassi (JCSS 2001, Thm 3.3/Cor 3.4) establish Omega(n) PC degree lower bounds.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Proof complexity \\(`REVIEWED` / `COMPUTED` / `(?P<status>CITED)`\\):\\*\\* The inspected concrete syntactic operations of degree-4 UACD over GF\\(3\\)[^\\n]+primary-literature conventions where \\$\\\\Omega\\(n\\)\\$ degree lower bounds hold\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 2\\. Proof-Complexity Equivalence & Literature \\(`REVIEWED` / `PROVED` / `(?P<status>CITED)`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "2\\. \\*\\*Simulation by degree-4 Polynomial Calculus \\(PC\\) over \\$\\\\mathbb\\{F\\}_3\\$ \\(`REVIEWED` \u2014 restricted to inspected concrete syntactic operations\\):\\*\\*\\n   - Note the Lean formalization's architectural distinction: `PCTight\\.Derives`[^\\n]+\\n   - In standard syntactic PC[^\\n]+\\n   - Likewise, `EquationClosure`[^\\n]+\\n   - In `quartic_bridge_SAT\\.py`[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "### Encoding Translation: From \\$y_v \\\\in \\\\mathbb\\{F\\}_3\\$ to 0/1 Indicator Variables \\(`REVIEWED` / `COMPUTED`\\)\\n\\nSetting \\$y_v := x_\\{v,1\\} \\+ 2 x_\\{v,2\\} \\\\pmod 3\\$, we give the explicit degree-\\$\\\\le 3\\$ Polynomial Calculus derivation[^\\n]+\\n1\\. \\*\\*Field axiom[^\\n]+\\n   \\$\\$\\(x_\\{v,1\\} \\+ 2 x_\\{v,2\\}\\)\\^3[^\\n]+\\n   and each univariate term[^\\n]+\\n2\\. \\*\\*Edge axiom[^\\n]+\\n   \\$\\$\\(y_u - y_v\\)\\^2 - 1[^\\n]+\\n   Writing \\$A_w := x_\\{w,1\\} \\+ x_\\{w,2\\}\\$ and \\$S_w := x_\\{w,0\\} \\+ A_w[^\\n]+\\n   \\$\\$E\\(u,v\\)[^\\n]+\\n   which `verify\\.py`[^\\n]+"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "### Primary Literature Lower Bounds \\(`(?P<status>CITED)`\\)\n\nPrimary publication PDFs are not bundled in this archive[^\\n]+\n\n- \\*\\*Lauria & Nordstr\u00f6m \\(CCC 2017\\):\\*\\*[^\\n]+\n- \\*\\*Conneryd, de Rezende, Nordstr\u00f6m, Pang & Risse \\(FOCS 2023\\):\\*\\*[^\\n]+\n- \\*\\*Buss, Grigoriev, Impagliazzo & Pitassi \\(JCSS 2001 / CCC 1999\\):\\*\\*[^\\n]+"
+        },
+        {
+          "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+          "pattern": "The inspected concrete syntactic operations of degree-\\$4\\$ UACD translate at degree~\\$4\\$ \\(modulo the complete degree-\\$\\\\le 2\\$ indicator ideal identity \\$S_u S_v - 1 = I_u S_v \\+ I_v\\$\\) to the standard \\$0/1\\$-indicator encoding\\."
+        },
+        {
+          "file": "NOTICE.md",
+          "pattern": "zizorobotics/pvsnp[^\\n]*Apache\\ License\\ 2\\.0[^\\n]*\n\n##\\ Cited\\ Proof-Complexity[^\\n]*\n\n-\\ \\*\\*Massimo\\ Lauria\\ and\\ Jakob\\ Nordstr\u00f6m\\*\\*:[^\\n]+\n-\\ \\*\\*Jonas\\ Conneryd[^\\n]+\n-\\ \\*\\*Samuel\\ R\\.\\ Buss,\\ Dima\\ Grigoriev,\\ Russell\\ Impagliazzo,\\ and\\ Toniann\\ Pitassi\\*\\*:[^\\n]+"
+        }
+      ],
+      "evidence": {
+        "references": [
+          "CCC 2017",
+          "FOCS 2023",
+          "JCSS 2001"
+        ]
+      }
+    },
+    {
+      "id": "PVSNP-PROVED-FOUNDATIONS",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Tseitin_K44 is exhaustively proved UNSAT over all 2^16 = 65,536 assignments (with K55_minus_M and Bip66_4reg UNSAT by mod-2 parity), and sorted-tuple injection proves M_4(n) <= C(n+4, 4) <= (n+1)^4 <= 5(n+1)^4 for all n >= 0 on the mathematical set of distinct normal-form monomials (spot-checked for 0 <= n <= 40; not an offline Lean list replay).",
+      "locations": [
+        {
+          "file": "REPORT.md",
+          "pattern": "  - `Closure4\\.buildClosure_length_le` \\(`\\[propext, Quot\\.sound\\]`\\): output basis length \\$\\\\le \\\\mathrm\\{numMonos\\}\\(n\\) \\\\le 5\\(n\\+1\\)\\^4\\$ \\(`numMonos_le`\\), with each row carrying a `DPoly` derivation proof\\. \\*\\*All-\\$n \\\\ge 0\\$ combinatorial bound \\(`(?P<status>PROVED)`\\):\\*\\*[^\\n]+"
+        }
+      ],
+      "evidence": {
+        "written_proof": "REPORT.md Section 3",
+        "data_file": "data/uacd_demo_results.json",
+        "data_checks": [
+          {
+            "path": "records.24.truth",
+            "equals": "UNSAT"
+          }
+        ]
+      }
+    }
+  ],
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "(Ziad Ramadan, Apache-2.0, pinned commit `bd8740e2c2723a465e01706efa9f41aec5ef0aeb`)",
+      "reason": "Upstream repository license and commit provenance",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.0.13` (`gcy-pvsnp-uacd-audit-v1-r3.2`, `DRAFT`; **v1.0.13:** verification hardening; empirical numbers unchanged.)",
+      "reason": "Bundle version header and draft tag",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Threat model (`B13-R12` / `B13-R13`):** In scope: a clean Python 3 (`>= 3.10`) interpreter invoked with `-I -S` (supported commands: `python3 -B -O -I -S verify.py` and `python3 -B -O -I -S verify.py --extended-n36`), paired with the archive SHA-256 digest obtained from a trusted channel (Zenodo record or sidecar) and verified out-of-band before running `verify.py`, because the root script cannot authenticate itself (not `SHA256SUMS.txt` or in-package pins). Out of scope: invocation without `-I` and `-S`, and a modified interpreter. Startup hooks (including `.pth` files, `sitecustomize.py`, and `usercustomize.py`) are only excluded when `-S` is given (with `-I`). At entry, exit `3` means a wrong interpreter or flags and names the exact retry (`INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S verify.py on a clean interpreter`). On startup, `verify.py` retains `_trusted_start()` re-exec (`-I -S -B`, `PYTHON*`-free environment, refusing a preset `GCY_TRUSTED_START=1` with exit `1` and `TRUSTED_START_FAILED`) as defense in depth. Success means exit `0` AND the exact terminal receipt line `PASS: gcy-pvsnp-uacd-audit-v1-r3.2 (version 1.0.13)` (or `PASS: gcy-pvsnp-uacd-audit-v1-r3.2 (version 1.0.13) --extended-n36` for `--extended-n36`), preceded by the `INTERPRETER:` preamble line.",
+      "reason": "B13-R13 threat model and isolated no-site `-I -S` trust boundary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Summary of audited facts (`PROVED` / `COMPUTED` / `REVIEWED` / `CITED` / `OPEN`):",
+      "reason": "Section header enumerating evidence label taxonomy",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Note that `verify.py` validates the sealed LaTeX source `paper/gcy-pvsnp-uacd-audit-v1.tex` semantically via `claims.json` and checks `%PDF-`/`%%EOF`, exact page count, extracted text version/hygiene tokens, size, and SHA-256 on `paper/gcy-pvsnp-uacd-audit-v1.pdf`; the compiled PDF rendering itself lies outside `verify.py`'s automated semantic verification boundary.",
+      "reason": "Offline PDF boundary note in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- `FINDINGS-CLOSURE.md`: referee findings-closure ledger (`PNP-01..07`, `PNP-R12-01..10`, `PNP-R14-01..06`, `PNP-R15-01..06`, `PNP-R16-01..03`, `PNP-R17-01..03`, `PNP-R17-B12-5`, `PNP-R18-01`) and `B13-R1..R13` verification-hardening record.",
+      "reason": "File inventory findings-closure entry",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- `claims.json` & `REVIEW-ALLOWLIST.md`: canonical `gcy-claims-v2.5` structured claim manifest and reviewed quantifier allowlist.",
+      "reason": "File inventory claims schema entry",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- `paper/gcy-pvsnp-uacd-audit-v1.tex` (and `.pdf`): sealed LaTeX source and compiled PDF technical audit report (`Tectonic`, zero overfull boxes; PDF rendering outside `verify.py`'s automated semantic boundary).",
+      "reason": "File inventory LaTeX/PDF entry",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- `NOTICE.md`: upstream credits (`zizorobotics/pvsnp` Apache-2.0 and complexity literature) and CC-BY-4.0 license.",
+      "reason": "File inventory notice entry",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "archived Lean 4.31.0 `#print axioms`",
+      "reason": "Log inventory Lean version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`CITATION.cff`, `LICENSE-CC-BY-4.0.txt`, `SHA256SUMS.txt`.",
+      "reason": "File inventory license filename",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "License: CC-BY-4.0.",
+      "reason": "Bundle license footer",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Bundle `gcy-pvsnp-uacd-audit-v1-r3.2` \u00b7 version 1.0.13 \u00b7 2026-12-08 \u00b7 `DRAFT`",
+      "reason": "Bundle slug, version, date, and draft header",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Version 1.0.13:** Verification hardening; empirical numbers unchanged.",
+      "reason": "Version 1.0.13 release note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Audit UTC timestamps:** `2026-12-05T21:29:12Z` (Lean 4.31.0 audit + main `20s`-capped solver suite) and `2026-12-05T22:38:51Z` (original standalone `300s`-capped `n = 36` solver run, reproducible via the authenticated root command `python3 -B -O -I -S verify.py --extended-n36` \u2014 offline mode independently checks the reconstructed graph via DSATUR and validates the archived 28th record with `live_upstream_replay_executed = false`, `live_solver_result = null`, `live_verdict_matches_historical = null`, while passing `--upstream-experiments-dir <path>` or `PVSNP_EXPERIMENTS_DIR=<path>` pointing to the pinned `zizorobotics/pvsnp` checkout runs live 300s-capped upstream replay, prints the full `live_solver_result` to stdout without modifying the package tree, and requires `live_verdict_matches_historical = true` before printing the success receipt)",
+      "reason": "Historical audit UTC timestamps and authenticated root replay CLI note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`https://github.com/zizorobotics/pvsnp` (Apache-2.0, Ziad Ramadan)",
+      "reason": "Upstream repository license metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "## 1. Source Pinning & Quarantine Receipts (`COMPUTED`)",
+      "reason": "Section 1 heading with status tag",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "WSL2 Ubuntu 24.04 sandbox (`leanprover/lean4:v4.31.0`).",
+      "reason": "Sandbox OS and Lean container tag",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Deterministic file-tree SHA-256** (`230` non-`.git` files, sorted relative paths):",
+      "reason": "Quarantined upstream file count",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Solver file SHA-256 (`experiments/quartic_bridge.py`):**",
+      "reason": "SHA-256 algorithm identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Solver file SHA-256 (`experiments/quartic_bridge_SAT.py`):**",
+      "reason": "SHA-256 algorithm identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "proposes a proof of `P = NP` via constant-degree-4 algebraic closure over $\\mathbb{F}_3$ (Unified Algebraic Contraction and Derivation, UACD), reporting `5,001` benchmark runs across `10` NP-complete problem families (`max_n <= 16` in the JSON files inspected across `experiments/*/*results*.json`, containing `4,907` rows plus summary JSONs).",
+      "reason": "Reported metrics from upstream zizorobotics/pvsnp README",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "for graphs in `BuiltM 1` (an inductive construction-history predicate where `k = 1` bounds the costly `rename`/`lift` branch depth along every root-to-leaf path in a witnessing derivation tree, because `BuiltM.join` takes `BuiltM k` subgraphs to `BuiltM k` without summing global episode counts; one construction with budget `> 1` does not by itself exclude an alternative `BuiltM 1` derivation for the same graph). As the repository README itself notes, graphs requiring a second separate degree check are not covered by `BuiltM 1`.",
+      "reason": "Exact BuiltM 1 construction-history branch-depth definition in Section 1",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- Its Lean section claims soundness, decisiveness, and polynomial cost/complexity for `buildClosure`, proves unbounded-degree completeness `PCHajosThm.refuted_some_degree`, and proves degree-4 refutation `PCHajosBudget.builtM1_refuted`",
+      "reason": "Explicit scoping of upstream Lean theorems vs repository README claims",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`44` `.lean` files, `22,914` lines;",
+      "reason": "Upstream Lean codebase file and line count",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "### B. Scaling & Gadget Runs (`20s` cap vs. extended `300s`-capped `n = 36` run)",
+      "reason": "Section 4B subheading naming timeout caps",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **Unarchived dense closure certificates (`OPEN`):** Per-row intermediate $\\mathbb{F}_3$ echelon closure certificates are not archived in JSON (so archived `EquationClosure` rows carry explicit historical-evidence qualification unless regenerated externally against the pinned upstream repository; standalone release scripts under `scripts/` refuse direct execution with exit 2 under `B13-R10.1`, while authenticated `n = 36` extended replay runs via `python3 -B -O -I -S verify.py --extended-n36`).",
+      "reason": "Open boundary for dense closure certificates not stored in JSON",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+      "match": "This deposit presents a clean-room Lean~\\code{4.31.0} and proof-complexity audit of Ziad Ramadan's repository \\code{zizorobotics/pvsnp} (commit \\code{bd8740e2}, Apache-2.0), which proposes a proof of $\\mathrm{P}=\\mathrm{NP}$ via degree-$4$ algebraic closure over $\\F_3$ (UACD).",
+      "reason": "Paper abstract introductory sentence naming Lean version and upstream Apache-2.0 license",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+      "match": "\\code{buildClosure\\_cost\\_le} proves an arithmetic inequality, not a runtime bound;",
+      "reason": "Negative scope note distinguishing arithmetic inequality from runtime bound",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+      "match": "Startup hooks (including \\texttt{.pth} files, \\texttt{sitecustomize.py}, and \\texttt{usercustomize.py}) are only excluded when \\texttt{-S} is given (with \\texttt{-I}).",
+      "reason": "B13-R13 isolated no-site `-I -S` startup-hook boundary in paper",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "library modules under `scripts/` refuse direct execution with exit 2",
+      "reason": "B13-R10.1 library-only release modules exit code note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "To run the authenticated extended `n = 36` replay through the root verifier (running the same fail-fast Stage 0 preflight upfront; offline mode independently checks the reconstructed 5-regular `n = 36, seed = 336002` graph via DSATUR and validates the archived 28th record with `live_upstream_replay_executed = false`, `live_solver_result = null`, `live_verdict_matches_historical = null`, while passing `--upstream-experiments-dir <path>` or setting `PVSNP_EXPERIMENTS_DIR=<path>` runs the live 300s-capped replay against the pinned upstream `zizorobotics/pvsnp` checkout, prints the full `live_solver_result`, and requires `live_verdict_matches_historical = true` before printing the success receipt):",
+      "reason": "Authenticated root --extended-n36 replay CLI instructions",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- `verify.py`, `scripts/gcy_claims.py`, `scripts/gcy_receipts.py`, and `scripts/run_uacd_suite.py`: pure-stdlib root verifier (including authenticated `--extended-n36` replay), `gcy_claims` library module (`v2.5`), `gcy_receipts` library module (`v1.2`), and upstream replay helper module (non-root modules under `scripts/` refuse direct execution with exit 2).",
+      "reason": "File inventory scripts entry",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Source SHA-256 pins authenticate the named upstream source files on disk at check time; they are not full execution-environment authentication (module cache, transitive imports, dependency trust, and TOCTOU races lie outside source-pin scope).",
+      "reason": "PNP-R14-05 source-pin boundary note",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "An archived failure of this concrete solver implementation (EquationClosure / quartic_bridge_SAT.py returning UNDECIDED) is an implementation counterexample, not a general proof-system incompleteness theorem.",
+      "reason": "PNP-R14-06 solver-failure scope note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Source SHA-256 pins authenticate the named upstream source files on disk at check time; they are not full execution-environment authentication (module cache, transitive imports, dependency trust, and TOCTOU races lie outside source-pin scope).",
+      "reason": "PNP-R14-05 source-pin boundary note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "An archived failure of this concrete solver implementation (EquationClosure / quartic_bridge_SAT.py returning UNDECIDED) is an implementation counterexample, not a general proof-system incompleteness theorem.",
+      "reason": "PNP-R14-06 solver-failure scope note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`PNP-R14-02`, `PNP-R14-04`)",
+      "reason": "Finding ID references in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`PNP-R14-05`, `PNP-R14-06`)",
+      "reason": "Finding ID references in Section 5",
+      "occurrences": 1
+    }
+  ],
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "verification_scope": {
+    "lean_invoked": true
+  },
+  "lean": {
+    "logs": {
+      "lean_audit_log": {
+        "allowed_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "require_leanchecker_pass": false
+      }
+    }
+  },
+  "allowed_free_prose": [],
+  "approved_text_digests": {
+    "README.md": "2f211a6eb6724166346d2c688d05ade863e2c0da115dd15b3aad4c9d3ebc731b",
+    "CITATION.cff": "ca7fd84b6c3ce6d999b3f813ad02c55dd8d3e14417676b03e4d546b24e7840ed",
+    "REPORT.md": "a166a2bb6679e5fb92706dfbaa1e8640c052206d51f4490f6ab817f274473b34",
+    "paper/gcy-pvsnp-uacd-audit-v1.tex": "749fca35ad679abced2f64a5dee4e43d8a3f7b8aa0b641fb3b2768f1c8051960",
+    "FINDINGS-CLOSURE.md": "b633db52baa3146961d63dfeccb220b0dd5645a3c4494d9268df113f8ae212e8",
+    "NOTICE.md": "af3526afb9538ca9afe6922047afc860594e00898649b582798143f3bff6b6c3",
+    "REVIEW-ALLOWLIST.md": "67d68c80528b6665901eac585e720ec0b439dc50475793ffef800e25dae3f2ce"
+  }
+}

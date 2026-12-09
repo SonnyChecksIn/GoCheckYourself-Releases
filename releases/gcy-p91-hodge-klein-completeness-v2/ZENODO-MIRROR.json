@@ -1,0 +1,346 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p91-hodge-klein-completeness-v2",
+  "version": "2.0.0",
+  "title": "Completeness of the Pastrana–Villaflor Exceptional Denominators and Algorithm 1 Hodge-Conjecture Verification for Klein Hypersurfaces (n = 4, 6, 8, 10, 12, 14)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-03",
+  "mirrored_utc": "2026-12-09T01:49:26Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24803288",
+    "version_doi": "10.5281/zenodo.24803288",
+    "concept_doi": "10.5281/zenodo.24803287",
+    "record_url": "https://zenodo.org/records/24803288",
+    "doi_url": "https://doi.org/10.5281/zenodo.24803288",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24803288.svg"
+  },
+  "archive": {
+    "filename": "gcy-p91-hodge-klein-completeness-v2.zip",
+    "size_bytes": 6808936,
+    "sha256": "0088dee3276b731d5691e2c270fb5014abc977154715334f58e46a231f75e65e",
+    "md5": "a96b292405ba63a1da5adb3f3f3d4bf8",
+    "download_url": "https://zenodo.org/records/24803288/files/gcy-p91-hodge-klein-completeness-v2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p91-hodge-klein-completeness-v2",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 46,
+    "sha256sums_entries": 45,
+    "crlf_preserved_files": [
+      "data/completeness_N12_N14_N16.json"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p91-hodge-klein-completeness-v2/gcy-p91-hodge-klein-completeness-v2 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 45,
+    "total_inner_files": 46,
+    "crlf_preserved_files": 1
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 2280,
+      "sha256": "3268593d4935fc65ec289c5064dd7bf53d57cebc91bc5fe99c8aabd6f5ee1e36",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 18766,
+      "sha256": "c3202f15ccc133a25cd74f8fc9ebcf65bb823eb2a30f1045f4eea392789c9bb6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5577,
+      "sha256": "897e69196007316c36d0bff75e2454d96007975c1c250366650a53e53f4e7506",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 4195,
+      "sha256": "e9c21a39f4fa2de272d77584abda4a792c88d78bc242509f2c4753ace341f0eb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/alg1_all_certificates.json",
+      "size_bytes": 5776163,
+      "sha256": "e8c0ed8b0e83a6e21513aee6adf031ade4803b69803e8d16f3f55032baf53065",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/candidates/candidates_N10.txt.gz",
+      "size_bytes": 4827271,
+      "sha256": "ab5caa96f4e8243956463a5e9011edec663cb562a0894597deab882389c85a3a",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "data/candidates/candidates_N4.txt.gz",
+      "size_bytes": 7279,
+      "sha256": "bb7e875d18eb7822c555ce53e6ae46af87924d186506031b6d2f29fd5cb406de",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "data/candidates/candidates_N6.txt.gz",
+      "size_bytes": 690508,
+      "sha256": "4f6379185894d3dd9bc8df8d2b3fec0aabac9d59d9d111a42b0cbd9c2ab98c8a",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "data/candidates/candidates_N8.txt.gz",
+      "size_bytes": 183482,
+      "sha256": "a5b7b1f782643cbebd88234dea3b770693538a9934aa58ab0fe80f03f8b789a2",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "data/candidates/manifest.json",
+      "size_bytes": 1243,
+      "sha256": "77d6b49abb77a9f1ee4f699590ddbae2d95f1e538c1340bbf2dc97a320eed4d0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/certs_n8_nokang.json",
+      "size_bytes": 3864628,
+      "sha256": "236d3a1c51bca501f82c496583329151010fc38c518b730ca1b0e89ea270c2db",
+      "line_ending": "NONE"
+    },
+    {
+      "path": "data/completeness_N12_N14_N16.json",
+      "size_bytes": 13076,
+      "sha256": "4acc8421507494e6a868e16fc43c93251fe1abfa79bbbb3ce1703646f35026e8",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "data/structure_table.json",
+      "size_bytes": 10291,
+      "sha256": "72807a61e37978da0cb14112c58d298443b9cd4b35a6acf1b04ab271474f3c8b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/counts_small_m.json",
+      "size_bytes": 32148,
+      "sha256": "7534393cb52f6ee7ee6150f75ea71e1656fd810bc4f0c376ab02ee70fc559124",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n10.json",
+      "size_bytes": 4309,
+      "sha256": "d5e7d718fb5690eeca734afe8a6700dd288cd30086bb192260484345b1edf6f2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n12.json",
+      "size_bytes": 1507,
+      "sha256": "50ab2e52b59bb23a7e2977748aa69fa85422bece286afa3371b8e3394e9d60fd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n14.json",
+      "size_bytes": 2856,
+      "sha256": "2a4aa90c93275c5d371cfe16e42f83b683eb97df9bf4ecc3931eed245df2b52a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n16.json",
+      "size_bytes": 5539,
+      "sha256": "f46d0686dd199f0d4f7911e89e1bbc8b9f6ea423a11602c40c1798256ba046ed",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n18.json",
+      "size_bytes": 8362,
+      "sha256": "f33c58e1646d36f4474db56b3491f5bc1713138afe77ff157d58459cb1efe609",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n2.json",
+      "size_bytes": 999,
+      "sha256": "66a9b47df0a0b8bf6e407396a90c551d9b7f576c92d8c6539e801502e32e6bd2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n20.json",
+      "size_bytes": 4331,
+      "sha256": "690fd834d868da74a60990633ed91c83d9bcf6740794b3c3204a1b2fc649c0bd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n22.json",
+      "size_bytes": 14036,
+      "sha256": "17c795b4f61f393789132ffd61bac8a0e96868d8b43b61619deb8974fd3936a3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n24.json",
+      "size_bytes": 1699,
+      "sha256": "7466c84498354301111585af14d38c804ab095ffbc1483a0fbfa6c802cb9bbf6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n26.json",
+      "size_bytes": 11333,
+      "sha256": "44c0b1f3c371866c49abb0388c1417f87994eab94dba868d64cea61eba0cd8c6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n28.json",
+      "size_bytes": 21941,
+      "sha256": "456a05ea4eb272e05577d338d432429e1162aa331f9cbdf8222b6deb7c10834c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n30.json",
+      "size_bytes": 4453,
+      "sha256": "f0fe83e45bc44b48252f0556f2091dca903bb58989fd0a36d9f51b56bd63d0ae",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n4.json",
+      "size_bytes": 1524,
+      "sha256": "c89d2c080ff0ee914448355696ee3a36301d4176d4efd1740678e1cc34a825f2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n6.json",
+      "size_bytes": 1345,
+      "sha256": "54379bede15985fc0b690f632b4d1c760d0fb22b81827070b4f368edf04902eb",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/exceptional_n8.json",
+      "size_bytes": 1901,
+      "sha256": "8ab232f2a439f5f2109440552292bc7d2d8694475f284d677412fd1b4f8d7c94",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/lemma_L2_predictions.json",
+      "size_bytes": 6288,
+      "sha256": "7cde880484ce2db503403ccd7a031419c457091db344daa6ae6a9f5889e68dfc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/planted_wrong_rows.json",
+      "size_bytes": 1394,
+      "sha256": "25f134c94e99465cfdf0e39f28ac5929fff1fd41e473e6a35fc407b7a89bbbf1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/pv_tables_transcribed.json",
+      "size_bytes": 1633,
+      "sha256": "4c50e948f3a48d57d083bdd061bade5ecc946d3e93758ba3c014941010663b2a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/tables/summary.json",
+      "size_bytes": 5057,
+      "sha256": "d5106abb0305b0a63dbe4f44a4374571dae5f8f8590bcddcbf885809cf7728d6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_alg1_all.py",
+      "size_bytes": 13049,
+      "sha256": "55d1d96017119b64499f39a28b9d5362a71391e35081ec534db1cd4762618498",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 25686,
+      "sha256": "43a359844bfff0f342f7acf351aab790827f61dd2ed58e982d3e0b2a25e33ecf",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_tables.py",
+      "size_bytes": 12893,
+      "sha256": "a5777a923943740651172ba66705f0bfe7badee2c830cd43c0ca8b86dc492bef",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/bound.py",
+      "size_bytes": 8789,
+      "sha256": "0891529f114acbdb49bb4ad35d5ebd57f484097abb3ea208395f5c046486f4ad",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/counts.py",
+      "size_bytes": 1372,
+      "sha256": "2e07d2d371e3f5953d076a7c1489d0e118e7ff8fc1e9eb7dcccdf724c89668f2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/dfs.c",
+      "size_bytes": 3158,
+      "sha256": "2edadb88014a3e85abd65df0b3fce1f4bd167934ef10c0b589fc9ece534ddf09",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/exact_test.c",
+      "size_bytes": 2254,
+      "sha256": "b0736edf4854caa9645514670ab0136271722cd2c702bcef89e9426e1ef414a8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/klein_exc.c",
+      "size_bytes": 6246,
+      "sha256": "a3ede9af50d15c82ef2e5fd4b35fada34107fd48f2d77f4e46d88a18b388dd67",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/ntlib.py",
+      "size_bytes": 6951,
+      "sha256": "adacd530f650cb067eb2f584ad4fbc39fa32bba854898d9eb25a52ad4fea0114",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/structure.py",
+      "size_bytes": 1273,
+      "sha256": "8da2342a451ca6f5e3d07b17caf9e061b80ee67dbd1ec2138abc0dcb5e1a1093",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/summary.py",
+      "size_bytes": 1452,
+      "sha256": "5fefd219418d2635dab46c19d8e233c549cd2e01d250b60cb123598b2680f2c4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "src/to_json.py",
+      "size_bytes": 1447,
+      "sha256": "024343a77bc8523d911bb04af573b62bef255a5b4dca61380aecf9bf7de83a92",
+      "line_ending": "LF"
+    }
+  ]
+}

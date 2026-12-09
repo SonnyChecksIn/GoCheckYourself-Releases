@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "ML-KEM Family Decryption-Failure Verification Suite (ML-KEM-512, ML-KEM-768, C10C, and ML-KEM-1024) on the Duriez-Tommasini Route"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.2.4"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "ML-KEM"
+  - "FIPS 203"
+  - "post-quantum cryptography"
+  - "decryption failure probability"
+  - "computer-assisted proof"
+  - "reproducible mathematics"
+preferred-citation:
+  type: report
+  title: "Unified Verification of ML-KEM-512, ML-KEM-768, and ML-KEM-1024 Decryption-Failure Bounds on the Duriez-Tommasini Route"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Preprint and offline-verifiable family archive staged for Zenodo deposit (GCY bundle gcy-mlkem-family-v1.2.4)."
+references:
+  - type: article
+    title: "Dependency-Aware ROM/CBD Correctness Bounds for ML-KEM-768 at the Heuristic Failure Scale"
+    authors:
+      - family-names: "Duriez"
+        given-names: "Aurélie"
+      - family-names: "Tommasini"
+        given-names: "Christophe"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2609.09983"
+  - type: article
+    title: "ML-KEM's failure probability is tiny, provably"
+    authors:
+      - family-names: "Stehlé"
+        given-names: "Damien"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "IACR ePrint 2026/3104"
+  - type: software
+    title: "Reproducibility artifact for dependency-preserving certified correctness bounds for ML-KEM"
+    authors:
+      - family-names: "Qayyum"
+        given-names: "A."
+      - family-names: "Bezzateev"
+        given-names: "S. V."
+    year: 2026
+    identifiers:
+      - type: url
+        value: "https://zenodo.org/records/21458662"
+  - type: standard
+    title: "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard"
+    authors:
+      - name: "National Institute of Standards and Technology"
+    year: 2024

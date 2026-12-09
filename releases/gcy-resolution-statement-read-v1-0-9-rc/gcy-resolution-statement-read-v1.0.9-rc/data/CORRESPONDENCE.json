@@ -1,0 +1,68 @@
+{
+  "schema_version": "gcy-resolution-correspondence-v1",
+  "pdf_correspondences": [
+    {
+      "pdf": "overview.pdf",
+      "pages": 105,
+      "lean_targets": [
+        "Desingularization/Main.lean",
+        "Desingularization/SemistableReductionEveryDiscreteValuationRing.lean",
+        "Together/LastLinks/FFinite.lean",
+        "LargeCharacteristic/Resolution.lean",
+        "WeakFactorisation/Close.lean",
+        "ResolutionCharZero/MainTheorem.lean",
+        "Foliation/Theorems/*.lean"
+      ]
+    },
+    {
+      "pdf": "res-quasi-excellent.pdf",
+      "pages": 36,
+      "lean_targets": [
+        "Desingularization/Main.lean:38,42,46,50,54,58",
+        "Desingularization/Statements.lean:84-160",
+        "LogResolutionCharZero.lean"
+      ]
+    },
+    {
+      "pdf": "res-local-uniformization.pdf",
+      "pages": 52,
+      "lean_targets": [
+        "localMonomializationOfTerminalPoints_of_abhyankar",
+        "MonomialChartUniformization",
+        "strong_embedded_local_uniformization",
+        "AlgClosedValuedFields.HasPolynomialFamilyOfNotAbhyankar"
+      ]
+    },
+    {
+      "pdf": "res-varieties.pdf",
+      "pages": 158,
+      "lean_targets": [
+        "resolutionPerfectCharP",
+        "forall_logResolutionOfSeparatedFiniteTypeSchemes",
+        "Desingularization/IdealPrincipalization.lean:53",
+        "StableChartAdaptedToAxes.lean:6"
+      ]
+    },
+    {
+      "pdf": "res-F-finite.pdf",
+      "pages": 116,
+      "lean_targets": [
+        "logResolutionFFiniteField",
+        "resolutionFFiniteField",
+        "Together/LastLinks/FFinite.lean:45-64",
+        "ResolutionOverFFiniteField.lean:29"
+      ]
+    }
+  ],
+  "scope_notes_disclosed_in_overview_confirmed_in_lean": [
+    "Single arbitrary-ideal blowup (IsBlowup pi J along quasi-coherent ideal sheaf J, rather than sequence along smooth/regular centers)",
+    "F-finiteness stratification: ResolutionTheorem asks HasFFiniteResidueFieldAt on singularLocus X; StrictLogResolutionTheorem asks it on B; PrincipalizationTheorem, LogResolutionOfPairsTheorem, and LogResolutionOverQuasiExcellent ask it globally on X (FiniteTypeQuasiExcellentGeneralTheorem at Principalization.lean:254 has no complete proof in source)",
+    "IsQuasiExcellentRing uses Grothendieck quasi-excellence (omitting the universally catenary condition)",
+    "SemistableReductionTheorem picks one maximal ideal M of integralClosure O E without excellence/completeness on O; SemistableReductionFamilies yields IsRegularSemistable over some nonempty open U <= S'",
+    "Char-0 functoriality states StrongResolutionOfSingularitiesCharZeroRelDim for fixed relative dimension SmoothOfRelativeDimension r phi (source-level formalization, not replayed; unrestricted StrongResolutionOfSingularitiesCharZero is open in source)"
+  ],
+  "lean_internal_proof_credits": [
+    "Source-level implementation, not kernel-replayed: Desingularization/Main.lean and LogResolutionCharZero.lean contain LocalLogResolutionOfRationalAlgebra in characteristic 0, whereas res-quasi-excellent.pdf s5 cites Temkin ([Tem12, Thm. 1.2.1], [Tem-emb, Thm. 1.1.3]).",
+    "Source-level implementation, pending kernel replay: AlgClosedValuedFields.HasPolynomialFamilyOfNotAbhyankar (Theorem PF) contains 13 tower-property declarations intended to discharge Thm A / Cor B, whereas res-local-uniformization.pdf s8 treats Theorem PF as an external input I."
+  ]
+}

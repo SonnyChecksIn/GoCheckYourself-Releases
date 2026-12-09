@@ -1,0 +1,96 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amssymb,amsmath,booktabs,hyperref,microtype,xurl,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdfauthor={Sonny},
+  pdftitle={SMT AIR Soundness Audit of SP1 v6.10.0 Core Machine Chips over KoalaBear},
+  pdfcreator={Sonny},
+  pdfsubject={zkVM AIR constraint soundness audit for Succinct SP1 v6.10.0}
+}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\code}[1]{\texttt{#1}}
+\newtheorem{lemma}{Lemma}
+
+\title[SP1 v6.10.0 AIR soundness audit]{SMT and reduced-polynomial AIR soundness audit of SP1~\code{v6.10.0} core machine chips over KoalaBear}
+
+\author{Sonny}
+\address{Go Check Yourself (gocheckyourself.org)}
+\thanks{Independent soundness audit by Go Check Yourself, v1.1.11, 8~Dec~2026 (\code{SP1-01..06}, \code{SP1-R12-01..07}, \code{SP1-R13-01}, \code{SP1-R16-01..02}, \code{SP1-R17-01..03}, \code{SP1-R18-01..02}, and Batch~13 hardening with \code{FINDINGS-CLOSURE.md}). Audited target: Succinct Labs SP1 \code{v6.10.0} (\code{succinctlabs/sp1}, commit \code{92ce7cfae507}, MIT/Apache-2.0). Companion archive: \code{gcy-zkvm-sp1-v610-soundness-audit-v1-r2.11.zip}.}
+
+\date{8 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Offline verification (\code{verify.py}) validates \texttt{7} pre-recorded historical \code{Z3 4.8.12} (\code{QF\_LIA} and \code{QF\_BV}) receipt datasets (\nolinkurl{data/*.json}, without re-invoking \code{Z3}) while freshly re-executing \texttt{8} pure-Python reduced-polynomial negative controls and \texttt{7/7} \code{LtChip} reference traces (endpoint tree snapshot invariance). Across Succinct SP1~\code{v6.10.0} (\code{sp1-core-machine}, commit \nolinkurl{92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e}) over the KoalaBear prime field $p = 2^{31} - 2^{24} + 1 = 2130706433$ (\code{SP1Field}), covering \code{LtChip} (\code{SLT}/\code{SLTU}/\code{SLTI}/\code{SLTIU}) and eight core chip/operation families (\code{DivRemChip} + \code{MulOperation}, \code{LoadByteChip}, \code{LoadHalfChip}, \code{StoreByteChip}, \code{StoreHalfChip}, \code{AddwOperation}/\allowbreak\code{SubwOperation}/\allowbreak\code{SubOperation}, \nolinkurl{SyscallAddrOperation}/\allowbreak\nolinkurl{SP1FieldWordRangeChecker}, and \code{FieldLtCols}/\allowbreak\code{EvalFieldOp}/\allowbreak\code{FieldSqrtCols}), no incorrect-output or non-uniqueness counterexample was found within the specified historical SMT queries and modeled caller contracts (\texttt{COMPUTED}). Active-row \code{dual} and \code{spec} queries returned \code{UNSAT}, including exhaustive symbolic proofs over all valid \code{u16}/\code{u8} inputs on the integer/memory/field-comparison modules and all \texttt{184} \code{DivRemChip} fixed-divisor runs across \texttt{8} distinct opcodes (paired with two-stage \code{MulOperation} \code{dual}, 4-limb \code{EvalFieldOp}, and \texttt{5} concrete \code{FieldSqrtCols} inputs). Across \texttt{45} planted negative controls (\texttt{8} reduced-polynomial controls re-executed offline with \code{full\_accepts=False} and \code{dropped\_accepts=True}, plus \texttt{37} historical Z3 controls: \texttt{4} on \code{LtChip} and \texttt{5} on \code{DivRemChip} with stored witnesses, and \texttt{28} multi-chip controls in \nolinkurl{data/sat_control_witnesses.json} verified for archived \code{smt2\_sha256} query integrity and non-empty witness presence without offline \code{SAT} evaluation), dropping the guarded constraint returned \code{SAT} or accepted fake witnesses while the un-dropped system returned \code{UNSAT} or rejected. Weakened-caller Z3 probes confirm external \code{u16}/\code{u8} invariants are load-bearing on \code{LtChip}, \code{SyscallAddrOperation}, and \code{FieldLtCols}, while algebraic inspection (\texttt{REVIEWED}) shows non-\code{u16} \code{c0=65536} satisfies \code{AddrAddOperation}.
+\end{abstract}
+
+\maketitle
+
+\section{Target, Field, and Correspondence Boundary}
+
+All mathematical models (\code{scripts/*.py}) were modeled from the cited upstream Rust paths and line ranges of \code{succinctlabs/sp1} at version \code{v6.10.0} (commit \nolinkurl{92ce7cfae507be0ce6e54a84fc2f7e2b64c1021e}, MIT / Apache-2.0, Copyright 2023 Succinct Labs) without redistributing upstream Rust sources or executing upstream build scripts. Source extraction (\texttt{CITED} line mapping and reproducible \code{git checkout} correspondence procedure in \nolinkurl{data/constraint_correspondence_ledger.json}) is separated from the Python SMT/polynomial translation; upstream \code{.rs} SHA-256 digests and automated Rust-to-Python equivalence remain \texttt{OPEN}. The native field is KoalaBear, $p = 2^{31} - 2^{24} + 1 = 2130706433$ (\code{SP1Field}, \code{slop/crates/koala-bear}). In \code{QF\_LIA}, modular equations over $\mathbb{F}_p$ are encoded via exact integer quotients $q \cdot p + r$ with $0 \le r < p$ (zero bit-width truncation), booleanity via $x(x-1) \equiv 0 \pmod{p} \iff x \in \{0,1\}$, and non-zero inverses via $\exists\,\mathrm{inv} \in \mathbb{F}_p\colon \mathrm{inv}\cdot d \equiv 1 \pmod{p}$. \code{FieldSqrtCols} uses an abstracted 32-bit \code{QF\_BV} uniqueness model at $M = 65519$. Offline \code{verify.py} checks \code{SHA256SUMS.txt}, verifies all \code{7} pre-recorded \code{data/*.json} datasets against their canonical query inventory without invoking Z3, validates \code{claims.json} parity via \code{gcy\_claims.py}, and re-executes the \texttt{8} reduced-polynomial controls and \texttt{7/7} \code{LtChip} traces in pure Python.
+
+This deposit does not audit \code{ByteOpcode} lookup table internals, \nolinkurl{MemoryGlobalChip} / \nolinkurl{MemoryLocalChip} end-to-end, or \code{syscall}/precompile chips absent from the checkout surface (\texttt{OPEN}). Every result below is labelled \texttt{COMPUTED} (solver/evaluator output), \texttt{REVIEWED} (algebraic/source inspection), \texttt{CITED} (upstream source lines), or \texttt{OPEN}.
+
+\section{Verified Soundness Summary (\texorpdfstring{\texttt{COMPUTED}}{COMPUTED})}
+
+Table~\ref{tab:sp1} summarizes all audited chips and operations, active-row \code{UNSAT} counts, planted negative controls (\texttt{SAT} when dropped), and weakened-caller boundary probes. Weakened-caller \code{dual UNSAT} checks output determinism for shared inputs rather than rejection of non-\code{u16} inputs.
+
+\begin{table}[ht]
+\centering
+\caption{SP1 \code{v6.10.0} AIR soundness receipts and caller dependency summary (\texttt{COMPUTED} / \texttt{REVIEWED}).}
+\label{tab:sp1}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l l l l@{}}
+\toprule
+Target & Active-Row Checks & Planted Neg.\ Ctrls & Weakened Caller \\
+\midrule
+\code{LtChip} (\code{SLT}/\code{SLTU}/\code{SLTI}/\code{SLTIU}) & \texttt{3 UNSAT} (+ \texttt{7/7} Py traces) & \texttt{4/4 SAT} (witnesses) & \code{step\_B3c} non-\code{u16} \texttt{SAT}; dual \code{UNSAT} \\
+\code{MulOperation} & \texttt{3 UNSAT} (2-stage decoupled \code{dual}) & \texttt{4/4 SAT} & Stage~1 dual \code{UNSAT} (self-\code{u8}) \\
+\code{DivRemChip} (\texttt{8} distinct ops) & \texttt{184/184 UNSAT} (\texttt{16} spec + \texttt{7} dual) & \texttt{5/5 SAT} (witnesses) & \code{4/4} dual \code{UNSAT} (\code{c=3}) \\
+\code{LoadByteChip} & \texttt{2 UNSAT} (dual, spec) & \texttt{3/3 SAT} & dual \code{UNSAT} \\
+\code{LoadHalfChip} & \texttt{2 UNSAT} (dual, spec) & \texttt{3/3 SAT} & dual \code{UNSAT} \\
+\code{StoreByteChip} & \texttt{2 UNSAT} (dual, spec) & \texttt{3/3 SAT} & \code{timeout} \texttt{30.0076\,s}; \code{AddrAdd} \code{REVIEWED} \\
+\code{StoreHalfChip} & \texttt{2 UNSAT} (dual, spec) & \texttt{2/2 SAT} & dual \code{UNSAT} \\
+\code{AddwOp} / \code{SubwOp} / \code{SubOp} & \texttt{6 UNSAT} (dual, spec) & \texttt{4/4 SAT} & \code{3/3} dual \code{UNSAT} \\
+\code{SyscallAddrOp} (\code{len=32}) & \texttt{2 UNSAT} (dual, bounds) & \texttt{2/2 SAT} & \code{bounds} \code{SAT} without \code{u16} \\
+\code{SP1FieldWordRangeChecker} & \texttt{2 UNSAT} (dual, spec) & \texttt{2/2 SAT} & \code{u16} assumed per contract \\
+\code{FieldLtCols} (Ed25519) & \texttt{2 UNSAT} (dual, spec) & \texttt{1/1 SAT} & \code{spec} \code{SAT} without \code{u8} \\
+\code{EvalFieldOp} (\texttt{4} limbs) & \texttt{2 UNSAT} (dual, spec) & \texttt{1/1 SAT} & \code{u16} witness checked \\
+\code{FieldSqrtCols} ($M=65519$) & \texttt{5 UNSAT} (concrete \code{QF\_BV}) & \texttt{3/3 SAT} & \code{u8} self-checked (line 125) \\
+\code{poly\_eval\_all} (Py) & \texttt{8/8} full rejected (\code{verify.py}) & \texttt{8/8} dropped pass & Pure-Py mod-$p$ (+ \texttt{4/4} \code{LtChip}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Key Structural Findings and Open Boundaries (\texorpdfstring{\texttt{REVIEWED}}{REVIEWED} / \texorpdfstring{\texttt{OPEN}}{OPEN})}
+
+\begin{lemma}[Bounded modular-to-integer lift for \code{EvalFieldOp}, \texttt{PROVED-WRITTEN}]
+For $k \in \{0,\dots,6\}$ (\code{NB\_LIMBS = 4}, \code{NB\_WIT = 6}) with explicit boundary endpoint conditions $w_{-1} - 32768 := 0$ at $k = 0$ and $w_6 - 32768 := 0$ at $k = 6$ (matching \code{term\_hi = 0} at $k = 0$ and \code{term\_lo = 0} at $k = 6$ in \nolinkurl{scripts/ops_field_scan.py}), under $|v_k| \le 600000$ and $0 \le w_i < 65536$ ($0 \le i \le 5$, centered $w_i - 32768 \in [-32768, 32767]$):
+\[
+\bigl|v_k - \bigl((w_{k-1} - 32768) - 256(w_k - 32768)\bigr)\bigr| \le 600000 + 257 \cdot 32768 = 9{,}021{,}376 < p = 2{,}130{,}706{,}433.
+\]
+Hence any congruence $v_k \equiv (w_{k-1} - 32768) - 256(w_k - 32768) \pmod{p}$ lifts to an exact integer equality over $\mathbb{Z}$, and telescoping evaluation at $x = 256$ yields $\sum_{k=0}^{6} v_k \cdot 256^k = (w_{-1}-32768) - (w_6-32768)\cdot 256^7 = 0$ over $\mathbb{Z}$ directly.
+\end{lemma}
+
+\begin{lemma}[Odd-prime canonical square-root uniqueness, \texttt{PROVED-WRITTEN}]
+For any odd prime $M > 2$, $a \in \{0,\dots,M-1\}$, and target parity $b \in \{0,1\}$, if $s_1, s_2 \in \{0,\dots,M-1\}$ satisfy $s_i^2 \equiv a \pmod{M}$ and $s_i \bmod 2 = b$, then $(s_1 - s_2)(s_1 + s_2) \equiv 0 \pmod{M}$ forces $s_1 \equiv s_2 \pmod{M}$ or $s_1 + s_2 \equiv 0 \pmod{M}$. If $s_1 \ne s_2$, then $0 < s_1 + s_2 < 2M$ forces $s_1 + s_2 = M$, contradicting $s_1 \equiv s_2 \pmod{2}$ since $M$ is odd; if $a = 0$, $s_i^2 \equiv 0 \pmod{M}$ forces $s_1 = s_2 = 0$. Thus at most one canonical root exists for $(a,b)$.
+\end{lemma}
+\noindent\emph{Scope note:} Rust-to-model correspondence for \code{FieldSqrtCols} remains \texttt{OPEN}. Lemma~2 shows at-most-one uniqueness ($\le 1$ canonical root per $(a,b)$) rather than root existence for arbitrary residue/parity.
+
+\begin{enumerate}
+\item \textbf{Word \code{DivRemChip} opcodes (\code{divw}/\code{remw}/\code{divuw}/\code{remuw}):} Although \nolinkurl{c_times_quotient_upper} is disabled when \nolinkurl{is_real_not_word = 0}, \nolinkurl{c_times_quotient_lower} pins $(c \cdot q) \bmod 2^{64}$. For genuine 32-bit signed operands $c_{32}, q_{32} \in [-2^{31}, 2^{31}-1]$ (\code{divw}/\code{remw}), $|c_{32} q_{32}| \le 2^{62} < 2^{63}$ lies within the unique two's-complement signed representative range $[-2^{63}, 2^{63}-1]$ (zero wraparound); for unsigned 32-bit operands $c_{32}, q_{32} \in [0, 2^{32}-1]$ (\code{divuw}/\code{remuw}), $0 \le c_{32} q_{32} \le (2^{32}-1)^2 < 2^{64}$ (with zero attainable) lies within $[0, 2^{64}-1]$, yielding \code{16/16} \code{spec} and \code{7/7} \code{dual} \code{UNSAT} per word opcode within the extracted fixed-divisor SMT model.
+\item \textbf{Load-bearing caller contracts:} Removing external \code{u16}/\code{u8} invariants produces concrete Z3 \code{SAT} witnesses on \code{LtChip} (\code{step\_B3c}: \code{2*b[3] - 65536} $\equiv 3 \pmod p$), \nolinkurl{SyscallAddrOperation}, and \code{FieldLtCols}, while full \code{StoreByteChip} without \code{u16} timed out at \texttt{30.0076\,s} and algebraic inspection (\texttt{REVIEWED}, \nolinkurl{mem_chips_scan.py:93-106}) shows \code{AddrAddOperation} admits \code{b0=0}, \code{c0=65536}, \code{addr0=0}, \code{nc=1} when \code{u16} bounds are omitted.
+\item \textbf{Open boundaries:} \code{ByteOpcode} and \nolinkurl{MemoryGlobalChip}/\allowbreak\nolinkurl{MemoryLocalChip} soundness are assumed as source-contract axioms; upstream \code{.rs} SHA-256 digests and automated Rust-to-Python equivalence are \texttt{OPEN}; \code{DivRemChip} \code{spec} checks \texttt{16} fixed critical divisors and \code{dual} checks \texttt{7} boundary divisors (\texttt{184} individually receipted runs) with symbolic 64-bit dividend $b$ (modeling $c \cdot q$ over $\mathbb{Z}$ rather than embedding \code{MulOperation} in \code{QF\_NIA}), while \code{MulOperation} has decoupled 2-stage \code{dual} checks (no \code{QF\_NIA} \code{spec}); \code{EvalFieldOp} fixes \code{4} limbs/\code{6} witness limbs ($w_{-1}-32768 = w_6-32768 = 0$) and \nolinkurl{SyscallAddrOperation} fixes \code{len=32}; \code{FieldSqrtCols} was checked on \texttt{5} concrete inputs (including matched baseline \texttt{a=1, is\_odd=0}) at $M = 65519$ in abstracted \code{QF\_BV} (no symbolic \code{spec}, Rust-to-model correspondence \texttt{OPEN}). The compiled PDF is a rendering outside \code{verify.py}'s semantic boundary.
+\end{enumerate}
+
+\end{document}

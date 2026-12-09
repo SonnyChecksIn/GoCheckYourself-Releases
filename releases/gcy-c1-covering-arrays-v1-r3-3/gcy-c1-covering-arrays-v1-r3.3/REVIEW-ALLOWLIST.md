@@ -1,0 +1,15 @@
+# Reviewed Quantifier Allowlist (`gcy-c1-covering-arrays-v1-r3.3`)
+
+Every `non_claim_allowlist` or `allowed_free_prose` entry containing quantifier words (`any`, `every`, `all`, `forcing`, `only`, `no other`) is explicitly reviewed below and pinned by `approved_text_digests`.
+
+| File | Exact `match` | `reason` | Review Status |
+|---|---|---|---|
+| `README.md` | `on all 5 arrays + 11-column projection` | Count of covering arrays and projection dimension in Stage 1 summary | Reviewed non-overclaiming verifier summary phrase |
+| `README.md` | ``distinct from an OS-enforced read-only filesystem or mount such as `mount -o ro`; discretionary permissions set via `chmod -R a-w` are reversible by the file owner or root and are not equivalent to an OS-enforced read-only mount.`` | Stage 5 snapshot equality vs OS read-only mount and chmod distinction in README | Reviewed non-overclaiming Stage 5 boundary phrase |
+| `README.md` | ``Startup hooks (such as `.pth` files, `sitecustomize.py`, and `usercustomize.py`) are only excluded when `-S` is given (with `-I`).`` | B13-R13 startup hook exclusion boundary statement in README | Reviewed non-overclaiming threat-model boundary statement |
+| `README.md` | ``Startup hooks (`.pth`, `sitecustomize.py`, `usercustomize.py`) are only excluded when `-S` is given (with `-I`); exit `3` means wrong interpreter or flags and names the clean retry command.`` | B13-R13 startup hook and exit-3 boundary statement in README | Reviewed non-overclaiming threat-model boundary statement |
+| `README.md` | ``checks `sys.flags.isolated == 1 and sys.flags.no_site == 1` before any import beyond `sys`/`os` — exiting `3` with `INCOMPATIBLE_ENVIRONMENT` otherwise — retains `_trusted_start()` as defense in depth to re-exec under `-I -S -B` with a `PYTHON*`-free environment and preset-guard exit `1` `` | Entry check and trusted-start summary in README | Reviewed non-overclaiming entry check summary phrase |
+| `MANUSCRIPT.md` | ``Startup hooks (such as `.pth` files, `sitecustomize.py`, and `usercustomize.py`) are only excluded when `-S` is given (with `-I`).`` | B13-R13 startup hook exclusion boundary statement in Section 5 | Reviewed non-overclaiming threat-model boundary statement |
+| `MANUSCRIPT.md` | ``distinct from an OS-enforced read-only filesystem or mount such as `mount -o ro`; discretionary permissions set via `chmod -R a-w` are reversible by the file owner or root and are not equivalent to an OS-enforced read-only mount.`` | Section 5 snapshot equality vs OS read-only mount and chmod distinction | Reviewed non-overclaiming Section 5 boundary phrase |
+| `paper/gcy-c1-covering-arrays-v1-r3.3.tex` | `deleting any edge leaves \texttt{36, 12, 72, 18, 18, 12, 6, 6} survivors` | Inclusion-minimality deletion survivor counts verified by Stage 2 | Reviewed verified inclusion-minimality wording |
+| `paper/gcy-c1-covering-arrays-v1-r3.3.tex` | `distinct from an OS-enforced read-only mount` | LaTeX endpoint snapshot vs OS read-only mount distinction | Reviewed non-overclaiming LaTeX boundary phrase |

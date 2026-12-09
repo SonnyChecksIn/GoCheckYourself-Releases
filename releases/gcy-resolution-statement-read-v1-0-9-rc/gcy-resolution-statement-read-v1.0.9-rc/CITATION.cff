@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Static statement-read and trust-hole scan of the anonymous Lean 4 resolution of singularities release"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.0.9-rc"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "GCY Standard"
+  - "Lean 4"
+  - "resolution of singularities"
+  - "formal verification"
+  - "statement audit"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:RES-INTAKE-AND-CENSUS] (COMPUTED): Historical source intake and census (2026-12-07T12:28:03Z, external archives): all 13/13 fetched release artifacts (8 split .tar.gz archives + 5 companion PDFs, 65,237,561 bytes) matched recorded SHA-256 digests; extraction yielded 38,412 regular files (38,409 .lean files, 4,534,001 raw lines, 4,097,757 non-empty code lines, 321,225,060 bytes) plus 3 Lake configuration files (leanprover/lean4:v4.33.1, 9 defaultTargets, mathlib 0df444a360eaa60ab8c11dca51a86af692955474) with 0 scripts or binaries.
+  [CLAIM:RES-TRUST-HOLE-SCAN] (COMPUTED): Historical source scan (2026-12-07T12:28:03Z, external tree) plus freshly computed offline scanner fixtures (6/6 passing): across all 38,409 .lean files (4,534,001 lines) using comment/string stripping, 0 source lines matched any of 20 trust-hole vectors; 2 kernel-bound simp (config := {decide := true}) lines and 2,992 benign set_option lines occurred.
+  [CLAIM:RES-RECEIPT-PARITY] (COMPUTED): Freshly computed offline receipt parity: data/INTAKE-MANIFEST.json, data/SCAN-SUMMARY.json (including 34 pinned set_option entries), and data/CORRESPONDENCE.json (inventory and page counts of all 5 companion PDFs: overview.pdf 105 pp., res-quasi-excellent.pdf 36 pp., res-local-uniformization.pdf 52 pp., res-varieties.pdf 158 pp., res-F-finite.pdf 116 pp.) match exact closed schemas, nonnegative integer types, and hardcoded byte pins inside verify.py.
+  [CLAIM:RES-PDF-AND-SOURCE-READING] (CITED): Historical static source inspection and companion-PDF reading (CITED, not freshly replayed): 0 scheme-level local shadowing of core Mathlib predicates; Lean source contains declarations for LocalLogResolutionOfRationalAlgebra (where res-quasi-excellent.pdf s5 cites Temkin [Tem12, Thm. 1.2.1], [Tem-emb, Thm. 1.1.3], primary papers unread) and HasPolynomialFamilyOfNotAbhyankar across 13 tower properties (where res-local-uniformization.pdf s8 treats Theorem PF as external input I); five scope notes are disclosed in overview.pdf and cross-checked by static reading against Desingularization/Statements.lean.
+  [CLAIM:RES-KERNEL-REPLAY-OPEN] (OPEN): This deposit reports a static reading of the statements and a trust-hole scan; it does not report a kernel replay. Semantic equivalence between companion PDFs and Lean declarations, transitive kernel axiom closure (#print axioms), clean-room Lean v4.33.1 compilation, multi-kernel replay (Phase 2), and human mathematical refereeing remain OPEN.
+# GCY-SUMMARY:citation_abs:END
+preferred-citation:
+  type: report
+  title: "Static statement-read and trust-hole scan of the anonymous Lean 4 resolution of singularities release"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Private draft RC (GCY bundle gcy-resolution-statement-read-v1.0.9-rc). Static Phase 1 statement-read and trust-hole scan only; kernel replay (Phase 2) remains OPEN."

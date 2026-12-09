@@ -1,0 +1,999 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-grh-lean-root-lemma-audit-v1-r3.3",
+  "version": "1.2.3",
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE-APACHE-2.0.txt",
+    "LICENSE-CC-BY-4.0.txt",
+    "NOTICE.md",
+    "README.md",
+    "REPORT.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "data/INTAKE-SUMMARY.json",
+    "data/transfer_boundary.json",
+    "lean/H1AuxLemma.lean",
+    "lean/H1AuxStepanovSlice.lean",
+    "logs/v4341_stepanov_replay.log",
+    "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.log",
+    "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.pdf",
+    "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "verify.py"
+  ],
+  "text_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "NOTICE.md",
+    "README.md",
+    "REPORT.md",
+    "REVIEW-ALLOWLIST.md",
+    "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex"
+  ],
+  "data_files": [
+    "data/INTAKE-SUMMARY.json",
+    "data/transfer_boundary.json"
+  ],
+  "lean_logs": [
+    {
+      "file": "logs/v4341_stepanov_replay.log",
+      "expected_decls": [
+        "H1Aux.stepanov_count"
+      ],
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "forbidden_axioms": [
+        "sorryAx",
+        "Lean.ofReduceBool",
+        "Lean.trustCompiler"
+      ]
+    }
+  ],
+  "tex_logs": [
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.log"
+    }
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets",
+      "marker_style": "html",
+      "claim_ids": [
+        "GRH-INTAKE-COUNTS",
+        "GRH-STEPANOV-COUNT",
+        "GRH-UNIT-SEPARATED-THEOREM",
+        "GRH-ROOT-LEMMA-OPEN",
+        "GRH-TRANSFER-BOUNDARY",
+        "GRH-82A-COMPANION-DOIS"
+      ]
+    },
+    {
+      "id": "citation_abstract",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "marker_style": "yaml",
+      "claim_ids": [
+        "GRH-STEPANOV-COUNT",
+        "GRH-UNIT-SEPARATED-THEOREM",
+        "GRH-ROOT-LEMMA-OPEN",
+        "GRH-TRANSFER-BOUNDARY"
+      ]
+    }
+  ],
+  "doc_coverage": {
+    "docs": [
+      "README.md",
+      "CITATION.cff",
+      {
+        "file": "REPORT.md",
+        "mode": "abstract_and_theorems"
+      },
+      "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex"
+    ],
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "https://gocheckyourself.org",
+      "reason": "Author website",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`72fead102f663d5c7a407964a13dc0cf9d977207`",
+      "reason": "Pinned upstream git SHA",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Apache License 2.0, Copyright 2026",
+      "reason": "Upstream attribution notice",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "1-to-1",
+      "reason": "Editorial checksum description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "82a",
+      "reason": "Historical Zhang-Zagier identifier",
+      "occurrences": 5
+    },
+    {
+      "file": "README.md",
+      "match": "`1,248` lines",
+      "reason": "Summary of extracted Lean source line count",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`4` key declarations",
+      "reason": "Verifier declaration count",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`0` `assert` statements",
+      "reason": "Verifier AST invariant",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`0` forbidden axioms",
+      "reason": "Verifier Lean axiom invariant",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "Apache License~2.0",
+      "reason": "Upstream software license name",
+      "occurrences": 4
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "112,854",
+      "reason": "Upstream grh-compact total line count in abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "$0 \\le \\Phi.\\mathrm{natDegree}$",
+      "reason": "Vacuous infinite-field inequality description",
+      "occurrences": 2
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "\\mathrm{weight}(\\mathrm{excessWeight}_i(a,a'), \\alpha) \\le 0",
+      "reason": "Statement signature of extracted Lean theorem",
+      "occurrences": 3
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "$0.24983225 <",
+      "reason": "Cited lower side of 82a bracket in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": ", \\texttt{CITED}; outer rational bracket \\texttt{COMPUTED}",
+      "reason": "Abstract status labels for cited 82a bracket",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "\\operatorname{cap}(\\overline{\\Omega_-}) \\le 1$",
+      "reason": "Cited 82a capacity obstruction inequality",
+      "occurrences": 3
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "|\\Delta(Q)|_\\infty \\ge 1$",
+      "reason": "Discriminant integrality lower bound in abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "cite published companion Zenodo deposits gcy-p77",
+      "reason": "Reference to prior published companion deposits",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "local `v4.35.0` compilation has not been executed (`OPEN`).",
+      "reason": "Pinned negative verification disclosure for v4.35.0 build",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Not executed locally (`grh-compact/README.md` specifies 24 GB RAM and 1\u20132 hours on 12 cores).",
+      "reason": "Pinned negative verification disclosure for full grh-compact",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "the remaining `6` modules in the `Main.lean` chain, and the `9` Lake dependencies were not compiled or audited for axioms (`axiom`/`opaque`/`native_decide`).",
+      "reason": "Pinned negative verification disclosure for unaudited upstream dependencies",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "nor does it execute a full \\code{v4.35.0} build of \\code{grh-compact} (\\texttt{OPEN}",
+      "reason": "Pinned negative verification disclosure in TeX",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "and the \\texttt{9} Lake dependencies were not compiled or audited for axioms.",
+      "reason": "Pinned negative verification disclosure in TeX",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "not an impossibility theorem, resultant valuation bridge strictly speculative/\\texttt{OPEN}",
+      "reason": "Non-impossibility and speculative resultant bridge disclosure in TeX abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "Copyright 2026 Anthropic, PBC",
+      "reason": "Upstream copyright year in TeX abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "`1.2.3` (`2026-12-08`",
+      "reason": "Bundle semantic version and date stamp",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**GCY Contributions & Upstream Credit (`KERNEL-CHECKED` / `PROVED` / `COMPUTED` / `CITED` / `OPEN`):** Crediting `lsernau/grh-lean`, Anthropic, PBC, Levent Alp\u00f6ge, and the authors cited in `grh-compact/src/New/Main.lean` (`CITED`)",
+      "reason": "GCY upstream attribution summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "extracted `auxPoly`, `excessWeight`, `stepanov_count`, and `TwistingData.root_lemma` into the self-contained 1,248-line artifact `lean/H1AuxLemma.lean`, adapted and records a historical kernel-checked receipt (`KERNEL-CHECKED` \u2014 historical attribution on an unarchived temporary wrapper, deterministically reconstructed in bundled 54-line slice `lean/H1AuxStepanovSlice.lean` from lines 1\u201324 and 91\u2013120 of `lean/H1AuxLemma.lean`; fresh replay of the exact bundled file remains `OPEN`; NOT full 1,248-line or full `v4.35.0` `grh-compact` compilation)",
+      "reason": "Extracted slice vs full compilation boundary in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "supplied a mathematical proof (`PROVED`; Lean formalization `OPEN` / pending) of the general unit-separated multiplicity theorem and infinite-residue-field `E = 0` corollary, and computed `14,336` multiplicity-one (`E_i = 1`) unit-separated root-subset checks over `Z/4Z`, `Z/8Z`, and `Z/9Z` (`COMPUTED`)",
+      "reason": "Explicit mathematical proof vs OPEN Lean vs finite check split",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`NO_DIRECT_TRANSFER_IDENTIFIED`, `KEEP-LEMMA-PARK-TRANSFER`, `DIAGNOSTIC`; no impossibility theorem claimed, resultant product-formula bridge strictly speculative / `OPEN` and cross-polynomial rather than within-`Q` unit separation)",
+      "reason": "Speculative resultant bridge and cross-polynomial disclosure",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "## Summary (`KERNEL-CHECKED` / `PROVED` / `COMPUTED` / `DIAGNOSTIC` / `CITED` / `OPEN`)",
+      "reason": "Section heading legend",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v2.5`",
+      "reason": "gcy_claims module version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v1.2`",
+      "reason": "gcy_receipts module version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`R6`)",
+      "reason": "Batch 13 rule tag",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`R5`)",
+      "reason": "Batch 13 rule tag",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`KERNEL-CHECKED`, `[propext, Classical.choice, Quot.sound]`",
+      "reason": "Verifier Lean receipt summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "binds both `lean/H1AuxStepanovSlice.lean` (lines 1\u201324 and 91\u2013120 verbatim, `a61d1ee184301670...`) and the recorded historical ephemeral wrapper `slice_sha256` (`47954735...`), verifies `14,336` multiplicity-one (`E_i = 1`) unit-separated root subsets",
+      "reason": "Offline verifier slice and finite check summary",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "- **GCY original contributions (`KERNEL-CHECKED` / `PROVED` / `COMPUTED` / `DIAGNOSTIC` / `OPEN`):** Building on and crediting the upstream formalization above, GCY pinned and indexed the full upstream repository (`796` `grh-compact` files, `805` `grh` files), extracted `auxPoly`, `excessWeight`, `stepanov_count`, and `TwistingData.root_lemma` into the self-contained `1,248`-line file `lean/H1AuxLemma.lean`, adapted and archived a historical kernel-verified receipt (`KERNEL-CHECKED` \u2014 historical attribution on an unarchived temporary wrapper, deterministically reconstructed in bundled 54-line slice `lean/H1AuxStepanovSlice.lean` from lines 1\u201324 and 91\u2013120 of `lean/H1AuxLemma.lean`; fresh replay of the exact bundled file remains `OPEN`; NOT full `H1AuxLemma.lean` or `v4.35.0` `grh-compact`) on Lean `v4.34.1` (`Mathlib d13f23b7`, strictly `[propext, Classical.choice, Quot.sound]`), proved mathematically (`PROVED`; Lean formalization `OPEN` / pending) the general unit-separated multiplicity theorem (`14,336` multiplicity-one `E_i = 1` checks `COMPUTED` in `verify.py`) and infinite-field `E = 0` corollary, and identified and documented the structural domain-mismatch boundary (`NO_DIRECT_TRANSFER_IDENTIFIED`, `KEEP-LEMMA-PARK-TRANSFER`, `DIAGNOSTIC`, without claiming an impossibility theorem; resultant product-formula bridge strictly speculative / `OPEN`) separating non-Archimedean $w$-adic root counting from the Archimedean Zhang\u2013Zagier (`82a`) `1/4` logarithmic-capacity obstruction.",
+      "reason": "GCY original contributions summary in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "## 2. Core Auxiliary Object & Standalone Lean Extraction (`CITED` / `KERNEL-CHECKED` / `PROVED` / `OPEN`)",
+      "reason": "Section 2 heading legend",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Verification Scope & Separately Documented Reusable Slice (`KERNEL-CHECKED` / `PROVED` / `COMPUTED` / `OPEN`):**",
+      "reason": "Section 2 verification scope heading legend",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "an extracted 54-line slice (lines~\\texttt{1--24} and \\texttt{91--120} of \\code{H1AuxLemma.lean}, raw slice SHA-256",
+      "reason": "Extracted slice boundaries in TeX abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "deterministic bundle file \\nolinkurl{lean/H1AuxStepanovSlice.lean})",
+      "reason": "Deterministic slice file citation",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "; \\texttt{14,336} multiplicity-one $E_i=1$ finite-ring checks over $\\mathbb{Z}/4\\mathbb{Z},\\mathbb{Z}/8\\mathbb{Z},\\mathbb{Z}/9\\mathbb{Z}$ in \\code{verify.py}, \\texttt{COMPUTED}; Lean formalization \\texttt{OPEN}).",
+      "reason": "Abstract summary of finite checks vs OPEN Lean beyond proved theorem",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "GCY further identified and documented a direct structural domain-mismatch boundary",
+      "reason": "Abstract transfer boundary summary",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "(\\texttt{DIAGNOSTIC}; status \\nolinkurl{NO_DIRECT_TRANSFER_IDENTIFIED}",
+      "reason": "Abstract transfer diagnostic status",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "\\section{Verification Scope and Separately Documented Component (\\texorpdfstring{\\texttt{KERNEL-CHECKED}}{KERNEL-CHECKED} / \\texorpdfstring{\\texttt{PROVED}}{PROVED} / \\texorpdfstring{\\texttt{OPEN}}{OPEN})}",
+      "reason": "Section 2 TeX heading legend",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "holds a historical \\texttt{KERNEL-CHECKED} receipt",
+      "reason": "Status label restatement in Section 2",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "(\\texttt{PROVED} mathematically; \\texttt{14,336} multiplicity-one $E_i=1$ checks over $\\mathbb{Z}/4\\mathbb{Z},\\mathbb{Z}/8\\mathbb{Z},\\mathbb{Z}/9\\mathbb{Z}$ in \\code{verify.py}, \\texttt{COMPUTED}; Lean formalization beyond \\code{stepanov\\_count} remains \\texttt{OPEN})",
+      "reason": "Section 2 theorem vs finite checks vs OPEN Lean summary",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "; `COMPUTED` multiplicity-one finite check; Lean formalization `OPEN` / pending)",
+      "reason": "Finite check qualification and OPEN Lean disclosure in Section 2",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "whereas the mathematical proof above establishes arbitrary multiplicities $E_i$, `PROVED`",
+      "reason": "Qualification of mathematical proof vs finite E_i=1 check",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`PROVED` mathematically; Lean formalization beyond `stepanov_count` remains `OPEN` / pending).",
+      "reason": "Infinite residue field corollary status split in Section 2",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Cross-polynomial vs within-$Q$ unit separation (`PROVED`):**",
+      "reason": "Counterexample proving within-Q separation does not control cross-polynomial resultant valuation",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "Unit-sep.\\ $\\sum E_i \\le \\deg \\Phi$ \\& $E=0$ & \\texttt{PROVED} / \\texttt{OPEN}",
+      "reason": "Verification scope table row for mathematical theorem vs OPEN Lean",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "For general commutative unital rings $R$, ",
+      "reason": "Ring generality prefix for GRH-UNIT-SEPARATED-THEOREM in TeX abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v1.2.3`: verification hardening",
+      "reason": "Version 1.2.3 changelog summary in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`4` pages",
+      "reason": "Compiled Tectonic PDF page count verified against TeX log",
+      "occurrences": 3
+    },
+    {
+      "file": "README.md",
+      "match": "`14,336` finite-ring checks",
+      "reason": "Repeats finite-ring check count in offline verification scope",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`2026-12-07T03:58:41Z`",
+      "reason": "Historical Lean v4.34.1 execution timestamp matching logs/v4341_stepanov_replay.log",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "extracted 54-line slice `H1Aux.stepanov_count`",
+      "reason": "Historical Lean slice identifier and length",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`B13-R7`)",
+      "reason": "Batch 13 Rule B13-R7 identifier",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "non-vacuous negative test cases",
+      "reason": "Standard QA negative-control terminology",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "does NOT invoke Lean or Tectonic locally (`offline_verifier_invokes_lean: false`)",
+      "reason": "Explicit negative statement clarifying offline verify.py scope (GRH-R13-05)",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "\\code{KERNEL-CHECKED} vs \\code{PROVED} split",
+      "reason": "Version 1.1.6 changelog footnote status split",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "against a trusted channel (Zenodo record or `.sha256` sidecar)",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "against a trusted channel (Zenodo record or `.sha256` sidecar)",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "SHA-256",
+      "reason": "Standard cryptographic hash algorithm name",
+      "occurrences": 2
+    },
+    {
+      "file": "REPORT.md",
+      "match": "SHA-256",
+      "reason": "Standard cryptographic hash algorithm name",
+      "occurrences": 6
+    },
+    {
+      "file": "README.md",
+      "match": "`st_nlink == 1`",
+      "reason": "B13-R9.2 link-count check reference",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in REPORT.md",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`B13-R10`: LF endings, lowercase hex, double-space separator, sorted, rejecting duplicates, `./`, or `*`)",
+      "reason": "B13-R10.3 canonical manifest grammar description",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`PINNED_FILE_SHA256`",
+      "reason": "Hardcoded Stage 0 byte-pin dictionary identifier in verify.py",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive",
+      "reason": "B13-R12 threat model trust-root phrasing",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "exit `0`",
+      "reason": "B13-R12 exit status 0 criterion",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "NOT bundled or independently replayed here",
+      "reason": "GRH-R17-04 external companion scope disclosure",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "not bundled or independently replayed here",
+      "reason": "GRH-R17-04 external companion scope disclosure in TeX",
+      "occurrences": 1
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "fresh replay \\texttt{OPEN}",
+      "reason": "GRH-R17-02 historical receipt qualification in TeX",
+      "occurrences": 2
+    },
+    {
+      "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+      "match": "fresh replay of the exact bundled file remains \\texttt{OPEN}",
+      "reason": "GRH-R17-02 historical receipt qualification in TeX Sec 2",
+      "occurrences": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "GRH-INTAKE-COUNTS",
+      "status": "COMPUTED",
+      "statement": "Pinned upstream repository lsernau/grh-lean at commit 72fead10 contains 796 Lean files (112,854 lines) in grh-compact/ and 805 Lean files (477,151 lines) in grh/.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:GRH-INTAKE-COUNTS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "1\\. Pinned Upstream Repository & Intake Metadata \\(`(?P<status>[A-Z-]+)`\\)"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "Upstream Pin, Attribution, and Extraction \\(\\\\texorpdfstring\\{\\\\texttt\\{(?P<status>[A-Z-]+)\\}\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "grh_compact_lean_files",
+          "direction": "==",
+          "endpoint": "796",
+          "data_file": "data/INTAKE-SUMMARY.json",
+          "data_path": "counts.grh-compact.lean_files",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "contains (?P<val>\\d+) Lean files"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "grh-compact/`: `(?P<val>\\d+)` `\\.lean` files"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "RootLemma\\.lean\\} and \\\\code\\{TwistingData\\.lean\\} \\(\\\\texttt\\{(?P<val>\\d+)\\} \\\\code\\{\\.lean\\} files"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "building the full \\\\texttt\\{(?P<val>\\d+)\\}-file \\\\code\\{grh-compact\\}"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "comprises \\\\code\\{grh-compact/\\} \\(\\\\texttt\\{(?P<val>\\d+)\\} \\\\code\\{\\.lean\\} files"
+            }
+          ]
+        },
+        {
+          "id": "grh_lean_files",
+          "direction": "==",
+          "endpoint": "805",
+          "data_file": "data/INTAKE-SUMMARY.json",
+          "data_path": "counts.grh.lean_files",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "grh-compact/ and (?P<val>\\d+) Lean files"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "grh/`: `(?P<val>\\d+)` `\\.lean` files"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "\\\\code\\{grh/\\} \\(\\\\texttt\\{(?P<val>\\d+)\\} \\\\code\\{\\.lean\\} files"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/INTAKE-SUMMARY.json",
+        "data_checks": [
+          {
+            "path": "head_commit",
+            "equals": "72fead102f663d5c7a407964a13dc0cf9d977207"
+          },
+          {
+            "path": "lean_toolchain",
+            "equals": "leanprover/lean4:v4.35.0"
+          },
+          {
+            "path": "mathlib_rev",
+            "equals": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+          },
+          {
+            "path": "counts.grh-compact.lean_files",
+            "equals": 796
+          },
+          {
+            "path": "counts.grh.lean_files",
+            "equals": 805
+          }
+        ]
+      }
+    },
+    {
+      "id": "GRH-STEPANOV-COUNT",
+      "status": "KERNEL-CHECKED",
+      "forbidden_statuses": [
+        "OPEN",
+        "CONJECTURED"
+      ],
+      "statement": "Separately documented reusable component H1Aux.stepanov_count (deterministic 54-line slice in lean/H1AuxStepanovSlice.lean) holds a historical KERNEL-CHECKED receipt on Lean v4.34.1 (Mathlib d13f23b7) with strictly [propext, Classical.choice, Quot.sound] for arbitrary local commutative rings (reconstructed bundled source; unarchived historical temporary wrapper; fresh slice replay OPEN; nontrivial finite residue field bound, vacuous when infinite).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:GRH-STEPANOV-COUNT\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:GRH-STEPANOV-COUNT\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Separately documented reusable component \\u2014 `H1Aux\\.stepanov_count` \\(`(?P<status>[A-Z-]+)` on Lean `v4\\.34\\.1`, extracted slice replay vs full build\\)"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "\\\\code\\{H1Aux\\.stepanov\\\\_count\\} is kernel-verified \\(\\\\texttt\\{(?P<status>[A-Z-]+)\\}\\)"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "\\\\code\\{H1Aux\\.stepanov\\\\_count\\} \\(\\\\code\\{v4\\.34\\.1\\} slice\\) & \\\\texttt\\{(?P<status>[A-Z-]+)\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "extracted_lean_lines",
+          "direction": "==",
+          "endpoint": "1248",
+          "data_file": "data/transfer_boundary.json",
+          "data_path": "extracted_lean.lines",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "lean/H1AuxLemma\\.lean`, `(?P<val>[0-9,]+)` lines"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "standalone \\\\texttt\\{(?P<val>[0-9,]+)\\}-line file \\\\code\\{H1AuxLemma\\.lean\\}"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "\\\\code\\{lean/H1AuxLemma\\.lean\\} \\(\\\\texttt\\{(?P<val>[0-9,]+)\\} lines"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/transfer_boundary.json",
+        "data_checks": [
+          {
+            "path": "extracted_lean.stepanov_count_v4341_status",
+            "equals": "KERNEL-CHECKED"
+          },
+          {
+            "path": "extracted_lean.stepanov_count_axioms",
+            "equals": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "path": "extracted_lean.lines",
+            "equals": 1248
+          },
+          {
+            "path": "extracted_lean.source_sha256",
+            "equals": "bfdc99651981b82de532ec3ab867fa7a3515106457889b6710f4a37afd4ce511"
+          },
+          {
+            "path": "extracted_lean.stepanov_count_receipt_log",
+            "equals": "logs/v4341_stepanov_replay.log"
+          }
+        ],
+        "lean_log": "logs/v4341_stepanov_replay.log"
+      }
+    },
+    {
+      "id": "GRH-UNIT-SEPARATED-THEOREM",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN",
+        "CONJECTURED"
+      ],
+      "statement": "Mathematical proof in package establishes sum E_i <= deg Phi for unit-separated roots over any commutative unital ring and E = 0 over infinite residue fields (14,336 multiplicity-one E_i=1 finite-ring checks COMPUTED; Lean formalization OPEN).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:GRH-UNIT-SEPARATED-THEOREM\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:GRH-UNIT-SEPARATED-THEOREM\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "General Unit-Separated Multiplicity Theorem & Infinite Residue Field Corollary \\(`(?P<status>[A-Z-]+)` mathematical proof in package"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "unit-separated roots satisfy \\$\\\\sum E_i \\\\le \\\\deg \\\\Phi\\$ \\(\\\\texttt\\{(?P<status>[A-Z-]+)\\} mathematically"
+        }
+      ],
+      "bounds": [],
+      "evidence": {
+        "data_file": "data/transfer_boundary.json",
+        "data_checks": [
+          {
+            "path": "extracted_lean.unit_separated_theorem_status",
+            "equals": "PROVED"
+          },
+          {
+            "path": "extracted_lean.unit_separated_lean_formalization",
+            "equals": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GRH-ROOT-LEMMA-OPEN",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL",
+        "PROVED-WRITTEN"
+      ],
+      "statement": "Standalone v4.34.1 porting of TwistingData.root_lemma (sorryAx) and full v4.35.0 grh-compact compilation remain OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:GRH-ROOT-LEMMA-OPEN\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:GRH-ROOT-LEMMA-OPEN\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "TwistingData\\.root_lemma` standalone `v4\\.34\\.1` port \\(`(?P<status>[A-Z-]+)`\\)"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "grh-compact\\} tree on \\\\code\\{v4\\.35\\.0\\} remain \\\\texttt\\{(?P<status>[A-Z-]+)\\}"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "\\\\code\\{TwistingData\\.root\\\\_lemma\\} \\(\\\\code\\{v4\\.34\\.1\\}\\) & \\\\texttt\\{(?P<status>[A-Z-]+)\\}"
+        }
+      ],
+      "bounds": [],
+      "evidence": {
+        "data_file": "data/transfer_boundary.json",
+        "data_checks": [
+          {
+            "path": "extracted_lean.root_lemma_v4341_port_status",
+            "equals": "OPEN"
+          },
+          {
+            "path": "extracted_lean.full_grh_compact_v4350_status",
+            "equals": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GRH-TRANSFER-BOUNDARY",
+      "status": "DIAGNOSTIC",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL",
+        "PROVED-WRITTEN"
+      ],
+      "statement": "No direct transfer identified between non-Archimedean TwistingData.root_lemma and Archimedean Zhang-Zagier 82a 1/4 logarithmic-capacity barrier (KEEP-LEMMA-PARK-TRANSFER, NO_DIRECT_TRANSFER_IDENTIFIED).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:GRH-TRANSFER-BOUNDARY\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "CITATION.cff",
+          "pattern": "\\[CLAIM:GRH-TRANSFER-BOUNDARY\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Transfer Verdict:\\*\\* \\*\\*No direct transfer identified \\(`NO_DIRECT_TRANSFER_IDENTIFIED`, `KEEP-LEMMA-PARK-TRANSFER`, `(?P<status>[A-Z-]+)`"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "no direct transfer identified \\(\\\\code\\{NO\\\\_DIRECT\\\\_TRANSFER\\\\_IDENTIFIED\\}, verdict \\\\code\\{KEEP-LEMMA-PARK-TRANSFER\\}; not an impossibility theorem\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "v5_integral_upper",
+          "direction": "<=",
+          "endpoint": "0.2498349137",
+          "data_file": "data/transfer_boundary.json",
+          "data_path": "zhang_zagier_82a_barrier.v5_integral_upper_decimal",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "\\\\le (?P<val>[0-9.]+) < \\\\frac\\{249835\\}\\{1000000\\}"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "V_5 \\\\le (?P<val>[0-9.]+) < 1/4"
+            },
+            {
+              "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+              "pattern": "\\\\le (?P<val>[0-9.]+) < \\\\frac\\{249835\\}\\{1000000\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/transfer_boundary.json",
+        "data_checks": [
+          {
+            "path": "verdict",
+            "equals": "KEEP-LEMMA-PARK-TRANSFER"
+          },
+          {
+            "path": "transfer_verdict",
+            "equals": "NO_DIRECT_TRANSFER_IDENTIFIED"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GRH-82A-COMPANION-DOIS",
+      "status": "CITED",
+      "statement": "Zhang-Zagier 82a parameters cite published companion Zenodo deposits gcy-p77 (10.5281/zenodo.24638084), gcy-p79 (10.5281/zenodo.24640795), and gcy-p81 (10.5281/zenodo.24651446).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\[CLAIM:GRH-82A-COMPANION-DOIS\\] \\((?P<status>[A-Z-]+)\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "10\\.5281/zenodo\\.24638084[^\\n]+10\\.5281/zenodo\\.24640795[^\\n]+10\\.5281/zenodo\\.24651446"
+        },
+        {
+          "file": "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex",
+          "pattern": "10\\.5281/zenodo\\.24638084[^\\n]*\\n[^\\n]*10\\.5281/zenodo\\.24640795[^\\n]*\\n[^\\n]*10\\.5281/zenodo\\.24651446"
+        }
+      ],
+      "bounds": [],
+      "evidence": {
+        "data_file": "data/transfer_boundary.json",
+        "data_checks": [
+          {
+            "path": "zhang_zagier_82a_barrier.companion_82a_artifacts.0.doi",
+            "equals": "10.5281/zenodo.24638084"
+          },
+          {
+            "path": "zhang_zagier_82a_barrier.companion_82a_artifacts.1.doi",
+            "equals": "10.5281/zenodo.24640795"
+          },
+          {
+            "path": "zhang_zagier_82a_barrier.companion_82a_artifacts.2.doi",
+            "equals": "10.5281/zenodo.24651446"
+          }
+        ]
+      }
+    }
+  ],
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "verification_scope": {
+    "lean_invoked": true,
+    "historical_lean_slice_invoked": true,
+    "historical_lean_timestamp_utc": "2026-12-07T03:58:41Z",
+    "offline_verifier_invokes_lean": false,
+    "offline_python_replayed": true,
+    "full_grh_compact_v4350_invoked": false,
+    "tools": {
+      "lean": true,
+      "offline_lean": false
+    }
+  },
+  "approved_text_digests": {
+    "README.md": "5caa7d0b47f524417c7f69e435399d646904307c488dc36d6f3e11c713290f80",
+    "CITATION.cff": "d94f6f343d1570b7f197f9b2b71fbd9d7d6a02afd102bae69611ed5fb02e9365",
+    "REPORT.md": "a71caee6f4fea8f6f5328c631b26544a34b480206cca03b5e7a914592091d12d",
+    "paper/gcy-grh-lean-root-lemma-audit-v1-r3.3.tex": "f116d38a653f365b5749f1467cb9f161b06f5aa0a67cc49c343d758f3c3d073a",
+    "FINDINGS-CLOSURE.md": "a643e08a0d1f40c0fefaa67cc8ae6896fb710589f1f944a73a73ec899b94c7fc",
+    "NOTICE.md": "194769ffa97f17e33663f6bf71aa03545d1097701562066fbf51e71c5f418292",
+    "REVIEW-ALLOWLIST.md": "b9d5ac1d3e0f42906956f643d779a8412b347fdfb7c0d23f906dc1d213f95f2a"
+  },
+  "lean": {
+    "logs": {
+      "logs/v4341_stepanov_replay.log": {
+        "expected_decls": [
+          "H1Aux.stepanov_count"
+        ],
+        "allowed_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "require_leanchecker_pass": false
+      }
+    }
+  },
+  "toolchain": {
+    "python_version": "3.14.10",
+    "upstream_lean_toolchain": "leanprover/lean4:v4.35.0",
+    "upstream_mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "v4341_test_toolchain": "leanprover/lean4:v4.34.1",
+    "v4341_test_mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  }
+}

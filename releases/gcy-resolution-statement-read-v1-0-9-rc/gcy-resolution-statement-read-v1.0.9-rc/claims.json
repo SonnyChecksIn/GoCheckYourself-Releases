@@ -1,0 +1,1189 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-resolution-statement-read-v1.0.9-rc",
+  "version": "1.0.9-rc",
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "verification_scope": {
+    "lean_invoked": false,
+    "source_archives_included": false,
+    "historical_intake_and_scan_computed": true,
+    "historical_intake_timestamp_utc": "2026-12-07T12:28:03Z",
+    "offline_scanner_unit_fixtures_replayed": true,
+    "offline_receipt_and_schema_validation": true
+  },
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE-CC-BY-4.0.txt",
+    "README.md",
+    "REPORT.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "data/CORRESPONDENCE.json",
+    "data/INTAKE-MANIFEST.json",
+    "data/SCAN-SUMMARY.json",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "verify.py"
+  ],
+  "receipts": {
+    "intake_artifacts_13": {
+      "expected_ids": [
+        "Resolution_part1of8.tar.gz",
+        "Resolution_part2of8.tar.gz",
+        "Resolution_part3of8.tar.gz",
+        "Resolution_part4of8.tar.gz",
+        "Resolution_part5of8.tar.gz",
+        "Resolution_part6of8.tar.gz",
+        "Resolution_part7of8.tar.gz",
+        "Resolution_part8of8.tar.gz",
+        "overview.pdf",
+        "res-local-uniformization.pdf",
+        "res-varieties.pdf",
+        "res-quasi-excellent.pdf",
+        "res-F-finite.pdf"
+      ]
+    },
+    "default_targets_9": {
+      "expected_ids": [
+        "Desingularization",
+        "LargeCharacteristic",
+        "Together",
+        "WeakFactorizationAndEmbedded",
+        "WeakFactorisation",
+        "FunctorialOverPerfectFields",
+        "FunctorialOverIntegers",
+        "Foliation",
+        "ResolutionCharZero"
+      ]
+    },
+    "zero_trust_hole_vectors_20": {
+      "expected_ids": [
+        "sorry",
+        "sorryAx",
+        "admit",
+        "axiom",
+        "opaque",
+        "native_decide",
+        "decide_plus_kernel",
+        "ofReduceBool",
+        "trustCompiler",
+        "implemented_by",
+        "extern",
+        "unsafe",
+        "partial",
+        "hash_eval",
+        "run_cmd_tac",
+        "initialize",
+        "IO_or_FilePath",
+        "csimp",
+        "skipKernelTC",
+        "macro_elab_syntax"
+      ]
+    },
+    "pdfs_mapped_5": {
+      "expected_ids": [
+        "overview.pdf",
+        "res-quasi-excellent.pdf",
+        "res-local-uniformization.pdf",
+        "res-varieties.pdf",
+        "res-F-finite.pdf"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "RES-INTAKE-AND-CENSUS",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Historical source intake and census (2026-12-07T12:28:03Z, external archives): all 13/13 fetched release artifacts (8 split .tar.gz archives + 5 companion PDFs, 65,237,561 bytes) matched recorded SHA-256 digests; extraction yielded 38,412 regular files (38,409 .lean files, 4,534,001 raw lines, 4,097,757 non-empty code lines, 321,225,060 bytes) plus 3 Lake configuration files (leanprover/lean4:v4.33.1, 9 defaultTargets, mathlib 0df444a360eaa60ab8c11dca51a86af692955474) with 0 scripts or binaries.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "1\\. \\*\\*Intake & Scale \\(Historical `(?P<status>COMPUTED)`, `2026-12-07T12:28:03Z`\\):\\*\\* All `13/13` fetched release artifacts"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 1\\. Intake Integrity & Safe Extraction \\(Historical `(?P<status>COMPUTED)`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 2\\. Codebase Census & Toolchain Configuration \\(Historical `(?P<status>COMPUTED)`\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "intake_files",
+          "direction": "==",
+          "endpoint": "13",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "All `(?P<val>13)/13` fetched release artifacts"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "All `(?P<val>13)/13` fetched files"
+            },
+            {
+              "file": "data/INTAKE-MANIFEST.json",
+              "pattern": "\"total_intake_files\": (?P<val>13)"
+            }
+          ]
+        },
+        {
+          "id": "intake_tar_parts",
+          "direction": "==",
+          "endpoint": "8",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "\\(`(?P<val>8)` split `\\.tar\\.gz` archives"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\(`(?P<val>8)` split `\\.tar\\.gz` archives"
+            }
+          ]
+        },
+        {
+          "id": "companion_pdfs",
+          "direction": "==",
+          "endpoint": "5",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "\\+ `(?P<val>5)` companion PDFs"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\+ `(?P<val>5)` companion PDFs"
+            }
+          ]
+        },
+        {
+          "id": "intake_bytes",
+          "direction": "==",
+          "endpoint": "65237561",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>65,237,561)` total bytes\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "totaling `(?P<val>65,237,561)` bytes\\)"
+            },
+            {
+              "file": "data/INTAKE-MANIFEST.json",
+              "pattern": "\"total_intake_bytes\": (?P<val>65237561)"
+            }
+          ]
+        },
+        {
+          "id": "extracted_regular_files",
+          "direction": "==",
+          "endpoint": "38412",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "extraction yields `(?P<val>38,412)` regular files"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "extraction yielded `(?P<val>38,412)` regular files"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"total_files\": (?P<val>38412)"
+            }
+          ]
+        },
+        {
+          "id": "lean_file_count",
+          "direction": "==",
+          "endpoint": "38409",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>38,409)` `\\.lean` files"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\(`(?P<val>38,409)` `\\.lean` files"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"lean_file_count\": (?P<val>38409)"
+            }
+          ]
+        },
+        {
+          "id": "total_lean_lines",
+          "direction": "==",
+          "endpoint": "4534001",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "\\(`(?P<val>4,534,001)` raw lines;"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>4,534,001)` raw lines,"
+            },
+            {
+              "file": "README.md",
+              "pattern": "Across all `38,409` `\\.lean` files \\(`(?P<val>4,534,001)` lines\\)"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"total_lean_lines\": (?P<val>4534001)"
+            }
+          ]
+        },
+        {
+          "id": "total_nonempty_lean_lines",
+          "direction": "==",
+          "endpoint": "4097757",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>4,097,757)` non-empty code lines;"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>4,097,757)` non-empty stripped code lines"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"total_nonempty_lean_lines\": (?P<val>4097757)"
+            }
+          ]
+        },
+        {
+          "id": "lean_bytes",
+          "direction": "==",
+          "endpoint": "321225060",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>321,225,060)` bytes\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "totaling `(?P<val>321,225,060)` bytes,"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"ext_bytes\": \\{[^}]*\"\\.lean\": (?P<val>321225060)"
+            }
+          ]
+        },
+        {
+          "id": "lake_default_targets",
+          "direction": "==",
+          "endpoint": "9",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "with `(?P<val>9)` `defaultTargets`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>9)` `defaultTargets`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "intake_manifest": "data/INTAKE-MANIFEST.json",
+        "scan_summary": "data/SCAN-SUMMARY.json"
+      },
+      "conditional": false
+    },
+    {
+      "id": "RES-TRUST-HOLE-SCAN",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Historical source scan (2026-12-07T12:28:03Z, external tree) plus freshly computed offline scanner fixtures (6/6 passing): across all 38,409 .lean files (4,534,001 lines) using comment/string stripping, 0 source lines matched any of 20 trust-hole vectors; 2 kernel-bound simp (config := {decide := true}) lines and 2,992 benign set_option lines occurred.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "2\\. \\*\\*Trust-Hole & Metaprogramming Scan \\(Historical `(?P<status>COMPUTED)` \\+ Fresh `COMPUTED` Fixtures\\):\\*\\* Across all `38,409` `\\.lean` files"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 3\\. Trust-Hole & Metaprogramming Scan \\(Historical `(?P<status>COMPUTED)` \\+ Fresh `COMPUTED` Fixtures\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "trust_hole_vectors",
+          "direction": "==",
+          "endpoint": "20",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "across all `(?P<val>20)` trust-hole vectors"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "across all `(?P<val>20)` trust-hole vectors"
+            }
+          ]
+        },
+        {
+          "id": "trust_hole_hits",
+          "direction": "==",
+          "endpoint": "0",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "there are \\*\\*`(?P<val>0)` matching source lines\\*\\*"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "reports \\*\\*`(?P<val>0)` matching source lines\\*\\*"
+            }
+          ]
+        },
+        {
+          "id": "decide_true_lines",
+          "direction": "==",
+          "endpoint": "2",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "There are `(?P<val>2)` `simp \\(config := \\{decide := true\\}\\)` lines"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "Kernel-bound `decide := true` \\(`(?P<val>2)` lines"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"pattern_matching_source_lines\": \\{[^}]*\"decide_true\": (?P<val>2)"
+            }
+          ]
+        },
+        {
+          "id": "set_option_lines",
+          "direction": "==",
+          "endpoint": "2992",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "and `(?P<val>2,992)` benign `set_option` lines"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "Benign `set_option` directives \\(`(?P<val>2,992)` lines"
+            },
+            {
+              "file": "data/SCAN-SUMMARY.json",
+              "pattern": "\"pattern_matching_source_lines\": \\{[^}]*\"set_option\": (?P<val>2992)"
+            }
+          ]
+        },
+        {
+          "id": "scanner_unit_fixtures",
+          "direction": "==",
+          "endpoint": "6",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>6)/6` unit fixtures passing"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\(`(?P<val>6)/6` unit fixtures tested"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "scan_summary": "data/SCAN-SUMMARY.json"
+      },
+      "conditional": false
+    },
+    {
+      "id": "RES-RECEIPT-PARITY",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Freshly computed offline receipt parity: data/INTAKE-MANIFEST.json, data/SCAN-SUMMARY.json (including 34 pinned set_option entries), and data/CORRESPONDENCE.json (inventory and page counts of all 5 companion PDFs: overview.pdf 105 pp., res-quasi-excellent.pdf 36 pp., res-local-uniformization.pdf 52 pp., res-varieties.pdf 158 pp., res-F-finite.pdf 116 pp.) match exact closed schemas, nonnegative integer types, and hardcoded byte pins inside verify.py.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "3\\. \\*\\*All 5 PDF-to-Lean Inventory & Receipt Parity \\(Fresh `(?P<status>COMPUTED)`\\):\\*\\*"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 5\\. PDF-to-Lean Inventory Parity \\(Fresh `(?P<status>COMPUTED)`\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "overview_pages",
+          "direction": "==",
+          "endpoint": "105",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`overview\\.pdf` \\(`(?P<val>105)` pp\\.\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\| `overview\\.pdf` \\| (?P<val>105) \\|"
+            },
+            {
+              "file": "data/CORRESPONDENCE.json",
+              "pattern": "\"pdf\": \"overview\\.pdf\",\\s*\"pages\": (?P<val>105)"
+            }
+          ]
+        },
+        {
+          "id": "res_quasi_excellent_pages",
+          "direction": "==",
+          "endpoint": "36",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`res-quasi-excellent\\.pdf` \\(`(?P<val>36)` pp\\.\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\| `res-quasi-excellent\\.pdf` \\| (?P<val>36) \\|"
+            },
+            {
+              "file": "data/CORRESPONDENCE.json",
+              "pattern": "\"pdf\": \"res-quasi-excellent\\.pdf\",\\s*\"pages\": (?P<val>36)"
+            }
+          ]
+        },
+        {
+          "id": "res_local_uniformization_pages",
+          "direction": "==",
+          "endpoint": "52",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`res-local-uniformization\\.pdf` \\(`(?P<val>52)` pp\\.\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\| `res-local-uniformization\\.pdf` \\| (?P<val>52) \\|"
+            },
+            {
+              "file": "data/CORRESPONDENCE.json",
+              "pattern": "\"pdf\": \"res-local-uniformization\\.pdf\",\\s*\"pages\": (?P<val>52)"
+            }
+          ]
+        },
+        {
+          "id": "res_varieties_pages",
+          "direction": "==",
+          "endpoint": "158",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`res-varieties\\.pdf` \\(`(?P<val>158)` pp\\.\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\| `res-varieties\\.pdf` \\| (?P<val>158) \\|"
+            },
+            {
+              "file": "data/CORRESPONDENCE.json",
+              "pattern": "\"pdf\": \"res-varieties\\.pdf\",\\s*\"pages\": (?P<val>158)"
+            }
+          ]
+        },
+        {
+          "id": "res_f_finite_pages",
+          "direction": "==",
+          "endpoint": "116",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`res-F-finite\\.pdf` \\(`(?P<val>116)` pp\\.\\)"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "\\| `res-F-finite\\.pdf` \\| (?P<val>116) \\|"
+            },
+            {
+              "file": "data/CORRESPONDENCE.json",
+              "pattern": "\"pdf\": \"res-F-finite\\.pdf\",\\s*\"pages\": (?P<val>116)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "intake_manifest": "data/INTAKE-MANIFEST.json",
+        "scan_summary": "data/SCAN-SUMMARY.json",
+        "correspondence": "data/CORRESPONDENCE.json"
+      },
+      "conditional": false
+    },
+    {
+      "id": "RES-PDF-AND-SOURCE-READING",
+      "status": "CITED",
+      "forbidden_statuses": [
+        "PROVED",
+        "KERNEL-CHECKED"
+      ],
+      "statement": "Historical static source inspection and companion-PDF reading (CITED, not freshly replayed): 0 scheme-level local shadowing of core Mathlib predicates; Lean source contains declarations for LocalLogResolutionOfRationalAlgebra (where res-quasi-excellent.pdf s5 cites Temkin [Tem12, Thm. 1.2.1], [Tem-emb, Thm. 1.1.3], primary papers unread) and HasPolynomialFamilyOfNotAbhyankar across 13 tower properties (where res-local-uniformization.pdf s8 treats Theorem PF as external input I); five scope notes are disclosed in overview.pdf and cross-checked by static reading against Desingularization/Statements.lean.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "4\\. \\*\\*Mathlib Grounding & Source-Level Declarations Beyond the Papers \\(`(?P<status>CITED)`; Semantic Equivalence & Kernel Closure `OPEN`\\):\\*\\*"
+        },
+        {
+          "file": "README.md",
+          "pattern": "5\\. \\*\\*Five Scope Notes \\(`(?P<status>CITED)`, disclosed in the release's own `overview\\.pdf` and confirmed against the Lean\\):\\*\\*"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 4\\. Predicate Grounding, Historical Source-Reading Main Theorem Signatures & Scope Notes \\(`(?P<status>CITED)`; Semantic Equivalence & Kernel Closure `OPEN`\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "theorem_pf_tower_properties",
+          "direction": "==",
+          "endpoint": "13",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "across `(?P<val>13)` tower properties"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "across `(?P<val>13)` tower properties"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "correspondence": "data/CORRESPONDENCE.json",
+        "statements_read": "REPORT.md"
+      },
+      "conditional": false
+    },
+    {
+      "id": "RES-KERNEL-REPLAY-OPEN",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "This deposit reports a static reading of the statements and a trust-hole scan; it does not report a kernel replay. Semantic equivalence between companion PDFs and Lean declarations, transitive kernel axiom closure (#print axioms), clean-room Lean v4.33.1 compilation, multi-kernel replay (Phase 2), and human mathematical refereeing remain OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Semantic equivalence, transitive kernel axiom closure, clean-room Lean `v4\\.33\\.1` compilation, and multi-kernel replay \\(Phase 2\\) remain `(?P<status>OPEN)`\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 6\\. Explicit `(?P<status>OPEN)` Boundaries"
+        }
+      ],
+      "evidence": {
+        "scope_boundary": "kernel compilation, #print axioms checks, multi-kernel replay, and human mathematical refereeing"
+      },
+      "conditional": false,
+      "open_boundary": "This deposit reports a static reading of the statements and a trust-hole scan; it does not report a kernel replay. Semantic equivalence between companion PDFs and Lean declarations, transitive kernel axiom closure (#print axioms), clean-room Lean v4.33.1 compilation, multi-kernel replay (Phase 2), and human mathematical refereeing remain OPEN."
+    }
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "claim_ids": [
+        "RES-INTAKE-AND-CENSUS",
+        "RES-TRUST-HOLE-SCAN",
+        "RES-RECEIPT-PARITY",
+        "RES-PDF-AND-SOURCE-READING",
+        "RES-KERNEL-REPLAY-OPEN"
+      ]
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "REPORT.md",
+        "mode": "abstract_and_theorems"
+      }
+    ],
+    "v2_1": true,
+    "v2_2": true
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "CC-BY-4.0",
+      "reason": "Open-content license version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "SHA-256",
+      "reason": "Standard cryptographic hash algorithm name",
+      "occurrences": 4
+    },
+    {
+      "file": "README.md",
+      "match": "MonomialGenerators.lean:85,89",
+      "reason": "Exact Lean source line numbers for decide := true",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "one maximal ideal",
+      "reason": "Statement-level description of SemistableReduction quantifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "### 4.1 Mathlib Grounding",
+      "reason": "Section numbering heading",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "across all `38,409` `.lean` files",
+      "reason": "Repeats already-bound total Lean file count",
+      "occurrences": 2
+    },
+    {
+      "file": "REPORT.md",
+      "match": "ProperFlowConditions.lean:26",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:10-12",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:14-16",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 2
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:41-42",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:44-45",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:50-57",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "### 4.2 Historical Source-Reading Main Theorem Signatures",
+      "reason": "Section numbering heading",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Statements.lean:243-299",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "SemistableReductionEveryDiscreteValuationRing.lean:9-13",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Main.lean:126-143",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "ResolutionCharZero/MainTheorem.lean:70-85",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "ResolutionCharZero/StatementExtra.lean:152-164",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "### 4.3 Five Scope Notes",
+      "reason": "Section numbering heading and five scope notes header",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(or two-step)",
+      "reason": "Parenthetical description of PrincipalizationTheorem blowup count",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Principalization.lean:254",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Picks one maximal ideal",
+      "reason": "Statement-level description of SemistableReduction existential quantifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Statements.lean:317-328",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Main.lean:160",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`ResolutionCharZero/MainTheorem.lean:70`",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Unrestricted.lean:23",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`[Tem12, Thm. 1.2.1]`",
+      "reason": "Cited Temkin theorem number in res-quasi-excellent.pdf \u00a75",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`[Tem-emb, Thm. 1.1.3]`",
+      "reason": "Cited Temkin boundary theorem number in res-quasi-excellent.pdf \u00a75",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`[Tem08]` in \u00a71.4",
+      "reason": "Cited Temkin 2008 paper in res-quasi-excellent.pdf \u00a71.4",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "intended to discharge Thm A / Cor B (pending kernel replay)",
+      "reason": "Static description of Theorem PF architectural role in Lean source (not kernel-replayed)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`R6`)",
+      "reason": "Batch 13 rule identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`R5`)",
+      "reason": "Batch 13 rule identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "In two places, the Lean source contains declarations",
+      "reason": "Count of source-level locations beyond external citations",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "remain `OPEN` pending kernel replay",
+      "reason": "Explicit OPEN boundary for kernel replay",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "\u00a75 (p. 17)",
+      "reason": "Exact section and page citation in res-quasi-excellent.pdf",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "at line `285` is a conditional implication",
+      "reason": "Exact Lean source line citation and implication qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "### 4.4 Source-Level Implementations Beyond the Printed Papers & Companion-PDF Citations (`CITED` / `OPEN`)",
+      "reason": "Section header with status tags",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "remain `OPEN` (not kernel-replayed in Phase 1):",
+      "reason": "Explicit OPEN boundary for Phase 1 static reading",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "res-quasi-excellent.pdf` \u00a75 (p. 17) derives its local char-0 input `LLR(A)` from two companion-PDF summaries `(T1)`\u2013`(T2)` referencing Temkin (`CITED`",
+      "reason": "Literature citation count and section/page reference",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Duke Math. J. **161** (2012), no. 11, 2207\u20132254 (`[Tem12, Thm. 1.2.1]`): summarized in `res-quasi-excellent.pdf`",
+      "reason": "Primary bibliographic reference for Temkin 2012",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Israel J. Math. **224** (2018), 455\u2013504, `arXiv:0912.2570` (`[Tem-emb, Thm. 1.1.3]`): summarized in `res-quasi-excellent.pdf` as covering a regular scheme $S_0$ of finite type over a quasi-excellent local $\\mathbb{Q}$-algebra and pure-codimension-one closed $E_0 \\subseteq S_0$",
+      "reason": "Primary bibliographic reference and codimension-1 hypothesis for Temkin 2018",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Section 1.4 (p. 3) of `res-quasi-excellent.pdf` also cites M. Temkin, *Desingularization of quasi-excellent schemes in characteristic zero*, Adv. Math. **219** (2008), 488\u2013522 (`[Tem08]`) for quasi-excellent schemes over $\\mathbb{Q}$ (primary source unread in Phase 1).",
+      "reason": "Primary bibliographic reference for Temkin 2008 and Remark 5.2",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "kernel acceptance and transitive axiom closure remain `OPEN`",
+      "reason": "Explicit OPEN boundary for Theorem PF",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "5.2",
+      "reason": "Remark 5.2 citation in res-quasi-excellent.pdf",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`6/6` passing",
+      "reason": "Repeats already-bound scanner unit fixture pass count (6/6)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`[Tem12, Thm. 1.2.1]`, `[Tem-emb, Thm. 1.1.3]`, and `[Tem08]`",
+      "reason": "Cited Temkin references in res-quasi-excellent.pdf",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Remark 5.2, p. 17",
+      "reason": "Exact remark and page citation in res-quasi-excellent.pdf",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`res-quasi-excellent.pdf` \u00a75, p. 17, unverified against primary text)",
+      "reason": "Companion-PDF provenance and page citation per RES-R13-05",
+      "occurrences": 2
+    },
+    {
+      "file": "REPORT.md",
+      "match": "\u00a74.3 note 4",
+      "reason": "Section cross-reference to semistable scope note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "remains `OPEN` for Phase 2 human mathematical refereeing",
+      "reason": "Explicit OPEN boundary for human refereeing of SemistableReduction",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "against a trusted channel (Zenodo record or `.sha256` sidecar)",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Check the archive SHA-256 against the published value before running",
+      "reason": "Run-instruction trust-root advisory (0110Z)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in REPORT.md",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "version `1.0.9-rc`",
+      "reason": "Bundle release version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "## Verified Claims Summary (`COMPUTED` / `CITED` / `OPEN`)",
+      "reason": "Section header enumerating evidence status tags",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "mathematical semantic equivalence and transitive kernel axiom closure remain `OPEN`",
+      "reason": "Explicit OPEN boundary for semantic equivalence and kernel closure",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "SingularLocus.lean:90-115",
+      "reason": "Exact Lean source line range for isIso_morphismRestrict_of_isBlowup",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`14`-file inventory",
+      "reason": "Stage 0 exact sealed file count in README verification summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`12` non-verifier/non-manifest files",
+      "reason": "Stage 0 exact PINNED_FILE_DIGESTS file count in README verification summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`scripts/gcy_claims.py` (`v2.5`) and `scripts/gcy_receipts.py` (`v1.2`)",
+      "reason": "Bundled canonical library module versions",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "regular files with `st_nlink == 1`",
+      "reason": "B13-R9.2 link-count check reference",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:68-76",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Statements.lean:81-82",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Statements.lean:84-98",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 2
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Main.lean:45",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Main.lean:38",
+      "reason": "Exact Lean source line citation in correspondence table",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Statements.lean:100-109",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Main.lean:48",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Statements.lean:121-132",
+      "reason": "Exact Lean source line range citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Main.lean:54",
+      "reason": "Exact Lean source line citation",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`REPORT.md:86-92`",
+      "reason": "Historical v1.0.5-rc REPORT.md line anchor referenced in RES-R16-02 correction note",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Theorems/SingularLocus.lean:125",
+      "reason": "Exact Lean source line citation for resolutionTheorem_of destructuring",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "discards the final two conjuncts",
+      "reason": "Exact count of discarded conjuncts in resolutionTheorem_of",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Theorems/SingularLocus.lean:90-115",
+      "reason": "Exact Lean source line range citation for isIso_morphismRestrict_of_isBlowup",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "at lines `83-88`",
+      "reason": "Exact Lean source line range citation for comap_eq_top_of_notMem_support",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "at line `129`",
+      "reason": "Exact Lean source line citation in resolutionTheorem_of",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Desingularization/Theorems/Principalization.lean:229-233",
+      "reason": "Exact Lean source line range citation for isIso_morphismRestrict_of_isBlowup usage",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive",
+      "reason": "B13-R12 threat model trust-root phrasing",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 threat model trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "exit `0`",
+      "reason": "B13-R12 exit status 0 criterion",
+      "occurrences": 1
+    }
+  ],
+  "allowed_free_prose": [
+    {
+      "file": "README.md",
+      "match": "(source-level formalization, not replayed):",
+      "reason": "Explicit non-replay qualification (R4)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(not replayed).",
+      "reason": "Explicit non-replay qualification (R4)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": ", not replayed):**",
+      "reason": "Explicit non-replay qualification in section 4.2 theorem headers (R4)",
+      "occurrences": 5
+    },
+    {
+      "file": "REPORT.md",
+      "match": "fixed relative dimension `SmoothOfRelativeDimension r \u03c6`; source-level formalization, not replayed",
+      "reason": "Explicit non-replay qualification in section 4.3 note 5 and section 4.4 (R4)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "| Correspondence & Source-Level Additions (Not Replayed) |",
+      "reason": "Table column header specifying non-replayed status (R4)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "source-level implementation of `LocalLogResolutionOfRationalAlgebra` (not replayed)",
+      "reason": "Explicit non-replay qualification in PDF correspondence row (R4)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "source-level formalization, not replayed).",
+      "reason": "Explicit non-replay qualification in RES-R16-02 audit note (R4)",
+      "occurrences": 1
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "755edca2797cdb2c9920ea664818b89fedd2e52dfdac39def03441593ca07bf7",
+    "CITATION.cff": "009d168b5674b34bbdec9195f0677afd859036bfe578f1781d1a1628697781cd",
+    "REPORT.md": "8b04257e8a926868d703d6a355095bac76e65a806ba456a5b331e579024bef0b",
+    "FINDINGS-CLOSURE.md": "0df7522abec994433ee426790b4c931a2440c5d5331e3eb1455aa415de73bfd3",
+    "REVIEW-ALLOWLIST.md": "66a4baf97ecb904777a902ca370a9d869a51fbf0b277bd2c5118b4c33312b8e4"
+  },
+  "toolchain": {
+    "python_version": "3.14.10",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "recorded_at_utc": "2026-12-07T12:43:01Z",
+  "host_label": "gcy-z13",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "planted_lean_controls": [
+    {
+      "target": "PlantedDropHost409",
+      "file": "lean_phase3/PlantedDropHost409.lean",
+      "source_sha256": "bf9ec64b3a108b0f2bf06bf5e6c9ec1baab45fb91d28922bb87544a94ab9fe32",
+      "command": "lake build PlantedDropHost409",
+      "fault_mode": "Drop canonical host #409 (nNext = 409 instead of 410 in k=7->8 step)",
+      "expected_diagnostic": "tactic 'decide' proved that",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "wall_seconds": 9.57,
+      "max_rss_kb": 961392
+    },
+    {
+      "target": "PlantedBadPerm",
+      "file": "lean_phase3/PlantedBadPerm.lean",
+      "source_sha256": "c76ba44507c4430592da837ad90a5f27b5ecdd0ed58792893e8549467c456bd1",
+      "command": "lake build PlantedBadPerm",
+      "fault_mode": "1-vertex k=7->8 extension permutation bit flip",
+      "expected_diagnostic": "tactic 'decide' proved that",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "wall_seconds": 0.23,
+      "max_rss_kb": 308736
+    },
+    {
+      "target": "PlantedBadBound252",
+      "file": "lean_phase3/PlantedBadBound252.lean",
+      "source_sha256": "3b8cebe67717c536c7b2bd0756dc378323ef319380571d6880f212ead232e982",
+      "command": "lake build PlantedBadBound252",
+      "fault_mode": "Claim stronger bound 252/10000 (504 * n * n) from 253/10000 proof",
+      "expected_diagnostic": "Type mismatch",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "wall_seconds": 0.44,
+      "max_rss_kb": 462468
+    },
+    {
+      "target": "PlantedDropHost61",
+      "file": "lean_phase3/PlantedDropHost61.lean",
+      "source_sha256": "16017006094cbf62130e969deb691dac760234f4ebd4e031dc257b8817151804",
+      "command": "lake build PlantedDropHost61",
+      "fault_mode": "Omit HostShard06 covering hosts 60..69 including tightest host #61",
+      "expected_diagnostic": "Missing cases",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "wall_seconds": 0.84,
+      "max_rss_kb": 491032
+    }
+  ]
+}

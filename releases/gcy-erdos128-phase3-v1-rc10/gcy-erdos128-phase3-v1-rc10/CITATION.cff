@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Erdos #128 (253/10000) Phase 3 Archive: Zero-Mathlib Lean 4.36.0 Unconditional 410-Host Discharge and Multi-Kernel Receipts"
+# GCY-SUMMARY:citation_abstract:START
+abstract: |
+  [CLAIM:E128-SPARSE-HALF-253] (PROVED): Unconditional zero-Mathlib theorem Erdos128.erdos_128_sparse_half_253_10000 (506 * n * n, i.e., 253/10000 = 0.0253, with census coverage proved in exists_iso_canonHost8 and hostTotal8S8_iso_invariant) and Erdos128.phase3_certificate_valid : Host410CertNegHyp cert0253 are kernel-verified in Lean v4.36.0 across all 410 canonical 8-vertex hosts with strictly [propext, Classical.choice, Quot.sound], below the accepted 27/1024 (Razborov 2022) without resolving 1/50.
+  [CLAIM:E128-MULTI-KERNEL-REPLAY] (COMPUTED): Full transitive replay of Erdos128.Phase3Wrapper (source tree 154 Lean files, 91,056 lines) passed (EXIT=0) under lake build, leanchecker --fresh, lean4lean --fresh (89,464 decls), nanoda_bin (25,351 exported decls), con-leche (24,885 exported decls), and con-ron (24,885 exported decls) on excluded export SHA-256 c9a262824267c20a11c1f4bf00216d7798eccbbdc81bf533b2d03acc27fefac2 (202,926,745 bytes), with 4/4 planted Lean negative controls exiting 1.
+  [CLAIM:E128-CONJECTURE-1-50-OPEN] (OPEN): The sharp Erdos-Rousseau Problem #128 conjecture (1/50 = 0.0200) and the thin Phase-4 Mathlib SimpleGraph glue wrapper remain OPEN (prospective level-8 0.025291 and level-9 0.0245 predictions in bundled data/PREDICTIONS-SEALED-ERDOS128-LEVELS.md + .ots remain OPEN with 0 claims made here).
+# GCY-SUMMARY:citation_abstract:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: software
+version: "1.0.0-rc10"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Erdos 128"
+  - "triangle-free graphs"
+  - "sparse halves"
+  - "flag algebras"
+  - "Lean 4"
+  - "formal verification"
+preferred-citation:
+  type: report
+  title: "Erdos #128 (253/10000) Phase 3 Archive: Zero-Mathlib Lean 4.36.0 Unconditional 410-Host Discharge and Multi-Kernel Receipts"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Draft RC gcy-erdos128-phase3-v1-rc10 (https://gocheckyourself.org). Does NOT resolve the sharp 1/50 Erdos #128 conjecture (OPEN)."

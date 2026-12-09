@@ -1,0 +1,47 @@
+# Cone Inventory: `anthropics/formal-math` `vp-vnp`
+
+- **Release:** `anthropics/formal-math`, project `vp-vnp` (December 2026)
+- **Local snapshot:** local pinned snapshot of `anthropics/formal-math` `vp-vnp/` (git commit `6bb031d7ecd6f25331359cd20e5d4333f389da9b`)
+- **Attribution:** All Lean modules, proofs, and manuscript in this project are the work of `anthropics/formal-math` (Anthropic).
+- **Headline entry points (`Solution.lean`):** `Solution.mainTheorem`, `Solution.separation`, `Solution.mainTheoremApprox`, `Solution.separationClosure`, `Solution.permanent_over_real` ([Solution.lean](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean)).
+- **Pinned toolchain & Mathlib baseline:** Lean `4.34.1` / `mathlib4` commit `d13f23b723b8a846827a245b89c10fc7d3f11612`.
+
+---
+
+## 1. Enumeration Summary (COMPUTED, Windows Python)
+
+Enumerating all non-`Challenge` `.lean` files in `vp-vnp`:
+
+- **Files scanned:** `322` (across `Paper/`, `Nc/`, `Ov/`, `NS1/`, `Solution.lean`, `Statement.lean`).
+- **Total `theorem`/`lemma` declarations:** `3,264`.
+- **Top-level directory breakdown (summing to `3,264`):** `Nc/*` (`2,225`: `Nc/Tow` `386`, `Nc/Grp` `268`, `Nc/Uni` `259`, `Nc/Dl` `197`, `Nc/Tower` `183`, `Nc/Flag` `165`, `Nc/Acc` `83`, `Nc/Cat` `76`, `Nc/G` `76`, `Nc/Price` `68`, plus remaining `Nc/*` `464`), `Paper/*` (`565`), `NS1/*` (`334`), `Ov/*` (`135`: `Ov/Core` `109`, `Ov/Duality` `26`), `Solution.lean` (`5`).
+- **Paper mapping note:** Table 3 and Appendix Q of Anthropic's `vp-vnp` manuscript explicitly catalog **every numbered statement** (except `Remark N.6`) alongside its `Paper.*` Lean counterpart. Following Anthropic's Table 3 indexing, this inventory distinguishes between:
+  1. The headline `Solution.*` / `Paper.*` Valiant separation theorems (`PROVED` in a separate prior GCY audit; logs not bundled in `c6`); and
+  2. Standalone classical / reusable mathematical theorems inside the cone (`Ov.Duality`, `Nc.Cross`, `NS1.Finite`, `Paper.thm_alt`, `Paper.thm_poincare`, `Paper.thm_duality_*`).
+
+---
+
+## 2. Headline Theorems (`PROVED` via prior GCY audit; `CITED` summary here)
+
+| # | Declaration & Link | Reference Match | Anthropic Docs Status | Status | What it is |
+|---|---|---|---|---|---|
+| 1 | `Solution.mainTheorem` ([Solution.lean:26](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean#L26)), `Paper.thm_allfields` ([Paper/Fields.lean:83](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Fields.lean#L83)) | **Valiant's Algebraic Complexity Lower Bound** (superpolynomial arithmetic circuit lower bound `m^(c (log m)^(1/3))` for `HC_m` over all fields, and `PERM_m` for `char ≠ 2`) | Claimed in `README.md`, `paper.pdf` Theorem 1.1 & Table 3 | **`PROVED`** (prior audit; logs not bundled in `c6`) | Over every field, algebraic circuits computing the Hamiltonian cycle polynomial (or permanent when `p ≠ 2`) require more than `m^(c (log₂ m)^(1/3))` gates. |
+| 2 | `Solution.separation` ([Solution.lean:34](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean#L34)), `Paper.cor_allclasses` ([Paper/Fields.lean:142](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Fields.lean#L142)), `Paper.cor_classes` ([Paper/Rate.lean:503](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Rate.lean#L503)) | **Valiant's Conjecture (`VP ≠ VNP`) over every field** | Claimed in `README.md`, `paper.pdf` Corollary 1.2 & Table 3 | **`PROVED`** (prior audit; logs not bundled in `c6`) | `VP F ⊂ VNP F` holds strictly over every field `F`. |
+| 3 | `Solution.mainTheoremApprox` ([Solution.lean:39](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean#L39)), `Solution.separationClosure` ([L47](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean#L47)), `Paper.thm_approx` ([Paper/Approximate.lean:268](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Approximate.lean#L268)) | **Border-complexity / `VNP ⊈ \overline{VP}` (Mulmuley–Sohoni closure separation)** over every field | Claimed in `README.md`, `paper.pdf` Theorem 1.4 & Table 3 | **`PROVED`** (prior audit; logs not bundled in `c6`) | Even circuits approximating `HC_m` (or `PERM_m` when `p ≠ 2`) require `m^(c (log₂ m)^(1/3))` gates, so `¬ VNP F ⊆ VPBar F` over every field `F`. |
+| 4 | `Solution.permanent_over_real` ([Solution.lean:51](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean#L51)), `Paper.thm_main` ([Paper/Rate.lean:529](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Rate.lean#L529)) | Real permanent circuit lower bound (Theorem 1.3 / `thm:main`) | Claimed in `README.md`, `paper.pdf` & Table 3 | **`PROVED`** (prior audit; logs not bundled in `c6`) | Specializes the superpolynomial gate lower bound directly to `perm ℝ m`. |
+
+*(Audit provenance: prior GCY clean-room audit of `anthropics/formal-math` `vp-vnp` verified `Solution.lean` build and replay; those logs are not bundled in `c6`.)*
+
+---
+
+## 3. Standalone Classical / Structural Theorems in the `vp-vnp` Cone (`OPEN` for isolated sub-cone replay)
+
+Every theorem below is **enumerated and verbatim-read**; while part of the `vp-vnp` repository, they remain **`OPEN`** for individual sub-cone 3-kernel/non-vacuity verification.
+
+| # | Declaration & Link | Reference Match | Anthropic Docs Status | Status | What it is |
+|---|---|---|---|---|---|
+| 5 | `Ov.Duality.isPre_iInf` ([Ov/Duality/Abstract.lean:65](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Ov/Duality/Abstract.lean#L65)) & `Paper.thm_duality_gauge` / `_exchange` / `_replace` / `_cover` ([Paper/Gauges.lean:411,433,452,512](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Gauges.lean#L411)) | **Abstract Gauge / Strassen-style Cover Duality** (monoid covering relation duality; compares to Strassen's asymptotic spectrum / laser-method duality) | Explicitly documented in `paper.pdf` (Theorem `thm:duality`, Table 3) and file docstrings; cites Strassen | **`OPEN`** | In any commutative monoid with a covering relation, an asymptotic rate inequality over all submultiplicative/subadditive gauges yields an explicit finite cover of a high power `C^N` with exponentially bounded size. |
+| 6 | `NS1.finite_of_finiteType_int` ([NS1/Finite.lean:29](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/NS1/Finite.lean#L29)) & `NS1.isJacobsonRing_int` ([L14](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/NS1/Finite.lean#L14)) | **Zariski's Lemma / Nullstellensatz over `ℤ`** (a field finitely generated as a `ℤ`-algebra is finite; Hilbert/Jacobson-ring corollary) | Internal helper in `NS1/` (`# A field that is finitely generated as a ring is finite`), used for transfer across finite fields | **`OPEN`** | Establishes `IsJacobsonRing ℤ` and deduces that every field `E` of finite type over `ℤ` is finite (comparing Mathlib's `finite_of_finite_type_of_isJacobsonRing`). |
+| 7 | `Nc.Cross.det_expand` ([Nc/Cross/Split.lean:100](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Nc/Cross/Split.lean#L100)) & `Nc.Cross.det_glue` ([L61](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Nc/Cross/Split.lean#L61)) | **Multilinear Determinant Row-Expansion & Block-Gluing Factorization** (`det [[X, AΛB], [B'ΛA', Y]]`) | Internal combinatorial determinant lemma (`Nc/Cross/`) | **`OPEN`** | Expands `det (Sum.elim P (l • v + e))` as a subset sum over `Finset m` weighted by `∏ r ∈ T, l r`, and factors determinants of block-supported matrices. |
+| 8 | `Paper.thm_alt_rank_price` ([Paper/Alternative.lean:706](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Alternative.lean#L706)) & `thm_cn` ([Paper/Fan.lean:987](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Fan.lean#L987)) | **CAT(0) Curvature of Matrix-Rank Prices & Flat/Contracting Dichotomy** (Theorem 2.2 / `thm:alt`, `thm:cn`) | Claimed in `paper.pdf` §2, Table 3 & Appendix O | **`OPEN`** | Every matrix-tensor price has nonpositive CAT(0) curvature (`thm_cn`), and over any field either prices contract along wires or an extremal Euclidean square-root-rank price exists (`thm_alt`). |
+| 9 | `Paper.thm_poincare_limit` ([Paper/Groups.lean:870](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Groups.lean#L870)) & `Paper.thm_laws_poincare` ([Paper/Laws.lean:53](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Paper/Laws.lean#L53)) | **Discrete CAT(0) Poincare Inequality for Isometric Window Actions** (`thm:poincare`) | Claimed in `paper.pdf` Table 3 (`thm_poincare_*`) | **`OPEN`** | For isometric projections in a `Cat.CN` metric space with contracting local windows, a point's distance to the joint fixed set is bounded by the local window displacement sum. |

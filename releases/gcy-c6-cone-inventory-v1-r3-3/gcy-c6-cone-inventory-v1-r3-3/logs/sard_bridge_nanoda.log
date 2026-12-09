@@ -1,0 +1,31 @@
+=== 6. lean4export + nanoda_bin ===
+EXP_SARD_RC=0
+theorem LeanEval.Geometry.SardTheoremProblem.sard :
+  forall {m n : Nat} (f : LeanEval.Geometry.SardTheoremProblem.E m → LeanEval.Geometry.SardTheoremProblem.E n),
+  ContDiff Real (WithTop.some Top.top) f → Eq
+    (DFunLike.coe MeasureTheory.MeasureSpace.volume (LeanEval.Geometry.SardTheoremProblem.criticalValues f))
+    (OfNat.ofNat 0) :=
+  _
+
+theorem LeanEval.Geometry.SardTheoremProblem.sard_codomain :
+  forall {m n : Nat} (f : LeanEval.Geometry.SardTheoremProblem.E m → LeanEval.Geometry.SardTheoremProblem.E n),
+  ContDiff Real (WithTop.some Top.top) f → Eq
+    (DFunLike.coe MeasureTheory.MeasureSpace.volume
+      (Set.image f
+        (Set.ofPred
+          (fun (x : LeanEval.Geometry.SardTheoremProblem.E m) =>
+          LT.lt (LeanEval.Geometry.SardTheoremProblem.fderivRank f x) n)))) (OfNat.ofNat 0) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 44884 declarations with no errors
+
+real	0m10.357s
+user	0m38.973s
+sys	0m0.365s
+NANODA_SARD_RC=0

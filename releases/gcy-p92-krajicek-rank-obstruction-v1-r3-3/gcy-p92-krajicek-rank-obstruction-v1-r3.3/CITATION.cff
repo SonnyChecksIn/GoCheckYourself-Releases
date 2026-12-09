@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A Rank Obstruction for Pseudo-Solutions of Low-Degree Unsolvable Systems"
+# GCY-SUMMARY:citation_abstract:START
+abstract: |
+  [CLAIM:P92-RANK-FLOOR] (PROVED): Under H(d) (d >= 2), rank_{F_p} B >= 2 over F_2 (and when all a_i in {0,1}) and >= 1 over odd F_p (uniform bound sharp, witnessed over F_3).
+  [CLAIM:P92-THM-A-SLOPES] (PROVED): Theorem A: at [K24, Thm 3.2] parameters (d >= 2, e^{h/p} >= 2S^2), no pseudo-solutions exist for any prime p; at p = 2, tree slope <= 2.9496 < 3.7725 <= allowed slope (rank-1 slope ~4.819 fails at S = 8).
+  [CLAIM:P92-SURVIVAL-CONSTANTS] (PROVED): Under H(d) (d >= 2), two adaptive queries decide each tensor test with miss probability at most f_2 = 5/8 (p = 2, R >= 2) and f_p = (2p-1)/p^2 (odd p, R >= 1); when all degree-1 moments are Boolean (a_i in {0,1}) with minimal discrepant set I, design-specific bound f(omega) <= 1/p + (1 - 1/p)p^{-|I|}.
+  [CLAIM:P92-COR-B-THRESHOLDS] (PROVED): Corollary B: conditional on the CITED formulation and definitions of [K24], negative answer to [K24, Problem 3.5] for primes p >= 11 (base-2 log) and p >= 17 (natural log).
+  [CLAIM:P92-OPEN-WALLS] (OPEN): Problem 3.5 for p in {2,3,5,7} (base-2) / p <= 13 (natural log), minor localization, verbatim LaTeX / Proc. AMS 152 (2024) reconciliation, and AC0[p]-Frege lower bounds remain OPEN.
+# GCY-SUMMARY:citation_abstract:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.2.3"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "proof complexity"
+  - "AC0[p]-Frege"
+  - "Extended Nullstellensatz"
+  - "pseudo-solutions"
+  - "designs"
+  - "pigeonhole principle"
+  - "tensor test"
+preferred-citation:
+  type: report
+  title: "A Rank Obstruction for Pseudo-Solutions of Low-Degree Unsolvable Systems"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "GCY bundle gcy-p92-krajicek-rank-obstruction-v1-r3.3 (https://gocheckyourself.org). Verification hardening release. Quotations from [K24] and [K26] are from arXiv:2301.10617v3 and arXiv:2609.35927v2; published Proc. AMS text reconciliation remains OPEN."
+references:
+  - type: article
+    title: "Extended Nullstellensatz proof systems"
+    authors: [{family-names: "Krajíček", given-names: "Jan"}]
+    doi: "10.1090/proc/16709"
+  - type: article
+    title: "Pseudo-solutions of polynomial systems and the lower bound problem for AC0[p]-Frege systems"
+    authors: [{family-names: "Krajíček", given-names: "Jan"}]
+    identifiers: [{type: other, value: "arXiv:2609.35927"}]

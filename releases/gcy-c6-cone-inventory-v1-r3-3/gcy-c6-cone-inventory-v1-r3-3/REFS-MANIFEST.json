@@ -1,0 +1,155 @@
+{
+  "generated_utc": "2026-12-06T12:38:50Z",
+  "local_ref_files_bundled": false,
+  "note": "SHA-256 digests and provenance metadata for the external reference snapshots; the refs/* tarballs/YAMLs are not bundled inside gcy-c6-cone-inventory-v1.zip (relevant lean-eval excerpts are bundled in logs/sard_and_annulus_exact.txt).",
+  "sources": [
+    {
+      "name": "Mathlib proof_wanted & 100/1000 theorem YAML lists (v4.34.1 pinned)",
+      "repo": "https://github.com/leanprover-community/mathlib4",
+      "commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "archive_url": "https://github.com/leanprover-community/mathlib4/archive/d13f23b723b8a846827a245b89c10fc7d3f11612.tar.gz",
+      "archive_bytes": 23846080,
+      "archive_sha256": "a8c019444a1edd6091d8416e492e218a311db340dafbea96c61c6dc358c28f05",
+      "fetched_utc": "2026-12-06T12:31:25Z",
+      "proof_wanted_count": 34,
+      "docs_hashes": {
+        "docs/100.yaml": {
+          "bytes": 14422,
+          "sha256": "2e94b6196e1f087f1c13efcb787162a134689e76488b6559a9f7b2e9d513d1d2"
+        },
+        "docs/1000.yaml": {
+          "bytes": 83614,
+          "sha256": "85292783d55822a5cdf68aea4060b220b77522ec9c21598ce22bfcafe0190ba9"
+        },
+        "docs/overview.yaml": {
+          "bytes": 29006,
+          "sha256": "c1652eb9214c19c07be9b0642373b43c7997bdd870453a03703a5995dca046d8"
+        },
+        "docs/undergrad.yaml": {
+          "bytes": 34490,
+          "sha256": "24d4207337691802510cb70acd669a62e424d8d64804197ebeef0c01cbe017fe"
+        }
+      },
+      "baseline_v4_33_1": {
+        "commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "archive_bytes": 23413113,
+        "archive_sha256": "4906567b829fea7e354022c603aeebead7dd2f4ad1a39a91cc42ffae5de46326",
+        "proof_wanted_count": 0
+      }
+    },
+    {
+      "name": "Lean Evaluation Problem Set (leanprover/lean-eval)",
+      "repo": "https://github.com/leanprover/lean-eval",
+      "web_index": "https://lean-lang.org/eval/problems/",
+      "commit": "063acb7e9c63ae1c1a6b40fcecd58c5406796994",
+      "archive_sha256": "f58117683203b01d6bbcca60b9fbcf4a325ab6272c8b9fe6a8993b6beb167b18",
+      "fetched_utc": "2026-12-06T12:31:52Z",
+      "problem_count": 367
+    },
+    {
+      "name": "Lean Evaluation Leaderboard (leanprover/lean-eval-leaderboard)",
+      "repo": "https://github.com/leanprover/lean-eval-leaderboard",
+      "commit": "49faf27c9b1c906f198b0e590d0a3b3e4051d4e4",
+      "archive_sha256": "b0d141c00e4bc85ddf3fac20d9bfb5ef7adb0cd21e968a78b59003cf04c36144"
+    },
+    {
+      "name": "Freek Wiedijk 100 Theorems & Lean 1000+ Theorems (upstream live pages + YAML)",
+      "web_1000": "https://leanprover-community.github.io/1000.html",
+      "yaml_100": "https://raw.githubusercontent.com/leanprover-community/mathlib4/master/docs/100.yaml",
+      "yaml_1000": "https://raw.githubusercontent.com/leanprover-community/mathlib4/master/docs/1000.yaml",
+      "web_eval": "https://lean-lang.org/eval/problems/"
+    }
+  ],
+  "local_ref_files": [
+    {
+      "file": "eval_problems_parsed.json",
+      "path": "refs/eval_problems_parsed.json",
+      "bytes": 161303,
+      "sha256": "7d7aa9b1f29c8874a5db893ed2b85e4077c11b9f6c835e59bbcb65814ee757f9"
+    },
+    {
+      "file": "lean_1000_html",
+      "path": "refs/lean_1000_html",
+      "bytes": 1082800,
+      "sha256": "a444a941b40f1e6cf1d87df78ede288a639d833fcaeacc714f08c73ddffc51c3"
+    },
+    {
+      "file": "lean_eval_catalog.json",
+      "path": "refs/lean_eval_catalog.json",
+      "bytes": 1292812,
+      "sha256": "8480799db4b1a28818f75e58092863fb39838fa85d44d13bc5a3fb5c6005e266"
+    },
+    {
+      "file": "lean_eval_problems.html",
+      "path": "refs/lean_eval_problems.html",
+      "bytes": 34406,
+      "sha256": "903c68d37d00fe3bc3f4a9d392afe1449e0d745351eaff8862d1cafc82104048"
+    },
+    {
+      "file": "leanprover_lean-eval-leaderboard.tar.gz",
+      "path": "refs/leanprover_lean-eval-leaderboard.tar.gz",
+      "bytes": 444617,
+      "sha256": "b0d141c00e4bc85ddf3fac20d9bfb5ef7adb0cd21e968a78b59003cf04c36144"
+    },
+    {
+      "file": "leanprover_lean-eval.tar.gz",
+      "path": "refs/leanprover_lean-eval.tar.gz",
+      "bytes": 1461804,
+      "sha256": "f58117683203b01d6bbcca60b9fbcf4a325ab6272c8b9fe6a8993b6beb167b18"
+    },
+    {
+      "file": "mathlib_100.yaml",
+      "path": "refs/mathlib_100.yaml",
+      "bytes": 19438,
+      "sha256": "bbc362917d82ffe9e2f9e159fd1b428c49148df839967b2c1d7f923058da37cd"
+    },
+    {
+      "file": "mathlib_1000.yaml",
+      "path": "refs/mathlib_1000.yaml",
+      "bytes": 84394,
+      "sha256": "a3b2128ea63a3429c0f8834d7beab0f4606be40220fdc0e664adcc2e38d34f78"
+    },
+    {
+      "file": "mathlib_proof_wanted_d13f23b723b8.json",
+      "path": "refs/mathlib_proof_wanted_d13f23b723b8.json",
+      "bytes": 1195,
+      "sha256": "9f10f7376ede8438f879a839367ce5b56bf870e7b8278006115987e84c3d45b2"
+    },
+    {
+      "file": "pinned_100.yaml",
+      "path": "refs/pinned_100.yaml",
+      "bytes": 14422,
+      "sha256": "2e94b6196e1f087f1c13efcb787162a134689e76488b6559a9f7b2e9d513d1d2"
+    },
+    {
+      "file": "pinned_1000.yaml",
+      "path": "refs/pinned_1000.yaml",
+      "bytes": 83614,
+      "sha256": "85292783d55822a5cdf68aea4060b220b77522ec9c21598ce22bfcafe0190ba9"
+    },
+    {
+      "file": "pinned_overview.yaml",
+      "path": "refs/pinned_overview.yaml",
+      "bytes": 29006,
+      "sha256": "c1652eb9214c19c07be9b0642373b43c7997bdd870453a03703a5995dca046d8"
+    },
+    {
+      "file": "pinned_undergrad.yaml",
+      "path": "refs/pinned_undergrad.yaml",
+      "bytes": 34490,
+      "sha256": "24d4207337691802510cb70acd669a62e424d8d64804197ebeef0c01cbe017fe"
+    },
+    {
+      "file": "proof_wanted_all.json",
+      "path": "refs/proof_wanted_all.json",
+      "bytes": 15693,
+      "sha256": "748b19c30f0e0ca51d83e0e5354d029d02619de40b6d349d998af6cfccb54264"
+    },
+    {
+      "file": "w100_l1000_parsed.json",
+      "path": "refs/w100_l1000_parsed.json",
+      "bytes": 275851,
+      "sha256": "a41905617a1f379c158fcab22a57d0c06d06221e01391c127755a89449ca0a7d"
+    }
+  ]
+}

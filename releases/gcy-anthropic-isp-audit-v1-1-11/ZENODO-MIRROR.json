@@ -1,0 +1,234 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-anthropic-isp-audit-v1-1-11",
+  "version": "1.1.11",
+  "title": "Clean-room three-kernel audit of Anthropic's isp-hilbert-spaces formalization on l^2",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T01:51:39Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24988814",
+    "version_doi": "10.5281/zenodo.24988814",
+    "concept_doi": "10.5281/zenodo.24988813",
+    "record_url": "https://zenodo.org/records/24988814",
+    "doi_url": "https://doi.org/10.5281/zenodo.24988814",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24988814.svg"
+  },
+  "archive": {
+    "filename": "gcy-anthropic-isp-audit-v1.1.11.zip",
+    "size_bytes": 250682,
+    "sha256": "3c1b0a3a8233f426c22c124382366aa0dd7b38cd766ae79b21289ba4a3e05a49",
+    "md5": "3ed5dc811e41a7d8969433de8375ae33",
+    "download_url": "https://zenodo.org/records/24988814/files/gcy-anthropic-isp-audit-v1.1.11.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-anthropic-isp-audit-v1-1-11",
+    "manuscript_relpath": "FINDINGS-CLOSURE.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "verify.py",
+    "total_files": 27,
+    "sha256sums_entries": 26,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 3,
+    "module_files": [
+      "lean/GcyIspNegControl.lean",
+      "lean/GcyIspNonClosedNegation.lean",
+      "lean/GcyIspWrapper.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-anthropic-isp-audit-v1-1-11/gcy-anthropic-isp-audit-v1-1-11 && python -O -I verify.py",
+    "verifier_relpath": "verify.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 26,
+    "total_inner_files": 27,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 2624,
+      "sha256": "c3c951e96c52ed39b27266b59baabf2ebcb283ba98d6852810fb0ce47c80bdf9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 20313,
+      "sha256": "a5c9bc3e9805efb4cdf7ccad0a2b5abc6a0fd753cbcb0185bc67a30439976fbe",
+      "line_ending": "LF"
+    },
+    {
+      "path": "NOTICE.md",
+      "size_bytes": 3462,
+      "sha256": "07e96069b3e2ec6386cf98c70733994abf1884bc339e2f51fb59a1ac5ec1afa9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 13874,
+      "sha256": "2878bd4e0fd4c6612a7018f6f26ccd295a497e4cebf91b00d255ec18007c12d1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 25504,
+      "sha256": "769edb9b17a47c05c756dace29415848a7cda5e86ad4fbd93b26f207f49f30e1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "size_bytes": 10436,
+      "sha256": "7a23710e034da4477df3c3d32d63338735e29da0cdce4059f6b8694af1c2f346",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 3307,
+      "sha256": "fb5bcfe316a845152c4276489852532338c9e97a15d9e01f1b4b4020b64e33f3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 2289,
+      "sha256": "2029a5f6e91df952be3909cfe0bfaf4c43d4bdfb371802731b0838e77b67f2cc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 47120,
+      "sha256": "5160a499b5795b19c69b762a9c4a730706116fbe6eb4fb25cb3341081a120b49",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/INTAKE-SUMMARY.json",
+      "size_bytes": 8034,
+      "sha256": "22817571dab64f333cf7fe9a8988623eb40d3f82e7bc554e59f7a8f76e38da28",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/STAGE-RECEIPTS.json",
+      "size_bytes": 5945,
+      "sha256": "e34a410d002a7605e3387b24176266ac39d52ed4655a19605a5493bdf2f7e80c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyIspNegControl.lean",
+      "size_bytes": 575,
+      "sha256": "9cd37126e1465f84166b694b0f5bc878807584e6d37b893003ad62591561e844",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyIspNonClosedNegation.lean",
+      "size_bytes": 4985,
+      "sha256": "e7614ce0a77fb9c599ad4bd6d60473bae4ac7d83be3b901dbbed18518f132a65",
+      "line_ending": "LF"
+    },
+    {
+      "path": "lean/GcyIspWrapper.lean",
+      "size_bytes": 4277,
+      "sha256": "d6064bc4c786665c6602916fde58552bbae19f5f88134b2c6de221b103817351",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/lake_build.log",
+      "size_bytes": 6225,
+      "sha256": "96ff0616950a1f9a222e0d5c657ec69cba8aecb64c167f17c590865d03941389",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/lean4lean_run.log",
+      "size_bytes": 3154,
+      "sha256": "ca0109aa3a77d092fe7b20cc3a546515f618cd4e760822db4e78177da035ae2f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/nanoda_clean.log",
+      "size_bytes": 621,
+      "sha256": "ed7abd30d1944ce566c70e837044c1073ef93207e836b14d98a49a40c16892ee",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/nanoda_planted_control.log",
+      "size_bytes": 101,
+      "sha256": "515bbe599561c36418e74bc41ae404d788e760890692db2906c0427822fcfa9a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/neg_control.log",
+      "size_bytes": 142,
+      "sha256": "ad1d9352173a76fad5be8f114969df6950d57ea0c522a02d5aff6526fbc5d952",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/nonclosed_negation.log",
+      "size_bytes": 121,
+      "sha256": "97b9d3da4016c212dbae16f30eefa7c3a773b2dfb34209221619228eea146b5c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/wrapper_census.log",
+      "size_bytes": 5047,
+      "sha256": "d0d86150bf578ae351711e8fc31059c82882dec7a07296f26884e24e891a2d3d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/wsl_replay.log",
+      "size_bytes": 13438,
+      "sha256": "050381ff4d180cd8658c3892d35cb7020378f62fea3558527f79fd8d3feef77c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "paper/gcy-anthropic-isp-audit-v1.1.11.pdf",
+      "size_bytes": 102009,
+      "sha256": "0845ca26ae295e8c020ba90c1b4058957d6ffb2435f41eb8463881a42cd75707",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "paper/gcy-anthropic-isp-audit-v1.1.11.tex",
+      "size_bytes": 20595,
+      "sha256": "15bac5d84e9f6fe43b55064569c448a70e23c7ae3442ad397cf692d761908cb0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158420,
+      "sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify.py",
+      "size_bytes": 144498,
+      "sha256": "181f006200fec19880287fd26667697eaf283037ebace24ab0e4cae48dc1606d",
+      "line_ending": "LF"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "gcy-resolution-scan-summary-v1",
+  "root_label": "Resolution",
+  "total_files": 38412,
+  "lean_file_count": 38409,
+  "total_lean_lines": 4534001,
+  "total_nonempty_lean_lines": 4097757,
+  "total_lean_code_lines_stripped": 4097757,
+  "ext_counts": {
+    ".json": 1,
+    ".lean": 38409,
+    ".toml": 1,
+    "<noext>": 1
+  },
+  "ext_bytes": {
+    ".json": 3234,
+    ".lean": 321225060,
+    ".toml": 1166,
+    "<noext>": 25
+  },
+  "non_lean_files": [
+    {
+      "file": "lake-manifest.json",
+      "bytes": 3234
+    },
+    {
+      "file": "lakefile.toml",
+      "bytes": 1166
+    },
+    {
+      "file": "lean-toolchain",
+      "bytes": 25
+    }
+  ],
+  "build_and_script_files": [
+    "lake-manifest.json",
+    "lakefile.toml",
+    "lean-toolchain"
+  ],
+  "zero_trust_hole_vectors": {
+    "sorry": 0,
+    "sorryAx": 0,
+    "admit": 0,
+    "axiom": 0,
+    "opaque": 0,
+    "native_decide": 0,
+    "decide_plus_kernel": 0,
+    "ofReduceBool": 0,
+    "trustCompiler": 0,
+    "implemented_by": 0,
+    "extern": 0,
+    "unsafe": 0,
+    "partial": 0,
+    "hash_eval": 0,
+    "run_cmd_tac": 0,
+    "initialize": 0,
+    "IO_or_FilePath": 0,
+    "csimp": 0,
+    "skipKernelTC": 0,
+    "macro_elab_syntax": 0
+  },
+  "pattern_matching_source_lines": {
+    "decide_true": 2,
+    "set_option": 2992
+  },
+  "pattern_occurrences": {
+    "decide_true": 2,
+    "set_option": 2992
+  },
+  "set_option_breakdown": {
+    "synthInstance.maxHeartbeats 400000": 660,
+    "maxHeartbeats 1600000": 399,
+    "maxHeartbeats 800000": 380,
+    "autoImplicit false": 338,
+    "linter.style.haveILetI false": 306,
+    "maxHeartbeats 1000000": 206,
+    "backward.isDefEq.respectTransparency false": 150,
+    "synthInstance.maxHeartbeats 200000": 105,
+    "maxHeartbeats 4000000": 95,
+    "maxHeartbeats 2000000": 81,
+    "backward.isDefEq.respectTransparency.types false": 57,
+    "linter.style.longLine false": 34,
+    "linter.unusedVariables false": 32,
+    "linter.unusedSectionVars false": 28,
+    "maxHeartbeats 3200000": 19,
+    "maxHeartbeats 8000000": 18,
+    "maxHeartbeats 400000": 14,
+    "linter.unnecessarySimpa false": 12,
+    "linter.unusedSimpArgs false": 10,
+    "synthInstance.maxHeartbeats 100000": 8,
+    "synthInstance.maxHeartbeats 1600000": 7,
+    "maxHeartbeats 6400000": 5,
+    "maxHeartbeats 3000000": 5,
+    "synthInstance.checkSynthOrder false": 4,
+    "linter.overlappingInstances false": 3,
+    "genInjectivity false": 3,
+    "genSizeOf false": 3,
+    "maxHeartbeats 16000000": 2,
+    "maxHeartbeats 1200000": 2,
+    "maxSynthPendingDepth 1": 2,
+    "maxHeartbeats 500000": 1,
+    "synthInstance.maxHeartbeats 2000000": 1,
+    "maxHeartbeats 10000000": 1,
+    "synthInstance.maxHeartbeats 800000": 1
+  },
+  "decide_true_locations": [
+    {
+      "file": "Desingularization/FunctorialResolution/NormalizedReesAlgebra/SmoothChart/MonomialGenerators.lean",
+      "line": 85,
+      "count": 1,
+      "text": "simp (config := {decide := true}) only [if_false, if_true, Fin.reduceEq] at ha \u22a2"
+    },
+    {
+      "file": "Desingularization/FunctorialResolution/NormalizedReesAlgebra/SmoothChart/MonomialGenerators.lean",
+      "line": 89,
+      "count": 1,
+      "text": "simp (config := {decide := true}) only [if_false, if_true, Fin.reduceEq] at ha \u22a2"
+    }
+  ],
+  "dir_breakdown": [
+    {
+      "dir": "<root>",
+      "lean_files": 3,
+      "raw_lines": 93,
+      "bytes": 4071
+    },
+    {
+      "dir": "Desingularization/",
+      "lean_files": 33763,
+      "raw_lines": 3614412,
+      "bytes": 269152454
+    },
+    {
+      "dir": "Foliation/",
+      "lean_files": 3334,
+      "raw_lines": 469663,
+      "bytes": 28875641
+    },
+    {
+      "dir": "LargeCharacteristic/",
+      "lean_files": 757,
+      "raw_lines": 288240,
+      "bytes": 14755050
+    },
+    {
+      "dir": "ResolutionCharZero/",
+      "lean_files": 481,
+      "raw_lines": 145082,
+      "bytes": 7539653
+    },
+    {
+      "dir": "Together/",
+      "lean_files": 68,
+      "raw_lines": 14322,
+      "bytes": 777565
+    },
+    {
+      "dir": "WeakFactorisation/",
+      "lean_files": 3,
+      "raw_lines": 2189,
+      "bytes": 120626
+    }
+  ],
+  "scanner_unit_tests_passed": 6
+}

@@ -1,0 +1,10 @@
+# Reviewed Quantifier Allowlist (`gcy-fndsa-fips206-cert-v1-r2.11`)
+
+Every `non_claim_allowlist` or `allowed_free_prose` entry containing quantifier words (`any`, `every`, `all`, `forcing`, `only`, `no other`) is explicitly reviewed below and pinned by `approved_text_digests`.
+
+| File | Exact `match` | `reason` | Review Status |
+|---|---|---|---|
+| `MANUSCRIPT.md` | ## 2. Evidence Tiers & Derivation Ledger (`PROVED-FORMAL` / `COMPUTED` / `CONDITIONAL` / `OPEN`) | Section heading summarizing all four evidence tiers | Reviewed section heading |
+| `MANUSCRIPT.md` | of the `256`-bit `flint.arb` upper endpoints (`delta_sec_bits_upper >= arb_hi`, distinct from the nearest-rounded display field `delta_sec_bits_midpoint` in `data/fndsa_verified.json`), and all tabulated lower bounds by **directed downward rounding** (`<= arb_lo`). Rényi orders `selected_alpha` are numerically selected candidate orders (grid search + 48 golden-section steps) | Explanatory methodology sentence defining directed outward rounding and optimizer step count | Reviewed methodology wording |
+| `MANUSCRIPT.md` | - **`256`-bit `flint.arb` + Lean `4.34.1` replay (`--full` only; mutually exclusive with `--exact-stdlib` / `--skip-lean`):** Requires external `python-flint` and `elan`/Lean `v4.34.1`; runs `scripts/verify_fndsa_cert.py` (`6/6` planted faults exit `1` with fault-specific `VerificationError` diagnostics, comparing regenerated `256`-bit Arb schemes and enclosures against `data/fndsa_verified.json`) and zero-Mathlib `lean/VerifyAll.lean` (`lake build -- -DwarningAsError=true`, `lake env leanchecker --fresh VerifyAll` exit `0`, `#print axioms` parsing `16` exact declarations for `[]` or `[propext, Quot.sound]`, and `lean/PlantedFault.lean` exit `1`). | CLI --full verification mode documentation listing flint precision, Lean version, and declaration count | Reviewed CLI mode description |
+| `README.md` | `Trust root` archive phrase, `Python 3.12+`, `INTERPRETER:`, `exit 0` | B13-R12 trusted-start threat model metadata | Reviewed threat-model wording |

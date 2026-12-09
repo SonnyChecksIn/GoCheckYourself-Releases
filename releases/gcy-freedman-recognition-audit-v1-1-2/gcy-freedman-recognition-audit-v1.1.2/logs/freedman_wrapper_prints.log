@@ -1,0 +1,83 @@
+ℹ [4223/4224] Built GcyFreedmanWrapper (2.4s)
+info: GcyFreedmanWrapper.lean:27:0: structure ContinuousMap.HomotopyEquiv.{u, v} (X : Type u) (Y : Type v) [TopologicalSpace X] [TopologicalSpace Y] :
+  Type (max u v)
+number of parameters: 4
+fields:
+  ContinuousMap.HomotopyEquiv.toFun : C(X, Y)
+  ContinuousMap.HomotopyEquiv.invFun : C(Y, X)
+  ContinuousMap.HomotopyEquiv.left_inv : (self.invFun.comp self.toFun).Homotopic (ContinuousMap.id X)
+  ContinuousMap.HomotopyEquiv.right_inv : (self.toFun.comp self.invFun).Homotopic (ContinuousMap.id Y)
+constructor:
+  ContinuousMap.HomotopyEquiv.mk.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y]
+    (toFun : C(X, Y)) (invFun : C(Y, X)) (left_inv : (invFun.comp toFun).Homotopic (ContinuousMap.id X))
+    (right_inv : (toFun.comp invFun).Homotopic (ContinuousMap.id Y)) : X ≃ₕ Y
+info: GcyFreedmanWrapper.lean:28:0: structure Homeomorph.{u_4, u_5} (X : Type u_4) (Y : Type u_5) [TopologicalSpace X] [TopologicalSpace Y] :
+  Type (max u_4 u_5)
+number of parameters: 4
+parents:
+  Homeomorph.toEquiv : X ≃ Y
+fields:
+  Equiv.toFun : X → Y
+  Equiv.invFun : Y → X
+  Equiv.left_inv : Function.LeftInverse self.invFun self.toFun := by
+    intro;
+      first
+      | rfl
+      | ext <;> rfl
+  Equiv.right_inv : Function.RightInverse self.invFun self.toFun := by
+    intro;
+      first
+      | rfl
+      | ext <;> rfl
+  Homeomorph.continuous_toFun : Continuous self.toFun := by
+    first
+      | fun_prop
+      | eta_expand; dsimp; fun_prop
+      | skip
+  Homeomorph.continuous_invFun : Continuous self.invFun := by
+    first
+      | fun_prop
+      | eta_expand; dsimp; fun_prop
+      | skip
+constructor:
+  Homeomorph.mk.{u_4, u_5} {X : Type u_4} {Y : Type u_5} [TopologicalSpace X] [TopologicalSpace Y] (toEquiv : X ≃ Y)
+    (continuous_toFun : Continuous toEquiv.toFun := by
+      first
+      | fun_prop
+      | eta_expand; dsimp; fun_prop
+      | skip)
+    (continuous_invFun : Continuous toEquiv.invFun := by
+      first
+      | fun_prop
+      | eta_expand; dsimp; fun_prop
+      | skip) :
+    X ≃ₜ Y
+field notation resolution order:
+  Homeomorph, Equiv
+info: GcyFreedmanWrapper.lean:29:0: 'GcyFreedmanWrapper.gcy_smooth_top_poincare_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanWrapper.lean:30:0: 'GcyFreedmanWrapper.second_countable_of_compact_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4224 jobs).
+	Command being timed: "lake build GcyFreedmanWrapper"
+	User time (seconds): 4.05
+	System time (seconds): 1.99
+	Percent of CPU this job got: 140%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4041988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 129960
+	Voluntary context switches: 40371
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+BUILD_WRAPPER_RC=0

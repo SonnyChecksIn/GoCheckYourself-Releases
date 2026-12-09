@@ -1,0 +1,182 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-pvsnp-uacd-audit-v1-r3-2",
+  "version": "1.0.13",
+  "title": "Clean-Room Audit of zizorobotics/pvsnp (UACD GF(3) Degree-4 Closure)",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T01:51:08Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24990279",
+    "version_doi": "10.5281/zenodo.24990279",
+    "concept_doi": "10.5281/zenodo.24990278",
+    "record_url": "https://zenodo.org/records/24990279",
+    "doi_url": "https://doi.org/10.5281/zenodo.24990279",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24990279.svg"
+  },
+  "archive": {
+    "filename": "gcy-pvsnp-uacd-audit-v1-r3.2.zip",
+    "size_bytes": 237434,
+    "sha256": "d75bf9634e94be811e6c52322871e0b01493a30ecf0aba72f343e243fb7f1481",
+    "md5": "1a2ff6dca774d14db28007795961a93d",
+    "download_url": "https://zenodo.org/records/24990279/files/gcy-pvsnp-uacd-audit-v1-r3.2.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-pvsnp-uacd-audit-v1-r3.2",
+    "manuscript_relpath": "FINDINGS-CLOSURE.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "verify.py",
+    "total_files": 19,
+    "sha256sums_entries": 18,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-pvsnp-uacd-audit-v1-r3-2/gcy-pvsnp-uacd-audit-v1-r3.2 && python -O -I verify.py",
+    "verifier_relpath": "verify.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 18,
+    "total_inner_files": 19,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 2464,
+      "sha256": "bf787e82c7d240e517b0a3b13b46d150244775d88717be32aea0dcbc705f6acc",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 34652,
+      "sha256": "b633db52baa3146961d63dfeccb220b0dd5645a3c4494d9268df113f8ae212e8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "NOTICE.md",
+      "size_bytes": 1624,
+      "sha256": "af3526afb9538ca9afe6922047afc860594e00898649b582798143f3bff6b6c3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 14500,
+      "sha256": "73e2b09e12140e4f0b56ddc68acff2ab518152c7ef42daa28f01cbe2ee96cf9f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 29805,
+      "sha256": "a166a2bb6679e5fb92706dfbaa1e8640c052206d51f4490f6ab817f274473b34",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 3352,
+      "sha256": "67d68c80528b6665901eac585e720ec0b439dc50475793ffef800e25dae3f2ce",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1556,
+      "sha256": "583b9d2324aa7780f9cc7a4c460e5963ac5bf1112bfdeb9879b291951fb9e0a0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 44271,
+      "sha256": "e197330897fc4036a61f1da923a6b14e47da446318b3f7f2e729331aa2f1b9fd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/uacd_demo_results.json",
+      "size_bytes": 13389,
+      "sha256": "d6b71078d729d1fb26f353a85a8f65b99808d6c23df6e55bafd6c9adbbc685fd",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/lean_audit_log.txt",
+      "size_bytes": 4876,
+      "sha256": "d5be9f21f3b7ed17f9d60cd42d24168587433de82b316029698cf2986c4ae367",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/lean_decls_print.txt",
+      "size_bytes": 5428,
+      "sha256": "6932b79eddb2c8059ed401de3275ff6417e49cadf292cf64e86634a264174037",
+      "line_ending": "LF"
+    },
+    {
+      "path": "logs/uacd_demo_log.txt",
+      "size_bytes": 3306,
+      "sha256": "4949bda6fc14527a25f1b3d43b6f12d8fc8995035aca77b0a4e90ef276e06ef1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "paper/gcy-pvsnp-uacd-audit-v1.pdf",
+      "size_bytes": 93374,
+      "sha256": "9324327a479f0091ba53f566007751775d752edd2f6f2c6bc5b4978d9145dd9f",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "paper/gcy-pvsnp-uacd-audit-v1.tex",
+      "size_bytes": 12988,
+      "sha256": "749fca35ad679abced2f64a5dee4e43d8a3f7b8aa0b641fb3b2768f1c8051960",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158420,
+      "sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/run_uacd_suite.py",
+      "size_bytes": 18390,
+      "sha256": "4ca36283b4e6226ced3f3011002776ecd87686510c9ae2e724c41129103a30b2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify.py",
+      "size_bytes": 148584,
+      "sha256": "2e7b82034c810ecd406cb0637a8b5e3b9e9aef42be106aecbde78ea626c56f37",
+      "line_ending": "LF"
+    }
+  ]
+}

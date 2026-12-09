@@ -1,0 +1,143 @@
+{
+  "protocol_version": "Horizon-v0.1-v4",
+  "seed": "horizon-v0.1-2026-12-04",
+  "algorithm": "Fisher-Yates over SHA-256(f'{seed}:{task_id}:{idx}')[:8]",
+  "total_slots": 60,
+  "schedule": [
+    {
+      "task_id": "hrz-task-a01",
+      "arm_order": [
+        "d_dual_gate_faults",
+        "b_single_gate",
+        "a_single_nogate",
+        "c_dual_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a02",
+      "arm_order": [
+        "d_dual_gate_faults",
+        "a_single_nogate",
+        "c_dual_gate",
+        "b_single_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a03",
+      "arm_order": [
+        "d_dual_gate_faults",
+        "a_single_nogate",
+        "c_dual_gate",
+        "b_single_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a04",
+      "arm_order": [
+        "c_dual_gate",
+        "b_single_gate",
+        "d_dual_gate_faults",
+        "a_single_nogate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a05",
+      "arm_order": [
+        "b_single_gate",
+        "d_dual_gate_faults",
+        "a_single_nogate",
+        "c_dual_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a06",
+      "arm_order": [
+        "c_dual_gate",
+        "b_single_gate",
+        "a_single_nogate",
+        "d_dual_gate_faults"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a07",
+      "arm_order": [
+        "b_single_gate",
+        "d_dual_gate_faults",
+        "a_single_nogate",
+        "c_dual_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a08",
+      "arm_order": [
+        "a_single_nogate",
+        "c_dual_gate",
+        "d_dual_gate_faults",
+        "b_single_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a09",
+      "arm_order": [
+        "a_single_nogate",
+        "d_dual_gate_faults",
+        "c_dual_gate",
+        "b_single_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a10",
+      "arm_order": [
+        "c_dual_gate",
+        "b_single_gate",
+        "a_single_nogate",
+        "d_dual_gate_faults"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a11",
+      "arm_order": [
+        "d_dual_gate_faults",
+        "b_single_gate",
+        "c_dual_gate",
+        "a_single_nogate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a12",
+      "arm_order": [
+        "c_dual_gate",
+        "a_single_nogate",
+        "b_single_gate",
+        "d_dual_gate_faults"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a13",
+      "arm_order": [
+        "a_single_nogate",
+        "b_single_gate",
+        "d_dual_gate_faults",
+        "c_dual_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a14",
+      "arm_order": [
+        "d_dual_gate_faults",
+        "b_single_gate",
+        "a_single_nogate",
+        "c_dual_gate"
+      ]
+    },
+    {
+      "task_id": "hrz-task-a15",
+      "arm_order": [
+        "a_single_nogate",
+        "c_dual_gate",
+        "d_dual_gate_faults",
+        "b_single_gate"
+      ]
+    }
+  ]
+}

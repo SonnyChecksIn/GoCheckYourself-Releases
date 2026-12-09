@@ -1,0 +1,797 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-p89-ns-dss-liouville-418-v1.1.12",
+  "version": "1.1.12",
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE-CC-BY-4.0.txt",
+    "MANUSCRIPT.md",
+    "README.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "data/theorem_a_flux_extract.json",
+    "data/theorem_a_inputs.json",
+    "scripts/gcy_claims.py",
+    "scripts/gcy_receipts.py",
+    "scripts/verify_bundle.py"
+  ],
+  "receipts": {
+    "tail_blocks": {
+      "expected_ids": [
+        "Ttail_M2",
+        "Ttail_M0",
+        "Ttail_M1",
+        "Ptail_M0",
+        "Ptail_M1",
+        "Ptail_M2"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "THMP-MAIN",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN",
+        "CONJECTURED",
+        "unconditional",
+        "unconditionally"
+      ],
+      "statement": "Every smooth, divergence-free, not identically zero backward discretely self-similar Navier-Stokes profile W (periodic in self-similar time S > 0 up to any isometry R in O(3), with stipulated Type I velocity and derivative decay |nabla^j W(s,y)| <= C(1 + |y|)^(-1-j) for j = 0, 1, 2; j = 1, 2 via [AB] Remark 1.2, CITED) satisfies sup_{s,y} (1 + |y|)|W(s,y)| > 209/50 = 4.18 (equivalently, under these j = 0, 1, 2 derivative-decay hypotheses, envelope constant at most 4.18 forces W === 0), conditional on Theorem A (gcy-ns-type1-418-v1).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "smooth, divergence-free, not identically zero solution.+?W\\(s\\+S,y\\)\\s*=\\s*R\\\\,W\\(s,R\\^\\{-1\\}y\\)\\$ with \\$S>0\\$, \\$R\\\\in O\\(3\\)\\$.+?\\|W\\(s,y\\)\\| \\\\le C_W\\(1\\+\\|y\\|\\)\\^\\{-1\\}.+?\\*\\*Theorem P\\.\\*\\* Every profile in this sense satisfying the stipulated velocity and derivative decay hypotheses \\$\\|\\\\nabla\\^j W\\(s,y\\)\\| \\\\le C\\(1\\+\\|y\\|\\)\\^\\{-1-j\\}\\$ for \\$j=0,1,2\\$ \\(\\$j=1,2\\$ via \\[AB\\] Remark 1\\.2, `CITED`\\), for every period \\$S>0\\$ and every isometry \\$R\\\\in O\\(3\\)\\$ \\(rotations and\\s+reflections\\), satisfies\\s*\\$\\$\\\\sup_\\{s,y\\}\\\\,\\(1\\+\\|y\\|\\)\\\\,\\|W\\(s,y\\)\\| \\\\;>\\\\; \\\\frac\\{209\\}\\{50\\} = 4\\.18 \\.\\$\\$"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Evidence labels\\.\\*\\* `(?P<status>[A-Z]+)` \\(paper proof, written here; unrefereed\\) conditional on Theorem A of\\s+`gcy-ns-type1-418-v1`"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## 4\\. The certified inequality \\(`(?P<status>[A-Z]+)`, conditional on Theorem A's core\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "Every smooth, divergence-free, not identically zero Alp\\u00f6ge\\u2013Buckmaster profile \\(self-similar Navier\\u2013Stokes, periodic in self-similar time up to any isometry R in O\\(3\\), with stipulated uniform Type I velocity and derivative decay \\$\\|\\\\nabla\\^j W\\(s,y\\)\\| \\\\le C\\(1\\+\\|y\\|\\)\\^\\{-1-j\\}\\$ for \\$j=0,1,2\\$; `\\[AB\\]` Remark 1\\.2 regularity implication `CITED` without independent authentication here\\) satisfies sup \\(1\\+\\|y\\|\\)\\|W\\| > 209/50 = 4\\.18\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "Evidence: `(?P<status>[A-Z]+)` \\(paper proof, written here; unrefereed\\), conditional on Theorem A \\(`CONDITIONAL`\\);"
+        },
+        {
+          "file": "README.md",
+          "pattern": "with these derivative-decay hypotheses and envelope constant at most 4\\.18 is identically zero\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Equivalently, a Type I backward discretely self-similar solution, rotated or reflected, satisfying these derivative-decay hypotheses \\(\\$j=0,1,2\\$\\) whose envelope constant is at most\\s+\\$4\\.18\\$ is identically zero\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Step 2 of \\[A\\] uses only the pointwise envelope \\$\\|W\\| \\\\le M_A/\\(1\\+r\\)\\$, \\$M_A = 209/50\\$\\..+?which is \\[A\\]\\'s \\$\\\\tfrac12\\(T-t\\)\\\\frac\\{d\\}\\{dt\\}E_\\{\\\\mathrm\\{mod\\}\\} \\\\le -\\\\frac\\{1\\}\\{14000\\}E_\\{\\\\mathrm\\{mod\\}\\}\\$ in the variable \\$s\\$\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "conditional on Theorem A of\\s+`gcy-ns-type1-418-v1` \\(`(?P<status>PROVED)` there: paper proof \\+ exact matrix-SOS certificates \\+ 256-bit interval arithmetic \\+ Lean 4\\s+over `Int`; unrefereed\\), with the repaired boundary argument of Appendix A\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "emod_coercivity_floor",
+          "direction": ">=",
+          "endpoint": "0.020647",
+          "data_file": "data/theorem_a_inputs.json",
+          "data_path": "coercivity_floor",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\$\\$(?P<val>[0-9.]+)\\\\,\\\\\\|\\\\Omega\\(s\\)\\\\\\|_2\\^2 \\\\le E_\\{\\\\mathrm\\{mod\\}\\}\\(s\\)"
+            }
+          ]
+        },
+        {
+          "id": "emod_coercivity_ceil",
+          "direction": "<=",
+          "endpoint": "1.395842",
+          "data_file": "data/theorem_a_inputs.json",
+          "data_path": "coercivity_ceil",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "E_\\{\\\\mathrm\\{mod\\}\\}\\(s\\) \\\\le (?P<val>[0-9.]+)\\\\,\\\\\\|\\\\Omega\\(s\\)\\\\\\|_2\\^2 \\.\\$\\$"
+            }
+          ]
+        },
+        {
+          "id": "thmp_threshold_decimal",
+          "direction": "==",
+          "endpoint": "4.18",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "\\\\sup_\\{s,y\\}\\\\,\\(1\\+\\|y\\|\\)\\\\,\\|W\\(s,y\\)\\| \\\\;>\\\\; \\\\frac\\{209\\}\\{50\\} (?P<op>=) (?P<val>[0-9.]+) \\."
+            },
+            {
+              "file": "README.md",
+              "pattern": "satisfies sup \\(1\\+\\|y\\|\\)\\|W\\| > 209/50 (?P<op>=) (?P<val>[0-9.]+)\\."
+            }
+          ]
+        },
+        {
+          "id": "thmp_threshold_exact",
+          "direction": "==",
+          "endpoint": "209/50",
+          "data_file": "data/theorem_a_inputs.json",
+          "data_path": "M_exact",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "An Explicit Liouville Threshold (?P<val>[0-9]+/[0-9]+) for Type I Backward Discretely Self-Similar"
+            },
+            {
+              "file": "README.md",
+              "pattern": "satisfies sup \\(1\\+\\|y\\|\\)\\|W\\| > (?P<val>[0-9]+/[0-9]+) (?P<op>=) 4\\.18\\."
+            }
+          ]
+        },
+        {
+          "id": "thmp_envelope_at_most_readme",
+          "direction": "==",
+          "endpoint": "4.18",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "with these derivative-decay hypotheses and envelope constant at most (?P<val>[0-9.]+) is identically zero\\."
+            },
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "whose envelope constant is at most\\s+\\$(?P<val>[0-9.]+)\\$ is identically zero\\."
+            }
+          ]
+        },
+        {
+          "id": "thmp_threshold_exact_readme_title",
+          "direction": "==",
+          "endpoint": "209/50",
+          "data_file": "data/theorem_a_inputs.json",
+          "data_path": "M_exact",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "An Explicit Liouville Threshold (?P<val>[0-9]+/[0-9]+) for Type I Backward Discretely Self-Similar"
+            }
+          ]
+        },
+        {
+          "id": "emod_coercivity_ceil_sec6",
+          "direction": "<=",
+          "endpoint": "1.395842",
+          "data_file": "data/theorem_a_inputs.json",
+          "data_path": "coercivity_ceil",
+          "locations": [
+            {
+              "file": "MANUSCRIPT.md",
+              "pattern": "The coercivity ceiling \\$(?P<val>[0-9.]+)\\$ is the certificate\\'s rounded-up value"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "data/theorem_a_inputs.json",
+        "data_checks": [
+          {
+            "path": "M_exact",
+            "equals": "209/50"
+          },
+          {
+            "path": "E_mod_decay_exp_exact",
+            "equals": "1/7000"
+          },
+          {
+            "path": "coercivity_floor",
+            "equals": "0.020647"
+          },
+          {
+            "path": "coercivity_ceil",
+            "equals": "1.395842"
+          }
+        ]
+      },
+      "conditional": true,
+      "assumptions": [
+        "Theorem A of gcy-ns-type1-418-v1 (DOI 10.5281/zenodo.24593291)",
+        "Repaired uniform-in-l boundary bound (Appendix A)",
+        "Stipulated velocity and derivative decay hypotheses |nabla^j W(s,y)| <= C(1 + |y|)^(-1-j) for j = 0, 1, 2 (j = 1, 2 via [AB] Remark 1.2, CITED)"
+      ]
+    },
+    {
+      "id": "THMP-CONDITIONAL-A",
+      "status": "CONDITIONAL",
+      "forbidden_statuses": [
+        "PROVED",
+        "unconditional",
+        "unconditionally"
+      ],
+      "statement": "Theorem P inherits Theorem A of gcy-ns-type1-418-v1 (DOI 10.5281/zenodo.24593291); two inherited items (Section 3.2 sphere/strain identities and matrix reduction; Int-to-real lift of Lean lemmas) are not formally machine-proved.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- `(?P<status>[A-Z]+)`: everything here inherits Theorem A \\(`gcy-ns-type1-418-v1`\\), including its nine matrix-SOS certificate blocks \\(\\$I_k - F_k\\x27 = Z_k\\^\\{\\\\top\\} M_k Z_k \\\\ge 0\\$\\), 256-bit interval checks, and Lean 4 core over `Int`, which are not independently re-certified inside this deposit without `--theorem-a`\\. Two inherited items are not formally proved by machine:"
+        },
+        {
+          "file": "README.md",
+          "pattern": "conditional on Theorem A \\(`(?P<status>[A-Z]+)`\\);.+?Inherited Theorem A matrix-SOS boundary \\(`CONDITIONAL` / not locally re-certified here\\): Theorem A\\x27s Section 3\\.2 sphere/strain identities, the nine matrix-SOS blocks \\(\\$I_k - F_k\\x27 = Z_k\\^\\{\\\\top\\} M_k Z_k \\\\ge 0\\$\\), exact certificate/256-bit interval checks, and the Int-to-real lift of its Lean lemmas are inherited from `gcy-ns-type1-418-v1` \\(historical companion re-derivation reported in `MANUSCRIPT\\.md` Section 7; not formally machine-proved and not locally replayed here without `--theorem-a`\\)\\."
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "The coercivity ceiling \\$1\\.395842\\$ is the certificate\\'s rounded-up value.+?to conclude \\$\\\\Omega \\\\equiv 0\\$\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/theorem_a_inputs.json",
+        "data_checks": [
+          {
+            "path": "source_bundle",
+            "equals": "gcy-ns-type1-418-v1"
+          },
+          {
+            "path": "source_doi",
+            "equals": "10.5281/zenodo.24593291"
+          },
+          {
+            "path": "source_archive_sha256",
+            "equals": "f2a27205ca709b1ff3f2347051289de74e9edc4a3a7c054366f531ebe3373026"
+          },
+          {
+            "path": "source_cert_sha256",
+            "equals": "a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686"
+          },
+          {
+            "path": "eps_D_exact",
+            "equals": "1/10000"
+          },
+          {
+            "path": "eps_E_exact",
+            "equals": "1/10000"
+          }
+        ]
+      },
+      "conditional": true,
+      "assumptions": [
+        "Theorem A Section 3.2 sphere/strain identities and matrix reduction",
+        "Int-to-real lift of Theorem A Lean lemmas"
+      ]
+    },
+    {
+      "id": "THMP-THRESHOLD-INHERITED",
+      "status": "CITED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "The threshold 209/50 = 4.18 is inherited directly from Theorem A (not raised by this work).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "The threshold is exactly Theorem A's constant; nothing here raises it\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "data/theorem_a_inputs.json",
+        "data_checks": [
+          {
+            "path": "M_exact",
+            "equals": "209/50"
+          }
+        ]
+      },
+      "conditional": false
+    },
+    {
+      "id": "OPEN-WALL",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED",
+        "Note"
+      ],
+      "statement": "Profiles with C_W > 4.18, the Navier-Stokes Millennium problem, and whether the unreleased Alpoge-Buckmaster certificate yields a profile remain OPEN.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- `(?P<status>[A-Z]+)`: the Navier\u2013Stokes Millennium problem; profiles with \\$C_W > 4\\.18\\$; whether \\[AB\\]\\'s certificate yields a profile[\\s\\S]+?without smooth approximation or stronger regularity\\)\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "`(?P<status>[A-Z]+)`: the Navier\u2013Stokes Millennium problem; profiles with C_W > 4\\.18; the Alp\u00f6ge\u2013Buckmaster certificate \\(unreleased\\); extending Appendix A\\'s \\$\\\\rho \\\\to 0\\^\\+\\$ origin step to general finite-energy \\$H\\^2_\\\\sigma\\$ solutions\\."
+        }
+      ],
+      "evidence": {
+        "scope_boundary": "Millennium problem; C_W > 4.18; unreleased AB certificate"
+      },
+      "conditional": false,
+      "open_boundary": "Navier-Stokes Millennium problem, profiles with C_W > 4.18, and whether the unreleased Alpoge-Buckmaster certificate yields a profile remain OPEN."
+    },
+    {
+      "id": "BOOKKEEPING-COMPUTED",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "PROVED",
+        "OPEN"
+      ],
+      "statement": "Bookkeeping, exact time-normalization arithmetic, recorded boundary power counting, and claim-to-evidence parity are COMPUTED by scripts/verify_bundle.py.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "Bookkeeping `(?P<status>[A-Z]+)` by\\s+`scripts/verify_bundle\\.py`\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "bookkeeping `(?P<status>[A-Z]+)` by the verifier\\."
+        }
+      ],
+      "evidence": {
+        "verifier": "scripts/verify_bundle.py"
+      },
+      "conditional": false
+    },
+    {
+      "id": "DECAY-CONSEQUENCES",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Under the stated Type I velocity and derivative decay hypotheses |nabla^j W(s,y)| <= C(1 + |y|)^(-1-j) (j = 0, 1, 2; cited from [AB] Remark 1.2), Omega, grad Omega, Delta W lie in L^2(R^3) and W lies in L^6(R^3), not necessarily L^2(R^3).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## 2\\. Consequences of the decay hypotheses \\(`(?P<status>[A-Z]+)`\\).+?\\$W \\\\in L\\^6\\$, not necessarily \\$L\\^2\\$\\."
+        }
+      ],
+      "evidence": {
+        "section": "MANUSCRIPT.md Section 2"
+      },
+      "conditional": false
+    },
+    {
+      "id": "EVOLUTION-FUNCTIONAL",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "E_mod is C^1 with W^{1,infinity}_loc multiplier Omega_mod_tilde and satisfies Theorem A's Step 1 identity in self-similar time s.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## 3\\. The functional and its evolution \\(`(?P<status>[A-Z]+)`, conditional on \\[A\\]'s weights and identities\\)"
+        }
+      ],
+      "evidence": {
+        "section": "MANUSCRIPT.md Section 3"
+      },
+      "conditional": true,
+      "assumptions": [
+        "Theorem A Section 3.2 sphere/strain identities, Section 3.3 radial weights, and Section 3.4 Step 1 identity"
+      ]
+    },
+    {
+      "id": "PERIODICITY-FORCES-ZERO",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Abstract periodic exponential-decay lemma and O(3)-invariance of E_mod are PROVED; PDE application forcing E_mod === 0 and W === 0 for every S > 0 and R in O(3) is CONDITIONAL on Theorem A and Section 1-4 hypotheses.",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## 5\\. Periodicity forces zero \\(`(?P<status>[A-Z]+)` abstract lemma; `CONDITIONAL` PDE application\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "The abstract periodic exponential-decay lemma is `(?P<status>[A-Z]+)`: any nonnegative \\$C\\^1\\$ function[\\s\\S]+?contradicting \"not identically zero\"\\. \\$\\\\square\\$"
+        }
+      ],
+      "evidence": {
+        "section": "MANUSCRIPT.md Section 5"
+      },
+      "conditional": true,
+      "assumptions": [
+        "Theorem A of gcy-ns-type1-418-v1 and Section 1-4 decay/regularity hypotheses"
+      ]
+    },
+    {
+      "id": "APPENDIX-A-UNIFORM-FLUX",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Channel-local flux domination L|F_k(R)| <= C Phi_k(R) with sum_k Phi_k(R) = Phi(R) and absolute channel summability hold uniformly in l; rho -> 0+ origin repair PROVED for smooth DSS profiles (general H^2_sigma origin extension OPEN).",
+      "locations": [
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "## Appendix A\\. The boundary terms, uniformly in \\$\\\\ell\\$ \\(`(?P<status>[A-Z]+)`, conditional on \\[A\\]\\'s flux formulas; also repairs \\[A\\] Section 3\\.4 Step 4\\)"
+        },
+        {
+          "file": "README.md",
+          "pattern": "`MANUSCRIPT\\.md`: statement, proof, Appendix A \\(uniform-in-l boundary bound for smooth DSS profiles;"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "\\*\\*Lemma A\\.1 \\(tangential gradient on spheres\\)\\.\\*\\*.+?spherical Poincar\u00e9 step\\. \\(`(?P<status>PROVED)`; checked by quadrature for \\$\\\\ell = 1,2,3\\$ by Referee 3\\.\\)"
+        },
+        {
+          "file": "MANUSCRIPT.md",
+          "pattern": "- \\*\\*GCY contribution \u2014 Appendix A boundary-flux & limit-interchange repair \\(smooth DSS profiles `(?P<status>PROVED)` / `CONDITIONAL`"
+        },
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*GCY contribution \u2014 Appendix A boundary-flux & limit-interchange repair \\(smooth DSS profiles `(?P<status>PROVED)` / `CONDITIONAL`"
+        }
+      ],
+      "evidence": {
+        "section": "MANUSCRIPT.md Appendix A",
+        "data_file": "data/theorem_a_flux_extract.json",
+        "data_checks": [
+          {
+            "path": "source_cert_sha256",
+            "equals": "a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686"
+          },
+          {
+            "path": "fluxes.basis",
+            "equals": "Chebyshev T_k(2*s - 1), s = 1/(1 + r)"
+          }
+        ]
+      },
+      "conditional": true,
+      "assumptions": [
+        "Theorem A Section 3.4 flux formulas and Chebyshev coefficients (data/theorem_a_flux_extract.json)"
+      ]
+    }
+  ],
+  "generated_blocks": [
+    {
+      "id": "readme_summary",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "claim_ids": [
+        "THMP-MAIN",
+        "THMP-CONDITIONAL-A",
+        "OPEN-WALL",
+        "BOOKKEEPING-COMPUTED",
+        "APPENDIX-A-UNIFORM-FLUX"
+      ]
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "MANUSCRIPT.md",
+        "mode": "abstract_and_theorems"
+      }
+    ],
+    "v2_2": true
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "# gcy-p89-ns-dss-liouville-418-v1.1.12",
+      "reason": "Bundle slug identifier in README heading",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- **Version:** `1.1.12` (`release_state: DRAFT`, `publication_authorized: false`)",
+      "reason": "Package version metadata line",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v1.1.12: verification hardening.`",
+      "reason": "Version 1.1.12 release note summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Bradshaw\u2013Tsai Open Problem 5.1",
+      "reason": "Literature problem numbering",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`gcy-ns-type1-418-v1` (Theorem A, DOI `10.5281/zenodo.24593291`)",
+      "reason": "Upstream dependency bundle slug and Zenodo DOI",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "PATH/gcy-ns-type1-418-v1",
+      "reason": "CLI example argument placeholder",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "LICENSE-CC-BY-4.0.txt",
+      "reason": "License filename in bundle",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "License: CC-BY-4.0.",
+      "reason": "License identifier line",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Alp\u00f6ge\u2013Buckmaster (2026)",
+      "reason": "Bibliographic citation year",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "$C_W < \\varepsilon_0$",
+      "reason": "Literature CKN epsilon-regularity threshold reference",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Open Problem 5.1",
+      "reason": "Literature problem numbering",
+      "occurrences": 2
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Theorem 7.1 must meet",
+      "reason": "Upstream theorem numbering in [AB]",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "of order $10^4$",
+      "reason": "Magnitude estimate cited from [AB] Section 1.1",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "([AB], Section 1.1)",
+      "reason": "Bibliographic section citation",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "($(1024/27)^{1/4} \\approx 2.48$, for rotated profiles) was obtained by the author on\n10 November 2026; the constant was raised to $209/50 = 4.18$ in [A].",
+      "reason": "Historical note on earlier constant and date",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "(i) the Section 3.2",
+      "reason": "Cross-reference to upstream section 3.2",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "inherited from [A] Section 3.2",
+      "reason": "Cross-reference to upstream section 3.2",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "lines 169/173",
+      "reason": "Upstream source line range reference",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "family stops at $4.209634$.",
+      "reason": "Cited Theorem C upper limit from [A]",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`gcy-claims-v2.5`",
+      "reason": "Claim schema version identifier in README file inventory",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`FINDINGS-CLOSURE.md`: Batch 12B Q3, Stage 1A, & Batch 13 closure ledger (`P89-01`, `P89-R12-01`..`08`, `P89-R16-01`..`04`, `P89-R17-01`..`04`, `P89-R17-B12-5`, `B13-R1`..`B13-R13`, `P89-R18-01`..`03`).",
+      "reason": "Closure ledger file inventory description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "stage 3 validates arithmetic over hardcoded `FLUX_TERMS` power counts",
+      "reason": "Stage 3 provenance-accurate validation label",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`v2.5`)",
+      "reason": "Canonical gcy_claims module version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(`v1.2`)",
+      "reason": "Canonical gcy_receipts module version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "R2 mechanism disablement tests",
+      "reason": "Batch 13 R2 mechanism disablement test terminology",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "general $H^2_\\sigma$ origin `OPEN`), review record.",
+      "reason": "Explicit OPEN boundary for general H^2_sigma origin extension in README file list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "; general $H^2_\\sigma$ origin `OPEN`):** Independently of the discretely self-similar extension, Appendix A in `MANUSCRIPT.md` repairs Theorem A's boundary-flux argument (`Section 3.4 Step 4`) **for smooth DSS profiles** via a uniform-in-$\\ell$ channel-local bound and integrable majorant justifying the channel-sum / radial-limit interchange ($\\rho \\to 0^+$, $R_n \\to \\infty$); extending the $\\rho \\to 0^+$ uniform-flux origin step to general finite-energy $H^2_\\sigma$ solutions remains `OPEN`.",
+      "reason": "Explicit OPEN boundary for general H^2_sigma origin extension in README GCY contribution bullet",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "the 10 sealed file digests",
+      "reason": "Inherited Theorem A SHA256SUMS file count",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "; general $H^2_\\sigma$ origin extension `OPEN`):** Independently of the discretely self-similar extension, Appendix A supplies a uniform-in-$\\ell$ channel-local boundary-flux domination estimate and an integrable majorant that justify exchanging the channel sum with radial integration and the limits $\\rho \\to 0^+$, $R_n \\to \\infty$ **for smooth DSS profiles** (whose smoothness ensures bounded integrand near $0$, giving $\\Phi(\\rho) \\le C\\rho \\to 0$), repairing Theorem A's boundary-flux argument ([A], Section 3.4 Step 4) on smooth profiles; extending the $\\rho \\to 0^+$ uniform-flux origin step to general finite-energy $H^2_\\sigma$ solutions (where $H^2_\\sigma$ gives $\\nabla\\Omega \\in L^2$ rather than local $L^\\infty$, so $f(\\rho)$ integrable does not yield $f(\\rho)/\\rho \\to 0$ without smooth approximation or stronger regularity) remains `OPEN`.",
+      "reason": "Explicit OPEN boundary and scope qualification for Appendix A origin repair in MANUSCRIPT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Check the archive SHA-256 against a trusted channel (Zenodo record or `.sha256` sidecar) before running",
+      "reason": "External archive SHA-256 verification boundary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Verification succeeds on exit status 0 paired with the exact final stdout receipt line `ALL_STAGES_PASSED`.",
+      "reason": "B13-R11.5 terminal receipt and exit-status verification rule",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust root: obtain the archive SHA-256 digest",
+      "reason": "B13-R12 threat model trust-root phrasing",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`Python 3.12+`",
+      "reason": "B13-R12 trusted interpreter version range",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "exit `0`",
+      "reason": "B13-R12 exit status 0 criterion",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "omitting `-I` or `-S` exits `3`",
+      "reason": "B13-R13 exit code 3 incompatible environment diagnostic",
+      "occurrences": 1
+    }
+  ],
+  "verification_scope": {
+    "lean_invoked": false,
+    "historical_execution": {
+      "lean_invoked": false,
+      "kernel_replayed": false,
+      "full_kernel_replayed": false,
+      "note": "Inherited Theorem A (gcy-ns-type1-418-v1) Lean/matrix-SOS checks live upstream; optional --run-theorem-a replays non-Lean stages only",
+      "tools": [
+        "python3"
+      ]
+    },
+    "current_offline_verifier": {
+      "lean_invoked": false,
+      "kernel_replayed": false,
+      "full_kernel_replayed": false,
+      "offline_only": true,
+      "endpoint_snapshot": true
+    }
+  },
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "OPEN",
+  "allowed_free_prose": [
+    {
+      "file": "README.md",
+      "match": "Section 3.4 operative flux formulas",
+      "reason": "Cross-reference to Theorem A section in file inventory",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Lean is not invoked by this replay.",
+      "reason": "Explicit disclosure that non-Lean replay does not invoke Lean",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Seven adversarial review passes (four internal, three external rounds) are recorded in Section 7",
+      "reason": "Review history pass count disclosure",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "(a one-line step in [A]",
+      "reason": "Description of Int-to-real lift step in [A]",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Y_{\\ell m}$ one has",
+      "reason": "Mathematical prose quantifier in inherited erratum note",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "Lean was not run in that review.",
+      "reason": "Explicit historical review scope disclosure",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "historical result reported, not replayed here;",
+      "reason": "Explicit non-replay disclosure for [A] re-derivation",
+      "occurrences": 1
+    },
+    {
+      "file": "MANUSCRIPT.md",
+      "match": "historical result reported, not replayed here, raw search receipts not bundled",
+      "reason": "Explicit non-replay and unbundled-receipts disclosure for numerical search",
+      "occurrences": 1
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "b9549f8db1577a172f3047de89792d3df16692a69ba1870d4beffc90bfb55199",
+    "CITATION.cff": "20c028689128c42da209511efc55b7b2d04bf5a7e51fbabab66d9f448343be58",
+    "MANUSCRIPT.md": "91f59c08b5d74b429d1abe350b6c0ba377d3be3fe15203726efac668d29fe3d1",
+    "FINDINGS-CLOSURE.md": "b2e86fd78155464290ec3868d0f61050fa68f7f86d634ef518119abc2725927d",
+    "REVIEW-ALLOWLIST.md": "3e3adc0ea9167b3cf382091ae63b072bc067441fb55fc48bbdb3c41c58b83762"
+  },
+  "text_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "MANUSCRIPT.md",
+    "README.md",
+    "REVIEW-ALLOWLIST.md"
+  ],
+  "toolchain": {
+    "python_version": "3.14.10",
+    "gcy_claims_sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+    "gcy_receipts_sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503"
+  }
+}

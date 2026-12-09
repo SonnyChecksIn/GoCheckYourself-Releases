@@ -1,0 +1,27 @@
+ATTRIBUTION AND LICENSE NOTICE — gcy-freedman-recognition-audit-v1.1.2
+
+1. Mathematical attribution:
+   Michael H. Freedman, "The topology of four-dimensional manifolds",
+   Journal of Differential Geometry 17 (1982), no. 3, 357-453.
+
+2. Upstream Lean 4.34.1 formalization (Apache License, Version 2.0):
+   OpenAI, openai/math commit 231fff3d84657fd4e36282e32c099d048bbe6b68
+   (Family 381), https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68
+   Verbatim files included under upstream/:
+     - upstream/SmoothSphere.lean (from OAI/GeometricTopology/SphereRecognition/SmoothSphere.lean)
+     - upstream/EulerCharacteristic.lean (from OAI/GeometricTopology/SphereRecognition/EulerCharacteristic.lean)
+   Full Apache License, Version 2.0 text is provided verbatim in LICENSE.
+
+3. Third-party kernel report (CITED):
+   Maxirex on X publicly reports running con-leche and con-ron on the main theorem.
+
+4. GCY verification artifacts & note:
+   Written by Sonny (Go Check Yourself, https://gocheckyourself.org), CC BY 4.0 for GCY prose/PDF/wrappers.
+   Version Note (v1.1.2): v1.1.2: verification hardening; documentation and metadata consistency fixes; results unchanged.
+   Methodology note: Drafts, verification code, and cross-checks were developed with an AI-agnostic,
+   multi-provider workflow; no single model forms a judgment or receives authorship credit.
+   The standalone offline script (scripts/verify_receipts.py) is a receipt-integrity, statement-binding,
+   and log-consistency checker; it verifies recorded receipts, static Lean declarations, claim parity,
+   and planted controls rather than executing Lean or the kernel checkers offline. The kernel replays in
+   logs/ are recorded historical runs from the pinned Lean 4.34.1 / Mathlib d13f23b7 environment, paired
+   with the exact reproduction recipe to repeat them independently.

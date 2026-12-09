@@ -1,0 +1,2 @@
+'GcyNegProof.not_GcyStrongerNoClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+NONCLOSED_NEGATION_RC=0

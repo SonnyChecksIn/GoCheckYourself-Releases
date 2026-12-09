@@ -1,0 +1,21 @@
+=== 1. Compile C6SardBridge.lean ===
+COMP_RC=0
+=== 4. leanchecker --fresh ===
+
+real	6m31.023s
+user	6m26.723s
+sys	0m3.456s
+LC_SARD_RC=0
+=== 5. lean4lean --fresh ===
+C6SardBridge:thmDecl Submodule.pow_induction_on_left': lean4lean took 1396
+C6SardBridge:defnDecl AffineIsometryEquiv.ofEq: lean4lean took 1043
+C6SardBridge:thmDecl AffineIsometryEquiv.ofEq_symm: lean4lean took 1064
+C6SardBridge:thmDecl LinearMap.lTensor_tensor: lean4lean took 1431
+checked 395323 declarations
+
+real	9m41.445s
+user	9m38.265s
+sys	0m3.635s
+L4L_SARD_RC=0
+EXP_SARD_RC=0
+NANODA_SARD_RC=0

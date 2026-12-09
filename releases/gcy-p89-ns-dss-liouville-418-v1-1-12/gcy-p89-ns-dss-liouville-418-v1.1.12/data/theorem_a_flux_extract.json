@@ -1,0 +1,320 @@
+{
+  "extract_id": "theorem_a_operative_flux_extract_v1",
+  "source_bundle": "gcy-ns-type1-418-v1",
+  "source_doi": "10.5281/zenodo.24593291",
+  "source_cert_relpath": "certs/cert_theorem_A_Wmod.json",
+  "source_cert_sha256": "a03374dc455ad8a57bb0138cf2d07ddcd8a7037f938629aa2f149de0d26ed686",
+  "c_w_definition": "c_w(R) = c_BG(R) * w_BG(R) - eps_D, where w_BG(R) = (1 - c_BG(R)) / eta(R) and eps_D = 1/10000",
+  "channel_flux_formulas": {
+    "T1": "F_{T1}(R) = (B_0(s)/R)*(u/R)^2 + 2*(B_1(s)/R)*(u/R)*u' + B_2(s)*(u')^2, L=2",
+    "P1": "F_{P1}(R) = (B_0(s)/R)*q_0^2 + 2*(B_1(s)/R)*q_0*v_1 + B_2(s)*v_1^2, q_0 = u'/R - 2*u/R^2, L=2",
+    "P2": "F_{P2}(R) = sum_{i,j=0}^2 P_{ij}(R)*Y_i*Y_j, Y=(u/R^2, u'/R, v_2), P_{ij}=B_{ij}(s)/R for (i,j)!=(2,2), P_{22}=B_{22}(s), L=6",
+    "Ttail": "F_{T,delta}(R) = ((B_{00}(s) + delta*B_{01}(s))/R)*(u/R)^2 + 2*((B_{10}(s) - delta*c_w(R))/R)*(u/R)*u' + B_{20}(s)*(u')^2, delta = L - 6 >= 0 (l >= 2)",
+    "Ptail": "F_{P,delta}(R) = sum_{i,j=0}^2 P_{ij,delta}(R)*Y_i*Y_j, Y=(u/R^2, u'/R, v_l), delta = L - 12 >= 0 (l >= 3); affine in delta on (0,0) and (0,1)=(1,0)"
+  },
+  "weights": {
+    "eta": [
+      "1/2",
+      "3/10",
+      "1/500",
+      "1/80"
+    ],
+    "w_P1": [
+      "3/50",
+      "-54/25",
+      "29/25",
+      "43/25",
+      "16"
+    ],
+    "w_P2": [
+      "2/25",
+      "-21/100",
+      "-17/25",
+      "121/100",
+      "40"
+    ],
+    "c_T1": [
+      "11/100",
+      "9/100",
+      "-1/25",
+      "0",
+      "80"
+    ],
+    "psi_T1": [
+      "-9/10",
+      "3"
+    ],
+    "c_BG": [
+      "1/2",
+      "-3/10",
+      "0",
+      "0",
+      "80"
+    ]
+  },
+  "fluxes": {
+    "basis": "Chebyshev T_k(2*s - 1), s = 1/(1 + r)",
+    "T1": {
+      "deg_s": 7,
+      "den": 512,
+      "cheb_int": [
+        [
+          -193,
+          1588,
+          -2185,
+          1144,
+          -730,
+          471,
+          -90,
+          2
+        ],
+        [
+          -375,
+          85,
+          383,
+          -75,
+          70,
+          -112,
+          21,
+          0
+        ],
+        [
+          207,
+          260,
+          -121,
+          -239,
+          -82,
+          -15,
+          4,
+          0
+        ]
+      ]
+    },
+    "P1": {
+      "deg_s": 7,
+      "den": 2048,
+      "cheb_int": [
+        [
+          36618,
+          24950,
+          -12319,
+          -1143,
+          -1653,
+          -15678,
+          -18137,
+          -6485
+        ],
+        [
+          8101,
+          4968,
+          -3702,
+          366,
+          -583,
+          -4018,
+          -3977,
+          -1477
+        ],
+        [
+          27892,
+          49622,
+          36993,
+          25516,
+          15716,
+          7411,
+          2264,
+          367
+        ]
+      ]
+    },
+    "P2": {
+      "deg_s": 7,
+      "den": 2048,
+      "cheb_int": {
+        "00": [
+          286975,
+          138702,
+          -263890,
+          45233,
+          -146776,
+          -75443,
+          40932,
+          -13018
+        ],
+        "01": [
+          -202497,
+          139830,
+          -34926,
+          42460,
+          35993,
+          22300,
+          -11792,
+          4352
+        ],
+        "02": [
+          -19742,
+          4181,
+          17513,
+          -5594,
+          6372,
+          -967,
+          747,
+          272
+        ],
+        "11": [
+          15489,
+          42833,
+          -49466,
+          25012,
+          -36247,
+          4385,
+          518,
+          -1093
+        ],
+        "12": [
+          7608,
+          -2765,
+          -5706,
+          3011,
+          -4400,
+          2497,
+          -1274,
+          74
+        ],
+        "22": [
+          4650,
+          6952,
+          3881,
+          3325,
+          2675,
+          1175,
+          159,
+          -81
+        ]
+      }
+    },
+    "Ttail": {
+      "deg_s": 5,
+      "den": 256,
+      "cheb_int": [
+        [
+          -1113,
+          2288,
+          -2492,
+          1082,
+          -407,
+          51
+        ],
+        [
+          -544,
+          165,
+          174,
+          -104,
+          35,
+          6
+        ],
+        [
+          152,
+          224,
+          93,
+          51,
+          49,
+          19
+        ],
+        [
+          4,
+          34,
+          -30,
+          -21,
+          36,
+          -9
+        ]
+      ]
+    },
+    "Ptail": {
+      "deg_s": 5,
+      "den": 256,
+      "cheb_int": {
+        "00": [
+          -3314,
+          -2835,
+          -4106,
+          6603,
+          7097,
+          -5157
+        ],
+        "01": [
+          -11606,
+          10018,
+          3605,
+          -4961,
+          4070,
+          -1496
+        ],
+        "02": [
+          142,
+          46,
+          -29,
+          -155,
+          -134,
+          84
+        ],
+        "11": [
+          -42,
+          211,
+          -172,
+          52,
+          67,
+          -108
+        ],
+        "12": [
+          -104,
+          32,
+          -27,
+          37,
+          104,
+          -95
+        ],
+        "22": [
+          324,
+          566,
+          420,
+          317,
+          204,
+          63
+        ],
+        "00_1": [
+          190,
+          -129,
+          -118,
+          164,
+          439,
+          -60
+        ],
+        "01_1": [
+          -1405,
+          687,
+          508,
+          -524,
+          333,
+          -56
+        ]
+      }
+    }
+  },
+  "historical_rederivation_refs": {
+    "companion_bundle": "gcy-ns-type1-418-v2",
+    "companion_archive_sha256": "7f494b4320f962d0db7615eabc170b66abdb0685b26f1f67c9b00f239bfc6d03",
+    "rederivation_scripts": [
+      "scripts/independent_rederivation/check_a.py",
+      "scripts/independent_rederivation/exact_b.py",
+      "scripts/independent_rederivation/exact_scale.py",
+      "scripts/independent_rederivation/negctrl.py",
+      "scripts/independent_rederivation/check_b.py",
+      "scripts/independent_rederivation/check_step2.py",
+      "scripts/independent_rederivation/run_all.py"
+    ],
+    "exact_scale_radii_count": 114,
+    "numerical_search_modes_count": 240,
+    "historical_status_note": "Historical results reported from companion re-derivation (gcy-ns-type1-418-v2) and archival multistart search; not replayed by verify_bundle.py, and raw multistart search receipts are not bundled."
+  }
+}

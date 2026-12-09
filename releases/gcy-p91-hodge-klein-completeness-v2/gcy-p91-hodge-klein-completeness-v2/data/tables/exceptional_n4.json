@@ -1,0 +1,112 @@
+{
+ "label": "COMPUTED",
+ "object": "exceptional denominators E^n(K) and residue sets S_e for Klein hypersurfaces Y_m^n (Pastrana-Villaflor arXiv:2611.29763 definitions)",
+ "n": 4,
+ "N": 6,
+ "E_bound": 10000000,
+ "completeness": "every e in [3, 10000000] and every residue m mod e was searched by src/klein_exc.c; rows with e > 10000000 may exist (OPEN)",
+ "engine": "src/klein_exc.c (gcc -O2)",
+ "engine_stats": "n=4 E=10000000 cand=189414082 nonD=132525772 quick=98216 full=30 denominators=11 residues=30",
+ "num_denominators": 11,
+ "num_residue_classes": 30,
+ "max_e": 210,
+ "exceptional_character_count_rule": "for a given m: #exceptional characters of Y_m^n = sum of phi(e) over rows with (m mod e) in S",
+ "rows": [
+  {
+   "e": 14,
+   "S": [
+    4,
+    6
+   ],
+   "phi_e": 6
+  },
+  {
+   "e": 21,
+   "S": [
+    3,
+    12
+   ],
+   "phi_e": 12
+  },
+  {
+   "e": 28,
+   "S": [
+    6,
+    18
+   ],
+   "phi_e": 12
+  },
+  {
+   "e": 39,
+   "S": [
+    5,
+    11
+   ],
+   "phi_e": 24
+  },
+  {
+   "e": 42,
+   "S": [
+    6,
+    12,
+    18,
+    20,
+    24,
+    32
+   ],
+   "phi_e": 12
+  },
+  {
+   "e": 78,
+   "S": [
+    18,
+    24,
+    30,
+    36,
+    44,
+    50
+   ],
+   "phi_e": 24
+  },
+  {
+   "e": 84,
+   "S": [
+    6,
+    18
+   ],
+   "phi_e": 24
+  },
+  {
+   "e": 126,
+   "S": [
+    32,
+    62
+   ],
+   "phi_e": 36
+  },
+  {
+   "e": 156,
+   "S": [
+    18,
+    102
+   ],
+   "phi_e": 48
+  },
+  {
+   "e": 168,
+   "S": [
+    18,
+    90
+   ],
+   "phi_e": 48
+  },
+  {
+   "e": 210,
+   "S": [
+    102,
+    132
+   ],
+   "phi_e": 48
+  }
+ ]
+}

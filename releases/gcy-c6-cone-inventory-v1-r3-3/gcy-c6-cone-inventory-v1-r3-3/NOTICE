@@ -1,0 +1,27 @@
+ATTRIBUTION AND LICENSE NOTICE — gcy-c6-cone-inventory-v1-r3.3 (v1.2.3)
+
+1. Upstream Lean 4.34.1 formalizations (Apache License, Version 2.0):
+   - OpenAI, openai/math commit 231fff3d84657fd4e36282e32c099d048bbe6b68
+     (Family 381 and matrix multiplication omega = 9/4),
+     https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68
+   - Anthropic, anthropics/formal-math commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b
+     (isp-hilbert-spaces and vp-vnp),
+     https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b
+   Full Apache License, Version 2.0 text is provided verbatim in LICENSE.
+
+2. Third-party reference snapshots and kernel verification tools:
+   - leanprover-community/mathlib4 commit d13f23b723b8a846827a245b89c10fc7d3f11612 (Apache 2.0)
+   - leanprover/lean-eval commit 063acb7e9c63ae1c1a6b40fcecd58c5406796994 (including
+     generated/sard_theorem/, submitted by Kim Morrison after Morse 1939 / Sard 1942 / Knill §125)
+     and leanprover/lean-eval-leaderboard commit 49faf27c9b1c906f198b0e590d0a3b3e4051d4e4
+   - Lean 4.34.1 leanchecker, lean4export, lean4lean (Mario Carneiro), and nanoda_bin 0.4.32
+
+3. GCY verification artifacts & note:
+   Written by Sonny (Go Check Yourself, https://gocheckyourself.org), CC BY 4.0 for GCY prose/PDF/wrappers.
+   Step 3 Family 381 formal declarations labelled KERNEL-CHECKED and verification execution
+   receipts labelled COMPUTED rest on the Lean scripts, replay logs, claims manifest
+   (claims.json), and offline verifier (scripts/verify_receipts.py + scripts/gcy_claims.py +
+   scripts/gcy_receipts.py) accompanying this archive; Phase 1-2 repository-wide theorem
+   counts (45,883 theorems) and prior release audits (homeomorphic_of_homotopy,
+   isp-hilbert-spaces, vp-vnp, omega = 9/4) summarize upstream snapshots and prior GCY
+   audit artifacts not re-executed by verify_receipts.py.

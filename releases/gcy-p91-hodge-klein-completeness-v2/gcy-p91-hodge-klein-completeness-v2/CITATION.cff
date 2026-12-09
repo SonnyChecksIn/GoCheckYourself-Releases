@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite as below."
+title: "Completeness of the Pastrana–Villaflor Exceptional Denominators and Algorithm 1 Hodge-Conjecture Verification for Klein Hypersurfaces (n = 4..14)"
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "2.0.0"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Klein hypersurfaces"
+  - "Hodge conjecture"
+  - "exceptional Hodge characters"
+  - "pure Gauss sums"
+  - "Stickelberger"
+  - "Fermat varieties"
+  - "Lefschetz theorem"
+  - "computer-assisted proof"
+  - "GCY Standard"
+preferred-citation:
+  type: report
+  title: "Completeness of the Pastrana–Villaflor Exceptional Denominators and Algorithm 1 Hodge-Conjecture Verification for Klein Hypersurfaces (n = 4..14)"
+  authors:
+    - name: "Sonny"
+  year: 2026
+  notes: "Preprint deposited on Zenodo (GCY Standard bundle gcy-p91-hodge-klein-completeness-v2, superseding v1)."
+references:
+  - type: article
+    title: "Hodge cycles of Klein hypersurfaces"
+    authors: [{family-names: "Pastrana", given-names: "M."}, {family-names: "Villaflor", given-names: "R."}]
+    identifiers: [{type: other, value: "arXiv:2611.29763"}]
+  - type: article
+    title: "Lengths of Hodge characters in Fermat varieties"
+    authors: [{family-names: "Miranda", given-names: "Maximiliano"}, {family-names: "Movasati", given-names: "Hossein"}, {family-names: "Rufino", given-names: "Lucas"}, {family-names: "Villaflor", given-names: "Roberto"}]
+    identifiers: [{type: other, value: "arXiv:2609.27301"}]
+  - type: article
+    title: "Pure Gauss sums and skew Hadamard difference sets"
+    authors: [{family-names: "Momihara", given-names: "Koji"}]
+    identifiers: [{type: other, value: "arXiv:2011.14523"}]
+  - type: article
+    title: "Powers of Gauss sums in quadratic fields"
+    authors: [{family-names: "Momihara", given-names: "Koji"}]
+    identifiers: [{type: other, value: "arXiv:2011.14528"}]
+  - type: article
+    title: "Refined motivic dimension of some Fermat varieties"
+    authors: [{family-names: "Kang", given-names: "Su-Jeong"}]
+    journal: "Bulletin of the Australian Mathematical Society"
+    volume: 93
+    issue: 2
+    pages: "223-230"
+    year: 2016

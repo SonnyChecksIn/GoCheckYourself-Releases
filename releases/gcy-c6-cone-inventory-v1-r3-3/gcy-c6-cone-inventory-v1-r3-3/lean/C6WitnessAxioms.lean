@@ -1,0 +1,10 @@
+import C6NonVacuityF381
+
+#print axioms C6NonVacuityF381.witness_invariance_of_domain
+#print axioms C6NonVacuityF381.witness_sard_quadratic
+#print axioms C6NonVacuityF381.witness_hadamard
+#print axioms C6NonVacuityF381.witness_morse_lemma
+#print axioms C6NonVacuityF381.witness_fredholm_id
+#print axioms C6NonVacuityF381.witness_excision_real
+#print axioms C6NonVacuityF381.witness_bing_unit_interval
+#print axioms C6NonVacuityF381.witness_vankampen_real

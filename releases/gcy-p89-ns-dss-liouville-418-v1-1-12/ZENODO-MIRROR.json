@@ -1,0 +1,148 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-p89-ns-dss-liouville-418-v1-1-12",
+  "version": "1.1.12",
+  "title": "An Explicit Liouville Threshold 209/50 for Type I Backward Discretely Self-Similar Navier-Stokes Profiles, Rotated or Reflected",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T01:50:35Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24988791",
+    "version_doi": "10.5281/zenodo.24988791",
+    "concept_doi": "10.5281/zenodo.24787595",
+    "record_url": "https://zenodo.org/records/24988791",
+    "doi_url": "https://doi.org/10.5281/zenodo.24988791",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24988791.svg"
+  },
+  "archive": {
+    "filename": "gcy-p89-ns-dss-liouville-418-v1.1.12.zip",
+    "size_bytes": 108131,
+    "sha256": "3989275ee328cee160f0e8de138e4717312bd57a65d92d706a4da2c9fddd1bf9",
+    "md5": "4b64befa2d8200d8667e6b4e1220e81d",
+    "download_url": "https://zenodo.org/records/24988791/files/gcy-p89-ns-dss-liouville-418-v1.1.12.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-p89-ns-dss-liouville-418-v1.1.12",
+    "manuscript_relpath": "MANUSCRIPT.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "total_files": 13,
+    "sha256sums_entries": 12,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-p89-ns-dss-liouville-418-v1-1-12/gcy-p89-ns-dss-liouville-418-v1.1.12 && python -O -I scripts/verify_bundle.py",
+    "verifier_relpath": "scripts/verify_bundle.py",
+    "skip_lean_command": "cd releases/gcy-p89-ns-dss-liouville-418-v1-1-12/gcy-p89-ns-dss-liouville-418-v1.1.12 && python -O -I scripts/verify_bundle.py --skip-lean",
+    "skip_lean_supported": true,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 12,
+    "total_inner_files": 13,
+    "crlf_preserved_files": 0,
+    "exact_stdlib_supported": true,
+    "exact_stdlib_command": "cd releases/gcy-p89-ns-dss-liouville-418-v1-1-12/gcy-p89-ns-dss-liouville-418-v1.1.12 && python -O -I scripts/verify_bundle.py --exact-stdlib --skip-lean"
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 3366,
+      "sha256": "e3903b03930334bd92dd2cda7b26689f21780552820aa9bf10c759cf56a6fd29",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 18979,
+      "sha256": "b2e86fd78155464290ec3868d0f61050fa68f7f86d634ef518119abc2725927d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "MANUSCRIPT.md",
+      "size_bytes": 36180,
+      "sha256": "91f59c08b5d74b429d1abe350b6c0ba377d3be3fe15203726efac668d29fe3d1",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 8672,
+      "sha256": "a5ba15c22f49f64a9c6d9da480b36026fac159032cc0a66be5709cb065b1486a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 354,
+      "sha256": "3e3adc0ea9167b3cf382091ae63b072bc067441fb55fc48bbdb3c41c58b83762",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1034,
+      "sha256": "a3ac39b6b070e0259ad3c1e04b461346f08291e2c75049c111b95d147a0ca94c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 31367,
+      "sha256": "4b72889a5338f1fa5564f0e6bc64a857843ba3a9d69254e64621dd6a6493a66a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/theorem_a_flux_extract.json",
+      "size_bytes": 6246,
+      "sha256": "cac8c16ea293d6ed8709d9ea946aa51e53df7c5d80ba9fdf410f329ec3ae23d3",
+      "line_ending": "LF"
+    },
+    {
+      "path": "data/theorem_a_inputs.json",
+      "size_bytes": 627,
+      "sha256": "5e563cce907ffa8ac4cbf503a441a4795f6472932200c9bc3a11466293f48eb8",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158420,
+      "sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size_bytes": 96731,
+      "sha256": "8417f98a1ca2489954b18b793eac7878ff329745f81e1c66a379eea113337515",
+      "line_ending": "LF"
+    }
+  ]
+}
