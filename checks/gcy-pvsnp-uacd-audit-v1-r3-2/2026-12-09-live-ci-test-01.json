@@ -2,7 +2,7 @@
   "check_id": "2026-12-09-live-ci-test-01",
   "slug": "gcy-pvsnp-uacd-audit-v1-r3-2",
   "zenodo_record_id": "24990279",
-  "archive_sha256": "d75bf9634e94be811e6c52322871e0b01493a30ecf0aba72f343e243fb7f1481",
+  "archive_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
   "command_run": "python3 -B -O -I -S verify.py",
   "python_version": "3.12.8",
   "os": "Ubuntu 24.04.1 LTS (Linux x86_64)",
