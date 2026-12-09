@@ -1,0 +1,347 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-c3-rh-trust-census-v1-r4-3",
+  "version": "1.0.14",
+  "title": "Trust census and clean-room replay of public Lean 4 Riemann Hypothesis and GRH consequence repositories",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T02:01:46Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24990277",
+    "version_doi": "10.5281/zenodo.24990277",
+    "concept_doi": "10.5281/zenodo.24990276",
+    "record_url": "https://zenodo.org/records/24990277",
+    "doi_url": "https://doi.org/10.5281/zenodo.24990277",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24990277.svg"
+  },
+  "archive": {
+    "filename": "gcy-c3-rh-trust-census-v1-r4.3.zip",
+    "size_bytes": 453738,
+    "sha256": "f068fe66d4b3ad309f48517d252b2cd39a2fe6ba3e04a8b78b1f8aef645fde9a",
+    "md5": "247a7c1a730ea28363ccca05549ff365",
+    "download_url": "https://zenodo.org/records/24990277/files/gcy-c3-rh-trust-census-v1-r4.3.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "gcy-c3-rh-trust-census-v1",
+    "manuscript_relpath": "FINDINGS-CLOSURE.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "scripts/verify_receipts.py",
+    "total_files": 44,
+    "sha256sums_entries": 43,
+    "crlf_preserved_files": [
+      "work/logs/v436_master.log",
+      "work/senamakel_subprojects.json",
+      "work/static_pins.json"
+    ]
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 10,
+    "module_files": [
+      "work/lean/GcyChironCriteriaNegControl.lean",
+      "work/lean/GcyChironCriteriaPosControl.lean",
+      "work/lean/GcyChironCriteriaWrapper.lean",
+      "work/lean/GcyChironRobinNegControl.lean",
+      "work/lean/GcyChironRobinWrapper.lean",
+      "work/lean/GcyHeckeNegControl.lean",
+      "work/lean/GcyHeckePosControl.lean",
+      "work/lean/GcyHeckeWrapper.lean",
+      "work/lean/GcySuthNegControl.lean",
+      "work/lean/GcySuthWrapper.lean"
+    ],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-c3-rh-trust-census-v1-r4-3/gcy-c3-rh-trust-census-v1 && python -O -I scripts/verify_receipts.py",
+    "verifier_relpath": "scripts/verify_receipts.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 43,
+    "total_inner_files": 44,
+    "crlf_preserved_files": 3
+  },
+  "inner_files": [
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 4793,
+      "sha256": "da57bde920e384fbefa1d22da98a3cf2067dfab17a2bb8c19e47cccaf3f16e54",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 38244,
+      "sha256": "671c32ea6fb837859eae64ee1765635b4193498174d0970e85862e8123c9476c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LEDGER.json",
+      "size_bytes": 86143,
+      "sha256": "0aa332714aef4b63b3ea23616d8150eadd4f42fa02e1d42e475e184f71f32a37",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LEDGER.md",
+      "size_bytes": 30674,
+      "sha256": "bf73d69360c51b8cb4c532941ef8da363be49ae98fb9abf2e46c9ada6e437367",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 747,
+      "sha256": "cdb1444b0c98aeebeea255637ee99a272d83efdebfb7199e2456430b551a989c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "NOTICE",
+      "size_bytes": 2449,
+      "sha256": "bb99652976dcb76e6a9c3a2f0dffebf0548b3dfabbf5245bc5e522ff84d682f5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 21253,
+      "sha256": "174e19db28ac9ab201d6ae664d5fca6a6a11a504f189961aff2ef614e3bbc3f9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 22446,
+      "sha256": "f2e614eaf5724e9a7ee4c5abeed9cd6b37c5ceb3af717d5e72e94947c8b46b1f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "REVIEW-ALLOWLIST.md",
+      "size_bytes": 8953,
+      "sha256": "bf34bbe83a29691a7949ddb85fb0292636afcb5169830cfe90307ca3a9800399",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 3953,
+      "sha256": "0f798f9920cb92cb0282cb890176b1c764b632ad9d32129d6f95cf886cc415fe",
+      "line_ending": "LF"
+    },
+    {
+      "path": "arxiv/c3-trust-census-public.pdf",
+      "size_bytes": 113645,
+      "sha256": "bdc30789488cfef7a9062cfe6085675816a934795b9ab2f11437ea2e1133e6b6",
+      "line_ending": "BINARY"
+    },
+    {
+      "path": "arxiv/c3-trust-census-public.tex",
+      "size_bytes": 32867,
+      "sha256": "323bcc38b1187b00511d129ff04ffe40cf2dd720c290989357513b9aacdcb04f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "claims.json",
+      "size_bytes": 68410,
+      "sha256": "9fd418161311071496ce590d2ba6d1f5a5593b06e5a55a6feeafc75b286e6437",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_claims.py",
+      "size_bytes": 158420,
+      "sha256": "41ff263d18292e03a4f165d2b02e1a02b18df0ecd9c93905949e7e309d0e13a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/gcy_receipts.py",
+      "size_bytes": 23092,
+      "sha256": "945d9c1a61d848cfa8f7dabce5b17b18edab9b58e961351a0f9f7e01da930503",
+      "line_ending": "LF"
+    },
+    {
+      "path": "scripts/verify_receipts.py",
+      "size_bytes": 188906,
+      "sha256": "d67c7028d8998f402f2b5905016a2b44b82772d90a166c50802d10099ec737d0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyChironCriteriaNegControl.lean",
+      "size_bytes": 309,
+      "sha256": "bed2a78d06422610b3da94dfd709fe2107f43b96b91d2755f5573e7c112833a4",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyChironCriteriaPosControl.lean",
+      "size_bytes": 322,
+      "sha256": "406c3ca97695c268d4eb136215f9dd2a375cb1bd11a74527ea350e6ed4b42a34",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyChironCriteriaWrapper.lean",
+      "size_bytes": 2901,
+      "sha256": "cad57fea103f8c6ccaab41930ccf138f29062c648eb5275c21f6640e65c4fdaf",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyChironRobinNegControl.lean",
+      "size_bytes": 367,
+      "sha256": "8b6352597cf2e349b6084571f39d6c272df03cc06d6a753999fd46ca70f3e7e5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyChironRobinWrapper.lean",
+      "size_bytes": 2808,
+      "sha256": "e965cb6e77ebef2da71debe1ca451889d2730efea4b7ac13189a4f63cc8d5819",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyHeckeNegControl.lean",
+      "size_bytes": 629,
+      "sha256": "b76583902a54bf4ada5d027ea664df8f8b0929eea15ee3f2e567edd695c3457b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyHeckePosControl.lean",
+      "size_bytes": 754,
+      "sha256": "6aa94bd2cab1a3501b0269b0451dc53ba27bbbea3e7317f3fdff35098be447c2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcyHeckeWrapper.lean",
+      "size_bytes": 3034,
+      "sha256": "281732f674b27a4e3293a22bde9baff2526df677d15374e16dc5c9a3fd63ad3e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcySuthNegControl.lean",
+      "size_bytes": 265,
+      "sha256": "39080aba184362aeb7449fbbe8adf8d367f429efdbf7914d296e79944729f5ad",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/lean/GcySuthWrapper.lean",
+      "size_bytes": 3164,
+      "sha256": "ac4434e9b7f05216703ce521c551c4398c993d9d325ca17bc729ccfca82eeb66",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/nanoda_clean.log",
+      "size_bytes": 2340,
+      "sha256": "3ccba860176d431dbf9e82a57d40eb767c13c83a8070c845df81ec24e961a9b9",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/nanoda_planted.log",
+      "size_bytes": 101,
+      "sha256": "515bbe599561c36418e74bc41ae404d788e760890692db2906c0427822fcfa9a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/neg_control_clean.log",
+      "size_bytes": 641,
+      "sha256": "c8ff97e72ae60e48abd8c0478497585caa3a99879f813f34e2fe76338b43fd4d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/r32_controls.log",
+      "size_bytes": 905,
+      "sha256": "e6ee6cd37f7ffcbccc047900aa5014057e34143753f2d5d0e5dc2d7ce0d3a850",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/sutherland_challenge.log",
+      "size_bytes": 55,
+      "sha256": "82e8e72787a46695bde5a5a3898c9cc702b2b9b472e6e58c7f05a49b87a353a6",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/v4341_delta.log",
+      "size_bytes": 207,
+      "sha256": "f89cb701e4091e45f8b4b21aaa89043656375f63346ad940a7458972e495067f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/v435_master.log",
+      "size_bytes": 34068,
+      "sha256": "2ae85fdc9bfcbb4ff907b8967d6443d4b5b1865cdc5c99ef42663efd72e7dbba",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/v436_master.log",
+      "size_bytes": 4295,
+      "sha256": "403369337771717226b85c6f71c6d9a90548961e577da88857ac8c6035bb7e7e",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "work/logs/wrapper_census.log",
+      "size_bytes": 5952,
+      "sha256": "e58b6019738b8104c0e403db49d14c579116f8c891785d3045165db0083faf6b",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/logs/wsl_replay.log",
+      "size_bytes": 20167,
+      "sha256": "9794c248930638cc5ae5acc3c8e2d1604ea1d703445693cbf66842b10058ee18",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/receipts.json",
+      "size_bytes": 42057,
+      "sha256": "9227d84b2120ea7fb0294ec1093a43d2d9859fa0197c7a2b7475bb1f01cef0af",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/scan_repos.py",
+      "size_bytes": 8305,
+      "sha256": "912c5c5621db170bc0dbdc58aac7d41742bbbb7602da5fa4c831f9c665cd7ef2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/senamakel_axiom_notes.json",
+      "size_bytes": 30094,
+      "sha256": "1ea2f4e9998d9271dcd328d1e8f1623444c27ae7d9ebd82915fe1479101a112f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/senamakel_nd_cones.json",
+      "size_bytes": 13939,
+      "sha256": "f623bb630ead25752cf06289fe4b0ce4f22348c54146d0c4aea2984915765559",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/senamakel_subprojects.json",
+      "size_bytes": 56241,
+      "sha256": "96b6f121fb40b2fc981a69538eb3386afc4abb52a4bc55495265afb7223da150",
+      "line_ending": "CRLF"
+    },
+    {
+      "path": "work/source_facts.json",
+      "size_bytes": 18344,
+      "sha256": "fac8589c7658d2a4192ac005d6f0530faad9185dd0ddef2c78366bee4a209482",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/statements_extracted.json",
+      "size_bytes": 462655,
+      "sha256": "7caa59bc8e1c06544208cdaa6133a4d107a8793fe86bb70fb317ce3fc92a4173",
+      "line_ending": "LF"
+    },
+    {
+      "path": "work/static_pins.json",
+      "size_bytes": 230166,
+      "sha256": "b2f10f74d628947638450d06707b742028979480c049f2f4538f2b93e198f030",
+      "line_ending": "CRLF"
+    }
+  ]
+}

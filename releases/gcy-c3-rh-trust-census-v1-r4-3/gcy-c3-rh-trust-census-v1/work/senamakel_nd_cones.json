@@ -1,0 +1,512 @@
+{
+  "abelian-erh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "abundant-rh": {
+    "own_nd_occ": 1,
+    "own_nd_files": 1,
+    "cone_nd_occ": 627,
+    "cone_nd_files": 627,
+    "cone_nd_sources": [
+      "abundant-rh",
+      "nicolas-rh",
+      "robin-rh"
+    ],
+    "cone_nd_sample": [
+      "abundant-rh/Abundant.Check(1)",
+      "nicolas-rh/Nicolas.Check.Sound(1)",
+      "robin-rh/Robin.Compute.Chunks.C000(1)",
+      "robin-rh/Robin.Compute.Chunks.C001(1)",
+      "robin-rh/Robin.Compute.Chunks.C002(1)",
+      "robin-rh/Robin.Compute.Chunks.C003(1)"
+    ]
+  },
+  "ankeny-grh": {
+    "own_nd_occ": 8,
+    "own_nd_files": 8,
+    "cone_nd_occ": 8,
+    "cone_nd_files": 8,
+    "cone_nd_sources": [
+      "ankeny-grh"
+    ],
+    "cone_nd_sample": [
+      "ankeny-grh/Ankeny.Compute.Chunk0(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk1(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk2(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk3(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk4(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk5(1)"
+    ]
+  },
+  "artin-grh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "bach-corollaries-grh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 15,
+    "cone_nd_files": 15,
+    "cone_nd_sources": [
+      "lls-grh"
+    ],
+    "cone_nd_sample": [
+      "lls-grh/LLS.Compute2.C2_0(1)",
+      "lls-grh/LLS.Compute2.C2_1(1)",
+      "lls-grh/LLS.Compute2.C2_10(1)",
+      "lls-grh/LLS.Compute2.C2_11(1)",
+      "lls-grh/LLS.Compute2.C2_12(1)",
+      "lls-grh/LLS.Compute2.C2_13(1)"
+    ]
+  },
+  "bach-sharp-grh": {
+    "own_nd_occ": 6,
+    "own_nd_files": 6,
+    "cone_nd_occ": 21,
+    "cone_nd_files": 21,
+    "cone_nd_sources": [
+      "bach-sharp-grh",
+      "lls-grh"
+    ],
+    "cone_nd_sample": [
+      "bach-sharp-grh/BachSharp.Compute.L0(1)",
+      "bach-sharp-grh/BachSharp.Compute.L1(1)",
+      "bach-sharp-grh/BachSharp.Compute.S0(1)",
+      "bach-sharp-grh/BachSharp.Compute.S1(1)",
+      "bach-sharp-grh/BachSharp.Compute.S2(1)",
+      "bach-sharp-grh/BachSharp.Compute.S3(1)"
+    ]
+  },
+  "bach-sorenson-grh": {
+    "own_nd_occ": 32,
+    "own_nd_files": 32,
+    "cone_nd_occ": 32,
+    "cone_nd_files": 32,
+    "cone_nd_sources": [
+      "bach-sorenson-grh"
+    ],
+    "cone_nd_sample": [
+      "bach-sorenson-grh/BachSorenson.Compute.Chunk0(1)",
+      "bach-sorenson-grh/BachSorenson.Compute.Chunk1(1)",
+      "bach-sorenson-grh/BachSorenson.Compute.Chunk10(1)",
+      "bach-sorenson-grh/BachSorenson.Compute.Chunk11(1)",
+      "bach-sorenson-grh/BachSorenson.Compute.Chunk12(1)",
+      "bach-sorenson-grh/BachSorenson.Compute.Chunk13(1)"
+    ]
+  },
+  "cramer-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 44,
+    "cone_nd_files": 43,
+    "cone_nd_sources": [
+      "erdos-985",
+      "schoenfeld-rh"
+    ],
+    "cone_nd_sample": [
+      "erdos-985/Erdos985.Compute.Chunk00(1)",
+      "erdos-985/Erdos985.Compute.Chunk01(1)",
+      "erdos-985/Erdos985.Compute.Chunk02(1)",
+      "erdos-985/Erdos985.Compute.Chunk03(1)",
+      "erdos-985/Erdos985.Compute.Chunk04(1)",
+      "erdos-985/Erdos985.Compute.Chunk05(1)"
+    ]
+  },
+  "density-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "erdos-233": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 20,
+    "cone_nd_files": 20,
+    "cone_nd_sources": [
+      "erdos-985"
+    ],
+    "cone_nd_sample": [
+      "erdos-985/Erdos985.Compute.Chunk00(1)",
+      "erdos-985/Erdos985.Compute.Chunk01(1)",
+      "erdos-985/Erdos985.Compute.Chunk02(1)",
+      "erdos-985/Erdos985.Compute.Chunk03(1)",
+      "erdos-985/Erdos985.Compute.Chunk04(1)",
+      "erdos-985/Erdos985.Compute.Chunk05(1)"
+    ]
+  },
+  "erdos-770": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 23,
+    "cone_nd_files": 23,
+    "cone_nd_sources": [
+      "ankeny-grh",
+      "lls-grh"
+    ],
+    "cone_nd_sample": [
+      "ankeny-grh/Ankeny.Compute.Chunk0(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk1(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk2(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk3(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk4(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk5(1)"
+    ]
+  },
+  "erdos-969": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "erdos-985": {
+    "own_nd_occ": 20,
+    "own_nd_files": 20,
+    "cone_nd_occ": 20,
+    "cone_nd_files": 20,
+    "cone_nd_sources": [
+      "erdos-985"
+    ],
+    "cone_nd_sample": [
+      "erdos-985/Erdos985.Compute.Chunk00(1)",
+      "erdos-985/Erdos985.Compute.Chunk01(1)",
+      "erdos-985/Erdos985.Compute.Chunk02(1)",
+      "erdos-985/Erdos985.Compute.Chunk03(1)",
+      "erdos-985/Erdos985.Compute.Chunk04(1)",
+      "erdos-985/Erdos985.Compute.Chunk05(1)"
+    ]
+  },
+  "goldbach-average-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 20,
+    "cone_nd_files": 20,
+    "cone_nd_sources": [
+      "erdos-985"
+    ],
+    "cone_nd_sample": [
+      "erdos-985/Erdos985.Compute.Chunk00(1)",
+      "erdos-985/Erdos985.Compute.Chunk01(1)",
+      "erdos-985/Erdos985.Compute.Chunk02(1)",
+      "erdos-985/Erdos985.Compute.Chunk03(1)",
+      "erdos-985/Erdos985.Compute.Chunk04(1)",
+      "erdos-985/Erdos985.Compute.Chunk05(1)"
+    ]
+  },
+  "goldbach-grh": {
+    "own_nd_occ": 300,
+    "own_nd_files": 300,
+    "cone_nd_occ": 320,
+    "cone_nd_files": 320,
+    "cone_nd_sources": [
+      "erdos-985",
+      "goldbach-grh"
+    ],
+    "cone_nd_sample": [
+      "erdos-985/Erdos985.Compute.Chunk00(1)",
+      "erdos-985/Erdos985.Compute.Chunk01(1)",
+      "erdos-985/Erdos985.Compute.Chunk02(1)",
+      "erdos-985/Erdos985.Compute.Chunk03(1)",
+      "erdos-985/Erdos985.Compute.Chunk04(1)",
+      "erdos-985/Erdos985.Compute.Chunk05(1)"
+    ]
+  },
+  "grosswald-grh": {
+    "own_nd_occ": 2950,
+    "own_nd_files": 2688,
+    "cone_nd_occ": 2950,
+    "cone_nd_files": 2688,
+    "cone_nd_sources": [
+      "grosswald-grh"
+    ],
+    "cone_nd_sample": [
+      "grosswald-grh/Grosswald.Direct.Run.A(2)",
+      "grosswald-grh/Grosswald.Direct.Run.B0000(1)",
+      "grosswald-grh/Grosswald.Direct.Run.B0001(1)",
+      "grosswald-grh/Grosswald.Direct.Run.B0002(1)",
+      "grosswald-grh/Grosswald.Direct.Run.B0003(1)",
+      "grosswald-grh/Grosswald.Direct.Run.B0004(1)"
+    ]
+  },
+  "hironaka-fc": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "legendre-exceptions-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 20,
+    "cone_nd_files": 20,
+    "cone_nd_sources": [
+      "erdos-985"
+    ],
+    "cone_nd_sample": [
+      "erdos-985/Erdos985.Compute.Chunk00(1)",
+      "erdos-985/Erdos985.Compute.Chunk01(1)",
+      "erdos-985/Erdos985.Compute.Chunk02(1)",
+      "erdos-985/Erdos985.Compute.Chunk03(1)",
+      "erdos-985/Erdos985.Compute.Chunk04(1)",
+      "erdos-985/Erdos985.Compute.Chunk05(1)"
+    ]
+  },
+  "li-criterion-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "lindelof-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "littlewood-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "lls-grh": {
+    "own_nd_occ": 31,
+    "own_nd_files": 31,
+    "cone_nd_occ": 31,
+    "cone_nd_files": 31,
+    "cone_nd_sources": [
+      "lls-grh"
+    ],
+    "cone_nd_sample": [
+      "lls-grh/LLS.Compute.C114_0(1)",
+      "lls-grh/LLS.Compute.C114_1(1)",
+      "lls-grh/LLS.Compute.C114_10(1)",
+      "lls-grh/LLS.Compute.C114_11(1)",
+      "lls-grh/LLS.Compute.C114_12(1)",
+      "lls-grh/LLS.Compute.C114_13(1)"
+    ]
+  },
+  "mertens-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "miller-grh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 8,
+    "cone_nd_files": 8,
+    "cone_nd_sources": [
+      "ankeny-grh"
+    ],
+    "cone_nd_sample": [
+      "ankeny-grh/Ankeny.Compute.Chunk0(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk1(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk2(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk3(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk4(1)",
+      "ankeny-grh/Ankeny.Compute.Chunk5(1)"
+    ]
+  },
+  "mills-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 24,
+    "cone_nd_files": 23,
+    "cone_nd_sources": [
+      "schoenfeld-rh"
+    ],
+    "cone_nd_sample": [
+      "schoenfeld-rh/Schoenfeld.Check.Pi(1)",
+      "schoenfeld-rh/Schoenfeld.Check.PsiTheta(2)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C00(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C01(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C02(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C03(1)"
+    ]
+  },
+  "nicolas-rh": {
+    "own_nd_occ": 1,
+    "own_nd_files": 1,
+    "cone_nd_occ": 1,
+    "cone_nd_files": 1,
+    "cone_nd_sources": [
+      "nicolas-rh"
+    ],
+    "cone_nd_sample": [
+      "nicolas-rh/Nicolas.Check.Sound(1)"
+    ]
+  },
+  "prime-powers-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 24,
+    "cone_nd_files": 23,
+    "cone_nd_sources": [
+      "schoenfeld-rh"
+    ],
+    "cone_nd_sample": [
+      "schoenfeld-rh/Schoenfeld.Check.Pi(1)",
+      "schoenfeld-rh/Schoenfeld.Check.PsiTheta(2)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C00(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C01(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C02(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C03(1)"
+    ]
+  },
+  "primitive-root-sq-grh": {
+    "own_nd_occ": 20,
+    "own_nd_files": 20,
+    "cone_nd_occ": 20,
+    "cone_nd_files": 20,
+    "cone_nd_sources": [
+      "primitive-root-sq-grh"
+    ],
+    "cone_nd_sample": [
+      "primitive-root-sq-grh/PrimitiveRootSq.Compute.Chunk00(1)",
+      "primitive-root-sq-grh/PrimitiveRootSq.Compute.Chunk01(1)",
+      "primitive-root-sq-grh/PrimitiveRootSq.Compute.Chunk02(1)",
+      "primitive-root-sq-grh/PrimitiveRootSq.Compute.Chunk03(1)",
+      "primitive-root-sq-grh/PrimitiveRootSq.Compute.Chunk04(1)",
+      "primitive-root-sq-grh/PrimitiveRootSq.Compute.Chunk05(1)"
+    ]
+  },
+  "psi-grh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "ramanujan-rh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 24,
+    "cone_nd_files": 23,
+    "cone_nd_sources": [
+      "schoenfeld-rh"
+    ],
+    "cone_nd_sample": [
+      "schoenfeld-rh/Schoenfeld.Check.Pi(1)",
+      "schoenfeld-rh/Schoenfeld.Check.PsiTheta(2)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C00(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C01(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C02(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C03(1)"
+    ]
+  },
+  "robin-rh": {
+    "own_nd_occ": 625,
+    "own_nd_files": 625,
+    "cone_nd_occ": 625,
+    "cone_nd_files": 625,
+    "cone_nd_sources": [
+      "robin-rh"
+    ],
+    "cone_nd_sample": [
+      "robin-rh/Robin.Compute.Chunks.C000(1)",
+      "robin-rh/Robin.Compute.Chunks.C001(1)",
+      "robin-rh/Robin.Compute.Chunks.C002(1)",
+      "robin-rh/Robin.Compute.Chunks.C003(1)",
+      "robin-rh/Robin.Compute.Chunks.C004(1)",
+      "robin-rh/Robin.Compute.Chunks.C005(1)"
+    ]
+  },
+  "schoenfeld-rh": {
+    "own_nd_occ": 24,
+    "own_nd_files": 23,
+    "cone_nd_occ": 24,
+    "cone_nd_files": 23,
+    "cone_nd_sources": [
+      "schoenfeld-rh"
+    ],
+    "cone_nd_sample": [
+      "schoenfeld-rh/Schoenfeld.Check.Pi(1)",
+      "schoenfeld-rh/Schoenfeld.Check.PsiTheta(2)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C00(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C01(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C02(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C03(1)"
+    ]
+  },
+  "shoup-grh": {
+    "own_nd_occ": 0,
+    "own_nd_files": 0,
+    "cone_nd_occ": 0,
+    "cone_nd_files": 0,
+    "cone_nd_sources": [],
+    "cone_nd_sample": []
+  },
+  "speiser-rh": {
+    "own_nd_occ": 2,
+    "own_nd_files": 1,
+    "cone_nd_occ": 2,
+    "cone_nd_files": 1,
+    "cone_nd_sources": [
+      "speiser-rh"
+    ],
+    "cone_nd_sample": [
+      "speiser-rh/Speiser.Band.Run(2)"
+    ]
+  },
+  "sun-prime-density-rh": {
+    "own_nd_occ": 3,
+    "own_nd_files": 1,
+    "cone_nd_occ": 27,
+    "cone_nd_files": 24,
+    "cone_nd_sources": [
+      "schoenfeld-rh",
+      "sun-prime-density-rh"
+    ],
+    "cone_nd_sample": [
+      "schoenfeld-rh/Schoenfeld.Check.Pi(1)",
+      "schoenfeld-rh/Schoenfeld.Check.PsiTheta(2)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C00(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C01(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C02(1)",
+      "schoenfeld-rh/Schoenfeld.PsiCert.Chunks.C03(1)"
+    ]
+  },
+  "weinberger-grh": {
+    "own_nd_occ": 21,
+    "own_nd_files": 21,
+    "cone_nd_occ": 21,
+    "cone_nd_files": 21,
+    "cone_nd_sources": [
+      "weinberger-grh"
+    ],
+    "cone_nd_sample": [
+      "weinberger-grh/Weinberger.ClassNumber.Compute.Chunk00(1)",
+      "weinberger-grh/Weinberger.ClassNumber.Compute.Chunk01(1)",
+      "weinberger-grh/Weinberger.ClassNumber.Compute.Chunk02(1)",
+      "weinberger-grh/Weinberger.ClassNumber.Compute.Chunk03(1)",
+      "weinberger-grh/Weinberger.ClassNumber.Compute.Chunk04(1)",
+      "weinberger-grh/Weinberger.ClassNumber.Compute.Chunk05(1)"
+    ]
+  }
+}

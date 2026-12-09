@@ -1,0 +1,39 @@
+{
+ "dims": {
+  "60": {
+   "rQ": 51,
+   "r2": 51,
+   "dimT": 0,
+   "ngens": 844
+  },
+  "132": {
+   "rQ": 111,
+   "r2": 110,
+   "dimT": 1,
+   "ngens": 1120
+  },
+  "220": {
+   "rQ": 179,
+   "r2": 177,
+   "dimT": 2,
+   "ngens": 1694
+  },
+  "330": {
+   "rQ": 289,
+   "r2": 288,
+   "dimT": 1,
+   "ngens": 3566
+  },
+  "660": {
+   "rQ": 579,
+   "r2": 576,
+   "dimT": 3,
+   "ngens": 8758
+  }
+ },
+ "rank_aug": 578,
+ "inherited_dim": 2,
+ "primitive_dim": 1,
+ "rank_after_u": 579,
+ "planted_caught": "5/5"
+}

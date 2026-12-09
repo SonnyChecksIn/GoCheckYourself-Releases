@@ -1,0 +1,767 @@
+{
+  "schema": "gcy-c3-target-receipts-v1",
+  "bundle_id": "gcy-c3-rh-trust-census-v1-r4.3",
+  "targets": {
+    "chiron-hecke-bridge": {
+      "target_id": "chiron-hecke-bridge",
+      "repo_key": "chiron-rh-lab-public",
+      "commit_sha": "7b292b7fa8e1142ecfe3011b4d3c39e682e8b0c2",
+      "tree_sha": "6a7a5c25d059518d29e159de092f65ed987304db",
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "trust_classification": "kernel-only",
+      "declarations": [
+        "HeckeBridge.hasSum_continuedLattice",
+        "HeckeBridge.hasSum_LFunction_int",
+        "HeckeBridge.hasSum_LFunction",
+        "HeckeBridge.LFunction_eq_tsum",
+        "HeckeBridge.differentiableAt_LFunction",
+        "HeckeBridge.eqOn_LFunction_of_differentiableOn",
+        "HeckeBridge.continuation_ne_zero_of_oai"
+      ],
+      "declaration_axioms": {
+        "HeckeBridge.hasSum_continuedLattice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HeckeBridge.hasSum_LFunction_int": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HeckeBridge.hasSum_LFunction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HeckeBridge.LFunction_eq_tsum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HeckeBridge.differentiableAt_LFunction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HeckeBridge.eqOn_LFunction_of_differentiableOn": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HeckeBridge.continuation_ne_zero_of_oai": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "statement_fingerprints": {
+        "HeckeBridge_tail": "03b8021e7e46e761ac20d7c6b539bfbb0300266a335a2202fb46dcaec4748675"
+      },
+      "dependencies": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "upstream_opaques": [],
+        "cone_stats": {
+          "total": 76690,
+          "ax": 3,
+          "op": 51,
+          "upstream_op": 0,
+          "sorryAx": 0,
+          "ofReduceBool": 0,
+          "trustCompiler": 0
+        }
+      },
+      "checkers": {
+        "lake_build": {
+          "exit_code": 0,
+          "jobs": 8929
+        },
+        "wrapper": {
+          "exit_code": 0
+        },
+        "leanchecker_lib": {
+          "exit_code": 0
+        },
+        "leanchecker_wrap": {
+          "exit_code": 0
+        },
+        "lean4export": {
+          "exit_code": 0,
+          "lines": 11450509,
+          "bytes": 615477062,
+          "sha256": "c7638b01cd2b5921e6bc320cd622f233faf329ac8b222365cb1a207898bfef35"
+        },
+        "nanoda_bin": {
+          "exit_code": 0,
+          "declarations_checked": 77475,
+          "planted_reject_exit_code": 1
+        },
+        "lean4lean_fresh": {
+          "exit_code": 0,
+          "declarations_checked": 784675,
+          "wall_s": 3303
+        }
+      },
+      "negative_control": {
+        "file": "work/lean/GcyHeckeNegControl.lean",
+        "positive_control_file": "work/lean/GcyHeckePosControl.lean",
+        "log_file": "work/logs/r32_controls.log",
+        "exit_code": 1,
+        "confounded": false,
+        "confounder_note": "Unconfounded single-hypothesis control (rebuilt from compiling GcyHeckePosControl.lean with open scoped Classical): positive exits 0 and removing only H fails solely on Tactic 'assumption' failed."
+      }
+    },
+    "sutherland-schoenfeld-rh-lean": {
+      "target_id": "sutherland-schoenfeld-rh-lean",
+      "repo_key": "sutherland-schoenfeld-rh-lean",
+      "commit_sha": "0e52d7b1a83fb548f6395546828a923a2e3d9627",
+      "tree_sha": "82a00a5359033c51e28ea3fade48f9dc02d85007",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "trust_classification": "kernel-only",
+      "declarations": [
+        "SchoenfeldRH.schoenfeldBoundStrict_of_riemannHypothesis",
+        "SchoenfeldRH.schoenfeldBound_of_riemannHypothesis",
+        "SchoenfeldRH.schoenfeldBound_iff_riemannHypothesis",
+        "SchoenfeldRH.schoenfeldBoundStrict_iff_riemannHypothesis",
+        "SchoenfeldRH.riemannHypothesis_of_schoenfeldBound",
+        "SchoenfeldRH.riemannHypothesis_of_schoenfeldBoundStrict"
+      ],
+      "declaration_axioms": {
+        "SchoenfeldRH.schoenfeldBoundStrict_of_riemannHypothesis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SchoenfeldRH.schoenfeldBound_of_riemannHypothesis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SchoenfeldRH.schoenfeldBound_iff_riemannHypothesis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SchoenfeldRH.schoenfeldBoundStrict_iff_riemannHypothesis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SchoenfeldRH.riemannHypothesis_of_schoenfeldBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SchoenfeldRH.riemannHypothesis_of_schoenfeldBoundStrict": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "statement_fingerprints": {
+        "Main": "24424339f8ab1b6d14880393738d74fe1b7ebe5f39e54554023dd3fd4281beaa",
+        "Converse": "123b536ca17fc31878a3f618cca12cc6452398a2d1d3f2953f36b5caf38027c6"
+      },
+      "dependencies": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "upstream_opaques": [],
+        "cone_stats": {
+          "total": 65422,
+          "ax": 3,
+          "op": 49,
+          "upstream_op": 0,
+          "sorryAx": 0,
+          "ofReduceBool": 0,
+          "trustCompiler": 0
+        }
+      },
+      "checkers": {
+        "lake_build": {
+          "exit_code": 0,
+          "jobs": 9136,
+          "wall_s": 4374
+        },
+        "wrapper": {
+          "exit_code": 0
+        },
+        "leanchecker_lib": {
+          "exit_code": 137,
+          "note": "OOM on full SchoenfeldRH"
+        },
+        "leanchecker_wrap": {
+          "exit_code": 0,
+          "note": "Checks query wrapper GcySuthWrapper only"
+        }
+      },
+      "negative_control": {
+        "file": "work/lean/GcySuthNegControl.lean",
+        "log_file": "work/logs/v435_master.log",
+        "exit_code": 1,
+        "confounded": false,
+        "confounder_note": "Unconfounded single-hypothesis control: fails solely on Tactic 'assumption' failed for missing RiemannHypothesis."
+      }
+    },
+    "chiron-rh-criteria-on-grh": {
+      "target_id": "chiron-rh-criteria-on-grh",
+      "repo_key": "chiron-rh-lab-rh-criteria-on-grh",
+      "commit_sha": "bace81eeddcf26c9928f1a969b6befb13f2a3b13",
+      "tree_sha": "63c07e13cc258695910e681d753d04e06bf9135e",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "trust_classification": "kernel-only",
+      "declarations": [
+        "riemannHypothesis",
+        "LeanClassics.FCRH.RiemannHypothesis.li_criterion_rhs",
+        "LeanClassics.FCRH.RiemannHypothesis.beurling_nyman_criterion_rhs",
+        "LeanClassics.FCRH.RiemannHypothesis.weil_positivity_criterion_rhs"
+      ],
+      "declaration_axioms": {
+        "riemannHypothesis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LeanClassics.FCRH.RiemannHypothesis.li_criterion_rhs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LeanClassics.FCRH.RiemannHypothesis.beurling_nyman_criterion_rhs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LeanClassics.FCRH.RiemannHypothesis.weil_positivity_criterion_rhs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "statement_fingerprints": {
+        "rh_criteria_on_grh": "cc3fe56854863953cace008ae140942a4f70914cb20cb05d43e27abd68d45986"
+      },
+      "dependencies": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "upstream_opaques": [],
+        "cone_stats": {
+          "total": 210386,
+          "ax": 3,
+          "op": 79,
+          "upstream_op": 0,
+          "sorryAx": 0,
+          "ofReduceBool": 0,
+          "trustCompiler": 0
+        }
+      },
+      "checkers": {
+        "lake_build": {
+          "exit_code": 0,
+          "jobs": 10012,
+          "wall_s": 6437
+        },
+        "wrapper": {
+          "exit_code": 0
+        },
+        "leanchecker_lib": {
+          "exit_code": 0
+        },
+        "leanchecker_wrap": {
+          "exit_code": 0
+        }
+      },
+      "negative_control": {
+        "file": "work/lean/GcyChironCriteriaNegControl.lean",
+        "positive_control_file": "work/lean/GcyChironCriteriaPosControl.lean",
+        "log_file": "work/logs/r32_controls.log",
+        "exit_code": 1,
+        "confounded": false,
+        "confounder_note": "Unconfounded single-hypothesis control (rebuilt from compiling GcyChironCriteriaPosControl.lean using LeanClassics.FCRH.RiemannHypothesis.lambda): positive exits 0 and removing only hRH fails solely on Tactic 'assumption' failed."
+      }
+    },
+    "chiron-robin-lagarias-on-grh": {
+      "target_id": "chiron-robin-lagarias-on-grh",
+      "repo_key": "chiron-rh-lab-robin-lagarias-on-grh",
+      "commit_sha": "8f7ca4866c4b0a8d0cdb53e0ccf6bad4dc00cd42",
+      "tree_sha": "06886974ffd802bb2aaad015d1bbdc4d66520c41",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "trust_classification": "kernel-only",
+      "declarations": [
+        "riemannHypothesis",
+        "LeanClassics.FCRH.RiemannHypothesis.robin_criterion_rhs",
+        "LeanClassics.FCRH.RiemannHypothesis.lagarias_criterion_rhs"
+      ],
+      "declaration_axioms": {
+        "riemannHypothesis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LeanClassics.FCRH.RiemannHypothesis.robin_criterion_rhs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LeanClassics.FCRH.RiemannHypothesis.lagarias_criterion_rhs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "statement_fingerprints": {
+        "robin_lagarias_on_grh": "fd0aeab7bf084fb81b5ca9e6f34754e709c16a947a80ba1efc6ded0845a7ae7f"
+      },
+      "dependencies": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "upstream_opaques": [
+          "Robin1984.ca5040EventsPackage"
+        ],
+        "cone_stats": {
+          "total": 213034,
+          "ax": 3,
+          "op": 80,
+          "upstream_op": 1,
+          "sorryAx": 0,
+          "ofReduceBool": 0,
+          "trustCompiler": 0
+        }
+      },
+      "checkers": {
+        "lake_build": {
+          "exit_code": 0,
+          "jobs": 10222,
+          "wall_s": 7954
+        },
+        "wrapper": {
+          "exit_code": 0
+        },
+        "leanchecker_lib": {
+          "exit_code": 0
+        },
+        "leanchecker_wrap": {
+          "exit_code": 0
+        }
+      },
+      "negative_control": {
+        "file": "work/lean/GcyChironRobinNegControl.lean",
+        "log_file": "work/logs/v435_master.log",
+        "exit_code": 1,
+        "confounded": false,
+        "confounder_note": "Unconfounded single-hypothesis control: fails solely on Tactic 'assumption' failed for missing RiemannHypothesis."
+      }
+    },
+    "senamakel-erdos-985": {
+      "target_id": "senamakel-erdos-985",
+      "repo_key": "senamakel-conjectures-lean",
+      "commit_sha": "f34a5482921096c7f0a7c40e43aca1dc21987635",
+      "tree_sha": "e2fc292ca3f3734df6f55a5a9b49fd7fb5687a5f",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "trust_classification": "kernel + compiler trust",
+      "declarations": [
+        "Erdos985.erdos_985_of_GRH"
+      ],
+      "declaration_axioms": {
+        "Erdos985.erdos_985_of_GRH": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Erdos985.Compute.chunk_ok_0._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_1._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_10._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_11._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_12._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_13._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_14._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_15._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_16._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_17._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_18._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_19._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_2._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_3._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_4._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_5._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_6._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_7._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_8._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_9._native.native_decide.ax_1_1"
+        ]
+      },
+      "statement_fingerprints": {
+        "erdos-985": "458c02647b4cadf14fb420a052ddb13aa3a4554562f833b3afe7c56d18b467b8"
+      },
+      "dependencies": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Erdos985.Compute.chunk_ok_0._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_1._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_10._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_11._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_12._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_13._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_14._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_15._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_16._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_17._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_18._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_19._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_2._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_3._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_4._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_5._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_6._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_7._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_8._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_9._native.native_decide.ax_1_1"
+        ],
+        "native_decide_axioms": [
+          "Erdos985.Compute.chunk_ok_0._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_1._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_10._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_11._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_12._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_13._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_14._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_15._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_16._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_17._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_18._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_19._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_2._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_3._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_4._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_5._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_6._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_7._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_8._native.native_decide.ax_1_1",
+          "Erdos985.Compute.chunk_ok_9._native.native_decide.ax_1_1"
+        ],
+        "upstream_opaques": []
+      },
+      "checkers": {
+        "lake_build": {
+          "exit_code": 0,
+          "jobs": 18458,
+          "wall_s": 3671,
+          "replay_wall_s": 3827
+        },
+        "axioms_check": {
+          "exit_code": 0
+        },
+        "leanchecker_lib": {
+          "exit_code": 137,
+          "note": "OOM on full Erdos985"
+        }
+      },
+      "negative_control": {
+        "file": "upstream/neg_control",
+        "log_file": "work/logs/v436_master.log",
+        "exit_code": 1,
+        "confounded": false,
+        "confounder_note": "NEG_RC=1 recorded in v436_master.log."
+      }
+    }
+  },
+  "census_fingerprints": {
+    "statements_extracted": {
+      "senamakel": {
+        "abelian-erh": "302d6b18be4654acfcc38559dc1f2c05295e26590c8626fabcb5d5428c7b948d",
+        "abundant-rh": "87a0b1707c64c38c652afcfc0415cf36e05d5a9e3a607d586ba6ae36d1274ff5",
+        "ankeny-grh": "5f4f2f5774a1156c2d850ebcae934a52fa509861d0c1e194c78d7599528f9e46",
+        "artin-grh": "1382e5c0714aefaedb12361421cd93107e31b3ac6d930b4a14649ffb10b1aef2",
+        "bach-corollaries-grh": "efc8f7ef655c9c264a8adad1e4d1b8bbd6f2016a1b0d1f3c0aeb22126c16d826",
+        "bach-sharp-grh": "89673bf9bb41bb1f02d75064805944bedbdf5dc3bb784e51b075ad7ca2faff07",
+        "bach-sorenson-grh": "f8615268d2f824dcb90de50f5a3f7e15f751a036b158076e1844f5a05f91f896",
+        "cookson-hills": "3c7d90375c87ab4eef0a13db0641f15fbcd77b43841ec539ae90f63feca10654",
+        "cramer-rh": "02367790ec70820941a40c792eb5708963ea164757e4d9b4990284c62edfd29d",
+        "density-rh": "c0fe599f2751c836ca8ca82bd71a6e06457fc3184fbd030c9fe1a480dc1ad66f",
+        "erdos-233": "0f23be20f80b09420c4b7e6b12a4e68dc9151b9e4e2f188885ca861dc3a8ab96",
+        "erdos-770": "b7bfebd88a5269440ae69ef1309efd68a0654aef9b6233761c6bbff5b10718cd",
+        "erdos-969": "3de97dae4faa7804f0cdb43af7b45db46ada7b5b2f9e183de3c3f91173ea2588",
+        "erdos-985": "37e8d6e58d1ff6489b6ad00035085febc15881fe5336013f7d42b5b38eb64105",
+        "gmu-binary-partitions": "ec7798cfee3adb830e4c38117273ee11e6ed7c365c9c378f257844f5e096a6cb",
+        "goldbach-average-rh": "db074bf185a8f113202f768eb947699101f20e4eeab16686b024e7b8b091e98a",
+        "goldbach-grh": "fe3e17b88e29ec1facbd8a91adc998353739e2b6820d77b69416dd8424e1cce1",
+        "grosswald-grh": "0ba60c313921c60a52b786fbbb7648014d5b208b828b9e3afdc61d4ecb84bd08",
+        "hajos-catlin": "fa8754e0ebfd56f97a873e4b5285c2f38a106d6eabc68f3598367bdb8ee7de8f",
+        "hironaka-fc": "a752915dd32c31dc8bad495ee10dcea373f6fb329a0dfe0ab111c0435a757726",
+        "implications": "93d34a97aecfec9a8b7fa5330c24bf8bc989243fac29e9c27e935fb0854cd9b1",
+        "legendre-exceptions-rh": "ccffc9843bffcc8702e9ce936ff77b42721e5a1ed6ded99797da8964a8796799",
+        "li-criterion-rh": "3027e43f6494a230159c64104305be3c3f02d37861978e04c1a8e95cec74b76e",
+        "lindelof-rh": "168df7fd1432a9f1e64704a14986b71350205f6da5f91349d541142429234eeb",
+        "littlewood-rh": "d1e8826737fd57cf971c35dfaa1c2f7d970837a91dd2419e5b6af3b80fde46ab",
+        "lls-grh": "0b8e1e5a4713a98330247510517493d65948a99af86927529316aec6a3c25328",
+        "mertens-rh": "817fa5412b82a1e717a770a41703438319db08a632fed2c64f710f824579da75",
+        "miller-grh": "3e527085cde3a035d60347dfe2d808fa57c770b8eaed12063700c2b1075b9964",
+        "mills-rh": "79024b06001e84479a679f63b8ae0198634bb57db034ee1b1276d7f7e30db98c",
+        "nicolas-rh": "69085ce13352cb8a7b3d627a1b358139afeabeb3912696a20cca831953462c08",
+        "polya-liouville": "621e988d542786aed19b4a919447cbacde3bcb6190776f57152e2d96c015e5fe",
+        "prime-powers-rh": "68e1776232ec6c4e267c42ff29cddfd12def4aa866c8f9f851a939108003dd85",
+        "primitive-root-sq-grh": "32f15c736f9ab094285564462298800c315f67f3ead319744003382093d9bff6",
+        "psi-grh": "b68ca4b75cc014c84bc49c6ffa98054728400597764504fa0224a0597c3c7867",
+        "ramanujan-rh": "d2f5d49a8c392ecd53c510066b75a7bcb64bfe8cdf6f68db8dae6665698880bc",
+        "robin-rh": "600b46da9507b2fa77dba317b372ccfb1421d91abe8be3b3bf72b02e73e2415a",
+        "schoenfeld-rh": "21a8876daa9b592524e9db8e536d2eb8bc89c2de3f4b65a0c77272c9816d83ac",
+        "shoup-grh": "6986d21cc783c147fd9f6d58bb4d635029f123f465174e13257938a0bb9b1ae6",
+        "speiser-rh": "1c82cda0903b326ee56769050f4b7026b62b1b9f92356487261705a93e171da6",
+        "sun-pi-inequalities": "6b3f309926dfaa3342b0085f9ccbc07c407413e32e532e4af0444a2deead9c52",
+        "sun-prime-density-rh": "95d93fa75885634bd77c684f71f0ced603a6d55c46f5236974aa6329d59a77d8",
+        "weinberger-grh": "379a59a546be006ad7026bee960b922910ecfe1e08c3a4a4cdaa9fe22f897960"
+      },
+      "sutherland": {
+        "Converse": "123b536ca17fc31878a3f618cca12cc6452398a2d1d3f2953f36b5caf38027c6",
+        "Defs": "78c93d8bc7da37bd495361318591648d4bee6837999b0f434492fade4d537258",
+        "Main": "24424339f8ab1b6d14880393738d74fe1b7ebe5f39e54554023dd3fd4281beaa",
+        "nonvendor_files": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763",
+        "nonvendor_lines": "e5046b612301590e119f7d242fcabb3c47d7d4f9dbf54dc5dabe2888283db9d5",
+        "vendor_files": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "vendor_lines": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      },
+      "chiron": {
+        "hecke_bridge_Bridge_tail": "03b8021e7e46e761ac20d7c6b539bfbb0300266a335a2202fb46dcaec4748675",
+        "rests_on_grh_Basic": "b4c087f79787a873b329a2bbaaeeafc143b57f3412c13694c934111a9f7e5643",
+        "rests_on_grh_GRHSide": "321cd7b1195db0a97f25b7b136967b238eb393be9a004323f45b0bd9e57edc20",
+        "rests_on_grh_pkgs": "10079340b63638e557ffc275065cbe6d48fcb71ebf61830db6412245b44bf3dc",
+        "rests_on_grh_robin": "7c9883f75b650e686209ec8d97e5e1c922e28f98993838ce21c73926c2d8b5a4",
+        "rh_criteria_on_grh": "cc3fe56854863953cace008ae140942a4f70914cb20cb05d43e27abd68d45986",
+        "robin_lagarias_on_grh": "fd0aeab7bf084fb81b5ca9e6f34754e709c16a947a80ba1efc6ded0845a7ae7f"
+      }
+    },
+    "static_pins": {
+      "chatandbuild-conjectures": "bf31e2b4b3b709dde99c8423e8c056c7f3fcce55ddce86ff6c8f30254922666d",
+      "chiron-rh-lab-public": "fcfc615476957ca6741966b3f6eb3aa0ec801f856c24cb170208206dd9defd31",
+      "chiron-rh-lab-rh-criteria-on-grh": "de86f9296a8c9ee5d54d11f6884b04ebf6a4d9168a2c44dad1ce478bb75979c9",
+      "chiron-rh-lab-robin-lagarias-on-grh": "75b5a3c9f79eafe3ea5a99727b2716004b3535157beefa53213668ac7e7f0420",
+      "senamakel-conjectures-lean": "a1aa13ecc32842fb4969a53ede322798f53de4c87a25134910ad916d4de866d7",
+      "sutherland-schoenfeld-rh-lean": "f49b5e78191751056f361900dda0156f1ad5dd04c7cb4aa87744c0c833094ac5"
+    },
+    "senamakel_subprojects": {
+      "abelian-erh": "d0fa7e1612950b766f30f2490de8c2e446a05221213a3aa1bef2b2ad4ec9ede9",
+      "abundant-rh": "3d657e4c47971bf1f9f98fa3e5969a40cfb18ff7842ba8aae76ed365fd7cd11b",
+      "ankeny-grh": "df0fd397cce7c54b052db612688d18147a3c546d46aa1378643ba92f09f4ca60",
+      "artin-grh": "ec3193c440e1f5a2c08861bb78cf01159d23847f34db211095246df2bbb7a731",
+      "bach-corollaries-grh": "0f0e5aeb93aa6e010abca867b9a5aed8cac437fac473cae3ed743eff220be2e7",
+      "bach-sharp-grh": "b915136052628dcc52097827149d1e73b1928620fe12f819f95a0ce6837adfbe",
+      "bach-sorenson-grh": "538f5e53c1000bfe09b8931b6079584566dbe90dfee3ac2714b864bcdb3fd459",
+      "cookson-hills": "45ae66b08af3d42e6f461d2b80e2c37609557b277edd94cf958fb6bd6e1210ff",
+      "cramer-rh": "21114491ba2de01b55ab44a8a0fd462c0b44f62e696fe3458b3e030bdccb7c56",
+      "density-rh": "7d7fc4502830ad85c7957c435f60b3721544271d472b9afd67d6185c55a2c411",
+      "erdos-233": "d1867b8f2c9f72de4fec33f9534d20cffa26c8cfba6afe0868f8d640881172a8",
+      "erdos-770": "15cd7af6c7ed77a1c12cdc39323b823ca95c21c48c7b8fd4df74501cb697ba3d",
+      "erdos-969": "6304d75614eb859cef04ebc27e0bd7bf25f4c0e7b8a3ac5c21125fe9527ceb44",
+      "erdos-985": "b27da8c096dba9f0a26212d57a1bcde3ad0ad3e112e14dc9621c62810ee23917",
+      "gmu-binary-partitions": "c105a7c9d1019f452d323cf29370ed055ca01c934529c797f8dbf6727df8c8e9",
+      "goldbach-average-rh": "35b587bc9c226365b00e47a0df2a39da309c9c503a9958ae85d521c2c329bf90",
+      "goldbach-grh": "0b4078cded230cb77058cfea00d87408f7619cb4769fe3fc55120d12be44ece6",
+      "grosswald-grh": "4af07af4f596cafcaab1fe5f8a9746e1e7e88b85767be079f77f613e4700cc57",
+      "hajos-catlin": "4daea74949b1515f8624c50522080dc93707da6b542b0b883c4d9e870c2bbe9a",
+      "hironaka-fc": "8b7dacf82e6d20c341a35c7c354abcb817f09a5d6c54a5fbdbc9a01356d5dfb9",
+      "implications": "5c6b04a4abd26ef47fe108358b4d14d3fd50ea98d33562b4c97328b10771c084",
+      "legendre-exceptions-rh": "b051c83e62dac424be7d72da1d91ae535b27fe24aa39d4e4bc401120a3d3ae4d",
+      "li-criterion-rh": "a664b8e83af37cffda2143d4912625267aa12111ac837da99e8f0d7b743a310d",
+      "lindelof-rh": "4e9d2412f6e4ff217dd1b933dafb44246c4ae9945a0fc2af42411916c10aa25b",
+      "littlewood-rh": "0534260fbef462f9183d99c4ab34bcc2b09a14dd427c40484d8da6bbe77e40e4",
+      "lls-grh": "daabc1efeece5dc02a7638dace1ad820d919f552d50f0efb26adae7a3b345d39",
+      "mertens-rh": "3b37a2faa37f7b7ad232be0b34e5b4469379adb0809e28f31408df0f25479ba2",
+      "miller-grh": "6d5ef476105b966127a7edd5422d302242704bf402d09420eeb0fed60e85a6ff",
+      "mills-rh": "3a7c92ee4a8c65aea975d5a7f1e238d013e6a70c6f642ad996ad700402afe732",
+      "nicolas-rh": "8f7e2e3933931e1ce3ad16fd3dec68e2d78b8d406091693e801510ff65cc4288",
+      "polya-liouville": "fa6d073882c561df8dbbaa6d5704f930327dc85260130941914a40e1b95b8e9f",
+      "prime-powers-rh": "afaa7934fb0cb1c8ae3dbe3c3abefa77a4ab1b01e9e6236819568f55f4321958",
+      "primitive-root-sq-grh": "426c6d42430532b5197b7d936b87c40f8b9903c9f336ac9d77130ef86bc64e00",
+      "psi-grh": "744aa724b2fb3e83b6f50782461bbf3c9b4efe77f17a944b5c06c10a863c9b86",
+      "ramanujan-rh": "1e9f7ea0658b83932b7b3a050812f104f91c85feb9964d2f3bad5a41151be91d",
+      "robin-rh": "5a77eb3f190e924907aebaacd42a3d719e7706fc48a22937500266f88fb671bf",
+      "schoenfeld-rh": "1a9aa8db32e0cb4df9dff67d271af7bcf7c65cf6f67b0d7665536d2b9f839668",
+      "shoup-grh": "4092a15fa3c50360f5388c788002e409b6a57da8dd074cc9f107149dc4661360",
+      "speiser-rh": "af683c108ea85c45c70bea29bb29fa20d0ca4976cc0ad4407e8aa20194e8d396",
+      "sun-pi-inequalities": "51251ea79cc109eff62e3809e7f57fb6a0214cbe303c00e6f3d7eb33220d4902",
+      "sun-prime-density-rh": "8ef39b428b0d5075bb560d896fd7f9f10af953986c108c19413268f3a6a0793d",
+      "weinberger-grh": "ff78006fc7175c93db8035f5d2944b2afa457e9f1afa9fc0d75ef95530fc4e29"
+    },
+    "senamakel_nd_cones": {
+      "abelian-erh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "abundant-rh": "778013ec7d5993281290641b9264437225880dabe06f3c8712caec7270d055cf",
+      "ankeny-grh": "a1981439e3306ace3d9efa5aa4d7fe5f67faa619e0ceafcbc3dc486afc6226f4",
+      "artin-grh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "bach-corollaries-grh": "9dd8fd6722920c5d2db5619dbab12bf7a714407538b21da0c23e17fb1d4a766d",
+      "bach-sharp-grh": "51a3ade2c3c23724f82c4d849da20dc25de44fceb0f95b015a9c13523b98d30e",
+      "bach-sorenson-grh": "a6f2114d7225110eb0be6dbbe3cc6333daa0909a8ceaf0a75d5511e2e452c0b6",
+      "cramer-rh": "3900651b084cea3928f03f6b9360375e6fb9cd7b1b7fa520600dd7a03dec5c53",
+      "density-rh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "erdos-233": "60487832a3f5ffbe48c515fe7da02baa051b996ab6bced3374cbfc4cbc9f7df8",
+      "erdos-770": "0fdb359a564e827431925c6fedd6b227082d0ddf0fd6cd25cce79bdd8e5cbc13",
+      "erdos-969": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "erdos-985": "95cf2f7c446338eb6e5899358154edb27280dfb124190e8805d0cb986dde4870",
+      "goldbach-average-rh": "60487832a3f5ffbe48c515fe7da02baa051b996ab6bced3374cbfc4cbc9f7df8",
+      "goldbach-grh": "405375d73918ee8a3a618c2ecf6db5cfc9414ec946ebe2c980f24eac9a18afe8",
+      "grosswald-grh": "0bfdbda99015980453cf7d443df7eb94e481721d856fb069bf97cd67ca66e142",
+      "hironaka-fc": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "legendre-exceptions-rh": "60487832a3f5ffbe48c515fe7da02baa051b996ab6bced3374cbfc4cbc9f7df8",
+      "li-criterion-rh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "lindelof-rh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "littlewood-rh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "lls-grh": "628c586e076291c451a3b08241edc28155e5da68128f2f7ecc49ea7ebbfd343f",
+      "mertens-rh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "miller-grh": "9a5092b7d3ff01db88e03b967d8d120079066d57623095266bfef083ab7ce245",
+      "mills-rh": "6f1fbf6f35c536e5d326dca317901f6cd368bde412c6339ab1e0cbf9c38e6c0a",
+      "nicolas-rh": "fe36edc46e105b6ee98f2c1ef4cec69df4d8df478e0b59ac8c76f28240334032",
+      "prime-powers-rh": "6f1fbf6f35c536e5d326dca317901f6cd368bde412c6339ab1e0cbf9c38e6c0a",
+      "primitive-root-sq-grh": "53e8534c606b13bf7f085f6b4889e45f0fbf43e12e1f446255e4ddb73333e86f",
+      "psi-grh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "ramanujan-rh": "6f1fbf6f35c536e5d326dca317901f6cd368bde412c6339ab1e0cbf9c38e6c0a",
+      "robin-rh": "34d759808113b645c962fbbfe602ba4d0fb4e6d7822d22a6e634f5d6636d3b45",
+      "schoenfeld-rh": "fc8718fe65669ec343a9846fd853288cbd8dcdac21d2315783a3793e91a6f6be",
+      "shoup-grh": "92bd4f905488bc8aa77b79b1c14b6874d6c872944a53f930dfa1a742b381cf77",
+      "speiser-rh": "ec553fd723e325c59bb02b5e44bf81b202b3b40b57a09b2a2470ae1209e90f5d",
+      "sun-prime-density-rh": "580337d18f6a31da7705451f56361f8d9f428780839916f65501fca0d11b8903",
+      "weinberger-grh": "2074253b00b42b76bc961ad4f85cc2023f13597290baa38f8dcda05428f0683f"
+    },
+    "senamakel_axiom_notes": {
+      "abelian-erh": "ce9f901b0d4f28f9bc2015dd407baa4b507420e41c208651e6a2909406906e40",
+      "abundant-rh": "a5245c2a4949359dbd1cae47b22ae550578b5ea2738bb479313ef5c3065dbeba",
+      "ankeny-grh": "25c77b5c519b0629b0e300ddc754294a33b5929da4b3bd4a888e68a3e247ed38",
+      "artin-grh": "1124a85f50b54f52a26ce31b6d828082d75ba720f77a55785cdf0e39ccf6afa4",
+      "bach-corollaries-grh": "d3f4802cb6a2d589f23383f671c59998abdb126d4ffcc20f92eee84ef3ee3142",
+      "bach-sharp-grh": "366cd514dfd4fa5953505b4a372040b8cd1599ebbb4f20c2aeaf4811b0d177c7",
+      "bach-sorenson-grh": "50f1bf33bf46ec08a8e31053456789eb1ef38df63229cf09c29201c0c618b7d9",
+      "cookson-hills": "f3ed0ba7ba52322633197b885970ef4f56f8f75a1d6ac95af4ddc1a7ebb3c777",
+      "cramer-rh": "937c086622aebe2ba8280dced080014c58b95b5bbee99daad38f5bff035b127c",
+      "density-rh": "3b468652a6bf4f08ed4f6b7af29de6b174cf26add2c62b4b52a1ec6aa0ee56f8",
+      "erdos-233": "adea06c14dd780f230198d0814009717b0497cb2479f0a0aa2c9debfd41492a4",
+      "erdos-770": "9a82e23b16cff602949bc43f1aa4ae54e72cd1d00728818e715df37ae737f654",
+      "erdos-969": "3fe49c31fb43997651cde60918a9403c3802319dd72029e6f8a8d90761d9fe08",
+      "erdos-985": "b7774e1282367af2e3df8e8e44089e904aceaadf02cd79f0a544fcaa9764fcfb",
+      "gmu-binary-partitions": "71b93b0c7e07cf2e74e361f9bea27b6f84bc80a91f6dec4f5b9c487cf932309d",
+      "goldbach-average-rh": "a019256c97324719b9a387589bed389146740590e87510eee2b22ae41578b7b4",
+      "goldbach-grh": "30f954196493bcbe1d0065b65c0e00f93203ba3550b3ad755274bd5d38abbc8a",
+      "grosswald-grh": "4bbc16b0036b534864eae26d2f2516741d4f6aa0017e40e0a41c57165dce05ed",
+      "hajos-catlin": "55d58ea949b49627b6fd6fc8c0a56e7d47578e861c67f12e2424537afa0e5ab2",
+      "hironaka-fc": "bd96508cd788805bf8e72f3427002be434ef6535748bc655dbb31d90d672d46f",
+      "implications": "8d345bddbb9c18622856bc1293746d4ab58157dbed7f411937a989645fd8728b",
+      "legendre-exceptions-rh": "82c7f44107d597b7059821aa4601782e2b4d5e8c8087102d8ffc061f741e57f0",
+      "li-criterion-rh": "0641ca3e4342611783c385855c6881421b55f5fdd3990ff0de180c6509fd0450",
+      "lindelof-rh": "304b87628efdfcd32ce043d6ee14b4dfc25ca4478eee195162baaeb8d2da41f6",
+      "littlewood-rh": "b0f4e986bb7555db6784f46754322579813296f78ed0bfebeba5820876b4deeb",
+      "lls-grh": "bdf389d399eab9668e472f65591bd9955c6d532fa4f468d8fcb6d3582142d22d",
+      "mertens-rh": "60c8dc7ded377a92a34b3be51103c5fcea7ebf56d8deb4bace5f0ccfd9b471dd",
+      "miller-grh": "770aa95c39a9c546d4ca473a525c5c2d59b6aa558a91f129fc92b8356441900c",
+      "mills-rh": "c2dea30235bdea3d293d8e5c00eff08f61f0040a57472acf8f9359e34f2a30cd",
+      "nicolas-rh": "21a6abdb9d4995af9040e4be7d9cf28f6c808fab3e5786503b0965890cdabdfd",
+      "polya-liouville": "70485b65515f1945a97d43ed9b4d0c0a777a2a507cf2015a62f92eeeade3b86f",
+      "prime-powers-rh": "8a9532c72b89d708eeac855cc03531a629f23c1df8c7aba71f4dd4a0b6000931",
+      "primitive-root-sq-grh": "abaa29e890807d52df9251aa495662c64e03f99c62daefb856a6b11714d1dee5",
+      "psi-grh": "4444f97499cbd6d1656789f3603724aadd0699fba5c3c467096be3a5415651f7",
+      "ramanujan-rh": "45a658ebc0f3301afb75048fe4062d0dd47b7e0f793cb4ea65163516801fb2a4",
+      "robin-rh": "d8e188476c2828866d7e001c7b7bc1dfa295e642a2a1a506a705f3dbcfef1068",
+      "schoenfeld-rh": "3e39166896a8914164eaa5d873d15d261c712e07b70d29cdaeda85cc5794ef1e",
+      "shoup-grh": "68360fc5941ba06e665819cec2846253fea1453d29662d06233a10c2c735147d",
+      "speiser-rh": "44fb5bd8b2092b092b1b5f8d1f2efa376c6f39bef5f541fe53ca009586ce9fff",
+      "sun-pi-inequalities": "76b176bd5bcfa3d3b040413ab15951e3c82634b0fcdb44dfd3a5b2dcfd66ac2c",
+      "sun-prime-density-rh": "0026534a52a859b8cb0c266a3cde4025a0255b5622846d0639d6f4c0870870af",
+      "weinberger-grh": "a1df69b2a027b29e423f3bdc9d656f5c0128e9b7c370fac7e88704acc06c2e48"
+    },
+    "source_facts": {
+      "chatandbuild_submodules": "9f8aaa50941d085fdaef8de45e256698104a568e837065727676f5462861cb5b",
+      "chiron_public_problems": "27f24ab2154afd7efc46a8a445b27ccdc1f5374979f5c7487179b61f420b7a25",
+      "chiron_theorems": "fed9b4e8497a995c49f4340b6b1b897bffe241fbd7b0b097ee93dbfb4069f132",
+      "senamakel_categories": "48dc141997d16a6dbb9b82b202263dc329d67033d63e3efd0df57c6edcae2f9c",
+      "senamakel_schoenfeld_manifest": "1b574f557ff94d331452357bc0a5701465dbaaa619e001536bc0238b7b19ca74",
+      "sutherland_breakdown": "42b2919d05e401e715eaed304e296cb204a2c33df3cb0d9f42215b479a93db15"
+    },
+    "ledger_rows": {
+      "chiron-hecke-bridge": "e0cb2c28b329dd9d1acb06328e7289ea3b8f631cb1b86a17180a71f7da000b7d",
+      "chiron-rests-on-grh-monorepo": "803f3320ea04e54337b758e263655075b41655e803b6eed32ea7913f82e1edf9",
+      "chiron-rh-criteria-on-grh": "1a463196bc6b17431db643e6fb019140883b3e906f592ebed6f963556927b2a4",
+      "chiron-robin-lagarias-on-grh": "fd211a3c9bbd2aaef1ed794eb77ef3103277f6282f5c3987766542e0074b074f",
+      "senamakel-abelian-erh": "7068f3cd0df18963359687a6d7455bfdb3c3914acdaa63d665bad2ca24a00ea8",
+      "senamakel-abundant-rh": "3d324a739fc204b4e750f53dd5a21b3139877f85b337e65805f3302e6478671e",
+      "senamakel-ankeny-grh": "2b95b74f99635a7f2d4837d7bf76f1239a7d0b584be8bf1dda9e19009417c51d",
+      "senamakel-artin-grh": "e327f7b55e0918cf215cc24c3359ef0f65e59b4acfb93cb5bc12ecd9b1b46d47",
+      "senamakel-bach-corollaries-grh": "4e9ba522481b4bb02267533659ceca997a492a4bb05e91840e91c13ffc74428a",
+      "senamakel-bach-sharp-grh": "658ee41fcea0efb16d3d81e836f298df163102c016c4584cfe42d20fe3a0f7f8",
+      "senamakel-bach-sorenson-grh": "32898f31ce6800881d822463f1b5dd36da518e81990816df8dc0f799da725258",
+      "senamakel-cramer-rh": "1ade1c56004719a2bbf8c5edc33695d2cf35fb73427d4a7c2ad2d1ea111becf7",
+      "senamakel-density-rh": "33127e91bb90d279f45f5003162e270fb9fc5b787a0d6b28eaf94d7f9eee0dfe",
+      "senamakel-erdos-233": "cde2a20b6ee41bccdc3bb29a55f5f159314ff2bf3d3bcf75a947880b4c074b55",
+      "senamakel-erdos-770": "ea7756ba9f424e7bb51d90075a8c81688ad30c5086023f0294464a741cb1b5fb",
+      "senamakel-erdos-969": "a8de42554a44a714d4922ee74a3f6b7c657677b073b0a836bc6d2d5f6d29219f",
+      "senamakel-erdos-985": "9ae57b8a9b0e2ea52d9536d5b8273a1caef57452d6de05fb82a1a48a496f732c",
+      "senamakel-goldbach-average-rh": "a6cebd9fac4ae15d1a5b0b070bf98c34eff3d510c262503b988b0cee5db02a17",
+      "senamakel-goldbach-grh": "036ef3b9d4b5937440f4b0402a794969ad3a2d33dacc1cc759993f17f1150039",
+      "senamakel-grosswald-grh": "dc36814f2003d03f9ab42d8ca142c9b5709471695a2154f62886aaee01bd5c61",
+      "senamakel-legendre-exceptions-rh": "3e66ce1a9618593ea170b90023500c8fd868b2f4bbd27aa0f6e73397bbd0c66c",
+      "senamakel-li-criterion-rh": "a4a5fb4f9ec21e6ff7c82ddedc14d717544027678af60338c2ce8fb375a3784b",
+      "senamakel-lindelof-rh": "afbbf7c86db6cbabbbc9c2072cf355688c73f2b680a24c848c4f75cb24d182d7",
+      "senamakel-littlewood-rh": "3101ff87540ec3af15662025355a62445bd1c53dd338d6e80afac7bc8ac7f042",
+      "senamakel-lls-grh": "8faf1f74fd6d39e80ddf46cab7555e3b5537dd771396b6a4aeb932f2ff199242",
+      "senamakel-mertens-rh": "782a69d4700a6d10f4aecc7eb01d58a74d325eaaf1722a87a949e2805a58761d",
+      "senamakel-miller-grh": "838907d2e09147ece8248f424116142eac827d3fed7bdc41343c8bd20c085ff7",
+      "senamakel-mills-rh": "d6113baf3cd340274798a5e2cedd0533ebe7ba9af87fe72d92ca5092dbdbb949",
+      "senamakel-nicolas-rh": "604eacdcdd098e40491f13da887a3c2e7991fd3f4f071504bb81fc4456f32ac5",
+      "senamakel-prime-powers-rh": "62ca0fee0251bef9f5090113025f153e78f540fd040a11ea6433ba0536b90c32",
+      "senamakel-primitive-root-sq-grh": "cd0172b5e2cebc4701b07cca2f0291597bc0bb5b3f90fb1b9fd217565e9b8442",
+      "senamakel-psi-grh": "b7cf8bc0437e4c0980409fc4fcad74408c1f2f79f711f7b16a83f04b05b29035",
+      "senamakel-ramanujan-rh": "f80c191d2d977c769e5ffc246b66ba2c69888484d5a46c9fc71a610e771d0453",
+      "senamakel-robin-rh": "d04a01951dae6dd2b3e89050965a9115de4c9c40c18c008d2f99a34edcb2f348",
+      "senamakel-schoenfeld-rh": "d96d52e9b4011d8866d2c0814d934f9b0b9ae3e91c35c4de47e1ad536999e3b6",
+      "senamakel-shoup-grh": "6bcf4d88dbbae2853e0694da0b8974f0431ce325ab6b464c686fa76811b9850a",
+      "senamakel-speiser-rh": "cf91acaac7974ec9562dceb88bf56e28f92f4f4b8b492ec6701c7a36a29d8b88",
+      "senamakel-sun-prime-density-rh": "2a2a9a5f2a9db8d5f6d25133e5771a2371c275978ad11553f9a62b11859d5d67",
+      "senamakel-weinberger-grh": "87d55a1d80988d2c40cc3c3c34f8889d4d2255ca663bbfbb5a999c57f2d354bf",
+      "sutherland-schoenfeld-rh-lean": "e9dd2eee59c61ac05a7a54322a9481eb1ed8cdfd3bad41960bcdb487278f5edf"
+    },
+    "ledger_sections": {
+      "chatandbuild_submodules": "9f8aaa50941d085fdaef8de45e256698104a568e837065727676f5462861cb5b",
+      "chiron_criteria_v435_replay": "dfd2ae5e4be1d6f78f74b2b800794cdc341d470f406766a7aa87fe6067d178d4",
+      "chiron_robin_v435_replay": "0075ec3a95cece8897941aa5d79777804b0a8a250bcfa91bbad97c87e123baf5",
+      "generated_from": "ddef0c507104b0440ae581fa48b91c014c37e1c70d0feca03c6ec8f048e6ed1a",
+      "hecke_bridge_replay": "0bd1f2ba8802ea1460ab9fa2a384c3d1ae0163feacad63fafa944a2f8d06271d",
+      "pins": "680e56f4465c4e272fc888af9444addd4a1addcf27adf7f66244d2db7a3125ac",
+      "senamakel_native_decide_breakdown": "32c9d18779c9b9e5c7b85c87a059fbce3693ef447fe3b006015af3c2400ef9eb",
+      "senamakel_non_rh_grh_subprojects": "2ef4c869e1c76b933e621a595e097cd7595c0b6d6b77dc2c2732e63368240a68",
+      "senamakel_v436_replays": "5a079b16539cb408e99f083adadb8cc605c36e65d091245ca1c897303b3035d6",
+      "sutherland_v435_replay": "679be451ab5da246d630a11313e503a9c37dcc5a471457a9542a4dc28ee121c7"
+    },
+    "claims_sections": {
+      "doc_coverage": "f03a6dfd42c4b38f9bb378aadce4562776f3d407fca9762146a93d5a68105027",
+      "generated_blocks": "c863b934d69f383ea46a2b80f3e984b57015f03c422756ceb540ed843b499942",
+      "lean": "6da4d7c37fa9644c97775de4b47c346150c40e5a39507972285b5b0570477b63",
+      "non_claim_allowlist": "bdbbd46f80e10792843307fe618c4023b499733466074bb7bf27d53d579d73ef",
+      "receipts": "0aff953ca66efc66d4fca2f84226ea3f10e3a62b99a60227b51c08237cdcd998",
+      "required_files": "bca26a24e7fb419f26c9ddbcc8732bc9c05131f9d8838548f5e40cb1078bb443"
+    },
+    "claims_by_id": {
+      "C3-CHIRON-CRITERIA-FORMAL": "5bcd2da9bd36ca8b6b6360153d6d517e3918436194743c44be6b0a1eea5a0b33",
+      "C3-CHIRON-CRITERIA-RECEIPTS": "3c8fddecfbac340aacbd354284b0d0e56c63329cde4ea00a4ebdb563cc92699f",
+      "C3-CHIRON-ROBIN-FORMAL": "e040c4bfc8308436367ddf855bebca39e74141e7099f6743b87014726778b9c8",
+      "C3-CHIRON-ROBIN-RECEIPTS": "2bf75e967d73b751978800079e1bc9ae2f3cc62d07b640aeb820936b6302fbe6",
+      "C3-CLAY-CONTEXT": "10ed3b1df8924e5863b151179a85ac0eab24d5533af58039301794e7df4381a9",
+      "C3-ERDOS-985": "dd46a13689f7ef70d75440a0c88880c8e0a995aaf0f5d12269b53013e7ae09ec",
+      "C3-HECKE-BRIDGE-FORMAL": "e4b34e75eb476d41d36fee7326e13b17af028dd61cdaaa00a0c0dc6f7336ca1a",
+      "C3-HECKE-BRIDGE-RECEIPTS": "8a2a1e1dd2505e2a30fe55a3df5f1995186e1ecc6800ed4aad841f5b279f011f",
+      "C3-HYPOTHESIS-FRAMING": "a6c0f1f9972b714de4d77ffe4c4f46e3b36749b0291dfba6c846ef1086374442",
+      "C3-LITERATURE-SCOPE": "69ceaf15723e142c152fcbf201f38b740cd47c9406ddef585280eac8b2881d89",
+      "C3-OPEN-BOUNDARIES": "fe41e00cdfa419fadbac71c4fe91d308eb2041ddad383564c4063b10a29948a4",
+      "C3-SCHOENFELD-SUTHERLAND-FORMAL": "5ca69cafc25f483cf07ef5d0a75063a0798423ba7cda80e7a15fc4bc61bfff8b",
+      "C3-SCHOENFELD-SUTHERLAND-RECEIPTS": "2a570211ba8a80bb1f6aa992de2b978f5d1be063f1b520c5104c6b06fd928066",
+      "C3-SENAMAKEL-STATIC": "a03e57e4d24d7fc7426f72feea5747d968db9be9be0fac2aa52f8373df444de7"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+=== V4.36.0 SENAMAKEL CLEAN-ROOM REPLAYS START 2026-12-06T05:34:17Z ===
+SENA_LEAN_VERSION=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== Building base erdos-985 + Mathlib cache ===
+ERDOS985_BUILD_RC=0 WALL_S=3671
+✔ [18450/18458] Built Erdos985.Analytic.Principal.Identity (6.9s)
+✔ [18452/18458] Built Erdos985.Analytic.Principal (10s)
+⚠ [18454/18458] Built Erdos985.Main (6.2s)
+warning: Erdos985/Main.lean:19:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos985/Main.lean:21:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [18456/18458] Built Erdos985 (5.1s)
+Build completed successfully (18458 jobs).
+=== Replaying erdos-985 (Erdos985) ===
+RESULT sub=erdos-985 BUILD_RC=0 (1796542770-1796538943=3827s) AXIOMS_RC=0 NEG_RC=1 LEANCHK_RC=137
+'Erdos985.erdos_985_of_GRH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos985.Compute.chunk_ok_0._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_1._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_10._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_11._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_12._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_13._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_14._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_15._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_16._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_17._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_18._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_19._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_2._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_3._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_4._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_5._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_6._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_7._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_8._native.native_decide.ax_1_1,
+ Erdos985.Compute.chunk_ok_9._native.native_decide.ax_1_1]
+=== Replaying li-criterion-rh (LiCriterion) ===
+RESULT sub=li-criterion-rh BUILD_RC=124 (1796544386-1796543532=854s) AXIOMS_RC=1 NEG_RC=1 LEANCHK_RC=1
+GcyAudit.lean:1:0: error: unknown module prefix 'LiCriterion'
+
+No directory 'LiCriterion' or file 'LiCriterion.olean' in the search path entries:
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/Cli/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/batteries/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/Qq/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/aesop/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/proofwidgets/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/importGraph/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/plausible/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/packages/mathlib/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/erdos-985/.lake/build/lib/lean
+<WSL_WORK>/gcy-c3-rh/senamakel_v436/conjectures/li-criterion-rh/.lake/build/lib/lean
+<ELAN_HOME>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+<ELAN_HOME>/toolchains/leanprover--lean4---v4.36.0/lib/lean
+=== Replaying lindelof-rh (Lindelof) ===

@@ -1,0 +1,600 @@
+{
+  "abelian-erh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'AbelianERH.cyclotomicERH_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'AbelianERH.cyclotomic_extendedRiemannHypothesis_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'AbelianERH.extendedRiemannHypothesis_of_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'AbelianERH.dedekindZeta_eq_mul_prod' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'AbelianERH.LSeries_eq_exp_logLCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'AbelianERH.coeffIdentity_cyclotomic' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "abundant-rh": {
+    "own_nd": 1,
+    "cone_nd": 627,
+    "cone_sources": [
+      "abundant-rh",
+      "nicolas-rh",
+      "robin-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Abundant.solePlanat_of_nicolas' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Abundant.solePlanat_of_RH' depends on axioms: [propext,",
+      "Nicolas.Check.loop_ok._native.native_decide.ax_1_1]",
+      "'Abundant.exists_mul_robinRatio_gt' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Abundant.extremelyAbundantInfinite_of_robin_of_nicolas' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Abundant.extremelyAbundantInfinite_of_RH' depends on axioms: [propext,"
+    ]
+  },
+  "ankeny-grh": {
+    "own_nd": 8,
+    "cone_nd": 8,
+    "cone_sources": [
+      "ankeny-grh"
+    ],
+    "readme_axiom_notes": [
+      "--  Ankeny.chunk_ok_0._native.native_decide.ax_1_1, \u2026, Ankeny.chunk_ok_7._native.native_decide.ax_1_1]",
+      "| `bach_unconditional` | `Ankeny.BachSubgroupBound (21 / 5)` | standard three + 8 `native_decide` |",
+      "| `leastNonresidue_unconditional` | `Ankeny.LeastNonresidueBound (21 / 5)` | standard three + 8 `native_decide` |",
+      "Checked 2026-11-24 with `scripts/check-unconditional.sh` against riemann-hypothesis `507a75d91d`: the build succeeded and `#print axioms` of both theorems printed exactly the standard three plus the 8 `native_decide` axioms (no `sorryAx`). The run took about 18 min wall, dominated by importing riemann-hypothesis."
+    ]
+  },
+  "artin-grh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "so `HooleyHypothesis a` is the only hypothesis left, and the axioms are the standard three.",
+      "'ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i_of_continuation' depends on axioms: [propext,",
+      "'Artin.artin_of_effectiveKummerChebotarev' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Artin.Analytic.effectiveKummerChebotarev_of_hooley_of_continuation' depends on axioms: [propext,",
+      "'Artin.Analytic.psiKBound_of_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Artin.Analytic.dedekindContinuation_of_weakFEPair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "bach-corollaries-grh": {
+    "own_nd": 0,
+    "cone_nd": 15,
+    "cone_sources": [
+      "lls-grh"
+    ],
+    "readme_axiom_notes": [
+      "'BachCorollaries.generators_of_bach' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BachCorollaries.eulerLiars_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BachCorollaries.solovayStrassen_of_bach' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BachCorollaries.prime_iff_euler_of_bach' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BachCorollaries.jacobiCalc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BachCorollaries.solovayStrassenTest_iff_prime' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "bach-sharp-grh": {
+    "own_nd": 6,
+    "cone_nd": 21,
+    "cone_sources": [
+      "bach-sharp-grh",
+      "lls-grh"
+    ],
+    "readme_axiom_notes": [
+      "'BachSharp.sharpOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'BachSharp.sharp_small' depends on axioms: [propext,",
+      "BachSharp.small_ok_S0._native.native_decide.ax_1_1,",
+      "BachSharp.small_ok_S1._native.native_decide.ax_1_1,",
+      "BachSharp.small_ok_S2._native.native_decide.ax_1_1,",
+      "BachSharp.small_ok_S3._native.native_decide.ax_1_1]"
+    ]
+  },
+  "bach-sorenson-grh": {
+    "own_nd": 32,
+    "cone_nd": 32,
+    "cone_sources": [
+      "bach-sorenson-grh"
+    ],
+    "readme_axiom_notes": [
+      "'BachSorenson.bachSorenson_two_of_GRH' depends on axioms: [propext,",
+      "BachSorenson.chunk2_ok_0._native.native_decide.ax_1_1,",
+      "BachSorenson.chunk2_ok_1._native.native_decide.ax_1_1,",
+      "BachSorenson.chunk2_ok_10._native.native_decide.ax_1_1,",
+      "BachSorenson.chunk2_ok_11._native.native_decide.ax_1_1,",
+      "BachSorenson.chunk2_ok_12._native.native_decide.ax_1_1,"
+    ]
+  },
+  "cookson-hills": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "standard three axioms. The package also proves `FlintCooksonHills.flint_hills_series_converges`,",
+      "'FlintCooksonHills.cookson_hills_series_converges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FlintCooksonHills.flint_hills_series_converges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FlintCooksonHills.cookson_hills_of_piEventualLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FlintCooksonHills.cookson_hills_of_flint_hills' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OAI.PiExponent.pi_eventual_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "cramer-rh": {
+    "own_nd": 0,
+    "cone_nd": 44,
+    "cone_sources": [
+      "erdos-985",
+      "schoenfeld-rh"
+    ],
+    "readme_axiom_notes": [
+      "them unconditionally in Lean from the standard three axioms, with RH supplied by the certified",
+      "'Cramer.primeInShortInterval_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Cramer.primeGapExplicit_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Cramer.cramer_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Cramer.dyadicMeanSquare_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Cramer.meanSquare_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "density-rh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "from the standard three axioms. On the way it proves the Riemann\u2013von Mangoldt upper bounds",
+      "'DensityHypothesis.densityHypothesis_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Density.zeroCountOn_riemannZeta_le_of_subset_strip' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Density.zeroCountOn_xiZeta_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Density.zeroCountOn_le_of_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Density.zeroCountOn_riemannZeta_eq_xiZeta' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "erdos-233": {
+    "own_nd": 0,
+    "cone_nd": 20,
+    "cone_sources": [
+      "erdos-985"
+    ],
+    "readme_axiom_notes": [
+      "'Erdos233.erdos_233_upper_bound_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos233.selberg_almost_all_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos233.primeless_measure_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos233.smoothed_asymptotic_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos233.large_gaps_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos233.selberg_asymptotic_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "erdos-770": {
+    "own_nd": 0,
+    "cone_nd": 23,
+    "cone_sources": [
+      "ankeny-grh",
+      "lls-grh"
+    ],
+    "readme_axiom_notes": [
+      "-- [propext, Classical.choice, Quot.sound]",
+      "-- [propext, Classical.choice, Quot.sound]",
+      "axioms only for `leastPrimeOutsideSubgroup_of_GRH`, so its expected output is the standard three.",
+      "-- [propext, Classical.choice, Quot.sound]",
+      "--  LLS.chunk2_ok_0._native.native_decide.ax_1_1, \u2026, LLS.chunk2_ok_14._native.native_decide.ax_1_1]",
+      "-- [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "erdos-969": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'Erdos969.squarefreeError_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos969.axer_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos969.erdos_969_prime_number_theorem_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos969.KFree.kFreeError_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos969.KFree.axerKFree_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Erdos969.KFree.axerKFreeBound_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "erdos-985": {
+    "own_nd": 20,
+    "cone_nd": 20,
+    "cone_sources": [
+      "erdos-985"
+    ],
+    "readme_axiom_notes": [
+      "`#print axioms erdos_985` lists Lean's three standard axioms (`propext`, `Classical.choice`,",
+      "`#print axioms Erdos985.erdos_985_of_GRH` lists the three standard axioms plus the 20",
+      "`native_decide` axioms `Erdos985.Compute.chunk_ok_{0..19}._native.native_decide.ax_1_1`. Each",
+      "| `Erdos985.erdos_985_of_GRH` | `DirichletLNonvanishingRightOfHalf \u2192 Erdos985Statement` | standard three + 20 `native_decide` |",
+      "| `erdos_985` | `Erdos985Statement` | standard three + 20 `native_decide` |",
+      "'erdos_985' depends on axioms: [propext,"
+    ]
+  },
+  "gmu-binary-partitions": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "`64 \u2223 b\u2081(16) \u2212 b\u2081(4) = 36 \u2212 4 = 32`. The headline theorem uses Lean's three standard axioms only;",
+      "'GMU.gmu_conjecture_5_6_false' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GMU.gmu_conjecture_5_6_fails_at_m1_k3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GMU.gmu_conjecture_5_6_fails_at_m1_k5' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GMU.gmu_conjecture_5_6_fails_at_m3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GMU.gmu_conjecture_5_6_fails_at_m4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "goldbach-average-rh": {
+    "own_nd": 0,
+    "cone_nd": 20,
+    "cone_sources": [
+      "erdos-985"
+    ],
+    "readme_axiom_notes": [
+      "`fujii_bound` and `fujii` are proved unconditionally in Lean from the standard three axioms, with",
+      "'GoldbachAverage.goldbachAverageSharp_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachAverage.goldbachAverage_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachAverage.fujii_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachAverage.fujiiStatement_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachAverage.fujiiBound_of_meanSquare' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "goldbach-grh": {
+    "own_nd": 300,
+    "cone_nd": 320,
+    "cone_sources": [
+      "erdos-985",
+      "goldbach-grh"
+    ],
+    "readme_axiom_notes": [
+      "'Goldbach.ternary_goldbach_of_GRH' depends on axioms: [propext,",
+      "Goldbach.Check.binary_chunk_0._native.native_decide.ax_1_1,",
+      "Goldbach.Check.binary_chunk_1._native.native_decide.ax_1_1,",
+      "Goldbach.Check.binary_chunk_10._native.native_decide.ax_1_1,",
+      "Goldbach.Check.ladder_chunk_97._native.native_decide.ax_1_1,",
+      "Goldbach.Check.ladder_chunk_98._native.native_decide.ax_1_1,"
+    ]
+  },
+  "grosswald-grh": {
+    "own_nd": 2950,
+    "cone_nd": 2950,
+    "cone_sources": [
+      "grosswald-grh"
+    ],
+    "readme_axiom_notes": [
+      "'Grosswald.grosswald_of_GRH' depends on axioms: [propext,",
+      "Grosswald.Direct.Run.a1._native.native_decide.ax_1_1,",
+      "Grosswald.Direct.Run.a2._native.native_decide.ax_1_1,",
+      "Grosswald.Direct.Run.b0000._native.native_decide.ax_1_1,",
+      "Grosswald.Direct.Run.b2499._native.native_decide.ax_1_1,",
+      "Grosswald.Run.c00000._native.native_decide.ax_1_1,"
+    ]
+  },
+  "hajos-catlin": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "standard axioms, with no `native_decide`. The theorem is formal-conjectures'",
+      "'HajosConjecture.hajos_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'HajosConjecture.hajosConjectureFalse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'HajosConjecture.hajos_conjecture.variants.catlin_eight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "there is no `native_decide`. Reproduce with `lake env lean scripts/Axioms.lean`."
+    ]
+  },
+  "hironaka-fc": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "the standard three axioms. It uses no RH or GRH theorem.",
+      "'Hironaka.hironaka_of_smoothModification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Hironaka.Unconditional.smoothModification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Hironaka.Unconditional.resolution_of_singularities_of_charZero' depends on axioms: [propext,",
+      "There is no `sorry`, no `native_decide` and no `axiom` declaration."
+    ]
+  },
+  "implications": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "| [`Erdos142/FromQuantitativeDensity`](Implications/Erdos142/FromQuantitativeDensity.lean) | openai/math `OAI.Erdos3.QuantitativeDensityTheorem` (`r_k(N) \u2264 C N exp(\u2212c (log log N)^{1+\u03b7})`, `k \u2265 3`; proved there as `manuscriptQuantitativeDensityTheorem`, copied verbatim, tier H) | fc `erdos_142.variants.lower` (`r_k(N) = o(N / log N)`, `k \u2265 2`); Erd\u0151s #140 for all `k \u2265 3` (our statement; fc has no #140 file) | elementary: `maxCard \u2264 extremalNumber` and `(log N)^C = exp(C log log N)`; the consequence is remarked on erdosproblems.com/142 | standard three |",
+      "| `ABC/Erdos936` | abc (`ABC.abc`) | Erd\u0151s 936: `2^n \u00b1 1`, `n! \u00b1 1` are powerful only finitely often (`erdos_936.variants.*`, all four) | Cushing\u2013Pascoe, arXiv:1611.01192, Lemma 4.3; CrowdMath, arXiv:2005.07321, Thm 2.3 | standard three |",
+      "| `ABC/Erdos977` | abc (`ABC.abc`) | Erd\u0151s 977, factorial variant: `P(n!+1)/n \u2192 \u221e` (`erdos_977.variants.factorial`) | after Murty\u2013Wong 2002 (they prove `P(n!+1) > (1+o(1)) n log n`; only `\u2192 \u221e` is proved here) | standard three |",
+      "| `ABC/Variants` | abc (`ABC.abc`) | `ABC.abc.variants.lt_constant_mul` and `ABC.abc.variants.quality`; all three forms proved equivalent | folklore (finite set gives the constant; constant at `\u03b5/2` gives finiteness; `rad(abc) \u2265 2` makes the quality form the same set) | standard three |",
+      "| `ABC/PowerfulTriples` | abc (`ABC.abc`) | only finitely many `n` with `n, n+1, n+2` powerful (`Erdos364.FinitelyManyPowerfulTriples`, our finiteness weakening of fc `erdos_364`, which says none exist) | folklore, noted at erdosproblems.com/364: abc on `(1, n(n+2), (n+1)\u00b2)` at `\u03b5 = 1/4` | standard three |",
+      "| `ABC/Erdos366` | abc (`ABC.abc`) | finitely many `n` with (`n` 2-full, `n+1` 3-full), (3-full, 2-full), (3-full, 3-full) (`Erdos366.*Finite`, our finiteness companions of fc `erdos_366`, `.variants.three_two`, `.variants.weaker`) | Turturean, erdosproblems.com/366 comments: abc on `(n, 1, n+1)` | standard three |"
+    ]
+  },
+  "legendre-exceptions-rh": {
+    "own_nd": 0,
+    "cone_nd": 20,
+    "cone_sources": [
+      "erdos-985"
+    ],
+    "readme_axiom_notes": [
+      "'LegendreExceptions.legendre_exceptions_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LegendreExceptions.oppermann_exceptions_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LegendreExceptions.andrica_exceptions_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LegendreExceptions.brocard_exceptions_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LegendreExceptions.count_le_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LegendreExceptions.nth_prime_le_cube' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "li-criterion-rh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "Both use the standard three axioms only. Literature status: RH-equivalent. The criterion is Li",
+      "'RiemannHypothesis.li_criterion_rhs_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RiemannHypothesis.li_criterion_forward' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RiemannHypothesis.exists_nontrivialPosZeros_norm_gt' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RiemannHypothesis.summable_inv_sq_nontrivialPosZeros' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "These are the standard three axioms. The project has no `sorry`, no `native_decide` and no"
+    ]
+  },
+  "lindelof-rh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "unconditionally in Lean, from the standard three axioms, with RH and GRH supplied by the",
+      "'Lindelof.lindelof_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Lindelof.dirichletLindelof_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "No `sorry`, no `native_decide`, no `axiom` declarations.",
+      "8 s each). There is no `native_decide`.",
+      "'lindelof_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "littlewood-rh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "`littlewood_bound` is proved unconditionally in Lean, from the standard three axioms, with RH",
+      "'Littlewood.littlewood_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Littlewood.log_norm_zeta_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Littlewood.key_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Littlewood.explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "These are the standard three axioms. There is no `native_decide`."
+    ]
+  },
+  "lls-grh": {
+    "own_nd": 31,
+    "cone_nd": 31,
+    "cone_sources": [
+      "lls-grh"
+    ],
+    "readme_axiom_notes": [
+      "Every headline theorem uses the standard three axioms except Bach's constant `2`, which adds",
+      "'LLS.Thm14.leastPrimeInCoset_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LLS.Thm11.leastPrimeOutsideSubgroup_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LLS.Thm11.leastPrimeOutsideSubgroupRough_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LLS.Sharp.l1UpperBound_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'LLS.Sharp.l1LowerBound_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "mertens-rh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'Mertens.invZeta_bound_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mertens.mertens_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mertens.riesz_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mertens.hardyLittlewood_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mertens.det_redheffer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mertens.redheffer_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "miller-grh": {
+    "own_nd": 0,
+    "cone_nd": 8,
+    "cone_sources": [
+      "ankeny-grh"
+    ],
+    "readme_axiom_notes": [
+      "standard three axioms only. `miller_of_GRH`, `prime_iff_of_GRH` and `millerTestGRH_iff_prime` are",
+      "### GRH theorems (standard three + 8 `native_decide`)",
+      "--  Ankeny.chunk_ok_0._native.native_decide.ax_1_1, \u2026, Ankeny.chunk_ok_7._native.native_decide.ax_1_1]",
+      "#print axioms Miller.miller_of_bach      -- [propext, Classical.choice, Quot.sound]",
+      "#print axioms Miller.prime_iff_of_bach   -- [propext, Classical.choice, Quot.sound]",
+      "modulus `q < 2^17`, about 20 CPU-minutes in total. This repository adds no `native_decide` of"
+    ]
+  },
+  "mills-rh": {
+    "own_nd": 0,
+    "cone_nd": 24,
+    "cone_sources": [
+      "schoenfeld-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Mills.prime_2521008887' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mills.g_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mills.mills_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mills.exists_mills_lt' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mills.mills_bounds_of_primeBetweenCubes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mills.lowerBoundOfRH_of_primeBetweenCubes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "nicolas-rh": {
+    "own_nd": 1,
+    "cone_nd": 1,
+    "cone_sources": [
+      "nicolas-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Nicolas.nicolas_of_RH' depends on axioms: [propext,",
+      "Nicolas.Check.loop_ok._native.native_decide.ax_1_1]",
+      "| `nicolas_unconditional` | `NicolasStatement` | standard three + `Nicolas.Check.loop_ok` (`native_decide`) |",
+      "'nicolas_unconditional' depends on axioms: [propext,",
+      "Nicolas.Check.loop_ok._native.native_decide.ax_1_1]"
+    ]
+  },
+  "polya-liouville": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'Polya.polya_conjecture_false' depends on axioms: [propext,",
+      "Polya.Check.liouville_906150257_check._native.native_decide.ax_1_1]",
+      "'Polya.liouvilleSum_906150257' depends on axioms: [propext,",
+      "Polya.Check.liouville_906150257_check._native.native_decide.ax_1_1]",
+      "'Polya.vonSterneck_conjecture_false' depends on axioms: [propext,",
+      "Polya.Check.mertens_7725038629_check._native.native_decide.ax_1_1]"
+    ]
+  },
+  "prime-powers-rh": {
+    "own_nd": 0,
+    "cone_nd": 24,
+    "cone_sources": [
+      "schoenfeld-rh"
+    ],
+    "readme_axiom_notes": [
+      "'PrimePowers.primeBetweenPowers_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound,",
+      "Schoenfeld.Check.checkA_psiCert._native.native_decide.ax_1_1,",
+      "Schoenfeld.Check.checkA_theta._native.native_decide.ax_1_1,",
+      "Schoenfeld.PsiCert.chunk00 \u2026 chunk19 ._native.native_decide.ax_1_1]",
+      "three standard axioms and 22 `native_decide` axioms, all inherited from schoenfeld-rh (its",
+      "timings). This project adds no `native_decide`, `sorry`, `axiom` or `opaque` of its own."
+    ]
+  },
+  "primitive-root-sq-grh": {
+    "own_nd": 20,
+    "cone_nd": 20,
+    "cone_sources": [
+      "primitive-root-sq-grh"
+    ],
+    "readme_axiom_notes": [
+      "'PrimitiveRootSq.primitiveRootSq_of_GRH' depends on axioms: [propext,",
+      "PrimitiveRootSq.Compute.chunk_ok_0._native.native_decide.ax_1_1,",
+      "PrimitiveRootSq.Compute.chunk_ok_1._native.native_decide.ax_1_1,",
+      "PrimitiveRootSq.Compute.chunk_ok_19._native.native_decide.ax_1_1]",
+      "analytic part and the lift use the standard three only: `key_inequality`, `numerics` and",
+      "`orderOf_prime_pow` each print `[propext, Classical.choice, Quot.sound]`."
+    ]
+  },
+  "psi-grh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'PsiGRH.psiChar_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PsiGRH.psiCharLogSq_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PsiGRH.psiAP_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PsiGRH.thetaAP_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PsiGRH.piAP_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "No `sorry`, no `native_decide`, no `axiom` or `opaque` declarations, no finite computation."
+    ]
+  },
+  "ramanujan-rh": {
+    "own_nd": 0,
+    "cone_nd": 24,
+    "cone_sources": [
+      "schoenfeld-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Ramanujan.ramanujan_of_schoenfeldPi' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Ramanujan.ramanujan_of_RH' depends on axioms: [propext,",
+      "Schoenfeld.Check.checkA_psiCert._native.native_decide.ax_1_1,",
+      "Schoenfeld.Check.checkA_theta._native.native_decide.ax_1_1,",
+      "Schoenfeld.Check.checkB_pi._native.native_decide.ax_1_1,",
+      "Schoenfeld.PsiCert.chunk00._native.native_decide.ax_1_1,"
+    ]
+  },
+  "robin-rh": {
+    "own_nd": 627,
+    "cone_nd": 625,
+    "cone_sources": [
+      "robin-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Robin.robin_of_RH_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Robin.lagarias_of_RH_of_verified' depends on axioms: [propext,",
+      "Robin.Lagarias.midCheck_range._native.native_decide.ax_1_1]",
+      "'Robin.robin_verified_range' depends on axioms: [propext,",
+      "RobinCompute.chunk_0._native.native_decide.ax_1_1,",
+      "RobinCompute.chunk_1._native.native_decide.ax_1_1,"
+    ]
+  },
+  "schoenfeld-rh": {
+    "own_nd": 24,
+    "cone_nd": 24,
+    "cone_sources": [
+      "schoenfeld-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Schoenfeld.schoenfeld_weak_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Schoenfeld.schoenfeld_of_RH_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Schoenfeld.Check.psiSmallRange' depends on axioms: [propext,",
+      "Schoenfeld.Check.checkA_psi._native.native_decide.ax_1_1]",
+      "'Schoenfeld.Check.thetaSmallRange' depends on axioms: [propext,",
+      "Schoenfeld.Check.checkA_theta._native.native_decide.ax_1_1]"
+    ]
+  },
+  "shoup-grh": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'Shoup.ankenyType_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Shoup.leastPrimitiveRoot_le_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Shoup.prime_primitive_root_le_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Shoup.polyOmega_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Shoup.leastPrimitiveRoot_le_poly_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Shoup.polyOmega7_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "speiser-rh": {
+    "own_nd": 2,
+    "cone_nd": 2,
+    "cone_sources": [
+      "speiser-rh"
+    ],
+    "readme_axiom_notes": [
+      "'Speiser.speiserAbove_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Speiser.speiser_of_RH_of_below' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Speiser.re_logDeriv_xiZeta_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Speiser.re_archimedean_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Speiser.speiserBelow_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Speiser.speiser_of_RH_of_band' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "sun-pi-inequalities": {
+    "own_nd": 0,
+    "cone_nd": 0,
+    "cone_sources": [],
+    "readme_axiom_notes": [
+      "'SunPi.sun_2_7_i' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'SunPi.oeis_A238165_ii' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'SunPi.sun_2_7_i_nat' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'SunPi.sun_2_14_ii' depends on axioms: [propext,",
+      "SunPi.checkB_ok._native.native_decide.ax_1_1]",
+      "'SunPi.oeis_A038107_i' depends on axioms: [propext,"
+    ]
+  },
+  "sun-prime-density-rh": {
+    "own_nd": 3,
+    "cone_nd": 27,
+    "cone_sources": [
+      "schoenfeld-rh",
+      "sun-prime-density-rh"
+    ],
+    "readme_axiom_notes": [
+      "'SunPrimeDensity.sun_of_RH' depends on axioms: [propext,",
+      "Schoenfeld.Check.checkA_psiCert._native.native_decide.ax_1_1,",
+      "Schoenfeld.Check.checkA_theta._native.native_decide.ax_1_1,",
+      "Schoenfeld.Check.checkB_pi._native.native_decide.ax_1_1,",
+      "Schoenfeld.PsiCert.chunk00._native.native_decide.ax_1_1,",
+      "Schoenfeld.PsiCert.chunk01._native.native_decide.ax_1_1,"
+    ]
+  },
+  "weinberger-grh": {
+    "own_nd": 21,
+    "cone_nd": 21,
+    "cone_sources": [
+      "weinberger-grh"
+    ],
+    "readme_axiom_notes": [
+      "'Weinberger.idoneal_completeness_of_GRH' depends on axioms: [propext,",
+      "Weinberger.Compute.chunk_ok_0._native.native_decide.ax_1_1,",
+      "Weinberger.Compute.chunk_ok_1._native.native_decide.ax_1_1,",
+      "Weinberger.Compute.chunk_ok_2._native.native_decide.ax_1_1,",
+      "Weinberger.Compute.chunk_ok_3._native.native_decide.ax_1_1,",
+      "Weinberger.Compute.chunk_ok_4._native.native_decide.ax_1_1,"
+    ]
+  }
+}

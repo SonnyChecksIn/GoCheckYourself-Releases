@@ -182,6 +182,33 @@ IDENTITY_ALLOWLIST = (_join(("Ba", "uer", "schmidt")),)
 LEGACY_PATH = REPO_ROOT / "registry" / "legacy-hygiene.json"
 
 
+REVIEWED_EXCEPTIONS_PATH = Path(__file__).resolve().parent.parent / "registry" / "reviewed-exceptions.json"
+
+
+def load_reviewed_exceptions() -> list[dict[str, Any]]:
+    """Owner-reviewed exceptions: exact file (+ optional line) and exact token (stored as SHA-256). Nothing broader."""
+    if not REVIEWED_EXCEPTIONS_PATH.is_file():
+        return []
+    data = json.loads(REVIEWED_EXCEPTIONS_PATH.read_text(encoding="utf-8"))
+    out = []
+    for e in data.get("exceptions", []):
+        if not (isinstance(e.get("file"), str) and isinstance(e.get("token_sha256"), str) and len(e["token_sha256"]) == 64):
+            raise SystemExit("reviewed-exceptions.json: every entry needs file and token_sha256")
+        out.append(e)
+    return out
+
+
+REVIEWED_EXCEPTIONS = load_reviewed_exceptions()
+
+
+def is_reviewed(rel: str, lineno: "int | None", token: str, rule: str) -> bool:
+    for e in REVIEWED_EXCEPTIONS:
+        if e["file"] == rel and e["token_sha256"] == hashlib.sha256(token.lower().encode("utf-8")).hexdigest() and e.get("rule") == rule:
+            if e.get("line") is None or lineno is None or int(e["line"]) == lineno:
+                return True
+    return False
+
+
 def identity_hits(text: str) -> list[tuple[int, str]]:
     hits: list[tuple[int, str]] = []
     for lineno, line in enumerate(text.splitlines(), 1):
@@ -521,6 +548,10 @@ def check_hygiene(failures: list[str], legacy: list[dict[str, Any]]) -> dict[str
             counts["repo_authored_files"] += 1
 
         for lineno, tok in identity_hits(text):
+            if is_reviewed(rel, lineno, tok, "PRIVATE_IDENTITY"):
+                counts.setdefault("reviewed_exceptions", 0)
+                counts["reviewed_exceptions"] += 1
+                continue
             failures.append(f"PRIVATE_IDENTITY in {rel}:{lineno}: {tok!r}")
 
         if rel == "registry/legacy-hygiene.json":
@@ -562,7 +593,7 @@ def check_hygiene(failures: list[str], legacy: list[dict[str, Any]]) -> dict[str
                 ("pii", PII_RE, "PII_OR_EMAIL"),
                 ("local_paths", LOCAL_PATH_RE, "LOCAL_PATH"),
             ):
-                hits = rx.findall(text)
+                hits = [h for h in rx.findall(text) if not is_reviewed(rel, None, h, label)]
                 if hits:
                     counts[key] += len(hits)
                     failures.append(f"{label} in {rel}: {hits[:6]}")

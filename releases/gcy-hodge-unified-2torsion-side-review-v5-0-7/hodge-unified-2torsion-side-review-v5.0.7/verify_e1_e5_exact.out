@@ -1,0 +1,66 @@
+[PASS] PREREG SHA-256 verified (pre-run): f64cce688f8ef26fdeb3fc975aaf37bcd1b8d39a22ceff31471c7e4bdaba81b2
+
+=== TEST E1: DOUBLING SURVIVAL FOR 3p (EXACT HNF + CYCLICITY CHECK) ===
+  p=11 ( 33 ->  66): T(L_d)={2: 1} (cyclic) T(L_2d)={} | HNF-extinguished=True
+  p=13 ( 39 ->  78): T(L_d)={2: 1} (cyclic) T(L_2d)={} | HNF-extinguished=True
+  p=17 ( 51 -> 102): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=19 ( 57 -> 114): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=23 ( 69 -> 138): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=29 ( 87 -> 174): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=31 ( 93 -> 186): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=37 (111 -> 222): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+[PASS] E1 verified in 5.403s (all 4 preregistered p in {23,29,31,37} survive)
+
+=== TEST E2: DOUBLING SURVIVAL FOR 4p (EXACT HNF + CYCLICITY CHECK) ===
+  p=11 ( 44 ->  88): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=13 ( 52 -> 104): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=17 ( 68 -> 136): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+  p=19 ( 76 -> 152): T(L_d)={2: 1} (cyclic) T(L_2d)={2: 1} | HNF-extinguished=False
+[PASS] E2 verified in 0.926s (all 4 preregistered p in {11,13,17,19} survive)
+
+=== TEST E3: FULL SCAN d in [121, 200] ===
+[PASS] E3 d=121..200 (31.083s): KS_mismatches=0, rk_mismatches=0, non2_torsion=0 | dist={(): 42, ((2, 1),): 36, ((2, 2),): 2}
+
+=== TEST E4: EXACT HNF EXTINCTION SCAN (RESTRICTED d=33..60 k=2..6 & FULL d=33..95 k=2..5) ===
+  d=33 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[3, 11]: HNF-extinguished at k=[2, 4, 6]
+  d=35 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[5, 7]: HNF-extinguished at k=[]
+  d=39 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[3, 13]: HNF-extinguished at k=[2, 4, 6]
+  d=44 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[2, 11]: HNF-extinguished at k=[]
+  d=51 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[3, 17]: HNF-extinguished at k=[]
+  d=52 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[2, 13]: HNF-extinguished at k=[]
+  d=55 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[5, 11]: HNF-extinguished at k=[]
+  d=57 [33..60 (k=2..6)] T(L_d)={2: 1} gen#0 pf=[3, 19]: HNF-extinguished at k=[]
+  d=65 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[5, 13]: HNF-extinguished at k=[]
+  d=68 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[2, 17]: HNF-extinguished at k=[]
+  d=69 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[3, 23]: HNF-extinguished at k=[]
+  d=70 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[2, 5, 7]: HNF-extinguished at k=[]
+  d=76 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[2, 19]: HNF-extinguished at k=[]
+  d=77 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[7, 11]: HNF-extinguished at k=[]
+  d=85 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[5, 17]: HNF-extinguished at k=[]
+  d=87 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[3, 29]: HNF-extinguished at k=[]
+  d=88 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[2, 11]: HNF-extinguished at k=[]
+  d=91 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[7, 13]: HNF-extinguished at k=[]
+  d=92 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[2, 23]: HNF-extinguished at k=[]
+  d=93 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[3, 31]: HNF-extinguished at k=[]
+  d=95 [61..95 (k=2..5)] T(L_d)={2: 1} gen#0 pf=[5, 19]: HNF-extinguished at k=[]
+[PASS] E4 exact HNF verified in 160.836s: restricted [33,60] (8 degrees, k=2..6) comp_only=[]; full [33,95] (21 degrees, k=2..5, noncyclic=[]) comp_only=[]
+
+=== TEST E5: EXACT P_660 VIA MAXIMAL PROPER DIVISORS {60, 132, 220, 330} ===
+  [PASS] Triviality d=2: rk(S)=1, rk(L)=1, T(L_2)={}
+  [PASS] Triviality d=3: rk(S)=1, rk(L)=1, T(L_3)={}
+  [PASS] Source q= 60 (mult=11): rk=51, T(L_q)={} -> after adjoining 0 basis vecs: T={} (0.005s)
+  [PASS] Source q=132 (mult= 5): rk=111, T(L_q)={2: 1} -> after adjoining 1 basis vecs: T={} (0.100s)
+  [PASS] Source q=220 (mult= 3): rk=179, T(L_q)={2: 2} -> after adjoining 2 basis vecs: T={} (1.978s)
+  [PASS] Source q=330 (mult= 2): rk=289, T(L_q)={2: 1} -> after adjoining 1 basis vecs: T={} (12.555s)
+  [PASS] Target d=660 exact SNF: rk(S)=rk(L)=579, T(S_660)={2: 7}, T(L_660)={2: 3} (157.640s)
+    Lift q=132[0] via J_ 5: 2*lv in L_660 = True, lv in L_660 (extinguished) = False
+    Lift q=220[0] via J_ 3: 2*lv in L_660 = True, lv in L_660 (extinguished) = False
+    Lift q=220[1] via J_ 3: 2*lv in L_660 = True, lv in L_660 (extinguished) = False
+    Lift q=330[0] via J_ 2: 2*lv in L_660 = True, lv in L_660 (extinguished) = False
+  [PASS] L_660 + sum_{q in {60,132,220,330}} im(J_{660/q}): rk=579, exact SNF torsion P_660 = {2: 1} (6.804s)
+  [PASS] u_prim certified: 2*u_prim = sum of 342 L_660 gens (max |c|=16), phi_prim has 16 ones, post-adjoin T={} (10.168s)
+[PASS] Wrote p660_exact_certificates.json (117266 bytes)
+[PASS] E5 verified in 196.308s
+[PASS] PREREG SHA-256 verified (post-run): f64cce688f8ef26fdeb3fc975aaf37bcd1b8d39a22ceff31471c7e4bdaba81b2
+
+ALL_E1_E5_EXACT_V4_CHECKS_PASS (total 394.559s)

@@ -1,0 +1,378 @@
+=== V4.35.0 CLEAN-ROOM REPLAYS START 2026-12-06T05:33:40Z ===
+=== 0. hecke_bridge clean negative control ===
+NEG_CONTROL_CLEAN_RC=1
+GcyHeckeNegControl.lean:10:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (z = 0)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+GcyHeckeNegControl.lean:12:52: error: Tactic `assumption` failed
+
+χ : Character
+φ : K →+* ℂ
+G : ℂ → ℂ
+hG : DifferentiableOn ℂ G {0, 1}ᶜ
+hD : ∀ (s : ℂ), 1 < s.re → HasSum (fun z => sorry / 6) (G s)
+s : ℂ
+hs : 7 / 8 < s.re
+hs1 : s ≠ 1
+⊢ ∀ (χ : Character) {s : ℂ}, 7 / 8 < s.re → ¬(χ.residue = 1 ∧ s = 1) → LFunction χ s ≠ 0
+NEG_CONTROL_CLEAN_RC=1
+=== 1. Sutherland schoenfeld-rh-lean (v4.35.0) ===
+SUTH_LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SUTH_BUILD_RC=0 WALL_S=4374
+CONE_OPAQUE_CORE=MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.1555446310._hygCtx._hyg.8
+CONE_OPAQUE_CORE=StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2
+CONE_OPAQUE_CORE=String.Internal.append
+CONE_OPAQUE_CORE=Lean.opaqueId
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.473312173._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2
+CONE_OPAQUE_CORE=NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40
+CONE_OPAQUE_CORE=PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8
+CONE_STATS total=65422 ax=3 (core_mathlib=3 upstream=0) op=49 (core_mathlib=49 upstream=0) thm=51109 def=11824 ind=1061 ctor=1156 rec=216 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+Build completed successfully (9136 jobs).
+SUTH_WRAPPER_RC=0
+'SchoenfeldRH.schoenfeldBoundStrict_of_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenfeldRH.schoenfeldBound_of_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenfeldRH.schoenfeldBound_iff_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenfeldRH.schoenfeldBoundStrict_iff_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenfeldRH.riemannHypothesis_of_schoenfeldBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenfeldRH.riemannHypothesis_of_schoenfeldBoundStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2
+CONE_AXIOM_CORE=Classical.choice
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2179732010._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2
+CONE_AXIOM_CORE=propext
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2
+CONE_AXIOM_CORE=Quot.sound
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.1555446310._hygCtx._hyg.8
+CONE_OPAQUE_CORE=StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2
+CONE_OPAQUE_CORE=String.Internal.append
+CONE_OPAQUE_CORE=Lean.opaqueId
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.473312173._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2
+CONE_OPAQUE_CORE=NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40
+CONE_OPAQUE_CORE=PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8
+CONE_STATS total=65422 ax=3 (core_mathlib=3 upstream=0) op=49 (core_mathlib=49 upstream=0) thm=51109 def=11824 ind=1061 ctor=1156 rec=216 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+SUTH_NEG_RC=1
+GcySuthNegControl.lean:5:68: error: Tactic `assumption` failed
+
+⊢ RiemannHypothesis
+SUTH_LEANCHECKER_RC=137 SUTH_LEANCHECKER_WRAP_RC=0
+=== 2. Chiron rh-lab-rh-criteria-on-grh (v4.35.0) ===
+CRIT_BUILD_RC=0 WALL_S=6437
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40
+CONE_OPAQUE_CORE=ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4243001254._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4195796962._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8
+CONE_OPAQUE_CORE=PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8
+CONE_OPAQUE_CORE=IsFractionRing.wrapped._@.Mathlib.RingTheory.Localization.FractionRing.1935392398._hygCtx._hyg.2
+CONE_OPAQUE_CORE=TensorAlgebra.wrapped._@.Mathlib.LinearAlgebra.TensorAlgebra.Basic.1559328716._hygCtx._hyg.8
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.953219046._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3307059979._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3298078443._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2569038123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2535021678._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2982343433._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FreeAlgebra.wrapped._@.Mathlib.Algebra.FreeAlgebra.2097919375._hygCtx._hyg.2
+CONE_OPAQUE_CORE=CategoryTheory.ProjectiveResolution.wrapped._@.Mathlib.CategoryTheory.Abelian.Projective.Resolution.3679249917._hygCtx._hyg.14
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1687740377._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.28348954._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.870781102._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1611123591._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.3348800825._hygCtx._hyg.2
+CONE_STATS total=210386 ax=3 (core_mathlib=3 upstream=0) op=79 (core_mathlib=79 upstream=0) thm=167931 def=36742 ind=2436 ctor=2644 rec=547 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+Build completed successfully (10012 jobs).
+CRIT_WRAPPER_RC=0
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanClassics.FCRH.RiemannHypothesis.li_criterion_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanClassics.FCRH.RiemannHypothesis.beurling_nyman_criterion_rhs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LeanClassics.FCRH.RiemannHypothesis.weil_positivity_criterion_rhs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CONE_AXIOM_CORE=propext
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2179732010._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2
+CONE_AXIOM_CORE=Classical.choice
+CONE_AXIOM_CORE=Quot.sound
+CONE_OPAQUE_CORE=Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8
+CONE_OPAQUE_CORE=NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2
+CONE_OPAQUE_CORE=StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.473312173._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.RingTheory.ClassGroup.Basic.183318139._hygCtx._hyg.2
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.1555446310._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FractionalIdeal.wrapped._@.Mathlib.RingTheory.FractionalIdeal.Operations.2300950166._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FractionalIdeal.wrapped._@.Mathlib.RingTheory.FractionalIdeal.Basic.1107666208._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Lean.opaqueId
+CONE_OPAQUE_CORE=String.Internal.append
+CONE_OPAQUE_CORE=IsSepClosed.wrapped._@.Mathlib.FieldTheory.IsSepClosed.1301403324._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8
+CONE_OPAQUE_CORE=LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14
+CONE_OPAQUE_CORE=LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital.1460898547._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40
+CONE_OPAQUE_CORE=ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4243001254._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4195796962._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8
+CONE_OPAQUE_CORE=PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8
+CONE_OPAQUE_CORE=IsFractionRing.wrapped._@.Mathlib.RingTheory.Localization.FractionRing.1935392398._hygCtx._hyg.2
+CONE_OPAQUE_CORE=TensorAlgebra.wrapped._@.Mathlib.LinearAlgebra.TensorAlgebra.Basic.1559328716._hygCtx._hyg.8
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.953219046._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3307059979._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3298078443._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2569038123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2535021678._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2982343433._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FreeAlgebra.wrapped._@.Mathlib.Algebra.FreeAlgebra.2097919375._hygCtx._hyg.2
+CONE_OPAQUE_CORE=CategoryTheory.ProjectiveResolution.wrapped._@.Mathlib.CategoryTheory.Abelian.Projective.Resolution.3679249917._hygCtx._hyg.14
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1687740377._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.28348954._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.870781102._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1611123591._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.3348800825._hygCtx._hyg.2
+CONE_STATS total=210386 ax=3 (core_mathlib=3 upstream=0) op=79 (core_mathlib=79 upstream=0) thm=167931 def=36742 ind=2436 ctor=2644 rec=547 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+CRIT_NEG_RC=1
+GcyChironCriteriaNegControl.lean:4:60: error(lean.unknownIdentifier): Unknown identifier `LeanClassics.FCRH.lambda`
+GcyChironCriteriaNegControl.lean:5:63: error: Tactic `assumption` failed
+
+n : ℕ
+hn : 0 < n
+⊢ RiemannHypothesis
+CRIT_LEANCHECKER_RC=0 CRIT_LEANCHECKER_WRAP_RC=0
+=== 3. Chiron rh-lab-robin-lagarias-on-grh (v4.35.0) ===
+ROBIN_BUILD_RC=0 WALL_S=7954
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40
+CONE_OPAQUE_CORE=ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4243001254._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4195796962._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8
+CONE_OPAQUE_CORE=PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8
+CONE_OPAQUE_CORE=IsFractionRing.wrapped._@.Mathlib.RingTheory.Localization.FractionRing.1935392398._hygCtx._hyg.2
+CONE_OPAQUE_CORE=TensorAlgebra.wrapped._@.Mathlib.LinearAlgebra.TensorAlgebra.Basic.1559328716._hygCtx._hyg.8
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.953219046._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3307059979._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3298078443._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2569038123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2535021678._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2982343433._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FreeAlgebra.wrapped._@.Mathlib.Algebra.FreeAlgebra.2097919375._hygCtx._hyg.2
+CONE_OPAQUE_CORE=CategoryTheory.ProjectiveResolution.wrapped._@.Mathlib.CategoryTheory.Abelian.Projective.Resolution.3679249917._hygCtx._hyg.14
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1687740377._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.28348954._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.870781102._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1611123591._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.3348800825._hygCtx._hyg.2
+CONE_STATS total=213034 ax=3 (core_mathlib=3 upstream=0) op=80 (core_mathlib=79 upstream=1) thm=170195 def=37139 ind=2429 ctor=2637 rec=547 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+Build completed successfully (10222 jobs).
+ROBIN_WRAPPER_RC=0
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanClassics.FCRH.RiemannHypothesis.robin_criterion_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanClassics.FCRH.RiemannHypothesis.lagarias_criterion_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+CONE_AXIOM_CORE=propext
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2179732010._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2
+CONE_AXIOM_CORE=Quot.sound
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2
+CONE_AXIOM_CORE=Classical.choice
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25
+CONE_OPAQUE_CORE=NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8
+CONE_OPAQUE_CORE=Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.RingTheory.ClassGroup.Basic.183318139._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.473312173._hygCtx._hyg.2
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8
+CONE_OPAQUE_CORE=StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.1555446310._hygCtx._hyg.8
+CONE_OPAQUE_CORE=FractionalIdeal.wrapped._@.Mathlib.RingTheory.FractionalIdeal.Operations.2300950166._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FractionalIdeal.wrapped._@.Mathlib.RingTheory.FractionalIdeal.Basic.1107666208._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8
+CONE_OPAQUE_CORE=LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2
+CONE_OPAQUE_UPSTREAM=Robin1984.ca5040EventsPackage
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Lean.opaqueId
+CONE_OPAQUE_CORE=String.Internal.append
+CONE_OPAQUE_CORE=IsSepClosed.wrapped._@.Mathlib.FieldTheory.IsSepClosed.1301403324._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8
+CONE_OPAQUE_CORE=LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14
+CONE_OPAQUE_CORE=LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital.1460898547._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40
+CONE_OPAQUE_CORE=ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4243001254._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2
+CONE_OPAQUE_CORE=wrapped._@.Mathlib.MeasureTheory.Integral.CurveIntegral.Basic.4195796962._hygCtx._hyg.2
+CONE_OPAQUE_CORE=MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8
+CONE_OPAQUE_CORE=PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8
+CONE_OPAQUE_CORE=IsFractionRing.wrapped._@.Mathlib.RingTheory.Localization.FractionRing.1935392398._hygCtx._hyg.2
+CONE_OPAQUE_CORE=TensorAlgebra.wrapped._@.Mathlib.LinearAlgebra.TensorAlgebra.Basic.1559328716._hygCtx._hyg.8
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.953219046._hygCtx._hyg.2
+CONE_OPAQUE_CORE=Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3307059979._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.3298078443._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2569038123._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2535021678._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.2982343433._hygCtx._hyg.2
+CONE_OPAQUE_CORE=FreeAlgebra.wrapped._@.Mathlib.Algebra.FreeAlgebra.2097919375._hygCtx._hyg.2
+CONE_OPAQUE_CORE=CategoryTheory.ProjectiveResolution.wrapped._@.Mathlib.CategoryTheory.Abelian.Projective.Resolution.3679249917._hygCtx._hyg.14
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1687740377._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.28348954._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.870781102._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Basic.1611123591._hygCtx._hyg.2
+CONE_OPAQUE_CORE=RatFunc.wrapped._@.Mathlib.FieldTheory.RatFunc.Defs.3348800825._hygCtx._hyg.2
+CONE_STATS total=213034 ax=3 (core_mathlib=3 upstream=0) op=80 (core_mathlib=79 upstream=1) thm=170195 def=37139 ind=2429 ctor=2637 rec=547 quot=4 sorryAx=0 Lean.ofReduceBool=0 Lean.trustCompiler=0
+ROBIN_NEG_RC=1
+GcyChironRobinNegControl.lean:6:66: error: Tactic `assumption` failed
+
+n : ℕ
+hn : n > 5040
+⊢ RiemannHypothesis
+ROBIN_LEANCHECKER_RC=0 ROBIN_LEANCHECKER_WRAP_RC=0
+=== V4.35.0 REPLAY SUMMARY 2026-12-06T12:27:23Z ===
+HNEG=1 SUTH=(0,0,1,137,0) CRIT=(0,0,1,0,0) ROBIN=(0,0,1,0,0)

@@ -1,0 +1,6 @@
+C1 d=35: non-weight tuple (1, 3, 33, 33) leaves Q.S~: True
+C1 d=55: non-weight tuple (1, 3, 53, 53) leaves Q.S~: True
+C1 d=110: non-weight tuple (1, 3, 108, 108) leaves Q.S~: True
+C2 d=14: g in Ann(S~) True, g in twist span True
+C3 d=35: perturbed generator detected by a twist functional: True
+planted controls caught: 5/5

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and credit all upstream repository authors."
+title: "Trust census and clean-room replay of public Lean 4 Riemann Hypothesis and GRH consequence repositories"
+# GCY-SUMMARY:citation_abs:START
+abstract: |
+  [CLAIM:C3-CLAY-CONTEXT] (CITED): Clay Mathematics Institute Dec 4 2026 update cited with primary-source URL, date, quote, and Active status keeping formal verification, human evaluation, and prize adjudication separate.
+  [CLAIM:C3-HYPOTHESIS-FRAMING] (COMPUTED, CONDITIONAL): Recorded elaborated #print axioms and transitive BFS-cone evidence across 21 declarations in 5 clean-room replayed targets (work/receipts.json) shows no hidden RH/GRH axiom: conditional theorems carry the hypothesis explicitly and wrappers discharge it via named external dependencies. Separately, stripped syntactic source scans of chiron-rests-on-grh-monorepo and 41 unbuilt senamakel subprojects (work/statements_extracted.json, work/static_pins.json) record zero local axiom tokens (builds OPEN; imported and elaborated dependence for unbuilt subprojects remains OPEN).
+  [CLAIM:C3-HECKE-BRIDGE-FORMAL] (PROVED-FORMAL, CONDITIONAL): ChironTheCentaur/rh-lab-public problems/hecke_bridge (v4.34.1) bridges OAI.SevenEighths.HeckeFamily to Eisenstein sums with standard axioms [propext, Classical.choice, Quot.sound], 0 native_decide, and 0 upstream opaques.
+  [CLAIM:C3-HECKE-BRIDGE-RECEIPTS] (COMPUTED): Replay receipts for problems/hecke_bridge record lake build (8,929 jobs, exit 0), leanchecker, nanoda_bin (77,475 decls), lean4lean --fresh (784,675 decls, 3,303s), 76,690 cone constants, and unconfounded pos/neg control (exit 0 / exit 1).
+  [CLAIM:C3-SCHOENFELD-SUTHERLAND-FORMAL] (PROVED-FORMAL, CONDITIONAL): AndrewVSutherland/schoenfeld-rh-lean (v4.35.0) proves both directions of Schoenfeld (1976) Theorem 10 (6.2) with constant 1/(8*pi) under [propext, Classical.choice, Quot.sound] and 0 native_decide.
+  [CLAIM:C3-SCHOENFELD-SUTHERLAND-RECEIPTS] (COMPUTED): Replay receipts for AndrewVSutherland/schoenfeld-rh-lean (v4.35.0) record 9,136 build jobs (4,374s, exit 0), 65,422 cone constants (0 upstream opaques), unconfounded negative control exit 1, wrapper leanchecker exit 0, and full-lib leanchecker OOM exit 137.
+  [CLAIM:C3-CHIRON-CRITERIA-FORMAL] (PROVED-FORMAL, CONDITIONAL): ChironTheCentaur/rh-lab-rh-criteria-on-grh (v4.35.0) proves Li, Beurling-Nyman, and Weil positivity _rhs criteria under [propext, Classical.choice, Quot.sound] discharging RH via lsernau/grh-lean.
+  [CLAIM:C3-CHIRON-CRITERIA-RECEIPTS] (COMPUTED): Replay receipts for rh-lab-rh-criteria-on-grh (v4.35.0) record 10,012 build jobs (6,437s, exit 0), 210,386 cone constants, leanchecker exit 0 (library and wrapper), and unconfounded pos/neg control (exit 0 / exit 1).
+  [CLAIM:C3-CHIRON-ROBIN-FORMAL] (PROVED-FORMAL, CONDITIONAL): ChironTheCentaur/rh-lab-robin-lagarias-on-grh (v4.35.0) proves robin_criterion_rhs and lagarias_criterion_rhs under [propext, Classical.choice, Quot.sound] and 1 witnessed upstream opaque (Robin1984.ca5040EventsPackage).
+  [CLAIM:C3-CHIRON-ROBIN-RECEIPTS] (COMPUTED): Replay receipts for rh-lab-robin-lagarias-on-grh (v4.35.0) record 10,222 build jobs (7,954s, exit 0), 213,034 cone constants, 1 witnessed upstream opaque, unconfounded negative control exit 1, and leanchecker exit 0 (library and wrapper).
+  [CLAIM:C3-ERDOS-985] (COMPUTED, CONDITIONAL): senamakel/conjectures-lean :: erdos-985 (v4.36.0) builds in 18,458 jobs and confirms 20 distinct chunk_ok_{0..19} native_decide compiler axioms.
+  [CLAIM:C3-SENAMAKEL-STATIC] (COMPUTED, CONDITIONAL): Static scan strictly of senamakel/conjectures-lean (42 subprojects: 35 RH/GRH = 10 no-local-nd + 10 imports-nd + 15 direct-nd, 7 non-RH/GRH) finds 6,527 files, 408,560 lines, and 4,051 code-level native_decide token occurrences (4,044 in 15 RH/GRH).
+  [CLAIM:C3-LITERATURE-SCOPE] (COMPUTED, CONDITIONAL): Statement-vs-cited-paper inspection records exact constant and range boundaries across senamakel and Sutherland subprojects (shoup-grh exponent 21/5, mills-rh 87 vs 6,850 decimals, artin-grh CONDITIONAL on HooleyHypothesis, bach-sharp-grh gap 2^17 <= q < 5*2^49, sun-prime-density-rh gap [141, 10^7), ramanujan-rh e^40, goldbach-grh 10^20, Schoenfeld 73.2/599/2657).
+  [CLAIM:C3-OPEN-BOUNDARIES] (OPEN): 41 senamakel subprojects, external GRH/RH proof repositories, and static pre-rendered PDF outside executable TeX-rebuild boundary remain OPEN.
+# GCY-SUMMARY:citation_abs:END
+authors:
+  - name: "Sonny"
+    website: "https://gocheckyourself.org"
+type: dataset
+version: "1.0.14"
+license: CC-BY-4.0
+url: "https://gocheckyourself.org/"
+keywords:
+  - "Go Check Yourself"
+  - "Lean 4"
+  - "Riemann Hypothesis"
+  - "GRH"
+  - "trust census"
+  - "formal verification"

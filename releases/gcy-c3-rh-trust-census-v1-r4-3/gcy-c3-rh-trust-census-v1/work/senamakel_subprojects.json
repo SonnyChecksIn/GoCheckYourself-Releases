@@ -1,0 +1,1352 @@
+{
+  "abelian-erh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\AbelianERHUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "isDedekindZeta_continuedDedekindZeta",
+      "kroneckerWeber",
+      "abelianERH",
+      "abelian_continuedDedekindZeta_zero",
+      "cyclotomicERH",
+      "cyclotomic_continuedDedekindZeta_zero"
+    ],
+    "unconditional_print_axioms": [
+      "AbelianERH.Unconditional.kroneckerWeber",
+      "AbelianERH.Unconditional.abelianERH",
+      "AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero",
+      "AbelianERH.Unconditional.cyclotomicERH",
+      "AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta",
+      "AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero"
+    ],
+    "statement_files": [
+      "AbelianERH\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# The extended Riemann hypothesis for abelian number fields under GRH in Lean",
+      "This repository proves the extended Riemann hypothesis (ERH) for every finite abelian extension",
+      "`K/\u211a`: every zero of the Dedekind zeta function `\u03b6_K` in the critical strip lies on",
+      "`Re s = 1/2`. `AbelianERH.Unconditional.abelianERH` proves it unconditionally in Lean, with GRH",
+      "for Dirichlet L-functions supplied by the certified proof of L. Alp\u00f6ge in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)"
+    ]
+  },
+  "abundant-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\AbundantUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "solePlanat_unconditional",
+      "extremelyAbundantInfinite_unconditional",
+      "fourOnlyExtraordinary_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "solePlanat_unconditional",
+      "extremelyAbundantInfinite_unconditional",
+      "fourOnlyExtraordinary_unconditional"
+    ],
+    "statement_files": [
+      "Abundant\\Statement.lean"
+    ],
+    "native_decide_total": 1,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Sol\u00e9\u2013Planat, extremely abundant and extraordinary numbers under RH in Lean",
+      "Lean proves three published reformulations of RH, each unconditionally with RH supplied by the",
+      "certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis):",
+      "1. **Sol\u00e9\u2013Planat**: `\u03a8(N_n)/(N_n log log N_n) > e^\u03b3/\u03b6(2)` for every `n \u2265 3`, where",
+      "   `\u03a8(n) = n \u220f_{p \u2223 n}(1 + 1/p)` is the Dedekind psi function and `N_n = p_1 \u22ef p_n`."
+    ]
+  },
+  "ankeny-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\AnkenyUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "bach_unconditional",
+      "leastNonresidue_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "bach_unconditional",
+      "leastNonresidue_unconditional"
+    ],
+    "statement_files": [
+      "Ankeny\\Statement.lean"
+    ],
+    "native_decide_total": 8,
+    "native_decide_files_count": 8,
+    "readme_head": [
+      "# Bach's explicit Ankeny theorem under GRH in Lean",
+      "E. Bach (*Explicit bounds for primality testing and related problems*, Math. Comp. 55 (1990))",
+      "proved under GRH that every proper subgroup of `(\u2124/q)\u02e3` omits a unit below `2 log\u00b2 q`. In",
+      "particular the least quadratic non-residue mod an odd prime `p` is at most `2 log\u00b2 p`.",
+      "Unconditionally the best bounds are of Burgess type, `p^{1/(4\u221ae)+\u03b5}`.",
+      "This repository proves, in Lean, that every proper subgroup of `(\u2124/q)\u02e3` omits a unit of residue"
+    ]
+  },
+  "artin-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [
+      "Unconditional\\ArtinUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "dedekindContinuation",
+      "conditional_artin_primitive_roots_parts_i"
+    ],
+    "unconditional_print_axioms": [
+      "Artin.Unconditional.dedekindContinuation",
+      "Artin.Unconditional.conditional_artin_primitive_roots_parts_i"
+    ],
+    "statement_files": [
+      "Artin\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Artin's primitive root conjecture under Hooley's hypothesis, in Lean",
+      "This repository is a complete Lean proof of Hooley's theorem: for every integer `a` that is",
+      "neither `-1` nor a square, the Riemann hypothesis for the Dedekind zeta functions of the Kummer",
+      "fields `K_k = \u211a(\u03b6_k, a^{1/k})` (`HooleyHypothesis a`) implies that `a` is a primitive root",
+      "modulo a set of primes of positive density. Hecke's continuation of the Dedekind zeta functions",
+      "comes from the Tate-thesis modules of"
+    ]
+  },
+  "bach-corollaries-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\BachCorollariesUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "generators",
+      "solovayStrassen",
+      "solovayStrassenTest_iff_prime",
+      "millerFactoring"
+    ],
+    "unconditional_print_axioms": [
+      "BachCorollaries.Unconditional.generators",
+      "BachCorollaries.Unconditional.solovayStrassen",
+      "BachCorollaries.Unconditional.solovayStrassenTest_iff_prime",
+      "BachCorollaries.Unconditional.millerFactoring"
+    ],
+    "statement_files": [
+      "BachCorollaries\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Small generators, deterministic Solovay\u2013Strassen and Miller's factoring under GRH in Lean",
+      "Bach (*Explicit bounds for primality testing and related problems*, Math. Comp. 55 (1990)",
+      "355\u2013380) proved under ERH that a proper subgroup of `(\u2124/m)\u02e3` omits a positive integer",
+      "`< 2 log\u00b2 m` (his Theorem 2) and one prime to `m` below `3 log\u00b2 m` (Theorem 3), and drew two",
+      "consequences (\u00a76): a composite `m` has a compositeness witness \"in the sense of Miller or",
+      "Solovay\u2013Strassen\" that is at most `2 log\u00b2 m`, and `(\u2124/m)\u02e3` is generated by the numbers less than"
+    ]
+  },
+  "bach-sharp-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\BachSharpUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "sharp_outside_gap",
+      "generators_outside_gap",
+      "sharp_of_gap"
+    ],
+    "unconditional_print_axioms": [
+      "BachSharp.Unconditional.sharp_outside_gap",
+      "BachSharp.Unconditional.generators_outside_gap",
+      "BachSharp.Unconditional.sharp_of_gap"
+    ],
+    "statement_files": [
+      "BachSharp\\Statement.lean"
+    ],
+    "native_decide_total": 6,
+    "native_decide_files_count": 6,
+    "readme_head": [
+      "# Bach's sharp constant `2/log\u00b2 3` under GRH in Lean",
+      "Let `G(m)` be the least `y` such that the integers `a \u2264 y` prime to `m` generate",
+      "`(\u2124/m)\u02e3`; equivalently, every proper subgroup of `(\u2124/m)\u02e3` misses a unit `a \u2264 G(m)`. Bach",
+      "(*Explicit bounds for primality testing and related problems*, Math. Comp. 55 (1990) 355\u2013380)",
+      "proves under GRH that every proper subgroup contains no run `1, \u2026, x` of positive integers with",
+      "`x \u2265 2 log\u00b2 m` (his Theorem 2) and, for integers prime to `m`, `x < 3 log\u00b2 m` (Theorem 3)."
+    ]
+  },
+  "bach-sorenson-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\BachSorensonUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "bachSorenson_unconditional",
+      "bachSorenson_two_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "bachSorenson_unconditional",
+      "bachSorenson_two_unconditional"
+    ],
+    "statement_files": [
+      "BachSorenson\\Statement.lean"
+    ],
+    "native_decide_total": 32,
+    "native_decide_files_count": 32,
+    "readme_head": [
+      "# Bach\u2013Sorenson's least prime in a residue class under GRH in Lean",
+      "This repository proves Bach and Sorenson's theorem in Lean with their constant `2`: for every",
+      "modulus `q \u2265 2` and every `a` coprime to `q` there is a prime `p \u2261 a (mod q)` with",
+      "`p < 2 (q log q)\u00b2`. The main library is a complete Lean proof that GRH for Dirichlet",
+      "L-functions implies the bound, and `Unconditional/` proves it unconditionally in Lean with the",
+      "certified proof of GRH by L. Alp\u00f6ge in"
+    ]
+  },
+  "cookson-hills": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [],
+    "unconditional_theorems": [],
+    "unconditional_print_axioms": [],
+    "statement_files": [
+      "CooksonHills\\Statement.lean",
+      "Vendor\\OAI\\NumberTheory\\PiExponent\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# The Cookson Hills series converges, from \u03bc(\u03c0) = 2, in Lean",
+      "This package proves that the Cookson Hills series",
+      "  `\u03a3_{n \u2265 1} sec\u00b2 n / n\u00b3 = \u03a3_{n \u2265 1} 1 / (n\u00b3 cos\u00b2 n)`  (angles in radians)",
+      "converges, in the form that",
+      "[formal-conjectures](https://github.com/google-deepmind/formal-conjectures) states as",
+      "`FlintCooksonHills.cookson_hills_series_converges` (there `@[category research open]`, with"
+    ]
+  },
+  "cramer-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\CramerUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "cramer_primeInShortInterval",
+      "cramer_primeGapExplicit",
+      "cramer_gapBound",
+      "cramer_dyadicMeanSquare",
+      "cramer_meanSquare",
+      "cramer_logMeanSquare",
+      "cramer_logMeanSquareAsymptotic",
+      "cramer_primeInShortInterval_three_halves",
+      "cramer_primeGapExplicit_three_halves",
+      "cramer_primeInClosedInterval_three_halves",
+      "cramer_primeInShortInterval_107",
+      "cramer_primeGapExplicit_107",
+      "cramer_primeInClosedInterval_107",
+      "cramer_cmsPrimeInterval",
+      "cramer_cmsPrimeGap"
+    ],
+    "unconditional_print_axioms": [
+      "cramer_primeInShortInterval",
+      "cramer_primeGapExplicit",
+      "cramer_gapBound",
+      "cramer_dyadicMeanSquare",
+      "cramer_meanSquare",
+      "cramer_logMeanSquare",
+      "cramer_logMeanSquareAsymptotic",
+      "cramer_primeInShortInterval_three_halves",
+      "cramer_primeGapExplicit_three_halves",
+      "cramer_primeInClosedInterval_three_halves",
+      "cramer_primeInShortInterval_107",
+      "cramer_primeGapExplicit_107",
+      "cramer_primeInClosedInterval_107",
+      "cramer_cmsPrimeInterval",
+      "cramer_cmsPrimeGap"
+    ],
+    "statement_files": [
+      "Cramer\\Statement.lean",
+      "Cramer\\Statement2.lean",
+      "Cramer\\Statement3.lean",
+      "Cramer\\Statement4.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Cram\u00e9r's prime-gap and mean-square theorems under RH in Lean",
+      "This project proves in Lean Carneiro, Milinovich and Soundararajan's prime-gap theorem under RH:",
+      "every interval `[x, x + (22/25)\u221ax log x]` with `x \u2265 4` contains a prime, so",
+      "`p_{n+1} \u2212 p_n \u2264 (22/25)\u221ap_n log p_n` for every prime `p_n > 3` and",
+      "`p_{n+1} \u2212 p_n = O(\u221ap_n log p_n)`. It also proves Cram\u00e9r's mean-square theorems for `\u03c8(x) \u2212 x`:",
+      "`\u222b_1^X (\u03c8(x) \u2212 x)\u00b2 dx \u226a X\u00b2`, its dyadic and logarithmic forms, and the asymptotic"
+    ]
+  },
+  "density-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\DensityUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "density_hypothesis"
+    ],
+    "unconditional_print_axioms": [
+      "density_hypothesis"
+    ],
+    "statement_files": [
+      "Density\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# The density hypothesis from RH in Lean",
+      "Let `N(\u03c3, T)` count the zeros `\u03c1 = \u03b2 + i\u03b3` of `\u03b6(s)`, with multiplicity, in `\u03c3 \u2264 \u03b2 \u2264 1`,",
+      "`0 < \u03b3 \u2264 T`. The density hypothesis says that `N(\u03c3, T) = O_\u03b5(T^{2(1-\u03c3)+\u03b5})` uniformly in",
+      "`1/2 \u2264 \u03c3 \u2264 1` (see [Wikipedia](https://en.wikipedia.org/wiki/Lindel%C3%B6f_hypothesis#The_density_hypothesis)",
+      "and Titchmarsh, *The Theory of the Riemann Zeta-Function*, 2nd ed., ch. 9; the section number",
+      "was not checked). This project proves the formal-conjectures statement of the density"
+    ]
+  },
+  "erdos-233": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\Erdos233Unconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "erdos_233_upper_bound",
+      "selberg_almost_all",
+      "selberg_asymptotic",
+      "smoothed_selberg_asymptotic",
+      "large_gaps"
+    ],
+    "unconditional_print_axioms": [
+      "erdos_233_upper_bound",
+      "selberg_almost_all",
+      "selberg_asymptotic",
+      "smoothed_selberg_asymptotic",
+      "large_gaps"
+    ],
+    "statement_files": [
+      "Erdos233\\Statement.lean",
+      "Erdos233\\Statement2.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Selberg's 1943 theorems on primes in short intervals and prime gaps under RH in Lean",
+      "This repository proves Selberg's theorems on primes in almost all short intervals in Lean,",
+      "unconditionally, with RH supplied by the certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis).",
+      "If `h(x)/log\u00b2 x \u2192 \u221e`, almost every interval `(x, x + h(x)]` contains a prime",
+      "(`selberg_almost_all`). If in addition `h` is increasing and `h(x) = o(x)`, then"
+    ]
+  },
+  "erdos-770": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\Erdos770Unconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "explicitBound",
+      "erdos_770_iii",
+      "explicitBound200",
+      "explicitBound5"
+    ],
+    "unconditional_print_axioms": [
+      "Erdos770.Unconditional.explicitBound",
+      "Erdos770.Unconditional.explicitBound200",
+      "Erdos770.Unconditional.erdos_770_iii",
+      "Erdos770.Unconditional.explicitBound5"
+    ],
+    "statement_files": [
+      "Erdos770\\Sharp\\Statement.lean",
+      "Erdos770\\Statement.lean",
+      "Erdos770\\Statement2.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Erd\u0151s 770(iii) under GRH in Lean",
+      "Let `h(n)` be the least `M > 2` such that `2\u207f \u2212 1, 3\u207f \u2212 1, \u2026, M\u207f \u2212 1` have greatest common",
+      "divisor `1`, and let `P(n)` be the largest prime `p` with `p \u2212 1 \u2223 n`. For `p = P(n)` and",
+      "`2 \u2264 i < p`, Fermat gives `p \u2223 i\u207f \u2212 1`, so `h(n) \u2265 P(n)`. Erd\u0151s problem 770",
+      "(<https://www.erdosproblems.com/770>) asks about the size of `h(n)` in three parts; part (iii) asks",
+      "whether, for every `\u03b5 > 0` and all large `n`, `P(n) > n^\u03b5` implies `h(n) = P(n)`. The"
+    ]
+  },
+  "erdos-969": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\Erdos969Unconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "axer_unconditional",
+      "axerKFree_unconditional",
+      "montgomeryVaughan_unconditional",
+      "squarefreeError_mv_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "axer_unconditional",
+      "axerKFree_unconditional",
+      "montgomeryVaughan_unconditional",
+      "squarefreeError_mv_unconditional"
+    ],
+    "statement_files": [
+      "Erdos969\\Statement.lean",
+      "Erdos969\\Statement2.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Montgomery\u2013Vaughan's bound for squarefree and k-free numbers under RH in Lean",
+      "Let `Q_k(x)` count the `k`-free integers up to `x` and `E_k(x) = Q_k(x) \u2212 x/\u03b6(k)`. For `k = 2`,",
+      "`Q = Q_2` counts the squarefree integers and `E(x) = Q(x) \u2212 (6/\u03c0\u00b2)x`. This repository proves in",
+      "Lean that RH implies Montgomery and Vaughan's bound `E_k(x) = O(x^{1/(k+1)+\u03b5})` for every",
+      "`k \u2265 2` and every `\u03b5 > 0`, and in particular `E(x) = O(x^{1/3+\u03b5})` for squarefree numbers",
+      "(`MV.montgomeryVaughan_of_RH`, `MV.squarefreeError_mv_of_RH`). `Unconditional/` closes the"
+    ]
+  },
+  "erdos-985": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\Erdos985Unconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "erdos_985"
+    ],
+    "unconditional_print_axioms": [
+      "erdos_985"
+    ],
+    "statement_files": [
+      "Erdos985\\Statement.lean"
+    ],
+    "native_decide_total": 20,
+    "native_decide_files_count": 20,
+    "readme_head": [
+      "# Erd\u0151s Problem 985 in Lean",
+      "[Erd\u0151s Problem 985](https://www.erdosproblems.com/985) asks whether every odd prime `p` has a",
+      "prime primitive root `q < p`. This project proves that it does: `erdos_985` is proved",
+      "unconditionally in Lean, with GRH for Dirichlet L-functions supplied by the certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis).",
+      "The main library holds a complete Lean proof that GRH implies the statement."
+    ]
+  },
+  "gmu-binary-partitions": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [],
+    "unconditional_theorems": [],
+    "unconditional_print_axioms": [],
+    "statement_files": [
+      "GMUBinaryPartitions\\Statement.lean"
+    ],
+    "native_decide_total": 2,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Conjecture 5.6 of Gawron\u2013Miska\u2013Ulas is false",
+      "Let `b_m(n)` be the coefficient of `x^n` in `\u220f_{i\u22650} (1 \u2212 x^{2^i})^{\u2212m}`, the number of",
+      "representations of `n` as a sum of powers of `2` in which each summand has one of `m` colours.",
+      "Gawron, Miska and Ulas (arXiv:1703.01955 v1, 2017; Monatsh. Math. 185 (2018) 307\u2013360) conjectured",
+      "(Conjecture 5.6) that for every positive integer `m`, every `n \u2208 \u2115` and every `k \u2265 m + 2`,",
+      "`b_{2^m\u22121}(2^{k+1}n) \u2261 b_{2^m\u22121}(2^{k\u22121}n) (mod 2^{4\u230a(k+1)/2\u230b\u22122})`."
+    ]
+  },
+  "goldbach-average-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\GoldbachAverageUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "goldbach_average_sharp",
+      "goldbach_average",
+      "fujii_bound",
+      "fujii"
+    ],
+    "unconditional_print_axioms": [
+      "goldbach_average_sharp",
+      "goldbach_average",
+      "fujii_bound",
+      "fujii"
+    ],
+    "statement_files": [
+      "GoldbachAverage\\Statement.lean",
+      "GoldbachAverage\\Statement2.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Fujii's average Goldbach bound under RH in Lean",
+      "With `\u039b` the von Mangoldt function and `G(n) = \u03a3_{a+b=n} \u039b(a)\u039b(b)`, this project proves Fujii's",
+      "theorem",
+      "    \u03a3_{n\u2264x} G(n) = x\u00b2/2 + O(x^{3/2}).",
+      "`fujii_bound` and `fujii` are proved unconditionally in Lean from the standard three axioms, with",
+      "RH supplied by the certified proof in"
+    ]
+  },
+  "goldbach-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\GoldbachUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "ternary_goldbach_of_zinoviev"
+    ],
+    "unconditional_print_axioms": [
+      "ternary_goldbach_of_zinoviev"
+    ],
+    "statement_files": [
+      "Goldbach\\Statement.lean"
+    ],
+    "native_decide_total": 300,
+    "native_decide_files_count": 300,
+    "readme_head": [
+      "# Ternary Goldbach under GRH in Lean",
+      "Every odd integer `n > 5` is a sum of three primes (ternary, or weak, Goldbach). This",
+      "repository proves in Lean, with no hypothesis, that every odd `5 < n \u2264 10\u00b2\u2070` is a sum of three",
+      "primes, and that ternary Goldbach follows from GRH together with Zinoviev's theorem for",
+      "`n > 10\u00b2\u2070`, which enters as the named hypothesis `ZinovievTheorem`. `Unconditional/` supplies",
+      "GRH from the certified proof in"
+    ]
+  },
+  "grosswald-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\GrosswaldUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "grosswald",
+      "prime_primitive_root_large_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "grosswald",
+      "prime_primitive_root_large_unconditional"
+    ],
+    "statement_files": [
+      "Grosswald\\Statement.lean"
+    ],
+    "native_decide_total": 2950,
+    "native_decide_files_count": 2688,
+    "readme_head": [
+      "# Grosswald's conjecture under GRH in Lean",
+      "**Literature status: RH-consequence.** Grosswald (1981) conjectured that the least primitive",
+      "root `g(p)` of every prime `p > 409` satisfies `g(p) < \u221ap - 2`. McGown, Trevi\u00f1o and Trudgian",
+      "([*Resolving Grosswald's conjecture on GRH*](https://arxiv.org/abs/1508.05182), 2016, MTT below)",
+      "proved it under the Generalized Riemann Hypothesis, using the computation of Cohen, Oliveira e",
+      "Silva and Trudgian for `409 < p \u2264 2.5\u00b710^15`. The main library is a complete"
+    ]
+  },
+  "hajos-catlin": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [],
+    "unconditional_theorems": [],
+    "unconditional_print_axioms": [],
+    "statement_files": [
+      "HajosCatlin\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Haj\u00f3s' conjecture is false, in Lean (Catlin 1979)",
+      "Haj\u00f3s conjectured in 1961 that every graph with chromatic number at least `k` contains a",
+      "subdivision of the complete graph `K_k`. This package is a complete Lean proof of Catlin's",
+      "disproof (P. A. Catlin, \"Haj\u00f3s' graph-coloring conjecture: variations and counterexamples\",",
+      "*J. Combin. Theory Ser. B* 26 (1979), 268\u2013274): the lexicographic product `C\u2085[K\u2083]` has",
+      "chromatic number at least `8` and contains no subdivision of `K\u2088`. Lean checks it from the three"
+    ]
+  },
+  "hironaka-fc": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [
+      "Unconditional\\HironakaUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "smoothModification",
+      "resolution_of_singularities_of_charZero"
+    ],
+    "unconditional_print_axioms": [
+      "Hironaka.Unconditional.smoothModification",
+      "Hironaka.Unconditional.resolution_of_singularities_of_charZero"
+    ],
+    "statement_files": [
+      "Hironaka\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Hironaka's resolution of singularities in characteristic 0 in Lean",
+      "This repository proves Hironaka's theorem in the form that",
+      "[formal-conjectures](https://github.com/google-deepmind/formal-conjectures) states as",
+      "`resolution_of_singularities_of_charZero` (there with `sorry`): every integral scheme that is",
+      "separated and of finite type over a field of characteristic 0 has a resolution, a smooth",
+      "integral `Y` with a proper birational morphism `Y \u2192 X`."
+    ]
+  },
+  "implications": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [],
+    "unconditional_theorems": [],
+    "unconditional_print_axioms": [],
+    "statement_files": [
+      "Implications\\ABC\\Statement.lean",
+      "Implications\\Dickson\\Statement.lean",
+      "Implications\\Erdos142\\Statement.lean",
+      "Implications\\HardyLittlewood\\Statement.lean",
+      "Implications\\PrimeGaps\\Granville\\Statement.lean"
+    ],
+    "native_decide_total": 2,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Implications between open conjectures in Lean",
+      "Each module proves one implication `X \u2192 Y` between open conjectures, where the deduction is",
+      "published or folklore and both statements are copied word for word from",
+      "[formal-conjectures](https://github.com/google-deepmind/formal-conjectures) where it has them.",
+      "Every theorem here is tier C: the premise is an explicit hypothesis. None of them proves `X` or",
+      "`Y`; each becomes an unconditional theorem the day its premise is proved in Lean."
+    ]
+  },
+  "legendre-exceptions-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\LegendreExceptionsUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "legendre_exceptions",
+      "oppermann_exceptions",
+      "andrica_exceptions",
+      "brocard_exceptions"
+    ],
+    "unconditional_print_axioms": [
+      "LegendreExceptions.Unconditional.legendre_exceptions",
+      "LegendreExceptions.Unconditional.oppermann_exceptions",
+      "LegendreExceptions.Unconditional.andrica_exceptions",
+      "LegendreExceptions.Unconditional.brocard_exceptions"
+    ],
+    "statement_files": [
+      "LegendreExceptions\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Exceptional sets for Legendre, Oppermann, Andrica and Brocard under RH in Lean",
+      "This project proves in Lean that, under the Riemann hypothesis, each of four classical",
+      "conjectures about primes between squares fails for at most `O(log\u00b3 N)` of the first `N` indices:",
+      "* **Legendre**: for all but `O(log\u00b3 N)` of the `n \u2264 N` there is a prime in `(n\u00b2, (n+1)\u00b2)`;",
+      "* **Oppermann**: for all but `O(log\u00b3 N)` of the `x \u2264 N` there are primes in `(x(x\u22121), x\u00b2)` and",
+      "  in `(x\u00b2, x(x+1))`;"
+    ]
+  },
+  "li-criterion-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\LiCriterionUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "li_criterion_rhs"
+    ],
+    "unconditional_print_axioms": [
+      "li_criterion_rhs"
+    ],
+    "statement_files": [
+      "LiCriterion\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Li's criterion from RH in Lean",
+      "Li (*J. Number Theory* 65 (1997) 325\u2013333) showed that the Riemann hypothesis is equivalent to",
+      "the positivity of the numbers `\u03bb\u2099 = \u03a3_\u03c1 (1 \u2212 (1 \u2212 1/\u03c1)\u207f)`, `n \u2265 1`, the sum running over the",
+      "nontrivial zeros of \u03b6. Bombieri and Lagarias (*J. Number Theory* 77 (1999) 274\u2013287) gave a",
+      "general form of the criterion for any multiset of complex numbers with a mild summability",
+      "condition. Before the 2026 proof of RH, `\u03bb\u2099 > 0` was known only for finitely many `n` (by"
+    ]
+  },
+  "lindelof-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\LindelofUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "lindelof_hypothesis",
+      "dirichletLindelof"
+    ],
+    "unconditional_print_axioms": [
+      "lindelof_hypothesis",
+      "dirichletLindelof"
+    ],
+    "statement_files": [
+      "Lindelof\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# The Lindel\u00f6f hypothesis from RH and GRH in Lean",
+      "Lean proves the [Lindel\u00f6f hypothesis](https://en.wikipedia.org/wiki/Lindel%C3%B6f_hypothesis)",
+      "`\u03b6(1/2 + it) = O(t^\u03b5)` for every `\u03b5 > 0`, and its analogue `L(1/2 + it, \u03c7) = O_{\u03c7,\u03b5}(t^\u03b5)` for",
+      "every Dirichlet character `\u03c7`. `lindelof_hypothesis` and `dirichletLindelof` are proved",
+      "unconditionally in Lean, from the standard three axioms, with RH and GRH supplied by the",
+      "certified proof in"
+    ]
+  },
+  "littlewood-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\LittlewoodUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "littlewood_bound"
+    ],
+    "unconditional_print_axioms": [
+      "littlewood_bound"
+    ],
+    "statement_files": [
+      "Littlewood\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Littlewood's bound for \u03b6(1/2 + it) under RH in Lean",
+      "Lean proves Littlewood's bound",
+      "    |\u03b6(1/2 + it)| \u2264 exp(4 log t / log log t)    for all large t.",
+      "`littlewood_bound` is proved unconditionally in Lean, from the standard three axioms, with RH",
+      "supplied by the certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)."
+    ]
+  },
+  "lls-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\LLSUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "leastNonresidueBelowLogSq_unconditional",
+      "bach_unconditional",
+      "leastNonresidue_unconditional",
+      "miller_unconditional",
+      "bach2_unconditional",
+      "leastNonresidue2_unconditional",
+      "miller2_unconditional",
+      "l1UpperBoundWith_unconditional",
+      "l1LowerBoundWith_unconditional",
+      "classNumberFormula",
+      "classNumberUpperBoundOddWith_unconditional",
+      "classNumberLowerBoundOddWith_unconditional",
+      "classNumberUpperBoundWith_unconditional",
+      "classNumberLowerBoundWith_unconditional",
+      "l1UpperBound_unconditional",
+      "l1LowerBound_unconditional",
+      "classNumberUpperBound_unconditional",
+      "classNumberLowerBound_unconditional",
+      "leastPrimeOutsideSubgroup_unconditional",
+      "leastPrimeOutsideSubgroupRough_unconditional",
+      "leastPrimeInCoset_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "leastNonresidueBelowLogSq_unconditional",
+      "bach_unconditional",
+      "leastNonresidue_unconditional",
+      "miller_unconditional",
+      "l1UpperBoundWith_unconditional",
+      "l1LowerBoundWith_unconditional",
+      "classNumberFormula",
+      "classNumberUpperBoundOddWith_unconditional",
+      "classNumberLowerBoundOddWith_unconditional",
+      "classNumberUpperBoundWith_unconditional",
+      "classNumberLowerBoundWith_unconditional",
+      "bach2_unconditional",
+      "leastNonresidue2_unconditional",
+      "miller2_unconditional",
+      "l1UpperBound_unconditional",
+      "l1LowerBound_unconditional",
+      "classNumberUpperBound_unconditional",
+      "classNumberLowerBound_unconditional",
+      "leastPrimeOutsideSubgroup_unconditional",
+      "leastPrimeOutsideSubgroupRough_unconditional",
+      "leastPrimeInCoset_unconditional"
+    ],
+    "statement_files": [
+      "LLS\\Statement.lean",
+      "LLS\\Statement2.lean",
+      "LLS\\Statement3.lean"
+    ],
+    "native_decide_total": 31,
+    "native_decide_files_count": 31,
+    "readme_head": [
+      "# Lamzouri\u2013Li\u2013Soundararajan's bounds and Bach's constant 2 under GRH in Lean",
+      "This repository proves in Lean every theorem of Lamzouri, Li and Soundararajan, *Conditional",
+      "bounds for the least quadratic non-residue and related problems*, Math. Comp. 84 (2015)",
+      "2391\u20132412 ([arXiv:1309.3595](https://arxiv.org/abs/1309.3595)), with the paper's own constants",
+      "and thresholds: Theorem 1.1 (both parts), Corollary 1.2, Corollary 1.3, Theorem 1.4 and",
+      "Theorem 1.5. It also proves Bach's subgroup bound with Bach's constant `2` (Bach, *Explicit"
+    ]
+  },
+  "mertens-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\MertensUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "invZeta_bound",
+      "mertens_bound",
+      "riesz_bound",
+      "hardyLittlewood_bound",
+      "redheffer_bound",
+      "moebius_series",
+      "liouville_bound",
+      "franel_bound",
+      "franelLandau_bound",
+      "mertens_sharp_bound",
+      "invZeta_sharp_bound",
+      "liouville_sharp_bound",
+      "invZeta_sharp_bound_titchmarsh"
+    ],
+    "unconditional_print_axioms": [
+      "invZeta_bound",
+      "mertens_bound",
+      "riesz_bound",
+      "hardyLittlewood_bound",
+      "redheffer_bound",
+      "moebius_series",
+      "liouville_bound",
+      "franel_bound",
+      "franelLandau_bound",
+      "mertens_sharp_bound",
+      "invZeta_sharp_bound",
+      "liouville_sharp_bound",
+      "invZeta_sharp_bound_titchmarsh"
+    ],
+    "statement_files": [
+      "Mertens\\Statement.lean",
+      "Mertens\\Statement2.lean",
+      "Mertens\\Statement3.lean",
+      "Mertens\\Statement4.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Titchmarsh's bounds for the Mertens function, the Liouville sum and 1/\u03b6 under RH in Lean",
+      "This project proves Titchmarsh's bounds under RH in Lean, unconditionally, with RH supplied by",
+      "the certified Lean proof (L. Alp\u00f6ge, 2026) in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis).",
+      "For the Mertens function `M(x) = \u2211_{n \u2264 x} \u03bc(n)`, `|M(x)| \u2264 \u221ax \u00b7 exp(25 log x / log log x)` for",
+      "all large `x` (Titchmarsh, J. London Math. Soc. 2 (1927) 247-254, improving Landau, Rend. Circ."
+    ]
+  },
+  "miller-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\MillerUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "miller_unconditional",
+      "millerTestGRH_iff_prime_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "miller_unconditional",
+      "millerTestGRH_iff_prime_unconditional"
+    ],
+    "statement_files": [
+      "Miller\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Deterministic Miller\u2013Rabin under GRH in Lean",
+      "Under GRH every odd composite `n` has a strong-pseudoprime witness `a \u2264 2 log\u00b2 n` (Miller 1976;",
+      "constant `2` by Bach, Math. Comp. 55 (1990)). Unconditional polynomial-time primality testing",
+      "is Agrawal\u2013Kayal\u2013Saxena (2002), by a different method.",
+      "This repository proves in Lean that every odd composite `n` has a strong-pseudoprime witness",
+      "`a \u2264 (21/5) log\u00b2 n`, and that an executable Miller test with `3 \u00b7 (\u230alog\u2082 n\u230b + 1)\u00b2` bases decides"
+    ]
+  },
+  "mills-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\MillsUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "mills_constant_bounds_unconditional",
+      "prime_between_cubes_unconditional",
+      "prime_strictly_between_cubes_unconditional",
+      "mills_digits30_unconditional",
+      "mills_digits87_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "mills_constant_bounds_unconditional",
+      "prime_between_cubes_unconditional",
+      "prime_strictly_between_cubes_unconditional",
+      "mills_digits30_unconditional",
+      "mills_digits87_unconditional"
+    ],
+    "statement_files": [
+      "Mills\\Statement.lean",
+      "Mills\\Statement2.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Mills' constant to 87 decimals under RH in Lean",
+      "This repository proves that Mills' constant begins",
+      "`1.30637788386308069046861449260260571291678458515671364436805375996643405376682659882150\u2026`,",
+      "87 correct decimals, and that a prime lies between `x\u00b3` and `(x+1)\u00b3` for every real",
+      "`x \u2265 2^{1/3} \u2212 1 \u2248 0.26` (Caldwell\u2013Cheng's Lemma 5, with their threshold). Both are proved",
+      "unconditionally in Lean, with RH supplied by the certified proof in"
+    ]
+  },
+  "nicolas-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\NicolasUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "nicolas_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "nicolas_unconditional"
+    ],
+    "statement_files": [
+      "Nicolas\\Statement.lean"
+    ],
+    "native_decide_total": 1,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Nicolas' inequality under RH in Lean",
+      "Lean proves Nicolas' inequality `N_k/\u03c6(N_k) > e^\u03b3 log log N_k` for every `k \u2265 1`, where",
+      "`N_k = p_1 \u22ef p_k` is the product of the first `k` primes. `nicolas_unconditional` is proved",
+      "unconditionally in Lean, with RH supplied by the certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis).",
+      "The main library holds a complete Lean proof that RH implies the inequality for every `k \u2265 1`,"
+    ]
+  },
+  "polya-liouville": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [],
+    "unconditional_theorems": [],
+    "unconditional_print_axioms": [],
+    "statement_files": [
+      "Polya\\Statement.lean"
+    ],
+    "native_decide_total": 2,
+    "native_decide_files_count": 2,
+    "readme_head": [
+      "# P\u00f3lya's conjecture and von Sterneck's conjecture are false, in Lean",
+      "P\u00f3lya (1919) conjectured that the summatory Liouville function `L(n) = \u03a3_{k\u2264n} \u03bb(k)` satisfies",
+      "`L(n) \u2264 0` for every `n \u2265 2`. This package proves in Lean that `L(906150257) = 1`, so the",
+      "conjecture is false. It also proves `M(7725038629) = 43947` for the Mertens function",
+      "`M(x) = \u03a3_{k\u2264x} \u03bc(k)`. Since `4 \u00b7 43947\u00b2 = 7725355236 > 7725038629`, this refutes von Sterneck's",
+      "conjecture `|M(x)| < \u00bd\u221ax` for `x > 200`. Both refutations are *known* (route e of the"
+    ]
+  },
+  "prime-powers-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\PrimePowersUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "prime_between_real_powers_unconditional",
+      "prime_between_integer_powers_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "prime_between_real_powers_unconditional",
+      "prime_between_integer_powers_unconditional"
+    ],
+    "statement_files": [
+      "PrimePowers\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# A prime between `x^\u03b1` and `(x+1)^\u03b1` for every real `\u03b1 \u2265 3` under RH in Lean",
+      "This project proves in Lean that for every real exponent `\u03b1 \u2265 3` and every real `x \u2265 1` there is a",
+      "prime `p` with `x^\u03b1 < p < (x+1)^\u03b1`, and in particular that for every integer `m \u2265 3` and every",
+      "`n \u2265 1` there is a prime strictly between `n^m` and `(n+1)^m`. The main library proves the",
+      "implication from RH; `Unconditional/` proves both statements outright, with RH supplied by the",
+      "certified proof in"
+    ]
+  },
+  "primitive-root-sq-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\PrimitiveRootSqUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "primitiveRootSq",
+      "primitiveRootPow"
+    ],
+    "unconditional_print_axioms": [
+      "PrimitiveRootSq.Unconditional.primitiveRootSq",
+      "PrimitiveRootSq.Unconditional.primitiveRootPow"
+    ],
+    "statement_files": [
+      "PrimitiveRootSq\\Statement.lean"
+    ],
+    "native_decide_total": 20,
+    "native_decide_files_count": 20,
+    "readme_head": [
+      "# Prime primitive roots modulo `p\u00b2` and every `p^k` under GRH in Lean",
+      "Erd\u0151s Problem 985 (<https://www.erdosproblems.com/985>) asks whether every odd prime `p` has a",
+      "prime `q < p` that is a primitive root modulo `p`. This project proves, under GRH for Dirichlet",
+      "L-functions, the stronger statement that every odd prime `p` has a prime `q < p` that is a",
+      "primitive root modulo `p\u00b2`, and therefore modulo `p^k` for every `k \u2265 1`. There are no",
+      "exceptions, `p = 3` included (`q = 2` has order 6 modulo 9). `Unconditional/` proves the same"
+    ]
+  },
+  "psi-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\PsiGRHUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "psi0_eq",
+      "truncatedExplicitFormula",
+      "zeroWindowCount",
+      "psiChar_unconditional",
+      "psiCharLogSq_unconditional",
+      "psiAP_unconditional",
+      "thetaAP_unconditional",
+      "piAP_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "truncatedExplicitFormula",
+      "zeroWindowCount",
+      "psiChar_unconditional",
+      "psiCharLogSq_unconditional",
+      "psiAP_unconditional",
+      "thetaAP_unconditional",
+      "piAP_unconditional"
+    ],
+    "statement_files": [
+      "PsiGRH\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Primes in arithmetic progressions under GRH in Lean",
+      "This repository proves in Lean the GRH bounds for `\u03c8(x, \u03c7)`, `\u03d1(x; q, a)`, `\u03c8(x; q, a)` and",
+      "`\u03c0(x; q, a)`, with one absolute constant for every modulus `q \u2265 1`. The main library is a",
+      "complete Lean proof that GRH implies them, and `Unconditional/` proves all five bounds",
+      "unconditionally in Lean, uniform in `q`, with GRH supplied by the certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)"
+    ]
+  },
+  "ramanujan-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\RamanujanUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "ramanujan_inequality_from_exp40",
+      "ramanujan_of_verified"
+    ],
+    "unconditional_print_axioms": [
+      "ramanujan_inequality_from_exp40",
+      "ramanujan_of_verified"
+    ],
+    "statement_files": [
+      "Ramanujan\\Statement.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# Ramanujan's prime-counting inequality under RH in Lean",
+      "This project proves in Lean that the Riemann hypothesis implies Ramanujan's inequality",
+      "  `\u03c0(x)\u00b2 < (e x / log x) \u00b7 \u03c0(x/e)`",
+      "for every real `x \u2265 e\u2074\u2070 \u2248 2.354\u00b710\u00b9\u2077`, with no computation and no cited input:",
+      "`Ramanujan.ramanujan_of_RH : RiemannHypothesis \u2192 RamanujanInequalityFrom (Real.exp 40)`. With the",
+      "finite range `38,358,837,683 \u2264 x \u2264 e\u2074\u2070` as a cited hypothesis it gives the inequality for every"
+    ]
+  },
+  "robin-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\RobinUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "robin_of_verified",
+      "lagarias_of_verified",
+      "robin_unconditional",
+      "lagarias_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "robin_of_verified",
+      "lagarias_of_verified",
+      "robin_unconditional",
+      "lagarias_unconditional"
+    ],
+    "statement_files": [
+      "Robin\\Statement.lean"
+    ],
+    "native_decide_total": 625,
+    "native_decide_files_count": 625,
+    "readme_head": [
+      "# Robin's inequality from RH in Lean",
+      "Robin's inequality `\u03c3(n) < e^\u03b3 n log log n` holds for every `n > 5040`, and so does Lagarias's",
+      "form `\u03c3(n) \u2264 H_n + exp(H_n) log H_n` for every `n \u2265 1`: `robin_unconditional` and",
+      "`lagarias_unconditional` prove both unconditionally in Lean, with RH supplied by the certified",
+      "proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)"
+    ]
+  },
+  "schoenfeld-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\SchoenfeldUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "psi_bound",
+      "theta_bound",
+      "pi_bound",
+      "schoenfeld_psi_of_inputs",
+      "schoenfeld_theta_of_inputs",
+      "schoenfeld_pi_of_inputs",
+      "schoenfeld_statement_of_inputs",
+      "schoenfeld_psi_of_cited",
+      "schoenfeld_theta_of_cited",
+      "schoenfeld_pi_of_cited",
+      "schoenfeld_statement_of_cited",
+      "schoenfeld_psi_of_rosser",
+      "schoenfeld_theta_of_rosser",
+      "schoenfeld_pi_of_rosser",
+      "schoenfeld_statement_of_rosser",
+      "schoenfeld_psi",
+      "schoenfeld_theta",
+      "schoenfeld_pi",
+      "schoenfeld_statement"
+    ],
+    "unconditional_print_axioms": [
+      "psi_bound",
+      "theta_bound",
+      "pi_bound",
+      "schoenfeld_psi_of_inputs",
+      "schoenfeld_theta_of_inputs",
+      "schoenfeld_pi_of_inputs",
+      "schoenfeld_statement_of_inputs",
+      "schoenfeld_psi_of_cited",
+      "schoenfeld_theta_of_cited",
+      "schoenfeld_pi_of_cited",
+      "schoenfeld_statement_of_cited",
+      "schoenfeld_psi_of_rosser",
+      "schoenfeld_theta_of_rosser",
+      "schoenfeld_pi_of_rosser",
+      "schoenfeld_statement_of_rosser",
+      "schoenfeld_psi",
+      "schoenfeld_theta",
+      "schoenfeld_pi",
+      "schoenfeld_statement"
+    ],
+    "statement_files": [
+      "Schoenfeld\\Statement.lean",
+      "Vendor\\Rosser\\RHHeight\\Statement.lean",
+      "Vendor\\Rosser\\TernaryGoldbach\\Statement.lean",
+      "Vendor\\Rosser\\Zeta23\\Statement.lean"
+    ],
+    "native_decide_total": 24,
+    "native_decide_files_count": 23,
+    "readme_head": [
+      "# Schoenfeld's 1/(8\u03c0) bounds for \u03c8, \u03b8 and \u03c0 \u2212 li from RH in Lean",
+      "This repository proves Schoenfeld's explicit bounds under the Riemann hypothesis, with his",
+      "constant `1/(8\u03c0)` and his thresholds:",
+      "* `|\u03c8(x) \u2212 x| < \u221ax log\u00b2 x / (8\u03c0)` for `x \u2265 73.2`,",
+      "* `|\u03b8(x) \u2212 x| < \u221ax log\u00b2 x / (8\u03c0)` for `x \u2265 599`,",
+      "* `|\u03c0(x) \u2212 li(x)| < \u221ax log x / (8\u03c0)` for `x \u2265 2657`,"
+    ]
+  },
+  "shoup-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\ShoupUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "ankenyType_unconditional",
+      "leastPrimitiveRoot_le_unconditional",
+      "polyOmega_unconditional",
+      "leastPrimitiveRoot_le_poly_unconditional",
+      "polyOmega7_unconditional",
+      "leastPrimitiveRoot_le_seven_unconditional",
+      "polyOmega6_unconditional",
+      "leastPrimitiveRoot_le_six_unconditional",
+      "wang_unconditional",
+      "polyOmegaReal_unconditional",
+      "leastPrimitiveRoot_le_real_unconditional",
+      "polyOmega5_unconditional"
+    ],
+    "unconditional_print_axioms": [
+      "ankenyType_unconditional",
+      "leastPrimitiveRoot_le_unconditional",
+      "polyOmega_unconditional",
+      "leastPrimitiveRoot_le_poly_unconditional",
+      "polyOmega7_unconditional",
+      "leastPrimitiveRoot_le_seven_unconditional",
+      "polyOmega6_unconditional",
+      "leastPrimitiveRoot_le_six_unconditional",
+      "wang_unconditional",
+      "polyOmegaReal_unconditional",
+      "leastPrimitiveRoot_le_real_unconditional",
+      "polyOmega5_unconditional"
+    ],
+    "statement_files": [
+      "Shoup\\Statement.lean",
+      "Shoup\\Statement2.lean"
+    ],
+    "native_decide_total": 0,
+    "native_decide_files_count": 0,
+    "readme_head": [
+      "# The least primitive root `g(p) \u226a \u03c9(p\u22121)^{21/5} log\u00b2 p` under GRH in Lean",
+      "Let `g(p)` be the least positive primitive root modulo a prime `p`, and `r = \u03c9(p \u2212 1)` the",
+      "number of distinct prime factors of `p \u2212 1`. This repository proves in Lean that GRH for",
+      "Dirichlet L-functions implies `g(p) \u2264 C \u00b7 r^{21/5} \u00b7 (log p)\u00b2` for every odd prime `p`, with an",
+      "explicit constant `C` (`polyOmegaReal_of_GRH`). `Unconditional/` closes the GRH hypothesis with",
+      "the certified proof in"
+    ]
+  },
+  "speiser-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\SpeiserUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "speiser_above",
+      "speiser_of_below",
+      "speiser_below",
+      "speiser_of_band",
+      "speiser"
+    ],
+    "unconditional_print_axioms": [
+      "speiser",
+      "speiser_above",
+      "speiser_of_below",
+      "speiser_below",
+      "speiser_of_band"
+    ],
+    "statement_files": [
+      "Speiser\\Statement.lean"
+    ],
+    "native_decide_total": 2,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Speiser's theorem under RH in Lean",
+      "`\u03b6'(s) \u2260 0` throughout the strip `0 < Re s < 1/2`: `speiser` proves this unconditionally in",
+      "Lean, with RH supplied by the certified proof in",
+      "[leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)",
+      "(L. Alp\u00f6ge, 2026). Speiser's statement is equivalent to RH, so this theorem is RH in another",
+      "form. The main library is a complete Lean proof that RH implies `\u03b6'(s) \u2260 0` throughout"
+    ]
+  },
+  "sun-pi-inequalities": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": false,
+    "unconditional_files": [],
+    "unconditional_theorems": [],
+    "unconditional_print_axioms": [],
+    "statement_files": [
+      "SunPi\\Statement.lean"
+    ],
+    "native_decide_total": 1,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Sun's monotonicity conjectures for `\u03c0(kn)^{1/k}` and `\u03c0(n\u00b2)^{1/n}`, in Lean",
+      "Zhi-Wei Sun conjectured on 2014-02-17 that, for every integer `n > 4` and `k = 1, \u2026, n`,",
+      "`\u03c0(kn)^{1/k} > \u03c0((k+1)n)^{1/(k+1)}` (Conjecture 2.7(i) of *Problems on combinatorial properties",
+      "of primes*, arXiv:1402.6641, published in the Proc. 7th China\u2013Japan Seminar, World Sci., 2015,",
+      "pp. 169\u2013187; also OEIS A238165, conjecture (ii)). On the same day he conjectured that",
+      "`\u03c0(n\u00b2)^{1/n}` is strictly decreasing for `n \u2265 3` (Conjecture 2.14(ii) there; OEIS A038107,"
+    ]
+  },
+  "sun-prime-density-rh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\SunPrimeDensityUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "sun_unconditional",
+      "sunConjectureFrom_four",
+      "sun_three_unconditional",
+      "sunConjecture_iff_three_range"
+    ],
+    "unconditional_print_axioms": [
+      "sun_unconditional",
+      "sunConjectureFrom_four",
+      "sun_three_unconditional",
+      "sunConjecture_iff_three_range"
+    ],
+    "statement_files": [
+      "SunPrimeDensity\\Statement.lean"
+    ],
+    "native_decide_total": 3,
+    "native_decide_files_count": 1,
+    "readme_head": [
+      "# Sun's conjecture on \u03c0(n^k)/n^k for every k \u2265 4 under RH in Lean",
+      "Zhi-Wei Sun conjectured (OEIS [A038098](https://oeis.org/A038098), comment of 17 October 2015;",
+      "MathOverflow [301662](https://mathoverflow.net/questions/301662), 2018) that for every integer",
+      "`k > 2` the sequence `\u03c0(n^k)/n^k` (`n = 2, 3, \u2026`) is strictly decreasing. This repository proves",
+      "in Lean that RH implies the conjecture for **every exponent `k \u2265 4` and every `n \u2265 2`**, and for",
+      "`k = 3` outside the range `141 \u2264 n < 10\u2077`. Under RH, Sun's whole conjecture is therefore"
+    ]
+  },
+  "weinberger-grh": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "imports_rh_Main": true,
+    "unconditional_files": [
+      "Unconditional\\WeinbergerUnconditional.lean"
+    ],
+    "unconditional_theorems": [
+      "idoneal_completeness",
+      "isIdoneal_iff",
+      "starkHeegner_of_cited"
+    ],
+    "unconditional_print_axioms": [
+      "idoneal_completeness",
+      "isIdoneal_iff",
+      "starkHeegner_of_cited"
+    ],
+    "statement_files": [
+      "Weinberger\\Statement.lean"
+    ],
+    "native_decide_total": 21,
+    "native_decide_files_count": 21,
+    "readme_head": [
+      "# Completeness of Euler's idoneal numbers under GRH in Lean",
+      "Euler called `n` *idoneal* if it cannot be written as `ab + bc + ca` with `0 < a < b < c`",
+      "(equivalently, every genus of forms of discriminant `\u22124n` is a single class), and found 65 of",
+      "them, the largest `1848`. This repository proves in Lean that Euler's 65 numbers are the only",
+      "idoneal numbers. `idoneal_completeness` is proved unconditionally, with GRH supplied by the",
+      "certified proof in"
+    ]
+  }
+}

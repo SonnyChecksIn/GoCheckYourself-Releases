@@ -7,7 +7,7 @@
   "author": "Sonny",
   "github_handle": "SonnyChecksIn",
   "standard": "GCY-2",
-  "generated_utc": "2026-12-09T01:51:40Z",
+  "generated_utc": "2026-12-09T02:01:46Z",
   "releases": [
     {
       "slug": "gcy-p41",
@@ -7954,6 +7954,170 @@
         "sha256sums_entries": 37,
         "total_inner_files": 38,
         "crlf_preserved_files": 0
+      },
+      "credits": [
+        "Prior literature credited in bundled manuscript"
+      ],
+      "open_boundaries": [
+        "Exact optimal constants remain OPEN."
+      ],
+      "related_links": [],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "reproducible mathematics"
+      ]
+    },
+    {
+      "slug": "gcy-hodge-unified-2torsion-side-review-v5-0-7",
+      "version": "5.0.7",
+      "title": "All-Degree Elementary 2-Torsion Arithmetic Multiplicity Lattice Theorem and Side-Review Verification Pack",
+      "short_title": "All-Degree Elementary 2-Torsion Arithmetic Multiplicity Lattice Theorem and Side-Review Verification Pack",
+      "category": "Lattice Gauge Theory & Mathematical Physics",
+      "domain": "Algebraic & Arithmetic Geometry",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-08",
+      "zenodo_record_id": "24990273",
+      "version_doi": "10.5281/zenodo.24990273",
+      "concept_doi": "10.5281/zenodo.24990272",
+      "record_url": "https://zenodo.org/records/24990273",
+      "doi_url": "https://doi.org/10.5281/zenodo.24990273",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24990273.svg",
+      "archive_filename": "hodge-unified-2torsion-side-review-v5.0.7.zip",
+      "archive_download_url": "https://zenodo.org/records/24990273/files/hodge-unified-2torsion-side-review-v5.0.7.zip?download=1",
+      "archive_size_bytes": 100785,
+      "archive_sha256": "b26a0f20bed4eab986dd6da112bb784acce3a9548501f8ee5a5aedc532d4a9fc",
+      "archive_md5": "4f7366d465e4f605ba407beb7257a4c6",
+      "bundle_root_dir": "hodge-unified-2torsion-side-review-v5.0.7",
+      "manuscript_relpath": "B2-SYMMETRY-AND-EXTINCTION.md",
+      "summary": "All-Degree Elementary 2-Torsion Arithmetic Multiplicity Lattice Theorem and Side-Review Verification Pack",
+      "headline_result": "All-Degree Elementary 2-Torsion Arithmetic Multiplicity Lattice Theorem and Side-Review Verification Pack",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {},
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 0,
+        "module_files": [],
+        "target_declarations": 0,
+        "constants_replayed": 0,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [],
+        "planted_lean_controls_rejected": 0,
+        "planted_python_controls_rejected": 0
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-hodge-unified-2torsion-side-review-v5-0-7/hodge-unified-2torsion-side-review-v5.0.7 && python -O -I verify.py",
+        "verifier_relpath": "verify.py",
+        "skip_lean_command": null,
+        "skip_lean_supported": false,
+        "python_dependencies": [
+          "stdlib",
+          "python-flint"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~30s",
+        "sha256sums_entries": 25,
+        "total_inner_files": 26,
+        "crlf_preserved_files": 0
+      },
+      "credits": [
+        "Prior literature credited in bundled manuscript"
+      ],
+      "open_boundaries": [
+        "Exact optimal constants remain OPEN."
+      ],
+      "related_links": [],
+      "companion_artifacts": [],
+      "keywords": [
+        "Go Check Yourself",
+        "GCY-2",
+        "Lean 4",
+        "reproducible mathematics"
+      ]
+    },
+    {
+      "slug": "gcy-c3-rh-trust-census-v1-r4-3",
+      "version": "1.0.14",
+      "title": "Trust census and clean-room replay of public Lean 4 Riemann Hypothesis and GRH consequence repositories",
+      "short_title": "Trust census and clean-room replay of public Lean 4 Riemann Hypothesis and GRH consequence repositories",
+      "category": "Lattice Gauge Theory & Mathematical Physics",
+      "domain": "Analytic Number Theory",
+      "author": "Sonny",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-08",
+      "zenodo_record_id": "24990277",
+      "version_doi": "10.5281/zenodo.24990277",
+      "concept_doi": "10.5281/zenodo.24990276",
+      "record_url": "https://zenodo.org/records/24990277",
+      "doi_url": "https://doi.org/10.5281/zenodo.24990277",
+      "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24990277.svg",
+      "archive_filename": "gcy-c3-rh-trust-census-v1-r4.3.zip",
+      "archive_download_url": "https://zenodo.org/records/24990277/files/gcy-c3-rh-trust-census-v1-r4.3.zip?download=1",
+      "archive_size_bytes": 453738,
+      "archive_sha256": "f068fe66d4b3ad309f48517d252b2cd39a2fe6ba3e04a8b78b1f8aef645fde9a",
+      "archive_md5": "247a7c1a730ea28363ccca05549ff365",
+      "bundle_root_dir": "gcy-c3-rh-trust-census-v1",
+      "manuscript_relpath": "FINDINGS-CLOSURE.md",
+      "summary": "Trust census and clean-room replay of public Lean 4 Riemann Hypothesis and GRH consequence repositories",
+      "headline_result": "Trust census and clean-room replay of public Lean 4 Riemann Hypothesis and GRH consequence repositories",
+      "evidence_tags": [
+        "PROVED",
+        "COMPUTED",
+        "CITED",
+        "OPEN"
+      ],
+      "evidence_breakdown": {},
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.34.1",
+        "trust_level": 0,
+        "zero_mathlib": true,
+        "modules": 10,
+        "module_files": [
+          "work/lean/GcyChironCriteriaNegControl.lean",
+          "work/lean/GcyChironCriteriaPosControl.lean",
+          "work/lean/GcyChironCriteriaWrapper.lean",
+          "work/lean/GcyChironRobinNegControl.lean",
+          "work/lean/GcyChironRobinWrapper.lean",
+          "work/lean/GcyHeckeNegControl.lean",
+          "work/lean/GcyHeckePosControl.lean",
+          "work/lean/GcyHeckeWrapper.lean",
+          "work/lean/GcySuthNegControl.lean",
+          "work/lean/GcySuthWrapper.lean"
+        ],
+        "target_declarations": 0,
+        "constants_replayed": 0,
+        "zero_axiom_declarations": 0,
+        "classical_choice_count": 0,
+        "allowed_axioms": [],
+        "planted_lean_controls_rejected": 0,
+        "planted_python_controls_rejected": 0
+      },
+      "verification": {
+        "gcy_tier": 5,
+        "command": "cd releases/gcy-c3-rh-trust-census-v1-r4-3/gcy-c3-rh-trust-census-v1 && python -O -I scripts/verify_receipts.py",
+        "verifier_relpath": "scripts/verify_receipts.py",
+        "skip_lean_command": null,
+        "skip_lean_supported": false,
+        "python_dependencies": [
+          "stdlib"
+        ],
+        "verifier_ast_asserts": 0,
+        "expected_runtime_seconds": "~30s",
+        "sha256sums_entries": 43,
+        "total_inner_files": 44,
+        "crlf_preserved_files": 3
       },
       "credits": [
         "Prior literature credited in bundled manuscript"

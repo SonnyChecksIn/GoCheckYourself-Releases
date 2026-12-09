@@ -1,0 +1,17 @@
+[d=60] gens=844 rQ=51 (P2; big-prime ranks agree) r2=51 dimT=0
+[d=132] gens=1120 rQ=111 (P2; big-prime ranks agree) r2=110 dimT=1
+[d=220] gens=1694 rQ=179 (P2; big-prime ranks agree) r2=177 dimT=2
+[d=330] gens=3566 rQ=289 (P2; big-prime ranks agree) r2=288 dimT=1
+[d=660] gens=8758 rQ=579 (P2; big-prime ranks agree) r2=576 dimT=3
+[q=60] listed basis 0 vectors: in L^sat, independent mod L, complete (rank_F2 51 = rQ)
+[q=132] listed basis 1 vectors: in L^sat, independent mod L, complete (rank_F2 111 = rQ)
+[q=220] listed basis 2 vectors: in L^sat, independent mod L, complete (rank_F2 179 = rQ)
+[q=330] listed basis 1 vectors: in L^sat, independent mod L, complete (rank_F2 289 = rQ)
+[660] rank_F2(L660 + all 4 source lifts) = 578; inherited dim = 2; primitive dim = 1
+[660] u_prim in L^sat, independent of L660+all lifts, and exhausts the quotient (rank 579 = rQ)
+[PLANT] drop one q=220 basis vector -> incompleteness caught
+[PLANT] perturb u_prim[0] -> leaves Q.L caught
+[PLANT] replace u_prim by 2*u_prim -> no longer primitive caught
+[PLANT] false claim dimT(660)=4 -> rejected
+[PLANT] drop generators touching 110/220 -> rank change caught
+ALL_BINRANK_CHECKS_PASS

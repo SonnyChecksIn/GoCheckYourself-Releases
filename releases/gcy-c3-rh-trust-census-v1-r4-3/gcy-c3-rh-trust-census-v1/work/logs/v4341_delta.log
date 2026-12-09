@@ -1,0 +1,4 @@
+=== V4.34.1 TOOLCHAIN DELTA TESTS START 2026-12-06T04:48:24Z ===
+--- 1. Sutherland schoenfeld-rh-lean (v4.35.0 -> v4.34.1 test) ---
+SUTH_CHALLENGE_RC=0
+Challenge.lean:13:8: warning: declaration uses `sorry`

@@ -1,0 +1,8 @@
+d=  70 ann= 12 phi/2= 12 twistrank= 12 twists_kill_S+B=True P2=True #B2=70
+d=  80 ann= 16 phi/2= 16 twistrank= 16 twists_kill_S+B=True P2=True #B2=116
+d=  90 ann= 12 phi/2= 12 twistrank= 12 twists_kill_S+B=True P2=True #B2=262
+d= 100 ann= 20 phi/2= 20 twistrank= 20 twists_kill_S+B=True P2=True #B2=122
+d= 110 ann= 20 phi/2= 20 twistrank= 20 twists_kill_S+B=True P2=True #B2=108
+d= 120 ann= 16 phi/2= 16 twistrank= 16 twists_kill_S+B=True P2=True #B2=620
+d= 130 ann= 24 phi/2= 24 twistrank= 24 twists_kill_S+B=True P2=True #B2=128
+mismatches: 0

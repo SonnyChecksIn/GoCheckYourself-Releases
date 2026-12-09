@@ -1,0 +1,225 @@
+{
+  "schema_version": "gcy-zenodo-mirror-v1",
+  "slug": "gcy-hodge-unified-2torsion-side-review-v5-0-7",
+  "version": "5.0.7",
+  "title": "All-Degree Elementary 2-Torsion Arithmetic Multiplicity Lattice Theorem and Side-Review Verification Pack",
+  "author": "Sonny",
+  "license": "CC-BY-4.0",
+  "publication_date": "2026-12-08",
+  "mirrored_utc": "2026-12-09T02:01:43Z",
+  "zenodo": {
+    "community_url": "https://zenodo.org/communities/gocheckyourself",
+    "record_id": "24990273",
+    "version_doi": "10.5281/zenodo.24990273",
+    "concept_doi": "10.5281/zenodo.24990272",
+    "record_url": "https://zenodo.org/records/24990273",
+    "doi_url": "https://doi.org/10.5281/zenodo.24990273",
+    "badge_svg_url": "https://zenodo.org/badge/DOI/10.5281/zenodo.24990273.svg"
+  },
+  "archive": {
+    "filename": "hodge-unified-2torsion-side-review-v5.0.7.zip",
+    "size_bytes": 100785,
+    "sha256": "b26a0f20bed4eab986dd6da112bb784acce3a9548501f8ee5a5aedc532d4a9fc",
+    "md5": "4f7366d465e4f605ba407beb7257a4c6",
+    "download_url": "https://zenodo.org/records/24990273/files/hodge-unified-2torsion-side-review-v5.0.7.zip?download=1",
+    "mirrored_in_git": false
+  },
+  "companion_artifacts": [],
+  "unpacked_layout": {
+    "bundle_root_dir": "hodge-unified-2torsion-side-review-v5.0.7",
+    "manuscript_relpath": "B2-SYMMETRY-AND-EXTINCTION.md",
+    "sha256sums_relpath": "SHA256SUMS.txt",
+    "verifier_relpath": "verify.py",
+    "total_files": 26,
+    "sha256sums_entries": 25,
+    "crlf_preserved_files": []
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "trust_level": 0,
+    "zero_mathlib": true,
+    "modules": 0,
+    "module_files": [],
+    "target_declarations": 0,
+    "constants_replayed": 0,
+    "zero_axiom_declarations": 0,
+    "classical_choice_count": 0,
+    "allowed_axioms": [],
+    "planted_lean_controls_rejected": 0,
+    "planted_python_controls_rejected": 0
+  },
+  "verification": {
+    "gcy_tier": 5,
+    "command": "cd releases/gcy-hodge-unified-2torsion-side-review-v5-0-7/hodge-unified-2torsion-side-review-v5.0.7 && python -O -I verify.py",
+    "verifier_relpath": "verify.py",
+    "skip_lean_command": null,
+    "skip_lean_supported": false,
+    "python_dependencies": [
+      "stdlib",
+      "python-flint"
+    ],
+    "verifier_ast_asserts": 0,
+    "expected_runtime_seconds": "~30s",
+    "sha256sums_entries": 25,
+    "total_inner_files": 26,
+    "crlf_preserved_files": 0
+  },
+  "inner_files": [
+    {
+      "path": "B2-SYMMETRY-AND-EXTINCTION.md",
+      "size_bytes": 7009,
+      "sha256": "5672f1270f6fa6f669cf47eb5e274ad96879320971df2a738d0e3cd96ca5e89f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "E4-E5-REPAIR-LOG.md",
+      "size_bytes": 11845,
+      "sha256": "fc046e7fd0c5eab44e48883164501edcb8b9bd7c22af1f4b5a3b1bdbdde40f4d",
+      "line_ending": "LF"
+    },
+    {
+      "path": "FINDINGS-CLOSURE.md",
+      "size_bytes": 16074,
+      "sha256": "30ed2c4f3a67f7d7396fce19b0c62e1e2e754b6299b169d3498a8b6e115d654a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "size_bytes": 658,
+      "sha256": "f8adeab40a7c958dad14d96ca1fd7cde6e527d9bc44ada69d34cb852b3843d27",
+      "line_ending": "LF"
+    },
+    {
+      "path": "P2-PROOF-v0.md",
+      "size_bytes": 7476,
+      "sha256": "e6cc4072a8619ac1fc6621263d83b64b0e6c1100a46241839fe95364704dde93",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PREREG-EXTINCTION-PREDICTIONS.md",
+      "size_bytes": 2889,
+      "sha256": "f64cce688f8ef26fdeb3fc975aaf37bcd1b8d39a22ceff31471c7e4bdaba81b2",
+      "line_ending": "LF"
+    },
+    {
+      "path": "PREREG-EXTINCTION-PREDICTIONS.sha256",
+      "size_bytes": 99,
+      "sha256": "1780c672ba587b0800bcbdee9abe9128ec07ec912493634cfee3a896e32695af",
+      "line_ending": "LF"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10475,
+      "sha256": "b1ffa30526e83dfe82d54d066cc97fe8bed3303d8d6991ebdf0a78f63308a146",
+      "line_ending": "LF"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 2176,
+      "sha256": "526171fbdcff16014dd2741504c735015292b7db7d6c9926209bf2c0e7ca1f8f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "UNIFIED-THEOREM-SIDE-REVIEW.md",
+      "size_bytes": 30537,
+      "sha256": "655a74e1ebed94ee6c93b348259b7c190ea3a2ca9fddba120e8308e57c65ea9a",
+      "line_ending": "LF"
+    },
+    {
+      "path": "binrank_result.json",
+      "size_bytes": 495,
+      "sha256": "8041106caf83a4568aa6cd6ae7c27d8ced21359fc2d2b2ecc253f4edc12ae887",
+      "line_ending": "LF"
+    },
+    {
+      "path": "binrank_verify.out",
+      "size_bytes": 1170,
+      "sha256": "b5d6642534e3ed18fb6c86d7fc657114ccacdfb9747a843829ef6b8a4eabb131",
+      "line_ending": "LF"
+    },
+    {
+      "path": "binrank_verify.py",
+      "size_bytes": 7999,
+      "sha256": "8c27c66c37ebf83d0f7590af8fd5fbce52d7113fb66acf6a22031b51d9debdec",
+      "line_ending": "LF"
+    },
+    {
+      "path": "cert_2w110_in_S110.json",
+      "size_bytes": 2834,
+      "sha256": "1ef9e62b05bfadf89da9425d021494c7585946d890ed306db00f020b3de61201",
+      "line_ending": "LF"
+    },
+    {
+      "path": "dual_f2_certificates.json",
+      "size_bytes": 10279,
+      "sha256": "1f223bf4fa91cf37ff8a81b8d7df9002774c1e26dc3253de5c8e234a8b0825ef",
+      "line_ending": "LF"
+    },
+    {
+      "path": "handcheck_lib.py",
+      "size_bytes": 4018,
+      "sha256": "5d3118ebd0557574d09abd04b620f5f29023c488023725062bc637e89e68a05c",
+      "line_ending": "LF"
+    },
+    {
+      "path": "p2_controls.out",
+      "size_bytes": 324,
+      "sha256": "e83dd37342c47640c0b2da28c7bc61b7bc503ba42b580dabb269ee063cf92d1f",
+      "line_ending": "LF"
+    },
+    {
+      "path": "p2_controls.py",
+      "size_bytes": 2418,
+      "sha256": "e178334e6f8a2d6368c76a4e3327a309a669cea77fb843d5e5f1e0ff4045e434",
+      "line_ending": "LF"
+    },
+    {
+      "path": "p2_dims.py",
+      "size_bytes": 1710,
+      "sha256": "edc6f4e95e21d2e6ec2699bd869d38a50cc2604702847b518f4f55189065a950",
+      "line_ending": "LF"
+    },
+    {
+      "path": "p2_dims_3_60.out",
+      "size_bytes": 465,
+      "sha256": "10400823734734ac9011498c177e8c783a09415e2c26a0d9d95f60277b9d0fa5",
+      "line_ending": "LF"
+    },
+    {
+      "path": "p2_dims_61_130.out",
+      "size_bytes": 545,
+      "sha256": "113ecd192c236a5f63e7d446da4a1af17c36e68bed2949449eacf1008eb2fad0",
+      "line_ending": "LF"
+    },
+    {
+      "path": "p660_exact_certificates.json",
+      "size_bytes": 117266,
+      "sha256": "1b5744f36d89238481e01a5bf27e090f52dfe0043522feb9ba2a303b77a23ca7",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify.py",
+      "size_bytes": 78410,
+      "sha256": "6897e7d51fe8cf987dd330019cc850e3d45d195b6822e4cee6b729838ef87e6e",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify_e1_e5_exact.out",
+      "size_bytes": 5066,
+      "sha256": "1b40176443249a17483b79a6f4257c04ae631e1c4fd002871ab851121e665882",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify_e1_e5_exact.py",
+      "size_bytes": 35826,
+      "sha256": "a9920b40e3677f608a263e0d71b38422f1738d5945cc5821de35ed6cc286e638",
+      "line_ending": "LF"
+    },
+    {
+      "path": "verify_side_review.py",
+      "size_bytes": 31183,
+      "sha256": "bc29dba950f13f598e80b6388a71492c39741610fa4fc40ed706fadcdefbe5a7",
+      "line_ending": "LF"
+    }
+  ]
+}

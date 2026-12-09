@@ -1,0 +1,16 @@
+GcyHeckeNegControl.lean:10:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (z = 0)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+GcyHeckeNegControl.lean:12:52: error: Tactic `assumption` failed
+
+χ : Character
+φ : K →+* ℂ
+G : ℂ → ℂ
+hG : DifferentiableOn ℂ G {0, 1}ᶜ
+hD : ∀ (s : ℂ), 1 < s.re → HasSum (fun z => sorry / 6) (G s)
+s : ℂ
+hs : 7 / 8 < s.re
+hs1 : s ≠ 1
+⊢ ∀ (χ : Character) {s : ℂ}, 7 / 8 < s.re → ¬(χ.residue = 1 ∧ s = 1) → LFunction χ s ≠ 0
+NEG_CONTROL_CLEAN_RC=1

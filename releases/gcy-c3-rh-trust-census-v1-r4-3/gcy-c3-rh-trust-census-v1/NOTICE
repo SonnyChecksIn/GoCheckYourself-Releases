@@ -1,0 +1,28 @@
+ATTRIBUTION AND LICENSE NOTICE — gcy-c3-rh-trust-census-v1
+
+1. Audited upstream repositories (NOT bundled inside this verification archive; linked by pinned commit):
+   - ChironTheCentaur (Sky), Apache License 2.0:
+     * https://github.com/ChironTheCentaur/rh-lab-public (commit 7b292b7fa8e1142ecfe3011b4d3c39e682e8b0c2)
+     * https://github.com/ChironTheCentaur/rh-lab-rh-criteria-on-grh (commit bace81eeddcf26c9928f1a969b6befb13f2a3b13)
+     * https://github.com/ChironTheCentaur/rh-lab-robin-lagarias-on-grh (commit 8f7ca4866c4b0a8d0cdb53e0ccf6bad4dc00cd42)
+     Incorporating upstream statements and dependencies from google-deepmind/formal-conjectures (9097e2f9),
+     lsernau/grh-lean (72fead10), kimihiro64/Robin1984, Zeta23 (Anthropic, Apache-2.0), and AlexKontorovich/PrimeNumberTheoremAnd.
+   - Andrew V. Sutherland, Apache License 2.0:
+     * https://github.com/AndrewVSutherland/schoenfeld-rh-lean (commit 0e52d7b1a83fb548f6395546828a923a2e3d9627)
+     With vendored Apache-2.0 modules from AlexKontorovich/PrimeNumberTheoremAnd (a4fb6989b07e)
+     and AIOvernight/rh-prime-error (c55887da).
+   - senamakel and ChatAndBuild, GPL-3.0:
+     * https://github.com/senamakel/conjectures-lean (commit f34a5482921096c7f0a7c40e43aca1dc21987635)
+     * https://github.com/ChatAndBuild/conjectures (commit 66be1a79da5f2a14b9b6c3c464bde1b984ffd50f)
+     Referencing leanprover-community/riemann-hypothesis (507a75d91d, L. Alpöge / Lean FRO / Mathlib Initiative),
+     AlexKontorovich/PrimeNumberTheoremAnd, Garald1/RSBounds (teal-sea/zeta-lab), and LeanCert.
+
+2. Go Check Yourself verification artifacts, census scripts, wrappers, and note:
+   Author: Sonny (Go Check Yourself, https://gocheckyourself.org), Creative Commons Attribution 4.0 International (CC BY 4.0).
+   Methodology note: Drafts, verification code, and adversarial cross-checks were developed with
+   an AI-agnostic, multi-provider workflow; no single model forms a judgment or receives authorship credit.
+   Every result labelled COMPUTED is backed by pre-recorded static-scan JSON receipts and clean-room
+   Lean replay logs from the pinned upstream clones; the accompanying offline script scripts/verify_receipts.py
+   (with scripts/gcy_claims.py, claims.json, and work/receipts.json) deterministically verifies
+   the SHA-256 manifest, JSON census parity, lexical wrapper hygiene, structured replay receipts,
+   and planted tamper controls against those bundled receipts.

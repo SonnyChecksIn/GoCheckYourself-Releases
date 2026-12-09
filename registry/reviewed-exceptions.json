@@ -1,0 +1,51 @@
+{
+  "schema": "gcy-reviewed-exceptions-v1",
+  "note": "Exact file/line/token exceptions approved by the repository owner. Any other occurrence still fails the audit.",
+  "exceptions": [
+    {
+      "file": "releases/gcy-hodge-unified-2torsion-side-review-v5-0-7/hodge-unified-2torsion-side-review-v5.0.7/E4-E5-REPAIR-LOG.md",
+      "line": 6,
+      "rule": "PRIVATE_IDENTITY",
+      "decided_by": "owner",
+      "date": "2026-12-09",
+      "reason": "Historical run-location lines in a published repair log; owner reviewed and accepted as-is.",
+      "token_sha256": "bbd22f6af1e75d0a07941ce1d43b0390d43f33f611febe5e76a21478b1617fcf"
+    },
+    {
+      "file": "releases/gcy-hodge-unified-2torsion-side-review-v5-0-7/hodge-unified-2torsion-side-review-v5.0.7/E4-E5-REPAIR-LOG.md",
+      "line": 7,
+      "rule": "PRIVATE_IDENTITY",
+      "decided_by": "owner",
+      "date": "2026-12-09",
+      "reason": "Historical run-location lines in a published repair log; owner reviewed and accepted as-is.",
+      "token_sha256": "bbd22f6af1e75d0a07941ce1d43b0390d43f33f611febe5e76a21478b1617fcf"
+    },
+    {
+      "file": "releases/gcy-hodge-unified-2torsion-side-review-v5-0-7/hodge-unified-2torsion-side-review-v5.0.7/E4-E5-REPAIR-LOG.md",
+      "line": 41,
+      "rule": "PRIVATE_IDENTITY",
+      "decided_by": "owner",
+      "date": "2026-12-09",
+      "reason": "Historical run-location lines in a published repair log; owner reviewed and accepted as-is.",
+      "token_sha256": "bbd22f6af1e75d0a07941ce1d43b0390d43f33f611febe5e76a21478b1617fcf"
+    },
+    {
+      "file": "releases/gcy-hodge-unified-2torsion-side-review-v5-0-7/hodge-unified-2torsion-side-review-v5.0.7/E4-E5-REPAIR-LOG.md",
+      "line": 47,
+      "rule": "PRIVATE_IDENTITY",
+      "decided_by": "owner",
+      "date": "2026-12-09",
+      "reason": "Historical run-location lines in a published repair log; owner reviewed and accepted as-is.",
+      "token_sha256": "bbd22f6af1e75d0a07941ce1d43b0390d43f33f611febe5e76a21478b1617fcf"
+    },
+    {
+      "file": "docs/releases/gcy-c3-rh-trust-census-v1-r4-3/index.html",
+      "line": null,
+      "rule": "PRIVATE_METHOD",
+      "decided_by": "owner",
+      "date": "2026-12-09",
+      "reason": "Label in a list of deferred research questions quoted from the published C3 record; owner reviewed and accepted as-is.",
+      "token_sha256": "02c7604a77c4f4c922e681031d4665a857603974e775a613ed0216fa6e338822"
+    }
+  ]
+}

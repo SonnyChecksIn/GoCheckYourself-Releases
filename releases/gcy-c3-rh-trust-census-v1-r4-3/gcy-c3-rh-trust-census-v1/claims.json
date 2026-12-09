@@ -1,0 +1,1523 @@
+{
+  "schema_version": "gcy-claims-v2.5",
+  "bundle_id": "gcy-c3-rh-trust-census-v1-r4.3",
+  "version": "1.0.14",
+  "release_state": "DRAFT",
+  "publication_authorized": false,
+  "external_specialist_review": "N/A",
+  "required_files": [
+    "README.md",
+    "CITATION.cff",
+    "REPORT.md",
+    "LEDGER.md",
+    "LEDGER.json",
+    "REVIEW-ALLOWLIST.md",
+    "LICENSE",
+    "NOTICE",
+    "claims.json",
+    "SHA256SUMS.txt",
+    "arxiv/c3-trust-census-public.tex",
+    "arxiv/c3-trust-census-public.pdf",
+    "scripts/verify_receipts.py",
+    "scripts/gcy_claims.py",
+    "work/receipts.json",
+    "work/static_pins.json",
+    "work/senamakel_nd_cones.json",
+    "work/lean/GcyHeckePosControl.lean",
+    "work/lean/GcyHeckeNegControl.lean",
+    "work/lean/GcyChironCriteriaPosControl.lean",
+    "work/lean/GcyChironCriteriaNegControl.lean",
+    "work/logs/wsl_replay.log",
+    "work/logs/v435_master.log",
+    "work/logs/v436_master.log",
+    "work/logs/r32_controls.log",
+    "FINDINGS-CLOSURE.md",
+    "scripts/gcy_receipts.py"
+  ],
+  "generated_blocks": [
+    {
+      "id": "headline",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract"
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "v2_1": true,
+    "v2_2": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "REPORT.md",
+        "mode": "full"
+      },
+      {
+        "file": "arxiv/c3-trust-census-public.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ]
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.0.14` (`gcy-c3-rh-trust-census-v1-r4.3`, CC BY 4.0, `release_state: DRAFT`, `publication_authorized: false`)",
+      "reason": "Package version, CC BY 4.0 license, and DRAFT metadata",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version Note:** `v1.0.14` (`r4.3`): verification hardening.",
+      "reason": "Public version note for v1.0.14 (r4.3)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Trust model and offline verification (`B13-R13`): The only supported command is `python3 -B -O -I -S scripts/verify_receipts.py`. Run with `-I -S` on a clean interpreter: startup hooks (`.pth` files, `sitecustomize.py`, `usercustomize.py`) are excluded only when `-S` is given alongside `-I`. Invoking with a wrong interpreter or missing `-I`/`-S` exits `3` and names the retry (`INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S scripts/verify_receipts.py on a clean interpreter`). Obtain the archive SHA-256 digest (`gcy-c3-rh-trust-census-v1-r4.3.zip`) from a trusted channel (Zenodo record or sidecar) because the root cannot authenticate itself. In scope: a clean Python 3 interpreter (`3.11+`, tested on `3.13` and `3.14`) invoked with `-I -S` plus the trusted archive SHA-256. Out of scope: invocation without `-I -S` (plain `python3` or `-I` alone) and a modified interpreter. As defense in depth, `scripts/verify_receipts.py` retains `_trusted_start()` re-exec (`-I -S -B`, preserving `-O`, `PYTHON*`-free environment), strips package directories from `sys.path` before stdlib imports, and authenticates payload files via `PINNED_FILE_SHA256` and `PINNED_DIRS` before loading bundled modules via `importlib.util.spec_from_file_location`. Success means exit code `0` AND the exact terminal receipt line `ALL VERIFICATION STAGES PASSED (ENDPOINT_SNAPSHOT_UNCHANGED=1)` (with the `INTERPRETER:` banner printed before Stage 0 and in the receipt preamble). Authentication is by content pins. The path used to reach the package root, including any symlinked alias of the root or its parent folders, is not authenticated. Static `native_decide` counts reported by `work/scan_repos.py` are scanner-relative and lexical (attribute interiors are masked and declarations are line-anchored). Recorded kernel acceptance (archived logs in `work/logs/` from the prior clean-room Lean 4 replay session) is strictly separated from independently repeated acceptance (which requires fresh external Lean 4 / multi-kernel re-execution).",
+      "reason": "B13-R13 threat-model paragraph, only supported -I -S command, exit-3 entry guard, startup-hook exclusion, trusted-channel archive digest, in/out-of-scope boundaries, defense-in-depth re-exec, exact terminal receipt line, root-alias policy, lexical scanner scope, and kernel acceptance boundary (C3-R14-02/04/06, C3-R17-01, B13-R13)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "CC BY 4.0 for GCY prose",
+      "reason": "Creative Commons license version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Clean-Room Replayed Repositories (`PROVED-FORMAL` / `COMPUTED`)",
+      "reason": "Section heading summarizing formal theorem and replay receipt evidence tiers",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Standalone technical working verification note (`DRAFT --- DO NOT PUBLISH`; `.pdf` is a static rendering outside `verify_receipts.py`'s executable TeX-rebuild boundary; `.tex` is directly verified).",
+      "reason": "Contents entry describing PDF boundary and working draft notice",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Full 40-row unified theorem-family ledger",
+      "reason": "Table row count descriptor in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`SHA256SUMS.txt`: Deterministic canonical SHA-256 manifest",
+      "reason": "Hash algorithm identifier SHA-256 in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`gcy-claims-v2.5` and `gcy-receipts-v1.2` parity",
+      "reason": "Schema version identifier in Contents list",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Every result labelled COMPUTED is backed by pre-recorded static-scan JSON receipts",
+      "reason": "Methodology note explaining COMPUTED evidence tag convention",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "deterministically checks evidence correspondence (SHA-256 manifest",
+      "reason": "Methodology note naming SHA-256 manifest correspondence",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "**Comparative Six-Way Trust-Boundary Methodology (proposed methodology; `COMPUTED` application):**",
+      "reason": "Section heading distinguishing proposed methodology from COMPUTED application",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Every result labelled COMPUTED is backed by pre-recorded static-scan JSON receipts",
+      "reason": "Methodology note explaining COMPUTED evidence tag convention",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "SHA-256 manifest",
+      "reason": "Hash algorithm identifier SHA-256",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "SHA-256 sealed payload",
+      "reason": "Hash algorithm identifier SHA-256",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "`gcy-claims-v2.5` and `gcy-receipts-v1.2` parity",
+      "reason": "Schema version identifier in Section 5",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Copyright 2026 Andrew V. Sutherland, Apache-2.0",
+      "reason": "Upstream copyright year and Apache-2.0 license",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Apache-2.0 vendored modules",
+      "reason": "Upstream Apache-2.0 license identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "## 2. Trust-Level Classification (`COMPUTED` & `CITED`)",
+      "reason": "Section heading evidence tags",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**reusable six-way trust-boundary methodology** (`COMPUTED` application)",
+      "reason": "Methodological description of the proposed six-way trust-boundary methodology (COMPUTED application)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Within static and dynamic reporting, four distinct evidence levels are kept separate:",
+      "reason": "Taxonomy listing four distinct evidence levels (lexical, syntactic, elaborated, theorem-cone)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "- **Offline scanner scope (`COMPUTED`, `r3.4`):** `work/static_pins.json` records the pre-computed `r3.3` scan over the external pinned clones (upstream `.lean` source trees are unbundled here), while `work/scan_repos.py` in `r3.4` passes `9/9` offline regression unit fixtures covering nested comments, string/char literals, multi-call lines, `<;>` combinator chains, interpolated code splices (`s!\"...\"`, `m!\"...\"`), `@[...]` inline/multiline attributed declarations (`axiom`/`opaque`/`partial`), `by admit`, raw strings (`r#\"...\"#`), and quoted identifiers (`«...»`).",
+      "reason": "Scope boundary clarifying pre-computed static_pins.json vs r3.4 offline 9/9 scanner fixtures",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Across both static scans and Lean replays, four evidence levels remain distinct:",
+      "reason": "Taxonomy listing four distinct evidence levels (lexical, syntactic, elaborated, theorem-cone)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "reusable six-way audit taxonomy",
+      "reason": "Methodological description of the six trust-boundary dimensions",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "across six quarantined Git repositories",
+      "reason": "Count of audited upstream Git repositories in executive summary",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Its `rests_on_grh*` monorepo subprojects (`v4.35.0`) explicitly label every theorem imported from `lsernau/grh-lean @ 72fead102f66` as `RESTS_ON_GRH` (not unconditional).",
+      "reason": "Negated non-unconditional qualification on monorepo subprojects",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "we partition theorem cones into two standard categories:",
+      "reason": "Taxonomy partition count (kernel-only vs kernel + compiler trust)",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "reusable six-way comparative trust-boundary methodology",
+      "reason": "Methodological description of the six trust-boundary dimensions in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "to audit six public repositories:",
+      "reason": "Count of audited public repositories in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "Within this six-repository audit scope",
+      "reason": "Scope phrase referencing six audited repositories in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "across the five clean-room replayed targets",
+      "reason": "Count of clean-room replayed targets in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "separating \\texttt{PROVED-FORMAL} formal statements from \\texttt{COMPUTED} replay receipts",
+      "reason": "Methodological separation between PROVED-FORMAL statements and COMPUTED receipts in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "unconfounded, \\texttt{COMPUTED})",
+      "reason": "Summary evidence tag for unconfounded positive/negative controls in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "Every claim below is tagged by its evidence category: \\texttt{PROVED-FORMAL} (kernel-checked formal Lean theorem statements)",
+      "reason": "Taxonomy legend defining PROVED-FORMAL category",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "outside all proved theorem cones",
+      "reason": "Note locating baseline fixture sorry tokens outside theorem cones",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "\\section{Clean-Room Replays and Three-Checker Verification (\\texorpdfstring{\\texttt{PROVED-FORMAL}}{PROVED-FORMAL} / \\texorpdfstring{\\texttt{COMPUTED}}{COMPUTED})}",
+      "reason": "Section heading separating formal theorem statements and computed replay receipts",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "Formal theorems use strictly \\texttt{[propext, Classical.\\allowbreak choice, Quot.\\allowbreak sound]} under explicit parametric hypothesis \\code{H : OAIDirichletSevenEighths} (\\texttt{PROVED-FORMAL}).",
+      "reason": "Bullet summary of hecke_bridge formal theorem axiom footprint",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "all compiled cleanly with \\texttt{[propext, Classical.\\allowbreak choice, Quot.\\allowbreak sound]}, \\texttt{0} \\code{sorryAx}, \\texttt{0} \\code{Lean.ofReduceBool}, and \\texttt{0} \\code{Lean.trustCompiler} (\\texttt{PROVED-FORMAL}, conditional on explicit \\code{RiemannHypothesis} iff or external \\code{lsernau/grh-lean} \\code{RESTS_ON_GRH}).",
+      "reason": "Bullet summary of v4.35.0 formal theorem axiom footprints",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "\\code{leanchecker GcySuthWrapper} (\\texttt{exit 0}) checked only the audit wrapper module (which defines no theorem declarations referencing \\code{SchoenfeldRH}, so the library theorems remain kernel-checked by \\code{lake build} rather than standalone \\code{leanchecker})",
+      "reason": "Explicit scope boundary explaining GcySuthWrapper leanchecker coverage",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "\\code{schoenfeld-rh-lean} proves $\\psi(x)$ and its converse equivalence",
+      "reason": "Statement-vs-paper scope summary for schoenfeld-rh-lean",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "\\code{senamakel/schoenfeld-rh} proves $\\psi$ ($x \\ge 73.2$)",
+      "reason": "Statement-vs-paper scope summary for senamakel/schoenfeld-rh",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "\\code{shoup-grh} proves $O(\\omega(p-1)^{21/5}\\log^2 p)$",
+      "reason": "Statement-vs-paper exponent observation for shoup-grh",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Structured claim-to-evidence manifest (`gcy-claims-v2.5`) and per-target replay receipts plus census fingerprints.",
+      "reason": "Contents list entry naming schema version gcy-claims-v2.5",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "isolated `__pycache__`/`.pyc`/empty-dir/hardlink rejection and canonical `SHA256SUMS.txt` grammar with R2 kill-tests, exact file-inventory enforcement, strict duplicate-key-rejecting JSON parsing, `0` AST `assert` statements across Python files, `9/9` Lean scanner regression fixtures",
+      "reason": "Contents entry describing offline verifier checks and 9/9 scanner fixtures",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "isolated `__pycache__`/`.pyc` rejection and canonical `SHA256SUMS.txt` grammar with R2 kill-tests, exact file-inventory enforcement, strict duplicate-key-rejecting JSON parsing, `9/9` Lean scanner regression fixtures, strict receipt-to-log field checks, `0` AST `assert` statements across Python scripts",
+      "reason": "Section 5 summary of offline verifier checks and 9/9 scanner fixtures",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "subordinate `work/scan_repos.py` and library modules `scripts/gcy_claims.py`, `scripts/gcy_receipts.py` refuse direct execution pre-import with exit 2;",
+      "reason": "B13-R9.4 subordinate script refusal exit code note in README",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in README",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "This is an endpoint snapshot; it does not monitor transient writes during the run.",
+      "reason": "B13-R9.5 endpoint snapshot qualification in REPORT",
+      "occurrences": 2
+    },
+    {
+      "file": "REPORT.md",
+      "match": "(`C3-R14-02`, `C3-R14-04`, `C3-R14-05`, `C3-R14-06`, `C3-R17-B12-5`, `B13-R13`):** The only supported verification command is `python3 -B -O -I -S scripts/verify_receipts.py`. Run with `-I -S` on a clean interpreter: startup hooks (`.pth` files, `sitecustomize.py`, `usercustomize.py`) are excluded only when `-S` is given alongside `-I`. Exit `3` means wrong interpreter or flags and names the retry (`INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S scripts/verify_receipts.py on a clean interpreter`). Obtain the archive SHA-256 digest from a trusted channel (Zenodo record or sidecar) because the root cannot authenticate itself. In scope: a clean interpreter invoked with `-I -S` plus the trusted archive SHA-256; out of scope: invocation without `-I -S` (plain `python3` or `-I` alone) and a modified interpreter. Authentication is by content pins. The path used to reach the package root, including any symlinked alias of the root or its parent folders, is not authenticated. Static `native_decide` counts reported by `work/scan_repos.py` are scanner-relative and lexical (attribute interiors are masked and declarations are line-anchored). Recorded kernel acceptance (archived logs in `work/logs/` from the prior clean-room Lean 4 replay session) is strictly separated from independently repeated acceptance (which requires fresh external Lean 4 / multi-kernel re-execution).",
+      "reason": "C3-R14-02/04/06 and B13-R13 verification, -I -S threat-model, exit-3 entry guard, trusted-channel archive digest, and scope disclosure in REPORT",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`work/scan_repos.py` & `work/*.json`: Pure verification-only subordinate Lean lexical scanner (pre-import exit-2 refusal, zero `sys.path` mutation, zero authoring or write functions)",
+      "reason": "Contents entry describing pure verification-only subordinate scanner (C3-R17-02, C3-R17-03)",
+      "occurrences": 1
+    },
+    {
+      "file": "REPORT.md",
+      "match": "Static scanner (pure verification-only subordinate module, pre-import exit-2 refusal): [scan_repos.py](work/scan_repos.py)",
+      "reason": "Artifact inventory entry describing pure verification-only subordinate scanner (C3-R17-02, C3-R17-03)",
+      "occurrences": 1
+    },
+    {
+      "file": "arxiv/c3-trust-census-public.tex",
+      "match": "has only one supported invocation, \\texttt{python3 -B -O -I -S scripts/verify\\_receipts.py}. Run with \\texttt{-I -S} on a clean interpreter: startup hooks (\\texttt{.pth} files, \\texttt{sitecustomize.py}, \\texttt{usercustomize.py}) are excluded only when \\texttt{-S} is given alongside \\texttt{-I}; exit~\\texttt{3} means wrong interpreter or flags and names the retry. Obtain the archive SHA-256 digest from a trusted channel (Zenodo record or sidecar) because the root cannot authenticate itself. In scope: a clean interpreter invoked with \\texttt{-I -S} plus the trusted archive SHA-256; out of scope: invocation without \\texttt{-I -S} and a modified interpreter.",
+      "reason": "B13-R13 -I -S invocation, exit-3 entry guard, startup-hook exclusion, trusted-channel archive digest, and threat-model disclosure in TeX methodology note",
+      "occurrences": 1
+    }
+  ],
+  "receipts": {
+    "ledger_rows": {
+      "expected_ids": [
+        "chiron-hecke-bridge",
+        "sutherland-schoenfeld-rh-lean",
+        "chiron-rh-criteria-on-grh",
+        "chiron-robin-lagarias-on-grh",
+        "chiron-rests-on-grh-monorepo",
+        "senamakel-abelian-erh",
+        "senamakel-abundant-rh",
+        "senamakel-ankeny-grh",
+        "senamakel-artin-grh",
+        "senamakel-bach-corollaries-grh",
+        "senamakel-bach-sharp-grh",
+        "senamakel-bach-sorenson-grh",
+        "senamakel-cramer-rh",
+        "senamakel-density-rh",
+        "senamakel-erdos-233",
+        "senamakel-erdos-770",
+        "senamakel-erdos-969",
+        "senamakel-erdos-985",
+        "senamakel-goldbach-average-rh",
+        "senamakel-goldbach-grh",
+        "senamakel-grosswald-grh",
+        "senamakel-legendre-exceptions-rh",
+        "senamakel-li-criterion-rh",
+        "senamakel-lindelof-rh",
+        "senamakel-littlewood-rh",
+        "senamakel-lls-grh",
+        "senamakel-mertens-rh",
+        "senamakel-miller-grh",
+        "senamakel-mills-rh",
+        "senamakel-nicolas-rh",
+        "senamakel-prime-powers-rh",
+        "senamakel-primitive-root-sq-grh",
+        "senamakel-psi-grh",
+        "senamakel-ramanujan-rh",
+        "senamakel-robin-rh",
+        "senamakel-schoenfeld-rh",
+        "senamakel-shoup-grh",
+        "senamakel-speiser-rh",
+        "senamakel-sun-prime-density-rh",
+        "senamakel-weinberger-grh"
+      ]
+    },
+    "senamakel_all_subprojects": {
+      "expected_ids": [
+        "abelian-erh",
+        "abundant-rh",
+        "ankeny-grh",
+        "artin-grh",
+        "bach-corollaries-grh",
+        "bach-sharp-grh",
+        "bach-sorenson-grh",
+        "cookson-hills",
+        "cramer-rh",
+        "density-rh",
+        "erdos-233",
+        "erdos-770",
+        "erdos-969",
+        "erdos-985",
+        "gmu-binary-partitions",
+        "goldbach-average-rh",
+        "goldbach-grh",
+        "grosswald-grh",
+        "hajos-catlin",
+        "hironaka-fc",
+        "implications",
+        "legendre-exceptions-rh",
+        "li-criterion-rh",
+        "lindelof-rh",
+        "littlewood-rh",
+        "lls-grh",
+        "mertens-rh",
+        "miller-grh",
+        "mills-rh",
+        "nicolas-rh",
+        "polya-liouville",
+        "prime-powers-rh",
+        "primitive-root-sq-grh",
+        "psi-grh",
+        "ramanujan-rh",
+        "robin-rh",
+        "schoenfeld-rh",
+        "shoup-grh",
+        "speiser-rh",
+        "sun-pi-inequalities",
+        "sun-prime-density-rh",
+        "weinberger-grh"
+      ]
+    },
+    "senamakel_rh_grh_no_local_nd": {
+      "expected_ids": [
+        "abelian-erh",
+        "artin-grh",
+        "density-rh",
+        "erdos-969",
+        "li-criterion-rh",
+        "lindelof-rh",
+        "littlewood-rh",
+        "mertens-rh",
+        "psi-grh",
+        "shoup-grh"
+      ]
+    },
+    "senamakel_rh_grh_imports_nd": {
+      "expected_ids": [
+        "bach-corollaries-grh",
+        "cramer-rh",
+        "erdos-233",
+        "erdos-770",
+        "goldbach-average-rh",
+        "legendre-exceptions-rh",
+        "miller-grh",
+        "mills-rh",
+        "prime-powers-rh",
+        "ramanujan-rh"
+      ]
+    },
+    "senamakel_rh_grh_direct_nd": {
+      "expected_ids": [
+        "abundant-rh",
+        "ankeny-grh",
+        "bach-sharp-grh",
+        "bach-sorenson-grh",
+        "erdos-985",
+        "goldbach-grh",
+        "grosswald-grh",
+        "lls-grh",
+        "nicolas-rh",
+        "primitive-root-sq-grh",
+        "robin-rh",
+        "schoenfeld-rh",
+        "speiser-rh",
+        "sun-prime-density-rh",
+        "weinberger-grh"
+      ]
+    },
+    "senamakel_non_rh_grh": {
+      "expected_ids": [
+        "cookson-hills",
+        "gmu-binary-partitions",
+        "hajos-catlin",
+        "hironaka-fc",
+        "implications",
+        "polya-liouville",
+        "sun-pi-inequalities"
+      ]
+    },
+    "erdos_985_native_decide_axioms": {
+      "expected_ids": [
+        "Erdos985.Compute.chunk_ok_0._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_1._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_2._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_3._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_4._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_5._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_6._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_7._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_8._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_9._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_10._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_11._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_12._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_13._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_14._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_15._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_16._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_17._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_18._native.native_decide.ax_1_1",
+        "Erdos985.Compute.chunk_ok_19._native.native_decide.ax_1_1"
+      ]
+    },
+    "replayed_targets": {
+      "expected_ids": [
+        "chiron-hecke-bridge",
+        "sutherland-schoenfeld-rh-lean",
+        "chiron-rh-criteria-on-grh",
+        "chiron-robin-lagarias-on-grh",
+        "senamakel-erdos-985"
+      ]
+    }
+  },
+  "lean": {
+    "source_declarations": {
+      "work/lean/GcyHeckePosControl.lean": [
+        "positive_with_H"
+      ],
+      "work/lean/GcyHeckeNegControl.lean": [
+        "planted_drop_H"
+      ],
+      "work/lean/GcySuthNegControl.lean": [
+        "planted_suth_drop_RH"
+      ],
+      "work/lean/GcyChironCriteriaPosControl.lean": [
+        "positive_criteria_with_RH"
+      ],
+      "work/lean/GcyChironCriteriaNegControl.lean": [
+        "planted_criteria_drop_RH"
+      ],
+      "work/lean/GcyChironRobinNegControl.lean": [
+        "planted_robin_drop_RH"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "C3-CLAY-CONTEXT",
+      "status": "CITED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL"
+      ],
+      "statement": "Clay Mathematics Institute Dec 4 2026 update cited with primary-source URL, date, quote, and Active status keeping formal verification, human evaluation, and prize adjudication separate.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Context \\(`(?P<status>CITED)`\\): Following the December 4, 2026 Clay Mathematics Institute update.*?https://www\\.claymath\\.org/news/millennium-prize-problems-update/.*?https://www\\.claymath\\.org/millennium/riemann-hypothesis/.*?strictly separate\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Context \\(`(?P<status>CITED)`\\): Following the December 4, 2026 Clay Mathematics Institute update.*?https://www\\.claymath\\.org/news/millennium-prize-problems-update/.*?https://www\\.claymath\\.org/millennium/riemann-hypothesis/.*?strictly separate\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "Context \\(\\\\texttt\\{(?P<status>CITED)\\}\\): Following the December~4, 2026 Clay Mathematics Institute.*?https://www\\.claymath\\.org/news/millennium-prize-problems-update/"
+        }
+      ],
+      "evidence": {
+        "primary_url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+        "status_url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+      }
+    },
+    {
+      "id": "C3-HYPOTHESIS-FRAMING",
+      "status": "COMPUTED",
+      "conditional": true,
+      "assumptions": [
+        "RH/GRH or stated nonvanishing hypothesis explicit; 41 senamakel builds remain OPEN"
+      ],
+      "open_boundary": "41 senamakel subproject builds remain OPEN; no blanket claim is made across unbuilt files.",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL"
+      ],
+      "statement": "Recorded elaborated #print axioms and transitive BFS-cone evidence across 21 declarations in 5 clean-room replayed targets (work/receipts.json) shows no hidden RH/GRH axiom: conditional theorems carry the hypothesis explicitly and wrappers discharge it via named external dependencies. Separately, stripped syntactic source scans of chiron-rests-on-grh-monorepo and 41 unbuilt senamakel subprojects (work/statements_extracted.json, work/static_pins.json) record zero local axiom tokens (builds OPEN; imported and elaborated dependence for unbuilt subprojects remains OPEN).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Hypothesis & trust-boundary framing:\\*\\* Evidence is strictly separated by observation level: \\(a\\) across the `21` elaborated declarations in `5` clean-room replayed targets \\(`work/receipts\\.json`\\), recorded elaborated `#print axioms` and transitive BFS-cone receipts show no hidden RH/GRH \\(or stated nonvanishing\\) axiom:.*?rather than a defect list\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Evidence across the inspected repositories is strictly separated by observation level: \\(a\\) across the `21` elaborated declarations in `5` clean-room replayed targets \\(`work/receipts\\.json`: `7` in `chiron-hecke-bridge`, `6` in `sutherland-schoenfeld-rh-lean`, `4` in `chiron-rh-criteria-on-grh`, `3` in `chiron-robin-lagarias-on-grh`, and `1` in `senamakel-erdos-985`\\), recorded elaborated `#print axioms` and transitive BFS-cone receipts show no hidden RH/GRH \\(or stated nonvanishing\\) axiom:.*?no elaborated claim is made across unbuilt files\\)\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "Evidence is separated by observation level: \\(a\\)~across \\\\texttt\\{21\\} elaborated declarations in \\\\texttt\\{5\\} clean-room replayed targets \\(\\\\code\\{work/receipts\\.json\\}\\), recorded elaborated \\\\texttt\\{\\\\#print axioms\\} and BFS-cone receipts show no hidden RH/GRH \\(or stated nonvanishing\\) \\\\code\\{axiom\\}:.*?\\(no hidden axiom is demonstrated\\)\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "Evidence across the inspected repositories is strictly separated by observation level: \\(a\\)~across the \\\\texttt\\{21\\} elaborated declarations in \\\\texttt\\{5\\} clean-room replayed targets \\(\\\\code\\{work/receipts\\.json\\}\\), recorded elaborated \\\\texttt\\{\\\\#print axioms\\} and transitive BFS-cone receipts show no hidden RH/GRH \\(or stated nonvanishing\\) \\\\code\\{axiom\\}:.*?no elaborated claim is made across unbuilt files\\)\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "LEDGER.json",
+        "data_checks": [
+          {
+            "path": "pins.senamakel-conjectures-lean.counts.axiom",
+            "equals": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-HECKE-BRIDGE-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": true,
+      "assumptions": [
+        "Parametric hypothesis H : OAIDirichletSevenEighths"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ChironTheCentaur/rh-lab-public problems/hecke_bridge (v4.34.1) bridges OAI.SevenEighths.HeckeFamily to Eisenstein sums with standard axioms [propext, Classical.choice, Quot.sound], 0 native_decide, and 0 upstream opaques.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>PROVED-FORMAL)`: Conditional on explicit parametric hypothesis `H : OAIDirichletSevenEighths`, the bridged theorems in `HeckeBridge` compile with standard axioms `\\[propext, Classical\\.choice, Quot\\.sound\\]` \\(`0` `native_decide`, `0` upstream `opaque`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*`https://github\\.com/ChironTheCentaur/rh-lab-public`\\*\\*[^\\n]+`problems/hecke_bridge` \\(`leanprover/lean4:v4\\.34\\.1`\\): \\*\\*(?P<status>PROVED-FORMAL)\\*\\* \\(`HeckeBridge` theorems under explicit parametric hypothesis `H : OAIDirichletSevenEighths`, standard axioms `\\[propext, Classical\\.choice, Quot\\.sound\\]`, `0` upstream opaques\\)"
+        },
+        {
+          "file": "LEDGER.md",
+          "pattern": "\\| `chiron-hecke-bridge` \\|.*?\\| (?P<status>PROVED-FORMAL) / COMPUTED 3-KERNEL REPLAYED"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "we replay four kernel-only Lean~4 RH/GRH theorem targets \\(\\\\texttt\\{(?P<status>PROVED-FORMAL)\\}, conditional on explicit parametric hypotheses or external \\\\code\\{lsernau/grh-lean\\} \\\\code\\{RESTS_ON_GRH\\}\\)"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\code\\{ChironTheCentaur/rh-lab-public\\} \\(\\\\code\\{problems/hecke_bridge\\}, Lean~\\\\code\\{v4\\.34\\.1\\}\\) bridges \\\\code\\{OAI\\.SevenEighths\\.HeckeFamily\\}[^\\n]+\\(\\\\texttt\\{(?P<status>PROVED-FORMAL)\\}, conditional on explicit parametric hypothesis \\\\code\\{H : OAIDirichletSevenEighths\\}\\)"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "HeckeBridge.continuation_ne_zero_of_oai",
+          "GcyHeckePosControl.positive_with_H"
+        ],
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.chiron-hecke-bridge.trust_classification",
+            "equals": "kernel-only"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-HECKE-BRIDGE-RECEIPTS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Replay receipts for problems/hecke_bridge record lake build (8,929 jobs, exit 0), leanchecker, nanoda_bin (77,475 decls), lean4lean --fresh (784,675 decls, 3,303s), 76,690 cone constants, and unconfounded pos/neg control (exit 0 / exit 1).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>COMPUTED)`: Passed three kernel checkers: Lean's own `leanchecker` plus two distinct kernel implementations \\(`nanoda_bin`, `lean4lean`\\)\\..*?`work/logs/r32_controls\\.log`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "and \\*\\*(?P<status>COMPUTED)\\*\\* across three kernel checkers: Lean's own `leanchecker` plus two distinct kernel implementations \\(`nanoda_bin`, `lean4lean`\\).*?`confounded=false`\\)\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "and passes all three kernel checkers \\(\\\\texttt\\{(?P<status>COMPUTED)\\}: Lean's \\\\code\\{leanchecker\\}, \\\\code\\{nanoda\\} checking \\\\texttt\\{77,475\\} declarations, and \\\\code\\{lean4lean --fresh\\} checking \\\\texttt\\{784,675\\} declarations in \\\\texttt\\{3,303\\\\,s\\}\\), with \\\\texttt\\{76,690\\} cone constants"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "hb_cone_total",
+          "direction": "==",
+          "endpoint": "76690",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-hecke-bridge.dependencies.cone_stats.total",
+          "locations": [
+            {
+              "file": "LEDGER.md",
+              "pattern": "problems/hecke_bridge.*?total=(?P<val>76690) ax=3"
+            },
+            {
+              "file": "README.md",
+              "pattern": "with `(?P<val>76,690)` cone constants"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "with \\\\texttt\\{(?P<val>76,690)\\} cone constants"
+            }
+          ]
+        },
+        {
+          "id": "hb_nanoda_decls",
+          "direction": "==",
+          "endpoint": "77475",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-hecke-bridge.checkers.nanoda_bin.declarations_checked",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`nanoda_bin` \\(`(?P<val>77,475)` declarations"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`nanoda_bin RC=0` checking (?P<val>77,475) declarations"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "\\\\code\\{nanoda\\} checking \\\\texttt\\{(?P<val>77,475)\\} declarations"
+            }
+          ]
+        },
+        {
+          "id": "hb_lean4lean_decls",
+          "direction": "==",
+          "endpoint": "784675",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-hecke-bridge.checkers.lean4lean_fresh.declarations_checked",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lean4lean --fresh` \\(`(?P<val>784,675)` declarations"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`lean4lean --fresh RC=0` checking (?P<val>784,675) declarations"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "\\\\code\\{lean4lean --fresh\\} checking \\\\texttt\\{(?P<val>784,675)\\} declarations"
+            }
+          ]
+        },
+        {
+          "id": "hb_jobs",
+          "direction": "==",
+          "endpoint": "8929",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-hecke-bridge.checkers.lake_build.jobs",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lake build` \\(`(?P<val>8,929)` jobs"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`lake build RC=0`, `(?P<val>8,929)` jobs"
+            }
+          ]
+        },
+        {
+          "id": "hb_wall_s",
+          "direction": "==",
+          "endpoint": "3303",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-hecke-bridge.checkers.lean4lean_fresh.wall_s",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lean4lean --fresh` \\(`784,675` declarations, `(?P<val>3,303)s`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "checking 784,675 declarations in `(?P<val>3,303)s`"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "784,675\\} declarations in \\\\texttt\\{(?P<val>3,303)\\\\,s\\}"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.chiron-hecke-bridge.negative_control.confounded",
+            "equals": false
+          },
+          {
+            "path": "targets.chiron-hecke-bridge.checkers.nanoda_bin.exit_code",
+            "equals": 0
+          },
+          {
+            "path": "targets.chiron-hecke-bridge.checkers.lean4lean_fresh.exit_code",
+            "equals": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-SCHOENFELD-SUTHERLAND-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": true,
+      "assumptions": [
+        "Explicit iff equivalence with RiemannHypothesis"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "AndrewVSutherland/schoenfeld-rh-lean (v4.35.0) proves both directions of Schoenfeld (1976) Theorem 10 (6.2) with constant 1/(8*pi) under [propext, Classical.choice, Quot.sound] and 0 native_decide.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>PROVED-FORMAL)`: Both directions of Schoenfeld \\(1976\\) Theorem 10 `\\(6\\.2\\)`.*?`Small\\.walk_data`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*`https://github\\.com/AndrewVSutherland/schoenfeld-rh-lean`\\*\\*[^\\n]+\\*\\*(?P<status>PROVED-FORMAL)\\*\\* \\(conditional equivalence `SchoenfeldBound` / `SchoenfeldBoundStrict ↔ RiemannHypothesis` with explicit `RiemannHypothesis` hypothesis, `\\[propext, Classical\\.choice, Quot\\.sound\\]` across all 6 main forward/converse theorems\\)"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\code\\{AndrewVSutherland/schoenfeld-rh-lean\\} \\(\\\\code\\{v4\\.35\\.0\\}\\) proves both directions of Schoenfeld~\\(1976\\) Theorem~10~\\\\texttt\\{\\(6\\.2\\)\\}.*?\\\\texttt\\{(?P<status>PROVED-FORMAL)\\}, conditional iff with explicit \\\\code\\{RiemannHypothesis\\}\\)"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "GcySuthNegControl.planted_suth_drop_RH"
+        ],
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.sutherland-schoenfeld-rh-lean.trust_classification",
+            "equals": "kernel-only"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-SCHOENFELD-SUTHERLAND-RECEIPTS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Replay receipts for AndrewVSutherland/schoenfeld-rh-lean (v4.35.0) record 9,136 build jobs (4,374s, exit 0), 65,422 cone constants (0 upstream opaques), unconfounded negative control exit 1, wrapper leanchecker exit 0, and full-lib leanchecker OOM exit 137.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>COMPUTED)`: `lake build` \\(`9,136` jobs, `4,374s`, `exit 0`\\), `65,422` cone constants.*?standalone `leanchecker`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "and \\*\\*(?P<status>COMPUTED) / REPLAYED\\*\\* on its exact pinned `v4\\.35\\.0` toolchain.*?standalone `leanchecker`\\)\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\texttt\\{65,422\\} cone constants \\(\\\\texttt\\{0\\} upstream opaques, \\\\texttt\\{(?P<status>COMPUTED)\\}\\), and planted negative control \\\\texttt\\{exit 1\\}.*?replays only the wrapper module\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "suth_cone_total",
+          "direction": "==",
+          "endpoint": "65422",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.sutherland-schoenfeld-rh-lean.dependencies.cone_stats.total",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>65,422)` cone constants"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "schoenfeld-rh-lean.*?BFS cone `total=(?P<val>65422)"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "\\\\texttt\\{(?P<val>65,422)\\} cone constants"
+            }
+          ]
+        },
+        {
+          "id": "suth_jobs",
+          "direction": "==",
+          "endpoint": "9136",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.sutherland-schoenfeld-rh-lean.checkers.lake_build.jobs",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lake build` \\(`(?P<val>9,136)` jobs"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "schoenfeld-rh-lean.*?`lake build RC=0`, `(?P<val>9,136)` jobs"
+            }
+          ]
+        },
+        {
+          "id": "suth_wall_s",
+          "direction": "==",
+          "endpoint": "4374",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.sutherland-schoenfeld-rh-lean.checkers.lake_build.wall_s",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`9,136` jobs, `(?P<val>4,374)s`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`9,136` jobs, `(?P<val>4,374)s`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.sutherland-schoenfeld-rh-lean.negative_control.confounded",
+            "equals": false
+          },
+          {
+            "path": "targets.sutherland-schoenfeld-rh-lean.checkers.leanchecker_lib.exit_code",
+            "equals": 137
+          },
+          {
+            "path": "targets.sutherland-schoenfeld-rh-lean.checkers.leanchecker_wrap.exit_code",
+            "equals": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-CHIRON-CRITERIA-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": true,
+      "assumptions": [
+        "External lsernau/grh-lean @ 72fead102f66 (RESTS_ON_GRH)"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ChironTheCentaur/rh-lab-rh-criteria-on-grh (v4.35.0) proves Li, Beurling-Nyman, and Weil positivity _rhs criteria under [propext, Classical.choice, Quot.sound] discharging RH via lsernau/grh-lean.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>PROVED-FORMAL)`: `li_criterion_rhs`, `beurling_nyman_criterion_rhs`, and `weil_positivity_criterion_rhs` hold under standard axioms.*?`RESTS_ON_GRH`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*`https://github\\.com/ChironTheCentaur/rh-lab-rh-criteria-on-grh`\\*\\*[^\\n]+\\*\\*(?P<status>PROVED-FORMAL)\\*\\* \\(conditional on `RiemannHypothesis` discharged via external `lsernau/grh-lean @ 72fead102f66`, `RESTS_ON_GRH`; `\\[propext, Classical\\.choice, Quot\\.sound\\]`\\)"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\code\\{ChironTheCentaur/rh-lab-rh-criteria-on-grh\\} \\(\\\\code\\{v4\\.35\\.0\\}, Li, Beurling--Nyman, and Weil positivity criteria matching \\\\code\\{google-deepmind/formal-conjectures @ 9097e2f9\\}, \\\\texttt\\{(?P<status>PROVED-FORMAL)\\}, conditional on \\\\code\\{RiemannHypothesis\\} via \\\\code\\{lsernau/grh-lean\\} \\\\code\\{RESTS_ON_GRH\\};"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "GcyChironCriteriaPosControl.positive_criteria_with_RH"
+        ],
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.chiron-rh-criteria-on-grh.trust_classification",
+            "equals": "kernel-only"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-CHIRON-CRITERIA-RECEIPTS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Replay receipts for rh-lab-rh-criteria-on-grh (v4.35.0) record 10,012 build jobs (6,437s, exit 0), 210,386 cone constants, leanchecker exit 0 (library and wrapper), and unconfounded pos/neg control (exit 0 / exit 1).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>COMPUTED)`: `lake build` \\(`10,012` jobs, `6,437s`, `exit 0`\\), `210,386` cone constants.*?`work/logs/r32_controls\\.log`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "3\\. \\*\\*`https://github\\.com/ChironTheCentaur/rh-lab-rh-criteria-on-grh`.*?and \\*\\*(?P<status>COMPUTED) / REPLAYED\\*\\*.*?`confounded=false`\\)\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\texttt\\{210,386\\} cone constants, \\\\texttt\\{(?P<status>COMPUTED)\\}\\)"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "crit_cone_total",
+          "direction": "==",
+          "endpoint": "210386",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-rh-criteria-on-grh.dependencies.cone_stats.total",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>210,386)` cone constants"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "rh-lab-rh-criteria-on-grh.*?BFS cone `total=(?P<val>210386)"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "\\\\texttt\\{(?P<val>210,386)\\} cone constants"
+            }
+          ]
+        },
+        {
+          "id": "crit_jobs",
+          "direction": "==",
+          "endpoint": "10012",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-rh-criteria-on-grh.checkers.lake_build.jobs",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lake build` \\(`(?P<val>10,012)` jobs"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "rh-lab-rh-criteria-on-grh.*?`lake build RC=0`, `(?P<val>10,012)` jobs"
+            }
+          ]
+        },
+        {
+          "id": "crit_wall_s",
+          "direction": "==",
+          "endpoint": "6437",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-rh-criteria-on-grh.checkers.lake_build.wall_s",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`10,012` jobs, `(?P<val>6,437)s`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`10,012` jobs, `(?P<val>6,437)s`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.chiron-rh-criteria-on-grh.negative_control.confounded",
+            "equals": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-CHIRON-ROBIN-FORMAL",
+      "status": "PROVED-FORMAL",
+      "conditional": true,
+      "assumptions": [
+        "External lsernau/grh-lean @ 72fead102f66 (RESTS_ON_GRH)"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "ChironTheCentaur/rh-lab-robin-lagarias-on-grh (v4.35.0) proves robin_criterion_rhs and lagarias_criterion_rhs under [propext, Classical.choice, Quot.sound] and 1 witnessed upstream opaque (Robin1984.ca5040EventsPackage).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>PROVED-FORMAL)`: `robin_criterion_rhs` and `lagarias_criterion_rhs` hold under standard axioms.*?`RESTS_ON_GRH`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "\\*\\*`https://github\\.com/ChironTheCentaur/rh-lab-robin-lagarias-on-grh`\\*\\*[^\\n]+\\*\\*(?P<status>PROVED-FORMAL)\\*\\* \\(conditional on `RiemannHypothesis` discharged via external `lsernau/grh-lean @ 72fead102f66`, `RESTS_ON_GRH`; `\\[propext, Classical\\.choice, Quot\\.sound\\]`, `1` witnessed upstream `opaque`\\)"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\code\\{rh-lab-robin-lagarias-on-grh\\} \\(\\\\code\\{v4\\.35\\.0\\}, Robin \\$n>5040\\$ and Lagarias \\$n>1\\$ criteria, \\\\texttt\\{(?P<status>PROVED-FORMAL)\\}, conditional on \\\\code\\{RiemannHypothesis\\} via \\\\code\\{lsernau/grh-lean\\} \\\\code\\{RESTS_ON_GRH\\};"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "GcyChironRobinNegControl.planted_robin_drop_RH"
+        ],
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.chiron-robin-lagarias-on-grh.trust_classification",
+            "equals": "kernel-only"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-CHIRON-ROBIN-RECEIPTS",
+      "status": "COMPUTED",
+      "conditional": false,
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Replay receipts for rh-lab-robin-lagarias-on-grh (v4.35.0) record 10,222 build jobs (7,954s, exit 0), 213,034 cone constants, 1 witnessed upstream opaque, unconfounded negative control exit 1, and leanchecker exit 0 (library and wrapper).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- `(?P<status>COMPUTED)`: `lake build` \\(`10,222` jobs, `7,954s`, `exit 0`\\), `213,034` cone constants.*?library and wrapper\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "4\\. \\*\\*`https://github\\.com/ChironTheCentaur/rh-lab-robin-lagarias-on-grh`.*?and \\*\\*(?P<status>COMPUTED) / REPLAYED\\*\\*.*?library and wrapper\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "In `ChironTheCentaur/rh-lab-robin-lagarias-on-grh`.*?non-standard axioms\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "\\\\texttt\\{213,034\\} cone constants, including \\\\texttt\\{1\\} witnessed upstream \\\\code\\{opaque\\}, \\\\texttt\\{Robin1984\\.ca5040EventsPackage\\}, \\\\texttt\\{(?P<status>COMPUTED)\\}\\) pass \\\\code\\{lake build\\}.*?on both library and wrapper\\)\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "robin_cone_total",
+          "direction": "==",
+          "endpoint": "213034",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-robin-lagarias-on-grh.dependencies.cone_stats.total",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>213,034)` cone constants"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "rh-lab-robin-lagarias-on-grh.*?BFS cone `total=(?P<val>213034)"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "\\\\texttt\\{(?P<val>213,034)\\} cone constants"
+            }
+          ]
+        },
+        {
+          "id": "robin_jobs",
+          "direction": "==",
+          "endpoint": "10222",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-robin-lagarias-on-grh.checkers.lake_build.jobs",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lake build` \\(`(?P<val>10,222)` jobs"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "rh-lab-robin-lagarias-on-grh.*?`lake build RC=0`, `(?P<val>10,222)` jobs"
+            }
+          ]
+        },
+        {
+          "id": "robin_wall_s",
+          "direction": "==",
+          "endpoint": "7954",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.chiron-robin-lagarias-on-grh.checkers.lake_build.wall_s",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`10,222` jobs, `(?P<val>7,954)s`"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`10,222` jobs, `(?P<val>7,954)s`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.chiron-robin-lagarias-on-grh.negative_control.confounded",
+            "equals": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-ERDOS-985",
+      "status": "COMPUTED",
+      "conditional": true,
+      "assumptions": [
+        "Conditional on GRH (DirichletLNonvanishingRightOfHalf)"
+      ],
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "senamakel/conjectures-lean :: erdos-985 (v4.36.0) builds in 18,458 jobs and confirms 20 distinct chunk_ok_{0..19} native_decide compiler axioms.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "\\*\\*`senamakel/conjectures-lean :: erdos-985` \\(`v4\\.36\\.0`, `(?P<status>COMPUTED)`\\):\\*\\* Clean-room `v4\\.36\\.0` build \\(`18,458` jobs, `exit 0`\\) confirms `20` per-call `Erdos985\\.Compute\\.chunk_ok_\\{0\\.\\.19\\}\\._native\\.native_decide\\.ax_1_1` compiler axioms \\(`AXIOMS_RC=0`, `NEG_RC=1`, `LEANCHK_RC=137`\\)\\."
+        },
+        {
+          "file": "LEDGER.md",
+          "pattern": "\\| `senamakel-erdos-985` \\|.*?\\| (?P<status>COMPUTED) / REPLAYED \\(v4\\.36\\.0 conditional:"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "and one \\\\code\\{native_decide\\} target \\(\\\\code\\{erdos-985\\}, \\\\texttt\\{(?P<status>COMPUTED)\\}\\)"
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "a clean-room \\\\texttt\\{v4\\.36\\.0\\} build of \\\\code\\{erdos-985\\} \\(\\\\texttt\\{18,458\\} jobs.*?compiler axioms\\."
+        }
+      ],
+      "bounds": [
+        {
+          "id": "erdos985_jobs",
+          "direction": "==",
+          "endpoint": "18458",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.senamakel-erdos-985.checkers.lake_build.jobs",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "erdos-985[^\\n]*?`(?P<val>18,458)` jobs"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "ERDOS985_BUILD_RC=0`, `(?P<val>18,458)` jobs"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "build of \\\\code\\{erdos-985\\} \\(\\\\texttt\\{(?P<val>18,458)\\} jobs"
+            }
+          ]
+        },
+        {
+          "id": "erdos985_wall_s",
+          "direction": "==",
+          "endpoint": "3671",
+          "data_file": "work/receipts.json",
+          "data_path": "targets.senamakel-erdos-985.checkers.lake_build.wall_s",
+          "locations": [
+            {
+              "file": "REPORT.md",
+              "pattern": "ERDOS985_BUILD_RC=0`, `18,458` jobs, `(?P<val>3,671)s`"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "work/receipts.json",
+        "data_checks": [
+          {
+            "path": "targets.senamakel-erdos-985.trust_classification",
+            "equals": "kernel + compiler trust"
+          },
+          {
+            "path": "targets.senamakel-erdos-985.checkers.lake_build.exit_code",
+            "equals": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-SENAMAKEL-STATIC",
+      "status": "COMPUTED",
+      "conditional": true,
+      "assumptions": [
+        "Static scan only; 41 subproject builds remain OPEN"
+      ],
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL"
+      ],
+      "statement": "Static scan strictly of senamakel/conjectures-lean (42 subprojects: 35 RH/GRH = 10 no-local-nd + 10 imports-nd + 15 direct-nd, 7 non-RH/GRH) finds 6,527 files, 408,560 lines, and 4,051 code-level native_decide token occurrences (4,044 in 15 RH/GRH).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "## Static Scan of `senamakel/conjectures-lean` \\(`(?P<status>COMPUTED) \\(static scan, build OPEN\\)`\\)\\n- Across `42` subprojects.*?`4,044` token occurrences across `3,778` files\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "5\\. \\*\\*`https://github\\.com/senamakel/conjectures-lean`\\*\\*.*?contains 42 subprojects.*?`4,051` code-level `native_decide` token occurrences across `3,783` files.*?`18,458` jobs, `3,671s`.*?ax_1_1`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Uses Lean's standard `native_decide` tactic.*?\\(`4,051` code-only token occurrences across `3,783` files in `senamakel/conjectures-lean`\\)"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "Across the \\*\\*35 RH/GRH subprojects\\*\\*.*?below are \\*\\*`(?P<status>COMPUTED) \\(static scan, build OPEN\\)`\\*\\*:"
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "1\\. \\*\\*No local `native_decide` detected \\(static\\) in own code and local module import cone \\(`10` RH/GRH subprojects, `0` own `native_decide`, `0` cone `native_decide`, `(?P<status>COMPUTED) \\(static scan, build OPEN\\)`\\):\\*\\*.*?`artin-grh` \\(stays conditional on `HooleyHypothesis`\\).*?`shoup-grh`\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "2\\. \\*\\*`0` own `native_decide`, imports local subprojects that contain `native_decide` \\(`10` RH/GRH subprojects\\):\\*\\*.*?`Erdos985\\.Compute` is not referenced in those proof terms \\(`CITED`\\)\\.[\\s\\S]*?theorem-level compiler dependence stays `OPEN` without clean-room build and `#print axioms`\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "3\\. \\*\\*Direct own `native_decide` calls \\(`15` RH/GRH subprojects\\):\\*\\*.*?`weinberger-grh` \\(`21`/`21`\\)\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "and separately partition \\\\texttt\\{6,527\\} Lean files \\(\\\\texttt\\{408,560\\} lines, \\\\texttt\\{42\\} subprojects\\) belonging strictly to \\\\code\\{senamakel/conjectures-lean\\}\\."
+        },
+        {
+          "file": "arxiv/c3-trust-census-public.tex",
+          "pattern": "Across \\\\code\\{senamakel/conjectures-lean\\}.*?static scanning with Lean comment and string-literal stripping \\(\\\\texttt\\{(?P<status>COMPUTED) \\(static scan, build OPEN\\)\\}\\).*?3,783\\} files;"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "sena_files",
+          "direction": "==",
+          "endpoint": "6527",
+          "data_file": "work/static_pins.json",
+          "data_path": "senamakel-conjectures-lean.scan_all.file_count",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "Across `42` subprojects.*?`(?P<val>6,527)` `\\.lean` files"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>6,527)` `\\.lean` files, `408,560` lines"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "Across \\\\code\\{senamakel/conjectures-lean\\}.*?\\\\texttt\\{(?P<val>6,527)\\} files"
+            }
+          ]
+        },
+        {
+          "id": "sena_lines",
+          "direction": "==",
+          "endpoint": "408560",
+          "data_file": "work/static_pins.json",
+          "data_path": "senamakel-conjectures-lean.scan_all.total_lines",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`6,527` `\\.lean` files, `(?P<val>408,560)` lines"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`6,527` `\\.lean` files, `(?P<val>408,560)` lines"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "Across \\\\code\\{senamakel/conjectures-lean\\}.*?\\\\texttt\\{(?P<val>408,560)\\} lines"
+            }
+          ]
+        },
+        {
+          "id": "sena_nd_total",
+          "direction": "==",
+          "endpoint": "4051",
+          "data_file": "LEDGER.json",
+          "data_path": "senamakel_native_decide_breakdown.total_code_native_decide_across_repo",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>4,051)` code-level `native_decide` token occurrences across `3,783` files"
+            },
+            {
+              "file": "REPORT.md",
+              "pattern": "`(?P<val>4,051)` code-level `native_decide` token occurrences across `3,783` files"
+            },
+            {
+              "file": "arxiv/c3-trust-census-public.tex",
+              "pattern": "\\\\texttt\\{(?P<val>4,051)\\} code-level \\\\code\\{native_decide\\} token occurrences across \\\\texttt\\{3,783\\} files"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "data_file": "LEDGER.json",
+        "data_checks": [
+          {
+            "path": "senamakel_native_decide_breakdown.total_code_native_decide_across_repo",
+            "equals": 4051
+          },
+          {
+            "path": "senamakel_native_decide_breakdown.total_code_native_decide_files",
+            "equals": 3783
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-LITERATURE-SCOPE",
+      "status": "COMPUTED",
+      "conditional": true,
+      "assumptions": [
+        "Statement-vs-cited-paper comparison from line-by-line Lean inspection"
+      ],
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL"
+      ],
+      "statement": "Statement-vs-cited-paper inspection records exact constant and range boundaries across senamakel and Sutherland subprojects (shoup-grh exponent 21/5, mills-rh 87 vs 6,850 decimals, artin-grh CONDITIONAL on HooleyHypothesis, bach-sharp-grh gap 2^17 <= q < 5*2^49, sun-prime-density-rh gap [141, 10^7), ramanujan-rh e^40, goldbach-grh 10^20, Schoenfeld 73.2/599/2657).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "Note: `shoup-grh` proves `O\\(omega\\(p-1\\)\\^\\{21/5\\} log\\^2 p\\)`, a different, asymptotically weaker exponent than Shoup \\(1992\\)'s `O\\(omega\\^4 \\(log omega \\+ 1\\)\\^4 log\\^2 p\\)` with `omega = omega\\(p-1\\)`; `mills-rh` certifies `87` decimal places vs Caldwell & Cheng \\(2005\\)'s `6,850` decimal places under RH\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "- \\*\\*Schoenfeld \\(1976\\) Theorem 10 `\\(6\\.2\\)`.*?`mills-rh` certifies Mills' constant to `87` decimal places vs Caldwell.Cheng \\(2005\\)'s `6,850` decimal places under RH\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "`rh-lab-rh-criteria-on-grh`.*?conditional on the external GRH proof \\(`RESTS_ON_GRH`\\)\\."
+        }
+      ],
+      "evidence": {
+        "data_file": "LEDGER.json",
+        "data_checks": [
+          {
+            "path": "pins.senamakel-conjectures-lean.counts.sorry",
+            "equals": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3-OPEN-BOUNDARIES",
+      "status": "OPEN",
+      "conditional": false,
+      "open_boundary": "41 senamakel subprojects, external GRH/RH proof repositories, and static pre-rendered PDF outside executable TeX-rebuild boundary remain OPEN.",
+      "forbidden_statuses": [
+        "PROVED",
+        "PROVED-FORMAL"
+      ],
+      "statement": "41 senamakel subprojects, external GRH/RH proof repositories, and static pre-rendered PDF outside executable TeX-rebuild boundary remain OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "- \\*\\*Explicit archive scope \\(`(?P<status>OPEN)`\\):\\*\\* This package does not claim independent Lean replay of the `41` unbuilt `senamakel` subprojects, independent soundness verification of the external GRH/RH proof repositories \\(`lsernau/grh-lean @ 72fead10` and `leanprover-community/riemann-hypothesis @ 507a75d91d`\\), or offline re-execution of Lean from this unbundled archive\\. Note on bundled PDF: `arxiv/c3-trust-census-public\\.pdf` is a static pre-rendered PDF outside `scripts/verify_receipts\\.py`'s executable TeX-rebuild boundary.*?for provenance pins, claim parity, and hygiene\\)\\."
+        },
+        {
+          "file": "REPORT.md",
+          "pattern": "## 4\\. Open Boundaries & Verification Scope \\(`(?P<status>OPEN)`\\).*?is outside this lane's scope\\."
+        }
+      ],
+      "evidence": {
+        "open_senamakel_subprojects": 41,
+        "pdf_rendering_boundary": "static pre-rendered PDF checked by header/bytes/SHA256SUMS"
+      }
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "adde2ee55b6b3e6681a21406f817ac4fbc28c82b0c003082bf4fbb76ad3e6c59",
+    "CITATION.cff": "5468a976ef7ab02e119adac7eb0d7d6139364d3b836e4caedadbcb8919d4c1c8",
+    "REPORT.md": "f2e614eaf5724e9a7ee4c5abeed9cd6b37c5ceb3af717d5e72e94947c8b46b1f",
+    "arxiv/c3-trust-census-public.tex": "323bcc38b1187b00511d129ff04ffe40cf2dd720c290989357513b9aacdcb04f",
+    "FINDINGS-CLOSURE.md": "671c32ea6fb837859eae64ee1765635b4193498174d0970e85862e8123c9476c",
+    "LEDGER.md": "bf73d69360c51b8cb4c532941ef8da363be49ae98fb9abf2e46c9ada6e437367",
+    "REVIEW-ALLOWLIST.md": "bf34bbe83a29691a7949ddb85fb0292636afcb5169830cfe90307ca3a9800399"
+  }
+}

@@ -1,0 +1,45 @@
+theorem HeckeBridge.hasSum_LFunction (χ : OAI.SevenEighths.HeckeFamily.Character)
+  (φ : RingHom OAI.SevenEighths.HeckeFamily.K Complex) :
+  forall {s : Complex},
+  LT.lt (OfNat.ofNat 1) (Complex.re s) → HasSum
+    (fun (z : OAI.SevenEighths.HeckeFamily.O) =>
+    HDiv.hDiv
+      (ite (Eq z (OfNat.ofNat 0)) (OfNat.ofNat 0)
+        (HMul.hMul (OAI.SevenEighths.HeckeFamily.elementCoeff χ z)
+          (HPow.hPow
+            (Complex.ofReal
+              (HPow.hPow (Norm.norm (DFunLike.coe φ (NumberField.RingOfIntegers.val z))) (OfNat.ofNat 2)))
+            (Neg.neg s)))) (OfNat.ofNat 6)) (OAI.SevenEighths.HeckeFamily.LFunction χ s)
+    (SummationFilter.unconditional OAI.SevenEighths.HeckeFamily.O) :=
+  _
+
+theorem HeckeBridge.continuation_ne_zero_of_oai (H :
+    (forall (χ : OAI.SevenEighths.HeckeFamily.Character) {s : Complex},
+    LT.lt (HDiv.hDiv (OfNat.ofNat 7) (OfNat.ofNat 8)) (Complex.re s) → Not
+        (And (Eq (OAI.SevenEighths.HeckeFamily.Character.residue χ) (OfNat.ofNat 1)) (Eq s (OfNat.ofNat 1))) →
+    Ne (OAI.SevenEighths.HeckeFamily.LFunction χ s) (OfNat.ofNat 0))) (χ : OAI.SevenEighths.HeckeFamily.Character)
+  (φ : RingHom OAI.SevenEighths.HeckeFamily.K Complex) :
+  forall {G : Complex → Complex},
+  DifferentiableOn Complex G (Compl.compl (Insert.insert (OfNat.ofNat 0) (Singleton.singleton (OfNat.ofNat 1)))) →
+  (forall (s : Complex),
+    LT.lt (OfNat.ofNat 1) (Complex.re s) → HasSum
+      (fun (z : OAI.SevenEighths.HeckeFamily.O) =>
+      HDiv.hDiv
+        (ite (Eq z (OfNat.ofNat 0)) (OfNat.ofNat 0)
+          (HMul.hMul (OAI.SevenEighths.HeckeFamily.elementCoeff χ z)
+            (HPow.hPow
+              (Complex.ofReal
+                (HPow.hPow (Norm.norm (DFunLike.coe φ (NumberField.RingOfIntegers.val z))) (OfNat.ofNat 2)))
+              (Neg.neg s)))) (OfNat.ofNat 6)) (G s) (SummationFilter.unconditional OAI.SevenEighths.HeckeFamily.O)) →
+  (forall {s : Complex},
+  LT.lt (HDiv.hDiv (OfNat.ofNat 7) (OfNat.ofNat 8)) (Complex.re s) → Ne s (OfNat.ofNat 1) → Ne (G s)
+    (OfNat.ofNat 0)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 77475 declarations with no errors

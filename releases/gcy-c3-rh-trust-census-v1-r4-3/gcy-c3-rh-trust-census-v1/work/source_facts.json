@@ -1,0 +1,816 @@
+{
+  "chatandbuild_submodules": [
+    {
+      "name": "erdos-985",
+      "path": "erdos-985",
+      "url": "https://github.com/senamakel/erdos-985.git"
+    },
+    {
+      "name": "grosswald-grh",
+      "path": "grosswald-grh",
+      "url": "https://github.com/senamakel/grosswald-grh.git"
+    },
+    {
+      "name": "robin-rh",
+      "path": "robin-rh",
+      "url": "https://github.com/senamakel/robin-rh.git"
+    },
+    {
+      "name": "lindelof-rh",
+      "path": "lindelof-rh",
+      "url": "https://github.com/senamakel/lindelof-rh.git"
+    },
+    {
+      "name": "weinberger-grh",
+      "path": "weinberger-grh",
+      "url": "https://github.com/senamakel/weinberger-grh.git"
+    },
+    {
+      "name": "schoenfeld-rh",
+      "path": "schoenfeld-rh",
+      "url": "https://github.com/senamakel/schoenfeld-rh.git"
+    },
+    {
+      "name": "bach-sorenson-grh",
+      "path": "bach-sorenson-grh",
+      "url": "https://github.com/senamakel/bach-sorenson-grh.git"
+    },
+    {
+      "name": "cramer-rh",
+      "path": "cramer-rh",
+      "url": "https://github.com/senamakel/cramer-rh.git"
+    },
+    {
+      "name": "density-rh",
+      "path": "density-rh",
+      "url": "https://github.com/senamakel/density-rh.git"
+    },
+    {
+      "name": "li-criterion-rh",
+      "path": "li-criterion-rh",
+      "url": "https://github.com/senamakel/li-criterion-rh.git"
+    },
+    {
+      "name": "mertens-rh",
+      "path": "mertens-rh",
+      "url": "https://github.com/senamakel/mertens-rh.git"
+    },
+    {
+      "name": "nicolas-rh",
+      "path": "nicolas-rh",
+      "url": "https://github.com/senamakel/nicolas-rh.git"
+    },
+    {
+      "name": "lls-grh",
+      "path": "lls-grh",
+      "url": "https://github.com/senamakel/lls-grh.git"
+    },
+    {
+      "name": "erdos-233",
+      "path": "erdos-233",
+      "url": "https://github.com/senamakel/erdos-233.git"
+    },
+    {
+      "name": "abelian-erh",
+      "path": "abelian-erh",
+      "url": "https://github.com/senamakel/abelian-erh.git"
+    },
+    {
+      "name": "speiser-rh",
+      "path": "speiser-rh",
+      "url": "https://github.com/senamakel/speiser-rh.git"
+    },
+    {
+      "name": "erdos-770",
+      "path": "erdos-770",
+      "url": "https://github.com/senamakel/erdos-770.git"
+    }
+  ],
+  "chiron_public_problems": [
+    {
+      "name": "ball_rivoal_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "ca_infinite_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "ca_ratios_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "connes_cvs",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "cubic_cages",
+      "toolchain": null,
+      "manifest_pkgs": {}
+    },
+    {
+      "name": "dbn_converse",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "debruijn_newman",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "erdos50_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "erdos890_omega_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "evelyn_linfoot_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "f4_six78",
+      "toolchain": null,
+      "manifest_pkgs": {}
+    },
+    {
+      "name": "fc_robin_lagarias",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "fishburn_shepp",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "graph_classics",
+      "toolchain": null,
+      "manifest_pkgs": {}
+    },
+    {
+      "name": "hardy_omega_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "hecke_bridge",
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "manifest_pkgs": {
+        "mathlib": "d13f23b723b8"
+      }
+    },
+    {
+      "name": "hurwitz",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "jensen_polya",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "laguerre_polya",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "lean_classics",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "littlewood",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "littlewood_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "mills_uncond",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "nicolas_rh",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "partitions_jensen",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "pi01_machines",
+      "toolchain": "leanprover/lean4:v4.35.0-rc4",
+      "manifest_pkgs": {
+        "mathlib": "1f414401f690"
+      }
+    },
+    {
+      "name": "powerful_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "refactorable_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "rests_on_grh",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "GRH": "72fead102f66",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "rests_on_grh_pkgs",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "GRH": "72fead102f66",
+        "mathlib": "56a005855ea1",
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "rests_on_grh_robin",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "GRH": "72fead102f66",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "rh_kpowers",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "rh_shortint",
+      "toolchain": null,
+      "manifest_pkgs": {}
+    },
+    {
+      "name": "robin1984_v435",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "robin_finite",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "speiser",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "speiser_iff",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "speiser_lm",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "sumner_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1"
+      }
+    },
+    {
+      "name": "washington_yang",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "xi_jensen3",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "xi_jensen_large",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "xi_taylor",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "xi_turan",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "PrimeNumberTheoremAnd": "127b50e33f60",
+        "mathlib": "56a005855ea1",
+        "leancert": "d3e7f686eb6b"
+      }
+    },
+    {
+      "name": "zeta23_v435",
+      "toolchain": null,
+      "manifest_pkgs": {}
+    },
+    {
+      "name": "zeta_moments_fc",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "manifest_pkgs": {
+        "leancert": "d3e7f686eb6b",
+        "mathlib": "56a005855ea1"
+      }
+    }
+  ],
+  "chiron_theorems": {
+    "rests_on_grh_Basic": [
+      {
+        "name": "psi_sub_isBigO_onGRH",
+        "line": 21
+      },
+      {
+        "name": "liCoeff_pos_onGRH",
+        "line": 26
+      },
+      {
+        "name": "lindelof_onGRH",
+        "line": 30
+      },
+      {
+        "name": "densityHypothesis_onGRH",
+        "line": 36
+      },
+      {
+        "name": "mertens_bound_onGRH",
+        "line": 42
+      }
+    ],
+    "rests_on_grh_GRHSide": [
+      {
+        "name": "grhDirichlet_onGRH",
+        "line": 19
+      },
+      {
+        "name": "dirichletZeroFree_half_onGRH",
+        "line": 23
+      },
+      {
+        "name": "oaiDirichletSevenEighths_onGRH",
+        "line": 27
+      },
+      {
+        "name": "lZeroFreeRight_half_onGRH",
+        "line": 31
+      },
+      {
+        "name": "psiAP_le_half_onGRH",
+        "line": 37
+      },
+      {
+        "name": "psiAP_le_of_oai_onGRH",
+        "line": 44
+      },
+      {
+        "name": "lZeroFreeRight_of_oai_onGRH",
+        "line": 50
+      },
+      {
+        "name": "norm_LFunction_one_ge_rpow_of_oai_onGRH",
+        "line": 55
+      }
+    ],
+    "rests_on_grh_pkgs": [
+      {
+        "name": "deBruijnNewmanConstant_le_zero_onGRH",
+        "line": 29
+      },
+      {
+        "name": "deBruijnNewmanConstant_eq_zero_onGRH",
+        "line": 33
+      },
+      {
+        "name": "deriv_riemannZeta_ne_zero_onGRH",
+        "line": 37
+      },
+      {
+        "name": "strictAntiOn_norm_zeta_onGRH",
+        "line": 42
+      },
+      {
+        "name": "strictAntiOn_norm_zeta_Iic_onGRH",
+        "line": 47
+      },
+      {
+        "name": "strictAntiOn_norm_eta_onGRH",
+        "line": 52
+      },
+      {
+        "name": "exists_prime_pow_between_onGRH",
+        "line": 57
+      },
+      {
+        "name": "exists_prime_between_rpow_onGRH",
+        "line": 62
+      }
+    ],
+    "rests_on_grh_robin": [],
+    "rh_criteria_on_grh": [
+      {
+        "name": "li_criterion_rhs",
+        "line": 47
+      },
+      {
+        "name": "beurling_nyman_criterion_rhs",
+        "line": 52
+      },
+      {
+        "name": "weil_positivity_criterion_rhs",
+        "line": 59
+      }
+    ],
+    "robin_lagarias_on_grh": [
+      {
+        "name": "robin_criterion_rhs",
+        "line": 45
+      },
+      {
+        "name": "lagarias_criterion_rhs",
+        "line": 51
+      }
+    ],
+    "hecke_bridge": [
+      {
+        "name": "normForm",
+        "line": 30
+      },
+      {
+        "name": "normForm_pos",
+        "line": 32
+      },
+      {
+        "name": "normForm_nonneg",
+        "line": 43
+      },
+      {
+        "name": "sq_max_le_two_mul_normForm",
+        "line": 49
+      },
+      {
+        "name": "parityPair_f",
+        "line": 62
+      },
+      {
+        "name": "hasSum_parityPair_f",
+        "line": 69
+      },
+      {
+        "name": "toXY",
+        "line": 86
+      },
+      {
+        "name": "eq_of_add_mul_eq",
+        "line": 90
+      },
+      {
+        "name": "toXY_bijective",
+        "line": 102
+      },
+      {
+        "name": "elementCoeff_add",
+        "line": 141
+      },
+      {
+        "name": "coeff_toXY",
+        "line": 155
+      },
+      {
+        "name": "norm_elementCoeff_le",
+        "line": 163
+      },
+      {
+        "name": "hasSum_prod_finite",
+        "line": 172
+      },
+      {
+        "name": "pair_f_apply",
+        "line": 187
+      },
+      {
+        "name": "hasSum_pair_f",
+        "line": 192
+      },
+      {
+        "name": "parityPair_f\u2080",
+        "line": 229
+      },
+      {
+        "name": "grid_f\u2080",
+        "line": 234
+      },
+      {
+        "name": "pair_f\u2080_eq",
+        "line": 295
+      },
+      {
+        "name": "coeffA",
+        "line": 302
+      },
+      {
+        "name": "hasSum_pair_f_sub",
+        "line": 305
+      },
+      {
+        "name": "summable_coeffA",
+        "line": 323
+      },
+      {
+        "name": "hasSum_continuedLattice",
+        "line": 373
+      },
+      {
+        "name": "hasSum_LFunction_int",
+        "line": 405
+      },
+      {
+        "name": "omega_sq_add_omega_add_one",
+        "line": 421
+      },
+      {
+        "name": "normSq_add_mul_root",
+        "line": 434
+      },
+      {
+        "name": "norm_sq_coordinateElement",
+        "line": 455
+      },
+      {
+        "name": "basisO",
+        "line": 466
+      },
+      {
+        "name": "coordinateElement_eq",
+        "line": 471
+      },
+      {
+        "name": "coordinateElement_bijective",
+        "line": 478
+      },
+      {
+        "name": "coordinateElement_eq_zero_iff",
+        "line": 492
+      },
+      {
+        "name": "hasSum_LFunction",
+        "line": 504
+      },
+      {
+        "name": "LFunction_eq_tsum",
+        "line": 518
+      },
+      {
+        "name": "differentiableAt_LFunction",
+        "line": 525
+      },
+      {
+        "name": "eqOn_LFunction_of_differentiableOn",
+        "line": 539
+      },
+      {
+        "name": "continuation_ne_zero_of_oai",
+        "line": 562
+      }
+    ]
+  },
+  "sutherland_breakdown": {
+    "nonvendor_files": 90,
+    "nonvendor_lines": 18934,
+    "vendor_files": 0,
+    "vendor_lines": 0,
+    "main_theorems": [
+      {
+        "name": "schoenfeldBoundStrict_of_riemannHypothesis",
+        "line": 24
+      },
+      {
+        "name": "schoenfeldBound_of_riemannHypothesis",
+        "line": 31
+      },
+      {
+        "name": "schoenfeldBound_iff_riemannHypothesis",
+        "line": 35
+      },
+      {
+        "name": "schoenfeldBoundStrict_iff_riemannHypothesis",
+        "line": 39
+      }
+    ],
+    "converse_theorems": [
+      {
+        "name": "`riemannHypothesis_of_chebyshev_psi_sub_isBigO`",
+        "line": 10
+      },
+      {
+        "name": "psi_sub_isBigO_rpow_of_schoenfeldBound",
+        "line": 25
+      },
+      {
+        "name": "riemannHypothesis_of_schoenfeldBound",
+        "line": 48
+      },
+      {
+        "name": "riemannHypothesis_of_schoenfeldBoundStrict",
+        "line": 52
+      }
+    ],
+    "defs": [
+      {
+        "name": "SchoenfeldBound",
+        "line": 15
+      },
+      {
+        "name": "SchoenfeldBoundStrict",
+        "line": 19
+      },
+      {
+        "name": "SchoenfeldBoundStrict.schoenfeldBound",
+        "line": 22
+      }
+    ]
+  },
+  "senamakel_categories": {
+    "rh_grh_unconditional_via_rh_repo": [
+      "abelian-erh",
+      "abundant-rh",
+      "ankeny-grh",
+      "bach-corollaries-grh",
+      "bach-sharp-grh",
+      "bach-sorenson-grh",
+      "cramer-rh",
+      "density-rh",
+      "erdos-233",
+      "erdos-770",
+      "erdos-969",
+      "erdos-985",
+      "goldbach-average-rh",
+      "goldbach-grh",
+      "grosswald-grh",
+      "legendre-exceptions-rh",
+      "li-criterion-rh",
+      "lindelof-rh",
+      "littlewood-rh",
+      "lls-grh",
+      "mertens-rh",
+      "miller-grh",
+      "mills-rh",
+      "nicolas-rh",
+      "prime-powers-rh",
+      "primitive-root-sq-grh",
+      "psi-grh",
+      "ramanujan-rh",
+      "robin-rh",
+      "schoenfeld-rh",
+      "shoup-grh",
+      "speiser-rh",
+      "sun-prime-density-rh",
+      "weinberger-grh"
+    ],
+    "rh_grh_conditional_only": [
+      "artin-grh"
+    ],
+    "non_rh_grh": [
+      "cookson-hills",
+      "gmu-binary-partitions",
+      "hajos-catlin",
+      "hironaka-fc",
+      "implications",
+      "polya-liouville",
+      "sun-pi-inequalities"
+    ]
+  },
+  "senamakel_schoenfeld_manifest": {
+    "mathlib": "fc4f59e577fe"
+  }
+}
