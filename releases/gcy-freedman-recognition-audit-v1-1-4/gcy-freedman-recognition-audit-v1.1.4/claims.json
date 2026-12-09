@@ -1,0 +1,1057 @@
+{
+  "schema_version": "gcy-claims-v2.2",
+  "bundle_id": "gcy-freedman-recognition-audit-v1.1.4",
+  "version": "1.1.4",
+  "required_files": [
+    "CITATION.cff",
+    "FINDINGS-CLOSURE.md",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "REVIEW-ALLOWLIST.md",
+    "claims.json",
+    "docs/OAI-CONE-SIZE.md",
+    "docs/OPENAI-WORDING-CHECK.md",
+    "docs/STATEMENT-READ.md",
+    "freedman-1982-audit-public.pdf",
+    "freedman-1982-audit-public.tex",
+    "lean/GcyFreedmanNegControl.lean",
+    "lean/GcyFreedmanNonVacuity.lean",
+    "lean/GcyFreedmanSmoothCheck.lean",
+    "lean/GcyFreedmanWrapper.lean",
+    "logs/freedman_3kernels.log",
+    "logs/freedman_audit.log",
+    "logs/freedman_wrapper_prints.log",
+    "logs/leanchecker_freedman.log",
+    "logs/neg_control_diffeo.log",
+    "logs/non_vacuity.log",
+    "logs/pdf_compile.log",
+    "logs/smooth_poincare_bfs_dep.log",
+    "scripts/gcy_claims.py",
+    "scripts/verify_receipts.py",
+    "upstream/EulerCharacteristic.lean",
+    "upstream/SmoothSphere.lean"
+  ],
+  "receipts": {
+    "standard_axioms": {
+      "expected_ids": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "wrapper_axiom_targets_2": {
+      "expected_ids": [
+        "GcyFreedmanWrapper.gcy_smooth_top_poincare_4",
+        "GcyFreedmanWrapper.second_countable_of_compact_chart"
+      ]
+    },
+    "audit_axiom_targets_14": {
+      "expected_ids": [
+        "GcyFreedmanAudit.gcy_smooth_top_poincare_4",
+        "GcyFreedmanAudit.second_countable_of_compact_chart",
+        "OAI.DifferentialTopology.Handles.CommonExterior.fill_tower_disk",
+        "OAI.DifferentialTopology.Handles.WhitneyDisk.whitney_move_of_tower_filling",
+        "OAI.DifferentialTopology.Handles.finger_move_principle",
+        "OAI.DifferentialTopology.Handles.handle_slide_principle",
+        "OAI.DifferentialTopology.Handles.sphere_recognition_of_handle_moves",
+        "OAI.GeometricTopology.SphereRecognition.H2_of_euler",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy",
+        "OAI.GeometricTopology.SphereRecognition.homotopy_of_H2",
+        "OAI.GeometricTopology.SphereRecognition.recognize_doubled_level"
+      ]
+    },
+    "direct_edges_14": {
+      "expected_ids": [
+        "GcyFreedmanAudit.gcy_smooth_top_poincare_4 -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 -> OAI.GeometricTopology.SphereRecognition.homotopy_of_H2",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions -> OAI.GeometricTopology.SphereRecognition.recognize_doubled_level",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler -> OAI.GeometricTopology.SphereRecognition.H2_of_euler",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions",
+        "OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.CommonExterior.fill_tower_disk",
+        "OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.WhitneyDisk.whitney_move_of_tower_filling",
+        "OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.finger_move_principle",
+        "OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.handle_slide_principle",
+        "OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.sphere_recognition_of_handle_moves",
+        "OAI.Yamabe.Surgery.ExceptionalCap.recognize -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler",
+        "OAI.Yamabe.Surgery.filling_homeomorphic -> OAI.Yamabe.Surgery.ExceptionalCap.recognize"
+      ]
+    },
+    "smooth_poincare_cone_nodes_7": {
+      "expected_ids": [
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy",
+        "OAI.Yamabe.Surgery.ExceptionalCap.recognize",
+        "OAI.Yamabe.Surgery.filling_homeomorphic",
+        "OAI.Yamabe.exotic_four_sphere_exists",
+        "OAI.Yamabe.filling_has_degree_two_and_is_exotic"
+      ]
+    },
+    "smooth_poincare_chain_edges_7": {
+      "expected_ids": [
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy",
+        "OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2",
+        "OAI.Geometry.SmoothPoincare.smooth_dimension_four_false -> OAI.Yamabe.exotic_four_sphere_exists",
+        "OAI.Yamabe.Surgery.ExceptionalCap.recognize -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler",
+        "OAI.Yamabe.Surgery.filling_homeomorphic -> OAI.Yamabe.Surgery.ExceptionalCap.recognize",
+        "OAI.Yamabe.exotic_four_sphere_exists -> OAI.Yamabe.filling_has_degree_two_and_is_exotic",
+        "OAI.Yamabe.filling_has_degree_two_and_is_exotic -> OAI.Yamabe.Surgery.filling_homeomorphic"
+      ]
+    },
+    "non_vacuity_witnesses_8": {
+      "expected_ids": [
+        "GcyFreedmanNonVacuity.antipodalS4_nontrivial",
+        "GcyFreedmanNonVacuity.gcy_smooth_top_poincare_4",
+        "GcyFreedmanNonVacuity.witness1_sphere4_antipodal_oai",
+        "GcyFreedmanNonVacuity.witness1_sphere4_antipodal_wrapper",
+        "GcyFreedmanNonVacuity.witness1_sphere4_refl_oai",
+        "GcyFreedmanNonVacuity.witness1_sphere4_refl_wrapper",
+        "GcyFreedmanNonVacuity.witness2_pure_mathlib_S2_prod_S2_manifold_bundle",
+        "GcyFreedmanNonVacuity.witness3_exotic_four_sphere_instantiation"
+      ]
+    }
+  },
+  "lean": {
+    "source_declarations": {
+      "lean/GcyFreedmanWrapper.lean": [
+        "GcySmoothTopPoincareFour",
+        "gcy_smooth_top_poincare_4",
+        "second_countable_of_compact_chart"
+      ],
+      "lean/GcyFreedmanNegControl.lean": [
+        "FalseSmoothPoincareFour",
+        "false_smooth_poincare_4"
+      ],
+      "lean/GcyFreedmanSmoothCheck.lean": [
+        "GcySmoothTopPoincareFour",
+        "gcy_smooth_top_poincare_4",
+        "second_countable_of_compact_chart"
+      ],
+      "lean/GcyFreedmanNonVacuity.lean": [
+        "GcySmoothTopPoincareFour",
+        "gcy_smooth_top_poincare_4",
+        "antipodalS4",
+        "witness1_sphere4_refl_wrapper",
+        "witness1_sphere4_refl_oai",
+        "antipodalS4_nontrivial",
+        "witness1_sphere4_antipodal_wrapper",
+        "witness1_sphere4_antipodal_oai",
+        "witness2_pure_mathlib_S2_prod_S2_manifold_bundle",
+        "witness3_exotic_four_sphere_instantiation"
+      ],
+      "upstream/SmoothSphere.lean": [
+        "recognize_doubled_level",
+        "euclidean_chart",
+        "hasEuclideanAtlas",
+        "homeomorphic_of_disk_extensions",
+        "homeomorphic_of_homotopy",
+        "homotopy_of_H2",
+        "homeomorphic_of_H2"
+      ],
+      "upstream/EulerCharacteristic.lean": [
+        "H2_of_euler",
+        "homeomorphic_of_euler"
+      ]
+    },
+    "logs": {
+      "logs/freedman_wrapper_prints.log": {
+        "expected_decls": [
+          "GcyFreedmanWrapper.gcy_smooth_top_poincare_4",
+          "GcyFreedmanWrapper.second_countable_of_compact_chart"
+        ],
+        "allowed_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "require_leanchecker_pass": false
+      }
+    }
+  },
+  "claims": [
+    {
+      "id": "FREEDMAN-WRAPPER-INTERFACE",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "GcySmoothTopPoincareFour / gcy_smooth_top_poincare_4 provides a pure-Mathlib formal theorem interface over M : Type (universe 0) where T2Space (Hausdorff) is a hypothesis and second-countability is derived (second_countable_of_compact_chart).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "## Statement Interface & Hypotheses \\(`(?P<status>PROVED)` / `REVIEWED`\\).*?T2Space` \\(Hausdorff\\) is a hypothesis; second-countability is derived \\(`second_countable_of_compact_chart`\\)"
+        },
+        {
+          "file": "docs/STATEMENT-READ.md",
+          "pattern": "`T2Space` \\(Hausdorff\\) is a hypothesis; second-countability is derived \\(`second_countable_of_compact_chart`\\)"
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "\\\\begin\\{proposition\\}\\[\\\\texttt\\{(?P<status>PROVED)\\} in Lean~4\\.34\\.1; \\\\texttt\\{REVIEWED\\} binder-by-binder\\].*?\\\\texttt\\{T2Space\\} \\(Hausdorff\\) is a hypothesis; second-countability is derived"
+        },
+        {
+          "file": "lean/GcyFreedmanWrapper.lean",
+          "pattern": "def GcySmoothTopPoincareFour : Prop :=.*?theorem gcy_smooth_top_poincare_4 : GcySmoothTopPoincareFour",
+          "strip_lean_comments": true
+        },
+        {
+          "file": "README.md",
+          "pattern": "lean/GcyFreedmanNegControl\\.lean`: Planted diffeomorphism sanity check \\(planted proof rejected, distinct from formal disproof; `COMPUTED`, `NEG_CONTROL_RC=1`\\)\\."
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "run a planted diffeomorphism sanity check failing at \\\\texttt\\{exit 1\\} \\(planted proof rejected, distinct from formal disproof; \\\\texttt\\{COMPUTED\\}\\)"
+        }
+      ],
+      "evidence": {
+        "lean_theorems": [
+          "GcyFreedmanWrapper.gcy_smooth_top_poincare_4",
+          "GcyFreedmanWrapper.second_countable_of_compact_chart"
+        ],
+        "upstream_sha256": {
+          "upstream/SmoothSphere.lean": "e3f9bd77851928a6fd0f1d7051f0fbd486b856fc41a79066197cc5d7c4c75f71",
+          "upstream/EulerCharacteristic.lean": "bc6545b22cf581ec4f1818ff7f7a18f400551b2617ca1f939136db71383d8674"
+        }
+      },
+      "conditional": false,
+      "assumptions": [
+        "Soundness of Lean 4.34.1 and Mathlib d13f23b7 definitions"
+      ]
+    },
+    {
+      "id": "FREEDMAN-OAI-CLOSURE-SIZE",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "OpenAI's SmoothSphere.lean OAI transitive closure spans 579 files / 70,009 non-comment LOC (8,704 decls), and the reduced source-import closure associated with homeomorphic_of_homotopy spans 565 files / 68,887 non-comment LOC (8,442 decls).",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "OAI-only library size \\(`579` files / `70,009` non-comment lines for `SmoothSphere\\.lean`; `565` files / `68,887` lines"
+        },
+        {
+          "file": "docs/OAI-CONE-SIZE.md",
+          "pattern": "- \\*\\*Status:\\*\\* `(?P<status>COMPUTED)`"
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "spans \\\\texttt\\{579\\} files and \\\\texttt\\{70,009\\} non-comment lines"
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "The \\\\texttt\\{SmoothSphere\\.lean\\} closure in OpenAI\\'s own library spans \\\\texttt\\{579\\} files and \\\\texttt\\{70,009\\} non-comment lines"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "oai_full_closure_files",
+          "direction": "==",
+          "endpoint": "579",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "OAI-only library size \\(`(?P<val>579)` files"
+            },
+            {
+              "file": "docs/OAI-CONE-SIZE.md",
+              "pattern": "spans \\*\\*(?P<val>579) `OAI` `\\.lean` files"
+            }
+          ]
+        },
+        {
+          "id": "oai_full_closure_loc",
+          "direction": "==",
+          "endpoint": "70009",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "579` files / `(?P<val>70,009)` non-comment lines"
+            },
+            {
+              "file": "docs/OAI-CONE-SIZE.md",
+              "pattern": "and (?P<val>70,009) non-comment, non-blank lines"
+            }
+          ]
+        },
+        {
+          "id": "oai_strict_subset_files",
+          "direction": "==",
+          "endpoint": "565",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`(?P<val>565)` files / `68,887` lines"
+            },
+            {
+              "file": "docs/OAI-CONE-SIZE.md",
+              "pattern": "\\*\\*(?P<val>565)-file / 68,887-line reduced source-import closure\\*\\*"
+            }
+          ]
+        },
+        {
+          "id": "oai_strict_subset_loc",
+          "direction": "==",
+          "endpoint": "68887",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "565` files / `(?P<val>68,887)` lines"
+            },
+            {
+              "file": "docs/OAI-CONE-SIZE.md",
+              "pattern": "565-file / (?P<val>68,887)-line reduced source-import closure"
+            }
+          ]
+        },
+        {
+          "id": "smooth_sphere_loc",
+          "direction": "==",
+          "endpoint": "105",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`SmoothSphere\\.lean` has `(?P<val>105)` lines of code"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "\\\\texttt\\{(?P<val>105)\\} lines of code"
+            }
+          ]
+        },
+        {
+          "id": "smooth_sphere_total_lines",
+          "direction": "==",
+          "endpoint": "132",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "in a `(?P<val>132)`-line file"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "in a \\\\texttt\\{(?P<val>132)\\}-line file"
+            }
+          ]
+        },
+        {
+          "id": "oai_strict_subset_files_tex",
+          "direction": "==",
+          "endpoint": "565",
+          "locations": [
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "yields the \\\\texttt\\{(?P<val>565)\\}-file"
+            }
+          ]
+        },
+        {
+          "id": "oai_strict_subset_loc_tex",
+          "direction": "==",
+          "endpoint": "68887",
+          "locations": [
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "565\\}-file / \\\\texttt\\{(?P<val>68,887)\\}-line reduced source-import closure"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "closure_doc": "docs/OAI-CONE-SIZE.md"
+      },
+      "conditional": false
+    },
+    {
+      "id": "FREEDMAN-KERNEL-CENSUS",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Recorded kernel runs check 72,489 declarations in nanoda_bin 0.4.32, 481,883 in lean4lean --fresh, 11,409,596 export lines, 71,376 constants for homeomorphic_of_homotopy, and 71,378 for gcy_smooth_top_poincare_4 under strictly [propext, Classical.choice, Quot.sound] with 0 OAI opaques.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "`lean4export` `11,409,596` lines `exit 0`, Rust `nanoda_bin 0\\.4\\.32` `72,489` decls `26\\.05s` `exit 0`, and Lean-in-Lean `lean4lean --fresh` `481,883` decls"
+        },
+        {
+          "file": "docs/OAI-CONE-SIZE.md",
+          "pattern": "- \\*\\*Status:\\*\\* `(?P<status>COMPUTED)`"
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "\\\\section\\{Three-Kernel-Checker Verification and Cone Independence \\(\\\\texttt\\{(?P<status>COMPUTED)\\}\\)\\}"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "nanoda_decls",
+          "direction": "==",
+          "endpoint": "72489",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "nanoda_bin 0\\.4\\.32` `(?P<val>72,489)` decls"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "nanoda\\\\_bin 0\\.4\\.32\\} & (?P<val>72,489) exported declarations"
+            }
+          ]
+        },
+        {
+          "id": "lean4lean_decls",
+          "direction": "==",
+          "endpoint": "481883",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "lean4lean --fresh` `(?P<val>481,883)` decls"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "lean4lean --fresh\\} & (?P<val>481,883) declarations"
+            }
+          ]
+        },
+        {
+          "id": "lean4export_lines",
+          "direction": "==",
+          "endpoint": "11409596",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "lean4export` `(?P<val>11,409,596)` lines"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "lean4export\\} & (?P<val>11,409,596) lines"
+            }
+          ]
+        },
+        {
+          "id": "sphere_homo_cone_total",
+          "direction": "==",
+          "endpoint": "71376",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "full BFS census \\(`(?P<val>71,376)` constants"
+            },
+            {
+              "file": "docs/OAI-CONE-SIZE.md",
+              "pattern": "SPHERE_HOMO_STATS`\\): \\*\\*`(?P<val>71,376)`\\*\\*"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "homeomorphic\\\\usbrk of\\\\usbrk homotopy\\} reaches \\\\texttt\\{(?P<val>71,376)\\} constants"
+            }
+          ]
+        },
+        {
+          "id": "wrapper_cone_total",
+          "direction": "==",
+          "endpoint": "71378",
+          "locations": [
+            {
+              "file": "docs/OAI-CONE-SIZE.md",
+              "pattern": "GCY_FREEDMAN_STATS`\\): \\*\\*`(?P<val>71,378)`\\*\\*"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "poincare\\\\usbrk 4\\} reaches \\\\texttt\\{(?P<val>71,378)\\} constants"
+            }
+          ]
+        },
+        {
+          "id": "smooth_poincare_bfs_total",
+          "direction": "==",
+          "endpoint": "132902",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "Recorded kernel BFS verification \\(`(?P<val>132,902)` constants"
+            },
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "smooth\\\\usbrk poincare\\\\usbrk bfs\\\\usbrk dep\\.log\\}, \\\\texttt\\{(?P<val>132,902)\\} constants"
+            }
+          ]
+        },
+        {
+          "id": "nanoda_decls_abs",
+          "direction": "==",
+          "endpoint": "72489",
+          "locations": [
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "nanoda\\\\_bin 0\\.4\\.32\\} \\(\\\\texttt\\{(?P<val>72,489)\\} declarations"
+            }
+          ]
+        },
+        {
+          "id": "lean4lean_decls_abs",
+          "direction": "==",
+          "endpoint": "481883",
+          "locations": [
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "lean4lean --fresh\\} \\(\\\\texttt\\{(?P<val>481,883)\\} declarations"
+            }
+          ]
+        },
+        {
+          "id": "smooth_poincare_bfs_abs",
+          "direction": "==",
+          "endpoint": "132902",
+          "locations": [
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "verified in the \\\\texttt\\{(?P<val>132,902)\\}-constant kernel BFS cone"
+            }
+          ]
+        },
+        {
+          "id": "sphere_homo_cone_abs",
+          "direction": "==",
+          "endpoint": "71376",
+          "locations": [
+            {
+              "file": "freedman-1982-audit-public.tex",
+              "pattern": "with \\\\texttt\\{(?P<val>71,376)\\} reachable constants"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "receipt_groups": [
+          "standard_axioms",
+          "direct_edges_14",
+          "smooth_poincare_chain_edges_7",
+          "smooth_poincare_cone_nodes_7"
+        ]
+      },
+      "conditional": false
+    },
+    {
+      "id": "FREEDMAN-NON-VACUITY",
+      "status": "PROVED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Non-vacuity witnesses instantiate GcySmoothTopPoincareFour on S^4 (identity and antipodal), the 5 manifold typeclasses on pure-Mathlib S^2 x S^2, and OAI.Yamabe.exotic_four_sphere_exists under strictly standard axioms.",
+      "locations": [
+        {
+          "file": "docs/STATEMENT-READ.md",
+          "pattern": "4\\. \\*\\*Non-vacuity instantiation \\(`PASS` \u2014 `(?P<status>PROVED)` / `COMPUTED`"
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "\\\\item \\\\emph\\{Non-vacuity \\(\\\\texttt\\{(?P<status>PROVED)\\}, \\\\texttt\\{exit 0\\}, standard axioms only\\)\\.\\}"
+        }
+      ],
+      "evidence": {
+        "receipt_groups": [
+          "non_vacuity_witnesses_8"
+        ]
+      },
+      "conditional": false,
+      "bounds": [
+        {
+          "id": "non_vacuity_lake_jobs",
+          "direction": "==",
+          "endpoint": "6441",
+          "locations": [
+            {
+              "file": "README.md",
+              "pattern": "`lake build` \\(`(?P<val>6,441)` jobs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FREEDMAN-WORDING-CENSUS",
+      "status": "COMPUTED",
+      "forbidden_statuses": [
+        "OPEN"
+      ],
+      "statement": "Across the inspected inventory of 109 Family 381 preprint source files and 6 compiled paper.pdf extractions (1,602,852 characters), four papers cite Freedman (1982) externally and zero hits appear for homeomorphic_of_homotopy.",
+      "locations": [
+        {
+          "file": "docs/OPENAI-WORDING-CHECK.md",
+          "pattern": "- \\*\\*Status:\\*\\* `(?P<status>COMPUTED)` / `CITED` / `REVIEWED`"
+        }
+      ],
+      "bounds": [
+        {
+          "id": "preprint_source_files",
+          "direction": "==",
+          "endpoint": "109",
+          "locations": [
+            {
+              "file": "docs/OPENAI-WORDING-CHECK.md",
+              "pattern": "inspected inventory of (?P<val>109) preprint source files"
+            }
+          ]
+        },
+        {
+          "id": "pdf_extracted_chars",
+          "direction": "==",
+          "endpoint": "1602852",
+          "locations": [
+            {
+              "file": "docs/OPENAI-WORDING-CHECK.md",
+              "pattern": "6 compiled `paper\\.pdf` files \\(`(?P<val>1,602,852)` extracted characters\\)"
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "wording_doc": "docs/OPENAI-WORDING-CHECK.md"
+      },
+      "conditional": false
+    },
+    {
+      "id": "FREEDMAN-OPEN-BOUNDARIES",
+      "status": "OPEN",
+      "forbidden_statuses": [
+        "PROVED"
+      ],
+      "statement": "External specialist read of GcySmoothTopPoincareFour remains OPEN; trust in Lean 4.34.1 and Mathlib d13f23b7 is required; specialist reading of the 300-file handle-calculus proof remains OPEN; and local con-leche / con-ron replay remains OPEN.",
+      "locations": [
+        {
+          "file": "README.md",
+          "pattern": "## Explicit (?P<status>OPEN) Boundaries"
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "\\\\section\\{Explicit \\\\texttt\\{(?P<status>OPEN)\\} Boundaries\\}"
+        },
+        {
+          "file": "README.md",
+          "pattern": "External specialist read of the 8-line pure-Mathlib statement `GcySmoothTopPoincareFour` \\(`M : Type`, universe `0`\\) remains `(?P<status>OPEN)`\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "Specialist mathematical reading and understanding of the 300-file handle-calculus proof remain `(?P<status>OPEN)`\\."
+        },
+        {
+          "file": "README.md",
+          "pattern": "GCY\\'s own replay on alternative Lean kernels `con-leche` and `con-ron` remains `(?P<status>OPEN)` \\(third-party X user Maxirex publicly reports running both on the main theorem, `CITED`\\)\\."
+        },
+        {
+          "file": "freedman-1982-audit-public.tex",
+          "pattern": "Four \\\\texttt\\{(?P<status>OPEN)\\} boundaries remain: external specialist read of the 8-line Mathlib statement \\\\texttt\\{GcySmoothTopPoincareFour\\} remains \\\\texttt\\{OPEN\\}, trust in Lean and Mathlib, specialist review of the 300-file handle-calculus proof, and local GCY execution of \\\\texttt\\{con-leche\\} and \\\\texttt\\{con-ron\\} \\(third-party X user Maxirex publicly reports running both on the main theorem, \\\\texttt\\{CITED\\}\\)\\."
+        }
+      ],
+      "evidence": {
+        "scope_boundary": "specialist read of statement and proof, Lean/Mathlib trust, local con-leche/con-ron replay"
+      },
+      "conditional": false,
+      "open_boundary": "Specialist read of GcySmoothTopPoincareFour, trust in Lean 4.34.1 and Mathlib d13f23b7, specialist reading of the 300-file handle-calculus proof, and local con-leche / con-ron replay remain OPEN."
+    }
+  ],
+  "generated_blocks": [
+    {
+      "id": "readme_summary",
+      "file": "README.md",
+      "format": "bullets"
+    },
+    {
+      "id": "citation_abs",
+      "file": "CITATION.cff",
+      "format": "cff_abstract",
+      "claim_ids": [
+        "FREEDMAN-WRAPPER-INTERFACE",
+        "FREEDMAN-KERNEL-CENSUS",
+        "FREEDMAN-NON-VACUITY",
+        "FREEDMAN-OPEN-BOUNDARIES"
+      ]
+    }
+  ],
+  "doc_coverage": {
+    "strict_allowlist": true,
+    "docs": [
+      {
+        "file": "README.md",
+        "mode": "full"
+      },
+      {
+        "file": "CITATION.cff",
+        "mode": "cff_abstract"
+      },
+      {
+        "file": "freedman-1982-audit-public.tex",
+        "mode": "tex_abstract_and_theorems"
+      }
+    ],
+    "v2_1": true,
+    "v2_2": true
+  },
+  "non_claim_allowlist": [
+    {
+      "file": "README.md",
+      "match": "Freedman's 1982 theorem",
+      "reason": "Historical theorem publication year",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Apache License, Version 2.0",
+      "reason": "Upstream repository license version",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "identified 5\u20136 Dec 2026, initial v1.0.0 published 6 Dec 2026, v1.1.4 release date 9 Dec 2026",
+      "reason": "Audit identification, initial publication, and v1.1.3 release dates",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Version:** `1.1.4` (`gcy-freedman-recognition-audit-v1.1.4`)",
+      "reason": "Package version and slug identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`v1.1.4: verification hardening; findings ledger added; results unchanged.`",
+      "reason": "Quiet version note per GCY release standard",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "freedman-1982-audit-public.pdf",
+      "reason": "Bundle PDF filename referencing Freedman (1982)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "freedman-1982-audit-public.tex",
+      "reason": "Bundle TeX filename referencing Freedman (1982)",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "WSL2 Ubuntu 24.04",
+      "reason": "OS environment version identifier",
+      "occurrences": 2
+    },
+    {
+      "file": "README.md",
+      "match": "`4.53s`",
+      "reason": "Wall-clock replay duration in log summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`12:11.05`",
+      "reason": "Wall-clock replay duration in log summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`0:18.61`",
+      "reason": "Wall-clock replay duration in non_vacuity.log",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`0:44.02`",
+      "reason": "Wall-clock replay duration in non_vacuity.log",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`0:21.73`",
+      "reason": "Wall-clock replay duration in non_vacuity.log",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Apache License 2.0",
+      "reason": "Upstream repository license version",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Deterministic SHA-256 manifest",
+      "reason": "SHA256SUMS.txt manifest description",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "Lean `4.34.1` and pinned Mathlib",
+      "reason": "Lean toolchain version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "In December 2026",
+      "reason": "Upstream release date",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "released a Lean~4.34.1 formalization",
+      "reason": "Lean toolchain version identifier in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "Apache License, Version~2.0",
+      "reason": "Upstream repository license version",
+      "occurrences": 4
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "Family~381",
+      "reason": "Upstream repository family identifier",
+      "occurrences": 5
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "line~93",
+      "reason": "Source file line number in SmoothSphere.lean",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "Freedman proved in 1982",
+      "reason": "Historical theorem publication year",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "4.53\\,s",
+      "reason": "Wall-clock duration for leanchecker",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "26.05\\,s",
+      "reason": "Wall-clock duration for nanoda_bin",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "12:11.05",
+      "reason": "Wall-clock duration for lean4lean",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "$\\sim$70,000 lines",
+      "reason": "Approximate prose summary of already-bound 70,009 LOC",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "gcy-claims-v2.2",
+      "reason": "Claim verification schema version identifier",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "**Threat Model (`B13-R13`):** Trust root: obtain the archive SHA-256 digest from a trusted channel (Zenodo record or `.sha256` sidecar), because the root verifier cannot authenticate itself, plus a clean (`Python 3.12+`) interpreter invoked with `python3 -B -O -I -S scripts/verify_receipts.py`. Startup hooks (`.pth`, `sitecustomize.py`, `usercustomize.py`) are excluded when `-S` is given; omitting `-I` or `-S` exits `3` with `INCOMPATIBLE_ENVIRONMENT: run python3 -B -O -I -S scripts/verify_receipts.py on a clean interpreter`. In scope: a clean interpreter invoked with `-B -O -I -S` (the verifier retains defense-in-depth `-I -S -B` / `PYTHON*`-scrubbing re-exec and prints `INTERPRETER:` before Stage 0). Out of scope: plain `python3` or `-I` without `-S`, hostile `site-packages` or `.pth` files when `-S` is omitted, and a modified interpreter. Verification succeeds on exit `0` and the exact terminal receipt line `ALL VERIFICATION STAGES PASSED (ZERO_WRITE=1)`.",
+      "occurrences": 1,
+      "reason": "B13-R13 strict -B -O -I -S threat model block"
+    }
+  ],
+  "release_state": "PUBLISHED",
+  "publication_authorized": true,
+  "external_specialist_review": "OPEN",
+  "allowed_free_prose": [
+    {
+      "file": "README.md",
+      "match": "three-kernel-checker verification receipts",
+      "reason": "Summary description of three-kernel replay",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "a kernel-checked Lean proof that every closed (compact, no boundary) smooth homotopy 4-sphere is homeomorphic to S^4, the smooth case of the four-dimensional topological Poincare conjecture",
+      "reason": "Topological Poincare definition in README header",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "three-kernel-implementation replay",
+      "reason": "Summary description of three-kernel replay",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "`second_countable_of_compact_chart` proves `SecondCountableTopology M`",
+      "reason": "Description of Lean-checked correspondence lemma",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "via two one-line abbreviations",
+      "reason": "Description of upstream Mathlib abbreviations",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "One-hop direct-edge checker",
+      "reason": "Description of GcyFreedmanSmoothCheck.lean",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "(three distinct kernel implementations under one operator/environment:",
+      "reason": "Operator/environment qualification for three-kernel runs",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "four of the six papers",
+      "reason": "Wording census paper count summary",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "dropping the two imports",
+      "reason": "Description of reduced source-import closure",
+      "occurrences": 1
+    },
+    {
+      "file": "README.md",
+      "match": "two closure files carry",
+      "reason": "Mathlib-adaptation notice count",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "a kernel-checked Lean proof that every closed (compact, no boundary) smooth homotopy 4-sphere is homeomorphic to $S^4$, the smooth case of the four-dimensional topological Poincar\\'e conjecture, which ",
+      "reason": "Scope clarification of Freedman 1982 theorem in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "(5--6 Dec 2026; proof by OpenAI):",
+      "reason": "Audit identification date in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "via two one-line abbreviations",
+      "reason": "Description of upstream Mathlib abbreviations in abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "under one operator/environment across three distinct kernel implementations---Lean's own (\\texttt{leanchecker},",
+      "reason": "Operator/environment qualification in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "plus two independent implementations,",
+      "reason": "Kernel implementation count in abstract",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "dropping the two imports used only by \\texttt{homotopy\\usbrk of\\usbrk H2}",
+      "reason": "Description of reduced source-import closure in abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "two closure files carry ``Parts adapted from Mathlib''",
+      "reason": "Mathlib-adaptation notice count in abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "Michael H.~Freedman~\\cite{Fre82} classified closed simply connected topological 4-manifolds and proved the four-dimensional topological Poincar\\'e conjecture:",
+      "reason": "Historical citation of Freedman 1982 theorem",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "verified by Go Check Yourself on 5--6 Dec 2026 (proof by OpenAI), this note isolates and checks that sphere-recognition theorem: a kernel-checked Lean proof that every closed (compact, no boundary)",
+      "reason": "Scope clarification in Introduction",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "Every claim below is tagged by its evidence category (\\texttt{PROVED}, \\texttt{COMPUTED}, \\texttt{CITED}, \\texttt{REVIEWED}, or \\texttt{OPEN}).",
+      "reason": "Evidence tag legend",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "\\section{Pure-Mathlib Statement and Binder Analysis (\\texttt{PROVED} / \\texttt{REVIEWED})}",
+      "reason": "Section 2 heading status tags",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "\\texttt{second\\usbrk countable\\usbrk of\\usbrk compact\\usbrk chart} proves \\texttt{Second\\allowbreak Countable\\allowbreak Topology M}",
+      "reason": "Description of Lean-checked correspondence lemma",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "In \\texttt{GcyFreedman\\allowbreak NonVacuity.lean}, $S^4$ meets every hypothesis (verified under both identity and antipodal maps), while pure-Mathlib $S^2 \\times S^2$ discharges the manifold typeclasses only (it is not homotopy-equivalent to $S^4$",
+      "reason": "Description of non-vacuity control witnesses",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "All Lean checks were executed by GCY in a single clean-room WSL2 Ubuntu 24.04 environment (\\texttt{leanprover/\\allowbreak lean4:\\allowbreak v4.34.1}, pinned Mathlib \\texttt{d13f23b7}) using a declarative \\texttt{lakefile.toml} without executing any upstream \\texttt{lakefile.lean} scripts.",
+      "reason": "Clean-room replay environment qualification",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "To verify the internal structure without relying solely on transitive BFS, \\texttt{directUses} checked every direct one-hop edge",
+      "reason": "Description of direct one-hop edge check",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "GCY has not yet executed the alternative Lean kernels \\texttt{con-leche} and \\texttt{con-ron} locally.",
+      "reason": "Explicit OPEN boundary disclosure for con-leche/con-ron",
+      "occurrences": 1
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "\\texttt{smooth\\usbrk dimension\\usbrk four\\usbrk false}",
+      "reason": "Upstream Lean theorem identifier in abstract",
+      "occurrences": 2
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "\\texttt{exotic\\usbrk four\\usbrk sphere\\usbrk exists}",
+      "reason": "Upstream Lean theorem identifier in abstract",
+      "occurrences": 3
+    },
+    {
+      "file": "freedman-1982-audit-public.tex",
+      "match": "\\texttt{filling\\usbrk has\\usbrk degree\\usbrk two\\usbrk and\\usbrk is\\usbrk exotic}",
+      "reason": "Upstream Lean theorem identifier in abstract",
+      "occurrences": 2
+    }
+  ],
+  "approved_text_digests": {
+    "README.md": "106cd4be64f9a769b0b6524448083ad60ec109a468cef6ed2fb895121e4b4461",
+    "CITATION.cff": "04a2dcef0c0f4311b8db4dfacd6fc46d1c323b5f017f491ce03b1911f2c96063",
+    "freedman-1982-audit-public.tex": "fd31d83e3a53968107db9b498f96a790743a3d52aad0a8da1a878bc74e571546",
+    "FINDINGS-CLOSURE.md": "bd51f1709d03c9424a9f4870bc3c0487347897b7c4e25b4ba6022c02da0a7970",
+    "REVIEW-ALLOWLIST.md": "ef1b2c5edda2999177e9c48a9f308c2b573c2f598def398f244a7b2b30a5403c",
+    "docs/OAI-CONE-SIZE.md": "259c602d39eee1322eb0aaa779fad9c391545117fd0a7b298e7168121889d0ef",
+    "docs/OPENAI-WORDING-CHECK.md": "98d95b2560f5ef4e8982652023f69e25c04a56827458e28f2d77494d1f68e2d8",
+    "docs/STATEMENT-READ.md": "0653a3562b0cd5d7d020517ad2864f7e84f1e1e33a93623b36b66a26cf536bbd"
+  }
+}

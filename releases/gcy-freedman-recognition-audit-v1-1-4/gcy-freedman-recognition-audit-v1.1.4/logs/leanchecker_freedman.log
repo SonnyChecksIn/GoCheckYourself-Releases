@@ -1,0 +1,132 @@
+ℹ [6441/6442] Replayed GcyFreedmanSmoothCheck
+info: GcyFreedmanSmoothCheck.lean:32:0: OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy {X : Type} [TopologicalSpace X]
+  [ChartedSpace OAI.Yamabe.Coord4 X] [IsManifold (𝓡 4) ∞ X] [CompactSpace X] [T2Space X]
+  (u : Nonempty (X ≃ₕ OAI.Yamabe.Sphere4)) : Nonempty (X ≃ₜ OAI.Yamabe.Sphere4)
+info: GcyFreedmanSmoothCheck.lean:33:0: OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions {X : Type} [TopologicalSpace X]
+  [ChartedSpace OAI.Yamabe.Coord4 X] [IsManifold (𝓡 4) ∞ X] [CompactSpace X] [T2Space X] [Nonempty X]
+  (w : OAI.DifferentialTopology.Handles.TwoConnected X) : Nonempty (X ≃ₜ OAI.Yamabe.Sphere4)
+info: GcyFreedmanSmoothCheck.lean:34:0: OAI.GeometricTopology.SphereRecognition.homotopy_of_H2 {X : Type} [TopologicalSpace X]
+  [ChartedSpace OAI.Yamabe.Coord4 X] [CompactSpace X] [T2Space X] [SimplyConnectedSpace X]
+  (h₂ : Subsingleton (OAI.AlgebraicTopology.SingularChains.Homology ℤ X 2)) : Nonempty (X ≃ₕ OAI.Yamabe.Sphere4)
+info: GcyFreedmanSmoothCheck.lean:35:0: OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 {X : Type} [TopologicalSpace X]
+  [ChartedSpace OAI.Yamabe.Coord4 X] [IsManifold (𝓡 4) ∞ X] [CompactSpace X] [T2Space X] [SimplyConnectedSpace X]
+  (h₂ : Subsingleton (OAI.AlgebraicTopology.SingularChains.Homology ℤ X 2)) : Nonempty (X ≃ₜ OAI.Yamabe.Sphere4)
+info: GcyFreedmanSmoothCheck.lean:36:0: OAI.GeometricTopology.SphereRecognition.H2_of_euler {X : Type} [TopologicalSpace X] [ChartedSpace OAI.Yamabe.Coord4 X]
+  [CompactSpace X] [T2Space X] [SimplyConnectedSpace X]
+  (e : OAI.AlgebraicTopology.AugmentedSingular.HasEulerCharacteristic ℚ X 2) :
+  Subsingleton (OAI.AlgebraicTopology.SingularChains.Homology ℤ X 2)
+info: GcyFreedmanSmoothCheck.lean:37:0: OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler {X : Type} [TopologicalSpace X]
+  [ChartedSpace OAI.Yamabe.Coord4 X] [IsManifold (𝓡 4) ∞ X] [CompactSpace X] [T2Space X] [SimplyConnectedSpace X]
+  (e : OAI.AlgebraicTopology.AugmentedSingular.HasEulerCharacteristic ℚ X 2) : Nonempty (X ≃ₜ OAI.Yamabe.Sphere4)
+info: GcyFreedmanSmoothCheck.lean:38:0: OAI.GeometricTopology.SphereRecognition.recognize_doubled_level : OAI.DifferentialTopology.Handles.SphereRecognition
+info: GcyFreedmanSmoothCheck.lean:39:0: OAI.DifferentialTopology.Handles.sphere_recognition_of_handle_moves
+  (m : OAI.DifferentialTopology.Handles.HandleSlidePrinciple) (d : OAI.DifferentialTopology.Handles.FingerMovePrinciple)
+  (w : OAI.DifferentialTopology.Handles.WhitneyMovePrinciple) : OAI.DifferentialTopology.Handles.SphereRecognition
+info: GcyFreedmanSmoothCheck.lean:40:0: OAI.DifferentialTopology.Handles.handle_slide_principle : OAI.DifferentialTopology.Handles.HandleSlidePrinciple
+info: GcyFreedmanSmoothCheck.lean:41:0: OAI.DifferentialTopology.Handles.finger_move_principle : OAI.DifferentialTopology.Handles.FingerMovePrinciple
+info: GcyFreedmanSmoothCheck.lean:42:0: OAI.DifferentialTopology.Handles.WhitneyDisk.whitney_move_of_tower_filling
+  (p : OAI.DifferentialTopology.Handles.TowerDiskFilling) : OAI.DifferentialTopology.Handles.WhitneyMovePrinciple
+info: GcyFreedmanSmoothCheck.lean:43:0: OAI.DifferentialTopology.Handles.CommonExterior.fill_tower_disk : OAI.DifferentialTopology.Handles.TowerDiskFilling
+info: GcyFreedmanSmoothCheck.lean:45:0: 'GcyFreedmanAudit.gcy_smooth_top_poincare_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:46:0: 'GcyFreedmanAudit.second_countable_of_compact_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:47:0: 'OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:48:0: 'OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:49:0: 'OAI.GeometricTopology.SphereRecognition.homotopy_of_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:50:0: 'OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:51:0: 'OAI.GeometricTopology.SphereRecognition.H2_of_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:52:0: 'OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:53:0: 'OAI.GeometricTopology.SphereRecognition.recognize_doubled_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:54:0: 'OAI.DifferentialTopology.Handles.sphere_recognition_of_handle_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:55:0: 'OAI.DifferentialTopology.Handles.handle_slide_principle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:56:0: 'OAI.DifferentialTopology.Handles.finger_move_principle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:57:0: 'OAI.DifferentialTopology.Handles.WhitneyDisk.whitney_move_of_tower_filling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:58:0: 'OAI.DifferentialTopology.Handles.CommonExterior.fill_tower_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GcyFreedmanSmoothCheck.lean:119:0: DIRECT_EDGE GcyFreedmanAudit.gcy_smooth_top_poincare_4 -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy : true
+DIRECT_EDGE OAI.Yamabe.Surgery.filling_homeomorphic -> OAI.Yamabe.Surgery.ExceptionalCap.recognize : true
+DIRECT_EDGE OAI.Yamabe.Surgery.ExceptionalCap.recognize -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler -> OAI.GeometricTopology.SphereRecognition.H2_of_euler : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_H2 -> OAI.GeometricTopology.SphereRecognition.homotopy_of_H2 : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy -> OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions -> OAI.GeometricTopology.SphereRecognition.recognize_doubled_level : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.sphere_recognition_of_handle_moves : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.handle_slide_principle : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.finger_move_principle : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.WhitneyDisk.whitney_move_of_tower_filling : true
+DIRECT_EDGE OAI.GeometricTopology.SphereRecognition.recognize_doubled_level -> OAI.DifferentialTopology.Handles.CommonExterior.fill_tower_disk : true
+DIRECT_OAI_DEPS OAI.Yamabe.Surgery.filling_homeomorphic: [OAI.Yamabe.Surgery.Holonomy.simplyConnected_filling, OAI.Yamabe.instInnerProductSpaceRealRn, OAI.Yamabe.Sphere4, OAI.Yamabe.Surgery.filling, OAI.Yamabe.Surgery.ExceptionalCap.recognize, OAI.Yamabe.Rn, OAI.Yamabe.Manifolds.MeasuredManifold.instTopology, OAI.Yamabe.instNormedAddCommGroupRn, OAI.Yamabe.Manifolds.MeasuredManifold.carrier]
+DIRECT_OAI_DEPS OAI.Yamabe.Surgery.ExceptionalCap.recognize: [OAI.Yamabe.Surgery.AmbientCapPoint, OAI.Yamabe.instInnerProductSpaceRealRn, OAI.Yamabe.Sphere4, OAI.Yamabe.Surgery.ArcTorus.surgery, OAI.Yamabe.Surgery.TorusSurgery.Operation.manifold, OAI.Yamabe.Surgery.ExceptionalCap.surgery, OAI.Yamabe.Surgery.instTopologicalSpaceBlockManifold, OAI.GeometricTopology.SphereRecognition.homeomorphic_of_euler, OAI.Yamabe.Manifolds.instSpaceProd, OAI.Yamabe.Manifolds.charted_isManifold, OAI.Yamabe.Surgery.ArcTorus.Coord, OAI.Yamabe.Manifolds.instSpaceUnitAddCircle, OAI.Yamabe.Rn, OAI.Yamabe.Manifolds.MeasuredManifold.instReg, OAI.Yamabe.Manifolds.charted, OAI.Yamabe.Surgery.instSpaceBlockManifold, OAI.Yamabe.Manifolds.MeasuredManifold.instModel, OAI.Yamabe.Surgery.arcFilling, OAI.Yamabe.Surgery.TorusSurgery.Operation.boundaryless, OAI.Yamabe.Manifolds.MeasuredManifold.instTopology, OAI.Yamabe.Rn.vec, OAI.Yamabe.Surgery.TorusSurgery.Operation.compact, OAI.Yamabe.instNormedAddCommGroupRn, OAI.Yamabe.Surgery.ExceptionalCap.filledManifold, OAI.Yamabe.Surgery.ExceptionalCap.operation, OAI.Yamabe.Manifolds.MeasuredManifold.instT2, OAI.Yamabe.Manifolds.Space.normed, OAI.Yamabe.Surgery.blockManifold, OAI.Yamabe.Manifolds.MeasuredManifold.instPlain, OAI.Yamabe.Manifolds.MeasuredManifold.carrier, OAI.Yamabe.Surgery.ArcTorus.operation, OAI.Yamabe.Manifolds.MeasuredManifold.instSpace]
+DIRECT_OAI_DEPS OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy: [OAI.DifferentialTopology.Handles.unitEuclideanSphere, OAI.Yamabe.Sphere4, OAI.DifferentialTopology.Handles.SphereExtensionProperty, OAI.DifferentialTopology.Handles.euclidean, OAI.DifferentialTopology.Handles.fill_euclideanSphere, OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions, OAI.DifferentialTopology.Handles.SphereExtensionProperty.of_homotopyEquiv, OAI.Yamabe.Coord4, OAI.DifferentialTopology.Handles.unitEuclideanSphere_ne]
+DIRECT_OAI_DEPS OAI.GeometricTopology.SphereRecognition.homeomorphic_of_disk_extensions: [OAI.DifferentialTopology.SmoothRetract, OAI.Yamabe.Sphere4, OAI.DifferentialTopology.Handles.LiftedSphereTrace, OAI.DifferentialTopology.SmoothChart.IsSmooth, OAI.DifferentialTopology.Handles.SphereExtensionProperty, OAI.DifferentialTopology.Handles.exists_punctured_sublevel, OAI.DifferentialTopology.HasDimension, OAI.DifferentialTopology.Handles.levelTrace, OAI.AlgebraicTopology.SphereEngulfing.sphere_iff_sphere_chart, OAI.DifferentialTopology.Handles.SphereExtensionProperty.isPathConnected, OAI.DifferentialTopology.Handles.euclidean, OAI.DifferentialTopology.Handles.RegularLevel, OAI.DifferentialTopology.Handles.PuncturedSublevel.liftedTrace, OAI.DifferentialTopology.Handles.PuncturedSublevel.upperLevel_nonempty, OAI.GeometricTopology.SphereRecognition.recognize_doubled_level, OAI.AlgebraicTopology.Compactification.Stereographic.away, OAI.DifferentialTopology.Handles.PuncturedSublevel, OAI.GeometricTopology.SphereRecognition.euclidean_chart, OAI.DifferentialTopology.Handles.MorseData, OAI.DifferentialTopology.Handles.PuncturedSublevel.wall, OAI.DifferentialTopology.Handles.quadraticLift, OAI.DifferentialTopology.Handles.Levels.instSmoothRetractElemLevelSet, OAI.DifferentialTopology.prodRetract, OAI.DifferentialTopology.extendedChart, OAI.DifferentialTopology.Handles.SphereTrace, OAI.DifferentialTopology.Handles.TwoConnected, OAI.DifferentialTopology.Handles.levelSet, OAI.AlgebraicTopology.Compactification.Stereographic.S4, OAI.DifferentialTopology.Handles.LiftedSphereTrace._proof_1, OAI.DifferentialTopology.Handles.LiftedSphereTrace._proof_2, OAI.Yamabe.Coord4, OAI.DifferentialTopology.vectorRetract, OAI.DifferentialTopology.exists_retract_of_manifold]
+DIRECT_OAI_DEPS OAI.GeometricTopology.SphereRecognition.recognize_doubled_level: [OAI.DifferentialTopology.SmoothRetract, OAI.DifferentialTopology.Handles.finger_move_principle, OAI.DifferentialTopology.Handles.WhitneyDisk.whitney_move_of_tower_filling, OAI.DifferentialTopology.Handles.CommonExterior.fill_tower_disk, OAI.DifferentialTopology.Handles.sphere_recognition_of_handle_moves, OAI.DifferentialTopology.Handles.twoSphere, OAI.DifferentialTopology.Handles.Trace, OAI.DifferentialTopology.Handles.FramedTwoSpheres, OAI.DifferentialTopology.Handles.handle_slide_principle, OAI.DifferentialTopology.Handles.SphereRecognition]
+SPHERE_HOMO_AXIOM=propext
+SPHERE_HOMO_AXIOM=Classical.choice
+SPHERE_HOMO_AXIOM=Quot.sound
+SPHERE_HOMO_STATS total=71376 ax=3 op=41 thm=54294 def=13758 ind=1421 ctor=1536 rec=319 quot=4
+GCY_FREEDMAN_AXIOM=propext
+GCY_FREEDMAN_AXIOM=Classical.choice
+GCY_FREEDMAN_AXIOM=Quot.sound
+GCY_FREEDMAN_STATS total=71378 ax=3 op=41 thm=54295 def=13759 ind=1421 ctor=1536 rec=319 quot=4
+Build completed successfully (6442 jobs).
+	Command being timed: "lake build GcyFreedmanSmoothCheck"
+	User time (seconds): 7.37
+	System time (seconds): 5.81
+	Percent of CPU this job got: 155%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 950912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32736
+	Voluntary context switches: 57509
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+	Command being timed: "lake env leanchecker GcyFreedmanSmoothCheck"
+	User time (seconds): 11.90
+	System time (seconds): 12.36
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4850092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 139203
+	Voluntary context switches: 53
+	Involuntary context switches: 117
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+LEANCHECKER_FREEDMAN_EXIT=0

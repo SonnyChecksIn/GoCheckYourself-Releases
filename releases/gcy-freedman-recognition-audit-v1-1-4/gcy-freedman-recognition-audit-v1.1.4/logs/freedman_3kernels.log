@@ -1,0 +1,134 @@
+=== 1. C++ KERNEL: lake env leanchecker GcyFreedmanWrapper ===
+	Command being timed: "lake env leanchecker GcyFreedmanWrapper"
+	User time (seconds): 1.98
+	System time (seconds): 2.93
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3586076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 108764
+	Voluntary context switches: 89
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+LEANCHECKER_RC=0
+
+=== 2. LEAN4EXPORT: GcyFreedmanWrapper ===
+	Command being timed: "lake env <ci-tools>/lean4export/.lake/build/bin/lean4export GcyFreedmanWrapper -- GcyFreedmanWrapper.gcy_smooth_top_poincare_4 GcyFreedmanWrapper.second_countable_of_compact_chart"
+	User time (seconds): 39.09
+	System time (seconds): 2.47
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4346440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 184790
+	Voluntary context switches: 73
+	Involuntary context switches: 86
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1198840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+LEAN4EXPORT_RC=0
+afa5254d7af0e8091818459a316a05ec634093a1ea6541f35d47a8873897366c  <workdir>/gcy_freedman_wrapper.export
+11409596 <workdir>/gcy_freedman_wrapper.export
+
+=== 3. RUST KERNEL: nanoda_bin 0.4.32 ===
+theorem GcyFreedmanWrapper.gcy_smooth_top_poincare_4 : GcyFreedmanWrapper.GcySmoothTopPoincareFour := _
+
+theorem OAI.GeometricTopology.SphereRecognition.homeomorphic_of_homotopy :
+  forall {X : Type 0}
+    [inst._@.OAI.GeometricTopology.SphereRecognition.SmoothSphere.1942200992._hygCtx._hyg.3 : TopologicalSpace X]
+    [inst._@.OAI.GeometricTopology.SphereRecognition.SmoothSphere.1942200992._hygCtx._hyg.6 :
+      ChartedSpace OAI.Yamabe.Coord4 X]
+    [inst._@.OAI.GeometricTopology.SphereRecognition.SmoothSphere.1942200992._hygCtx._hyg.10 :
+      IsManifold (modelWithCornersSelf Real (EuclideanSpace Real (Fin (OfNat.ofNat 4)))) (WithTop.some Top.top) X]
+    [inst._@.OAI.GeometricTopology.SphereRecognition.SmoothSphere.1942200992._hygCtx._hyg.73 : CompactSpace X]
+    [inst._@.OAI.GeometricTopology.SphereRecognition.SmoothSphere.1942200992._hygCtx._hyg.76 : T2Space X],
+  Nonempty (ContinuousMap.HomotopyEquiv X OAI.Yamabe.Sphere4) → Nonempty (Homeomorph X OAI.Yamabe.Sphere4) :=
+  _
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 72489 declarations with no errors
+	Command being timed: "<ci-tools>/nanoda/target/release/nanoda_bin <workdir>/nanoda_freedman_config.json"
+	User time (seconds): 146.47
+	System time (seconds): 1.05
+	Percent of CPU this job got: 566%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 845656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 257878
+	Voluntary context switches: 23
+	Involuntary context switches: 251
+	Swaps: 0
+	File system inputs: 2968
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+NANODA_RC=0
+
+=== 4. LEAN-IN-LEAN KERNEL: lean4lean --fresh GcyFreedmanWrapper ===
+GcyFreedmanWrapper:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 1690
+GcyFreedmanWrapper:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 1732
+GcyFreedmanWrapper:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.embedding_valueGroupOrderIso: lean4lean took 1568
+GcyFreedmanWrapper:thmDecl Polynomial.iterate_derivative_derivative_mul_X: lean4lean took 26207
+GcyFreedmanWrapper:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.coe_valueGroupEquiv: lean4lean took 1337
+GcyFreedmanWrapper:thmDecl LinearMap.lTensor_tensor: lean4lean took 1051
+checked 481883 declarations
+	Command being timed: "lake env <lean4lean>/lean4lean --fresh GcyFreedmanWrapper"
+	User time (seconds): 726.13
+	System time (seconds): 3.91
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 12:11.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4423920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 59
+	Minor (reclaiming a frame) page faults: 599254
+	Voluntary context switches: 144
+	Involuntary context switches: 2727
+	Swaps: 0
+	File system inputs: 295592
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+LEAN4LEAN_RC=0
+SUMMARY rc_neg=1 rc_build=0 rc_lc=0 rc_exp=0 rc_nan=0 rc_l4l=0
