@@ -1,0 +1,1318 @@
+{
+  "schema_version": "gcy-arrays-mirror-v1",
+  "title": "Covering Array Upper-Bound Collection (24 Live Verified Arrays)",
+  "author": "Sonny",
+  "site": "https://gocheckyourself.org",
+  "live_page": "https://gocheckyourself.org/arrays/",
+  "live_collection_api": "https://gocheckyourself.org/api/v1/collections/arrays.json",
+  "mirrored_utc": "2026-12-10T22:20:37.474Z",
+  "table_reference": "ca-tools main@9a4b533 (read 2026-12-10)",
+  "evidence_tag": "COMPUTED",
+  "count": 24,
+  "total_rows_below_table": 614,
+  "arrays": [
+    {
+      "id": "sub_5361be5d0801c36d7e1de330",
+      "t": 3,
+      "v": 5,
+      "k": 34,
+      "N": 324,
+      "label": "CA(324;3,34,5)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677",
+      "canonical_sha256": "8ac28e678a0f941bd1dde3d663cca09305f58f20161b67b28f2c3a39fac42677",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -1,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 325,
+        "table_holder": "Mickael Bergeron",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:17.914Z",
+      "url": "/api/v1/arrays/sub_5361be5d0801c36d7e1de330.json",
+      "download_url": "/api/v1/arrays/sub_5361be5d0801c36d7e1de330/download",
+      "filename": "CA_324_3_34_5.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_325_3_36_5.txt",
+            "holder": "Mickael Bergeron",
+            "source": "ca-tools"
+          }
+        ],
+        "method": "Column truncation and row elimination with tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 22032,
+      "check": {
+        "subsets_total": "5984",
+        "subsets_checked": 5984,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:02Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_324_3_34_5.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_5361be5d0801c36d7e1de330",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_5361be5d0801c36d7e1de330.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_5361be5d0801c36d7e1de330/download"
+    },
+    {
+      "id": "sub_7e81881b22ca5167eec2ab90",
+      "t": 4,
+      "v": 2,
+      "k": 354,
+      "N": 167,
+      "label": "CA(167;4,354,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "f2f090ed3a134db47f64ff599fc00607d4132a346ad4c45a24b86adc5233a6ca",
+      "canonical_sha256": "f2f090ed3a134db47f64ff599fc00607d4132a346ad4c45a24b86adc5233a6ca",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -7,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 174,
+        "table_holder": "Torres-Jimenez (CITED S1 colbourn-2024-11-ug)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:20.772Z",
+      "url": "/api/v1/arrays/sub_7e81881b22ca5167eec2ab90.json",
+      "download_url": "/api/v1/arrays/sub_7e81881b22ca5167eec2ab90/download",
+      "filename": "CA_167_4_354_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "holder": "R. E. A. C. Paley (1933); Christopher Smolen (catabu.c)",
+            "source": "Quadratic-residue half-Paley order 359; ca-tools catabu.c"
+          }
+        ],
+        "method": "Half-Paley array of order 359 truncated to 354 columns with row elimination via Christopher Smolen's catabu.c (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 118236,
+      "check": {
+        "subsets_total": "643304376",
+        "subsets_checked": 643304376,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "bitset",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:11Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_167_4_354_2.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_7e81881b22ca5167eec2ab90",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_7e81881b22ca5167eec2ab90.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_7e81881b22ca5167eec2ab90/download"
+    },
+    {
+      "id": "sub_0a7ac4956f9d18d43f8b003b",
+      "t": 4,
+      "v": 2,
+      "k": 358,
+      "N": 168,
+      "label": "CA(168;4,358,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "e1ece4f48e031f73ce66033ba370ed91fb98a1ebd46afa532676083c494c7acd",
+      "canonical_sha256": "e1ece4f48e031f73ce66033ba370ed91fb98a1ebd46afa532676083c494c7acd",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -8,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 176,
+        "table_holder": "Colbourn & Zhou (Power CZ3-9.8-5.1, k=405)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:20.968Z",
+      "url": "/api/v1/arrays/sub_0a7ac4956f9d18d43f8b003b.json",
+      "download_url": "/api/v1/arrays/sub_0a7ac4956f9d18d43f8b003b/download",
+      "filename": "CA_168_4_358_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "holder": "R. E. A. C. Paley (1933); Christopher Smolen (catabu.c)",
+            "source": "Quadratic-residue half-Paley order 359; ca-tools catabu.c"
+          }
+        ],
+        "method": "Half-Paley array of order 359 truncated to 358 columns with row elimination via Christopher Smolen's catabu.c (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 120288,
+      "check": {
+        "subsets_total": "673005095",
+        "subsets_checked": 673005095,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "bitset",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:13Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_168_4_358_2.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_0a7ac4956f9d18d43f8b003b",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_0a7ac4956f9d18d43f8b003b.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_0a7ac4956f9d18d43f8b003b/download"
+    },
+    {
+      "id": "sub_928ae846312b3b469bc0063d",
+      "t": 4,
+      "v": 2,
+      "k": 382,
+      "N": 173,
+      "label": "CA(173;4,382,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "f92c2555e19c124e5087b8266d34a39070f4c1cb6e9e18e93ea0312c683b55e1",
+      "canonical_sha256": "f92c2555e19c124e5087b8266d34a39070f4c1cb6e9e18e93ea0312c683b55e1",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -3,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 176,
+        "table_holder": "Colbourn & Zhou (Power CZ3-9.8-5.1, k=405)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:21.492Z",
+      "url": "/api/v1/arrays/sub_928ae846312b3b469bc0063d.json",
+      "download_url": "/api/v1/arrays/sub_928ae846312b3b469bc0063d/download",
+      "filename": "CA_173_4_382_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "holder": "R. E. A. C. Paley (1933); Christopher Smolen (catabu.c)",
+            "source": "Quadratic-residue half-Paley order 383; ca-tools catabu.c"
+          }
+        ],
+        "method": "Half-Paley array of order 383 truncated to 382 columns with row elimination via Christopher Smolen's catabu.c (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 132172,
+      "check": {
+        "subsets_total": "873373285",
+        "subsets_checked": 873373285,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "bitset",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:15Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_173_4_382_2.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_928ae846312b3b469bc0063d",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_928ae846312b3b469bc0063d.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_928ae846312b3b469bc0063d/download"
+    },
+    {
+      "id": "sub_c74288ac240110a2e7c53c85",
+      "t": 4,
+      "v": 3,
+      "k": 14,
+      "N": 195,
+      "label": "CA(195;4,14,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210",
+      "canonical_sha256": "e30b30f5a3eaff8ddae87d57c4166412b05508c3cd3d7ebef38ac9e1b7d0a210",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -3,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 198,
+        "table_holder": "Bai XunDi (PR #214)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:16.577Z",
+      "url": "/api/v1/arrays/sub_c74288ac240110a2e7c53c85.json",
+      "download_url": "/api/v1/arrays/sub_c74288ac240110a2e7c53c85/download",
+      "filename": "CA_195_4_14_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_195_4_13_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #167"
+          }
+        ],
+        "method": "One-column extension preserving Craig Vander Galien's CA(195;4,13,3) unchanged plus one column (tabu repair, Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 5460,
+      "check": {
+        "subsets_total": "1001",
+        "subsets_checked": 1001,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:05:58Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_195_4_14_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_c74288ac240110a2e7c53c85",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_c74288ac240110a2e7c53c85.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_c74288ac240110a2e7c53c85/download"
+    },
+    {
+      "id": "sub_1fa892c6c0057d859d55d771",
+      "t": 4,
+      "v": 3,
+      "k": 15,
+      "N": 214,
+      "label": "CA(214;4,15,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "2c9c4d75935413119fe48cb0f7821e04d65c34ca06203e49734e07fb73ed8438",
+      "canonical_sha256": "2c9c4d75935413119fe48cb0f7821e04d65c34ca06203e49734e07fb73ed8438",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -5,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 219,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:16.788Z",
+      "url": "/api/v1/arrays/sub_1fa892c6c0057d859d55d771.json",
+      "download_url": "/api/v1/arrays/sub_1fa892c6c0057d859d55d771/download",
+      "filename": "CA_214_4_15_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_195_4_13_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #167"
+          }
+        ],
+        "method": "Chained one-column extension from Craig Vander Galien's CA(195;4,13,3) with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 6420,
+      "check": {
+        "subsets_total": "1365",
+        "subsets_checked": 1365,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:05:59Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_214_4_15_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_1fa892c6c0057d859d55d771",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_1fa892c6c0057d859d55d771.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_1fa892c6c0057d859d55d771/download"
+    },
+    {
+      "id": "sub_69dddc394c891de9cd5a0a19",
+      "t": 4,
+      "v": 3,
+      "k": 19,
+      "N": 261,
+      "label": "CA(261;4,19,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "27b16d9dcde14d26c9bb3e2a93d6876427d7e95a926b15f0ec9de3085f80b536",
+      "canonical_sha256": "27b16d9dcde14d26c9bb3e2a93d6876427d7e95a926b15f0ec9de3085f80b536",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -10,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 271,
+        "table_holder": "Torres-Jimenez & Izquierdo-Marquez",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:16.989Z",
+      "url": "/api/v1/arrays/sub_69dddc394c891de9cd5a0a19.json",
+      "download_url": "/api/v1/arrays/sub_69dddc394c891de9cd5a0a19/download",
+      "filename": "CA_261_4_19_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_258_4_18_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #176"
+          }
+        ],
+        "method": "One-column extension preserving Craig Vander Galien's CA(258;4,18,3) plus one column and three rows (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 9918,
+      "check": {
+        "subsets_total": "3876",
+        "subsets_checked": 3876,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:05:59Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_261_4_19_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_69dddc394c891de9cd5a0a19",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19/download"
+    },
+    {
+      "id": "sub_df752807de1ae83ab9700e37",
+      "t": 4,
+      "v": 3,
+      "k": 28,
+      "N": 303,
+      "label": "CA(303;4,28,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "a9a37610a9de57a30adc1ac5c4b4a4a625a5134a6ef8077a304eccc181b0d92f",
+      "canonical_sha256": "a9a37610a9de57a30adc1ac5c4b4a4a625a5134a6ef8077a304eccc181b0d92f",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -33,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 336,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:17.197Z",
+      "url": "/api/v1/arrays/sub_df752807de1ae83ab9700e37.json",
+      "download_url": "/api/v1/arrays/sub_df752807de1ae83ab9700e37/download",
+      "filename": "CA_303_4_28_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_297_4_27_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182"
+          }
+        ],
+        "method": "One-column extension with greedy row addition and tabu row elimination (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 16968,
+      "check": {
+        "subsets_total": "20475",
+        "subsets_checked": 20475,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:00Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_303_4_28_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_df752807de1ae83ab9700e37",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_df752807de1ae83ab9700e37.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_df752807de1ae83ab9700e37/download"
+    },
+    {
+      "id": "sub_a3ba90d93cdb00193bac5707",
+      "t": 4,
+      "v": 3,
+      "k": 29,
+      "N": 313,
+      "label": "CA(313;4,29,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "513bb79ab43a4e64415917b07fa8c4597f946b639624f53cdd4d61fa9c3faf22",
+      "canonical_sha256": "513bb79ab43a4e64415917b07fa8c4597f946b639624f53cdd4d61fa9c3faf22",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -23,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 336,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:17.511Z",
+      "url": "/api/v1/arrays/sub_a3ba90d93cdb00193bac5707.json",
+      "download_url": "/api/v1/arrays/sub_a3ba90d93cdb00193bac5707/download",
+      "filename": "CA_313_4_29_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_297_4_27_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_303_4_28_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 18154,
+      "check": {
+        "subsets_total": "23751",
+        "subsets_checked": 23751,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:00Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_313_4_29_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_a3ba90d93cdb00193bac5707",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_a3ba90d93cdb00193bac5707.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_a3ba90d93cdb00193bac5707/download"
+    },
+    {
+      "id": "sub_d27b2ec198450a3338680605",
+      "t": 4,
+      "v": 3,
+      "k": 30,
+      "N": 323,
+      "label": "CA(323;4,30,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "3f85f9e85f7ea8d7fdefc1cf041a1f4a23cd9334fa1814c469ebff4c6c4813e5",
+      "canonical_sha256": "3f85f9e85f7ea8d7fdefc1cf041a1f4a23cd9334fa1814c469ebff4c6c4813e5",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -13,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 336,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:17.713Z",
+      "url": "/api/v1/arrays/sub_d27b2ec198450a3338680605.json",
+      "download_url": "/api/v1/arrays/sub_d27b2ec198450a3338680605/download",
+      "filename": "CA_323_4_30_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_297_4_27_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_313_4_29_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 19380,
+      "check": {
+        "subsets_total": "27405",
+        "subsets_checked": 27405,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:01Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_323_4_30_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d27b2ec198450a3338680605",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d27b2ec198450a3338680605.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d27b2ec198450a3338680605/download"
+    },
+    {
+      "id": "sub_1e66d2bf62362ff48ba11e30",
+      "t": 4,
+      "v": 3,
+      "k": 39,
+      "N": 336,
+      "label": "CA(336;4,39,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "e7d4e336f672248174fad1ecf59c31c60c304c706afb952c651ccf86879e8e31",
+      "canonical_sha256": "e7d4e336f672248174fad1ecf59c31c60c304c706afb952c651ccf86879e8e31",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -54,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 390,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:18.125Z",
+      "url": "/api/v1/arrays/sub_1e66d2bf62362ff48ba11e30.json",
+      "download_url": "/api/v1/arrays/sub_1e66d2bf62362ff48ba11e30/download",
+      "filename": "CA_336_4_39_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_336_4_38_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182"
+          }
+        ],
+        "method": "One-column extension preserving Craig Vander Galien's CA(336;4,38,3) unchanged plus one column at zero extra rows (tabu repair, Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 26208,
+      "check": {
+        "subsets_total": "82251",
+        "subsets_checked": 82251,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:02Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_336_4_39_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_1e66d2bf62362ff48ba11e30",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_1e66d2bf62362ff48ba11e30.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_1e66d2bf62362ff48ba11e30/download"
+    },
+    {
+      "id": "sub_9f65bbd1e9b485580afa0c50",
+      "t": 4,
+      "v": 3,
+      "k": 40,
+      "N": 387,
+      "label": "CA(387;4,40,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "374fa1e62a276e3044ef5db428dd5b15c1e00822fbe2b68a05f77a2fcaeced4e",
+      "canonical_sha256": "374fa1e62a276e3044ef5db428dd5b15c1e00822fbe2b68a05f77a2fcaeced4e",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -3,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 390,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:18.328Z",
+      "url": "/api/v1/arrays/sub_9f65bbd1e9b485580afa0c50.json",
+      "download_url": "/api/v1/arrays/sub_9f65bbd1e9b485580afa0c50/download",
+      "filename": "CA_387_4_40_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_336_4_38_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_336_4_39_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 30960,
+      "check": {
+        "subsets_total": "91390",
+        "subsets_checked": 91390,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:03Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_387_4_40_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_9f65bbd1e9b485580afa0c50",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_9f65bbd1e9b485580afa0c50.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_9f65bbd1e9b485580afa0c50/download"
+    },
+    {
+      "id": "sub_ccc1691ca1a21e55dc72d998",
+      "t": 4,
+      "v": 3,
+      "k": 45,
+      "N": 390,
+      "label": "CA(390;4,45,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "2a7365899b8fef24b6ed6b355b1a4ac2563732e678147553f535cde9c8f9fdb8",
+      "canonical_sha256": "2a7365899b8fef24b6ed6b355b1a4ac2563732e678147553f535cde9c8f9fdb8",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -51,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 441,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:18.573Z",
+      "url": "/api/v1/arrays/sub_ccc1691ca1a21e55dc72d998.json",
+      "download_url": "/api/v1/arrays/sub_ccc1691ca1a21e55dc72d998/download",
+      "filename": "CA_390_4_45_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_390_4_44_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182"
+          }
+        ],
+        "method": "One-column extension preserving Craig Vander Galien's CA(390;4,44,3) unchanged plus one column at zero extra rows (tabu repair, Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 35100,
+      "check": {
+        "subsets_total": "148995",
+        "subsets_checked": 148995,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:04Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_390_4_45_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_ccc1691ca1a21e55dc72d998",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_ccc1691ca1a21e55dc72d998.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_ccc1691ca1a21e55dc72d998/download"
+    },
+    {
+      "id": "sub_28fa7db8213d80be9ccb5235",
+      "t": 4,
+      "v": 3,
+      "k": 46,
+      "N": 423,
+      "label": "CA(423;4,46,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "2ad061e18f3665d1b01676323776569f392a389a6cdc1492f46d995a3bbe308f",
+      "canonical_sha256": "2ad061e18f3665d1b01676323776569f392a389a6cdc1492f46d995a3bbe308f",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -18,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 441,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:18.932Z",
+      "url": "/api/v1/arrays/sub_28fa7db8213d80be9ccb5235.json",
+      "download_url": "/api/v1/arrays/sub_28fa7db8213d80be9ccb5235/download",
+      "filename": "CA_423_4_46_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_390_4_44_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_390_4_45_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 38916,
+      "check": {
+        "subsets_total": "163185",
+        "subsets_checked": 163185,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:05Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_423_4_46_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_28fa7db8213d80be9ccb5235",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_28fa7db8213d80be9ccb5235.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_28fa7db8213d80be9ccb5235/download"
+    },
+    {
+      "id": "sub_d650e3f6f1eff253762f9574",
+      "t": 4,
+      "v": 3,
+      "k": 47,
+      "N": 438,
+      "label": "CA(438;4,47,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "0d47fdefabaf47d0a8760f4b5dac1c8f80cadc851f06adc9e96a0227cd507955",
+      "canonical_sha256": "0d47fdefabaf47d0a8760f4b5dac1c8f80cadc851f06adc9e96a0227cd507955",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -3,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 441,
+        "table_holder": "ca-tools 9a4b533",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:19.113Z",
+      "url": "/api/v1/arrays/sub_d650e3f6f1eff253762f9574.json",
+      "download_url": "/api/v1/arrays/sub_d650e3f6f1eff253762f9574/download",
+      "filename": "CA_438_4_47_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_390_4_44_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_423_4_46_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 41172,
+      "check": {
+        "subsets_total": "178365",
+        "subsets_checked": 178365,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:05Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_438_4_47_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d650e3f6f1eff253762f9574",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d650e3f6f1eff253762f9574.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d650e3f6f1eff253762f9574/download"
+    },
+    {
+      "id": "sub_4cff494c2b32602905c4e119",
+      "t": 4,
+      "v": 3,
+      "k": 51,
+      "N": 443,
+      "label": "CA(443;4,51,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "0525680767e4587278733ac40661ebe3463c190e0c874a0b595d24f3e9878794",
+      "canonical_sha256": "0525680767e4587278733ac40661ebe3463c190e0c874a0b595d24f3e9878794",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -45,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 488,
+        "table_holder": "Torres-Jimenez & Izquierdo-Marquez",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:19.316Z",
+      "url": "/api/v1/arrays/sub_4cff494c2b32602905c4e119.json",
+      "download_url": "/api/v1/arrays/sub_4cff494c2b32602905c4e119/download",
+      "filename": "CA_443_4_51_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_444_4_50_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182"
+          }
+        ],
+        "method": "One-column extension with post-optimisation and tabu row elimination (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 45186,
+      "check": {
+        "subsets_total": "249900",
+        "subsets_checked": 249900,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:06Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_443_4_51_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_4cff494c2b32602905c4e119",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_4cff494c2b32602905c4e119.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_4cff494c2b32602905c4e119/download"
+    },
+    {
+      "id": "sub_fcb68fe7c6f4ceed74a9e4f0",
+      "t": 4,
+      "v": 3,
+      "k": 52,
+      "N": 464,
+      "label": "CA(464;4,52,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "b9ce65665bdd55b93b1a80b84a93e5efd5bb28ce727e7fe6655d20308a265617",
+      "canonical_sha256": "b9ce65665bdd55b93b1a80b84a93e5efd5bb28ce727e7fe6655d20308a265617",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -29,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 493,
+        "table_holder": "Craig Vander Galien (PR #194)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:19.538Z",
+      "url": "/api/v1/arrays/sub_fcb68fe7c6f4ceed74a9e4f0.json",
+      "download_url": "/api/v1/arrays/sub_fcb68fe7c6f4ceed74a9e4f0/download",
+      "filename": "CA_464_4_52_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_444_4_50_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_443_4_51_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 48256,
+      "check": {
+        "subsets_total": "270725",
+        "subsets_checked": 270725,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:06Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_464_4_52_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_fcb68fe7c6f4ceed74a9e4f0",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_fcb68fe7c6f4ceed74a9e4f0.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_fcb68fe7c6f4ceed74a9e4f0/download"
+    },
+    {
+      "id": "sub_d8f4b01b041b7962bdebf8c5",
+      "t": 4,
+      "v": 3,
+      "k": 53,
+      "N": 480,
+      "label": "CA(480;4,53,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "316f5f12bad3f9c9030419d0609bd9d4ae2c57007566b45d753072ddb13e1506",
+      "canonical_sha256": "316f5f12bad3f9c9030419d0609bd9d4ae2c57007566b45d753072ddb13e1506",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -17,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 497,
+        "table_holder": "Craig Vander Galien (PR #194)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:19.735Z",
+      "url": "/api/v1/arrays/sub_d8f4b01b041b7962bdebf8c5.json",
+      "download_url": "/api/v1/arrays/sub_d8f4b01b041b7962bdebf8c5/download",
+      "filename": "CA_480_4_53_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_444_4_50_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_464_4_52_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 50880,
+      "check": {
+        "subsets_total": "292825",
+        "subsets_checked": 292825,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:07Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_480_4_53_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d8f4b01b041b7962bdebf8c5",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8f4b01b041b7962bdebf8c5.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8f4b01b041b7962bdebf8c5/download"
+    },
+    {
+      "id": "sub_ecf64c59d03581aff85f49c0",
+      "t": 4,
+      "v": 3,
+      "k": 54,
+      "N": 491,
+      "label": "CA(491;4,54,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "c3566e32f18513d78cfe33605f787ec3433f6fa2ad53feb4d6c064b0159aeeef",
+      "canonical_sha256": "c3566e32f18513d78cfe33605f787ec3433f6fa2ad53feb4d6c064b0159aeeef",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -7,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 498,
+        "table_holder": "Craig Vander Galien (PR #194)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:19.975Z",
+      "url": "/api/v1/arrays/sub_ecf64c59d03581aff85f49c0.json",
+      "download_url": "/api/v1/arrays/sub_ecf64c59d03581aff85f49c0/download",
+      "filename": "CA_491_4_54_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_444_4_50_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_480_4_53_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 53028,
+      "check": {
+        "subsets_total": "316251",
+        "subsets_checked": 316251,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:08Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_491_4_54_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_ecf64c59d03581aff85f49c0",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_ecf64c59d03581aff85f49c0.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_ecf64c59d03581aff85f49c0/download"
+    },
+    {
+      "id": "sub_3d654c8dc2ca4952daa55a8b",
+      "t": 5,
+      "v": 2,
+      "k": 17,
+      "N": 94,
+      "label": "CA(94;5,17,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143",
+      "canonical_sha256": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -4,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 98,
+        "table_holder": "Christopher Smolen",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:16.360Z",
+      "url": "/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b.json",
+      "download_url": "/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b/download",
+      "filename": "CA_94_5_17_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_84_5_16_2.txt",
+            "holder": "Christopher Smolen",
+            "source": "ca-tools"
+          }
+        ],
+        "method": "One-column extension with greedy row addition and tabu row elimination (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 3196,
+      "check": {
+        "subsets_total": "6188",
+        "subsets_checked": 6188,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "bitset",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:05:58Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_94_5_17_2.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_3d654c8dc2ca4952daa55a8b",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b/download"
+    },
+    {
+      "id": "sub_5866d40541df42283d099b50",
+      "t": 5,
+      "v": 3,
+      "k": 26,
+      "N": 1205,
+      "label": "CA(1205;5,26,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "8858a8a1c0d073d456536dc1d2e4558116b083d55e30e3d4893889560c30c079",
+      "canonical_sha256": "8858a8a1c0d073d456536dc1d2e4558116b083d55e30e3d4893889560c30c079",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -148,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 1353,
+        "table_holder": "Craig Vander Galien (PR #182)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:20.156Z",
+      "url": "/api/v1/arrays/sub_5866d40541df42283d099b50.json",
+      "download_url": "/api/v1/arrays/sub_5866d40541df42283d099b50/download",
+      "filename": "CA_1205_5_26_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_978_5_25_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182"
+          }
+        ],
+        "method": "One-column extension with greedy row addition and tabu row elimination (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 62660,
+      "check": {
+        "subsets_total": "65780",
+        "subsets_checked": 65780,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:09Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1205_5_26_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_5866d40541df42283d099b50",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_5866d40541df42283d099b50.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_5866d40541df42283d099b50/download"
+    },
+    {
+      "id": "sub_d8de57f365459f2ffd1f4f16",
+      "t": 5,
+      "v": 3,
+      "k": 27,
+      "N": 1333,
+      "label": "CA(1333;5,27,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "e4942d11b6a8c6ea44f86f037d5198b898109af2e8f7b08df53a4823fd793e30",
+      "canonical_sha256": "e4942d11b6a8c6ea44f86f037d5198b898109af2e8f7b08df53a4823fd793e30",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -59,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 1392,
+        "table_holder": "Craig Vander Galien (PR #182)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:20.355Z",
+      "url": "/api/v1/arrays/sub_d8de57f365459f2ffd1f4f16.json",
+      "download_url": "/api/v1/arrays/sub_d8de57f365459f2ffd1f4f16/download",
+      "filename": "CA_1333_5_27_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_978_5_25_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182 (chained via CA_1205_5_26_3)"
+          }
+        ],
+        "method": "Chained one-column extension with post-optimisation and tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 71982,
+      "check": {
+        "subsets_total": "80730",
+        "subsets_checked": 80730,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:09Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1333_5_27_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d8de57f365459f2ffd1f4f16",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8de57f365459f2ffd1f4f16.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8de57f365459f2ffd1f4f16/download"
+    },
+    {
+      "id": "sub_af01d8646926d8723d38dc5a",
+      "t": 5,
+      "v": 3,
+      "k": 31,
+      "N": 1426,
+      "label": "CA(1426;5,31,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "69be9af17f312e3c88b2d979166ad7af46c91aff582426fd0dcae69e75da3362",
+      "canonical_sha256": "69be9af17f312e3c88b2d979166ad7af46c91aff582426fd0dcae69e75da3362",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -62,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 1488,
+        "table_holder": "Craig Vander Galien (PR #182)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:20.582Z",
+      "url": "/api/v1/arrays/sub_af01d8646926d8723d38dc5a.json",
+      "download_url": "/api/v1/arrays/sub_af01d8646926d8723d38dc5a/download",
+      "filename": "CA_1426_5_31_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_1395_5_30_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #182"
+          }
+        ],
+        "method": "One-column extension with greedy row addition and tabu row elimination (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004)."
+      },
+      "notes": null,
+      "bytes": 88412,
+      "check": {
+        "subsets_total": "169911",
+        "subsets_checked": 169911,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:10Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1426_5_31_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_af01d8646926d8723d38dc5a",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_af01d8646926d8723d38dc5a.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_af01d8646926d8723d38dc5a/download"
+    },
+    {
+      "id": "sub_e119ffca815f45438752c01c",
+      "t": 6,
+      "v": 3,
+      "k": 14,
+      "N": 2423,
+      "label": "CA(2423;6,14,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "96a8f0860fe2d2c09b3a835714c74ba6ae8dfeb943882f92d2f8a6485cafebf3",
+      "canonical_sha256": "96a8f0860fe2d2c09b3a835714c74ba6ae8dfeb943882f92d2f8a6485cafebf3",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -8,
+        "read_at": "2026-12-10",
+        "table": "ca-tools",
+        "table_N": 2431,
+        "table_holder": "Scott Swingle (PR #169)",
+        "table_ref": "main@9a4b533"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-10T22:06:21.699Z",
+      "url": "/api/v1/arrays/sub_e119ffca815f45438752c01c.json",
+      "download_url": "/api/v1/arrays/sub_e119ffca815f45438752c01c/download",
+      "filename": "CA_2423_6_14_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_2431_6_14_3.txt",
+            "holder": "Scott Swingle",
+            "source": "ca-tools PR #169"
+          },
+          {
+            "artifact": "CA_2443_6_14_3.txt",
+            "holder": "Willy Nilsson",
+            "source": "ca-tools PR #143"
+          },
+          {
+            "artifact": "CA_1457_6_13_3.txt",
+            "holder": "Christopher Smolen",
+            "source": "ca-tools"
+          }
+        ],
+        "method": "Clique-pinned LNS-SAT (2431->2427) followed by redundant-cell reassignment and pair-merge post-optimisation (Nayeri-Colbourn-Konjevod 2013)."
+      },
+      "notes": null,
+      "bytes": 67844,
+      "check": {
+        "subsets_total": "3003",
+        "subsets_checked": 3003,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-10T22:06:15Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_2423_6_14_3.txt",
+      "live_page_url": "https://gocheckyourself.org/arrays/#sub_e119ffca815f45438752c01c",
+      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_e119ffca815f45438752c01c.json",
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_e119ffca815f45438752c01c/download"
+    }
+  ]
+}
