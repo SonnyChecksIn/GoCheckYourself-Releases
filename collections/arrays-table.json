@@ -5,11 +5,11 @@
   "site": "https://gocheckyourself.org",
   "live_page": "https://gocheckyourself.org/arrays/",
   "live_collection_api": "https://gocheckyourself.org/api/v1/collections/arrays.json",
-  "mirrored_utc": "2026-12-10T22:20:37.474Z",
-  "table_reference": "ca-tools main@9a4b533 (read 2026-12-10)",
+  "mirrored_utc": "2026-12-11T17:51:09.602Z",
+  "table_reference": "ca-tools main@42dafb1 (22 below table, 2 tied since 2026-12-11 PR #240; originally 24/24 below main@9a4b533 on 2026-12-10)",
   "evidence_tag": "COMPUTED",
   "count": 24,
-  "total_rows_below_table": 614,
+  "total_rows_below_table": 600,
   "arrays": [
     {
       "id": "sub_5361be5d0801c36d7e1de330",
@@ -345,13 +345,14 @@
       "array_sha256": "27b16d9dcde14d26c9bb3e2a93d6876427d7e95a926b15f0ec9de3085f80b536",
       "canonical_sha256": "27b16d9dcde14d26c9bb3e2a93d6876427d7e95a926b15f0ec9de3085f80b536",
       "table_comparison": {
-        "improves_table": true,
-        "margin": -10,
-        "read_at": "2026-12-10",
+        "improves_table": false,
+        "margin": 0,
+        "read_at": "2026-12-11",
+        "status_note": "Beat the table as read 10 Dec; tied since 11 Dec (PR #240)",
         "table": "ca-tools",
-        "table_N": 271,
-        "table_holder": "Torres-Jimenez & Izquierdo-Marquez",
-        "table_ref": "main@9a4b533"
+        "table_N": 261,
+        "table_holder": "Craig Vander Galien and Eugene Volokitin (PR #240, volokitin-2026-12, opened 2026-12-10T13:08Z, merged 2026-12-11T14:16Z)",
+        "table_ref": "main@42dafb1"
       },
       "submitted_by": "sonny",
       "published_at": "2026-12-10T22:06:16.989Z",
@@ -384,7 +385,20 @@
       "mirror_file": "arrays-2026-12-10/arrays/CA_261_4_19_3.txt",
       "live_page_url": "https://gocheckyourself.org/arrays/#sub_69dddc394c891de9cd5a0a19",
       "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19/download"
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19/download",
+      "table_comparison_history": [
+        {
+          "improves_table": true,
+          "margin": -10,
+          "read_at": "2026-12-10",
+          "table": "ca-tools",
+          "table_N": 271,
+          "table_holder": "Torres-Jimenez & Izquierdo-Marquez",
+          "table_ref": "main@9a4b533"
+        }
+      ],
+      "timeline_receipt_url": "https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md",
+      "timeline_receipt_sha256": "cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f"
     },
     {
       "id": "sub_df752807de1ae83ab9700e37",
@@ -1047,13 +1061,14 @@
       "array_sha256": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143",
       "canonical_sha256": "c2e4768a5d5aa067d96093c8f60349a8bde4ae8ef278e7f3305db66b1b4dd143",
       "table_comparison": {
-        "improves_table": true,
-        "margin": -4,
-        "read_at": "2026-12-10",
+        "improves_table": false,
+        "margin": 0,
+        "read_at": "2026-12-11",
+        "status_note": "Beat the table as read 10 Dec; tied since 11 Dec (PR #240)",
         "table": "ca-tools",
-        "table_N": 98,
-        "table_holder": "Christopher Smolen",
-        "table_ref": "main@9a4b533"
+        "table_N": 94,
+        "table_holder": "Christopher Smolen and Eugene Volokitin (PR #240, volokitin-2026-12, opened 2026-12-10T13:08Z, merged 2026-12-11T14:16Z)",
+        "table_ref": "main@42dafb1"
       },
       "submitted_by": "sonny",
       "published_at": "2026-12-10T22:06:16.360Z",
@@ -1086,7 +1101,20 @@
       "mirror_file": "arrays-2026-12-10/arrays/CA_94_5_17_2.txt",
       "live_page_url": "https://gocheckyourself.org/arrays/#sub_3d654c8dc2ca4952daa55a8b",
       "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b/download"
+      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b/download",
+      "table_comparison_history": [
+        {
+          "improves_table": true,
+          "margin": -4,
+          "read_at": "2026-12-10",
+          "table": "ca-tools",
+          "table_N": 98,
+          "table_holder": "Christopher Smolen",
+          "table_ref": "main@9a4b533"
+        }
+      ],
+      "timeline_receipt_url": "https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md",
+      "timeline_receipt_sha256": "cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f"
     },
     {
       "id": "sub_5866d40541df42283d099b50",
@@ -1314,5 +1342,7 @@
       "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_e119ffca815f45438752c01c.json",
       "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_e119ffca815f45438752c01c/download"
     }
-  ]
+  ],
+  "below_table_count": 22,
+  "tied_table_count": 2
 }
