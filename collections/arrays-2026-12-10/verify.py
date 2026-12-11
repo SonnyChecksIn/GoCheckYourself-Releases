@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone pure-stdlib verifier for the 29 mirrored covering arrays (AST_ASSERTS=0, ZERO_WRITE=1)."""
+"""Standalone pure-stdlib verifier for the 44 mirrored covering arrays (AST_ASSERTS=0, ZERO_WRITE=1)."""
 from __future__ import annotations
 
 import hashlib
@@ -67,8 +67,8 @@ def check_exhaustive_small(rows: list[tuple[int, ...]], t: int, k: int, v: int) 
 def main() -> None:
     manifest = json.loads((COL / "arrays-table.json").read_text(encoding="utf-8"))
     arrays = manifest.get("arrays", [])
-    if len(arrays) != 29:
-        fail(f"Expected 29 arrays in manifest, got {len(arrays)}")
+    if len(arrays) != 44:
+        fail(f"Expected 44 arrays in manifest, got {len(arrays)}")
 
     # 1. Verify SHA256SUMS.txt
     sums_path = HERE / "SHA256SUMS.txt"
@@ -83,7 +83,7 @@ def main() -> None:
         if got != expected:
             fail(f"Checksum mismatch for {rel}: {got} != {expected}")
 
-    # 2. Verify all 29 arrays: exact SHA-256, canonical shape, and exhaustive coverage on CA(94;5,17,2) + CA(195;4,14,3) + planted faults
+    # 2. Verify all 44 arrays: exact SHA-256, canonical shape, and exhaustive coverage on CA(94;5,17,2) + CA(195;4,14,3) + planted faults
     exhaustive_checked = 0
     planted_rejected = 0
     for rec in arrays:
@@ -117,7 +117,7 @@ def main() -> None:
         fail(f"Unexpected coverage/control counts: exhaustive={exhaustive_checked}, planted={planted_rejected}")
 
     print(
-        f"MIRROR_ARRAYS_VERIFIED_OK: arrays=29/29 sha256=OK shape=29/29 exhaustive_spot={exhaustive_checked} planted_rejected={planted_rejected}/2 ZERO_WRITE=1"
+        f"MIRROR_ARRAYS_VERIFIED_OK: arrays=44/44 sha256=OK shape=44/44 exhaustive_spot={exhaustive_checked} planted_rejected={planted_rejected}/2 ZERO_WRITE=1"
     )
 
 

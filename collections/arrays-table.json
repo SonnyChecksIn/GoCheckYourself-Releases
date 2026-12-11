@@ -1,17 +1,17 @@
 {
   "schema_version": "gcy-arrays-mirror-v1",
-  "title": "Covering Array Upper-Bound Collection (29 Live Verified Arrays)",
+  "title": "Covering Array Upper-Bound Collection (44 Live Verified Arrays)",
   "author": "Sonny",
   "site": "https://gocheckyourself.org",
   "live_page": "https://gocheckyourself.org/arrays/",
   "live_collection_api": "https://gocheckyourself.org/api/v1/collections/arrays.json",
-  "mirrored_utc": "2026-12-11T17:59:46.107Z",
-  "table_reference": "ca-tools main@42dafb1 (27 below table, 2 tied since 2026-12-11 PR #240; original 24 were 24/24 below main@9a4b533 on 2026-12-10)",
+  "mirrored_utc": "2026-12-11T20:49:36Z",
+  "table_reference": "ca-tools main@42dafb1 (42 below table, 2 tied since 2026-12-11 PR #240; original 24 were 24/24 below main@9a4b533 on 2026-12-10)",
   "evidence_tag": "COMPUTED",
-  "count": 29,
-  "below_table_count": 27,
+  "count": 44,
+  "below_table_count": 42,
   "tied_table_count": 2,
-  "total_rows_below_table": 761,
+  "total_rows_below_table": 1488,
   "arrays": [
     {
       "id": "sub_5361be5d0801c36d7e1de330",
@@ -1045,6 +1045,368 @@
       "mirror_file": "arrays-2026-12-10/arrays/CA_1608_4_6_6.txt"
     },
     {
+      "id": "sub_5f39b6a480990b82d1773ad7",
+      "t": 4,
+      "v": 6,
+      "k": 21,
+      "N": 4696,
+      "label": "CA(4696;4,21,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "d62e00306a49b36c717c4350b36069c3a8ffe69358d2780c671ca61d39731429",
+      "canonical_sha256": "d62e00306a49b36c717c4350b36069c3a8ffe69358d2780c671ca61d39731429",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -254,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 4950,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, F11x5xC2-PGL25 orbit, k=22)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:34.900Z",
+      "url": "/api/v1/arrays/sub_5f39b6a480990b82d1773ad7.json",
+      "download_url": "/api/v1/arrays/sub_5f39b6a480990b82d1773ad7/download",
+      "filename": "CA_4696_4_21_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_4950_4_22_6.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 197232,
+      "check": {
+        "subsets_total": "5985",
+        "subsets_checked": 5985,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:22Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_4696_4_21_6.txt"
+    },
+    {
+      "id": "sub_21f3912a75e47f3acfef4993",
+      "t": 4,
+      "v": 6,
+      "k": 22,
+      "N": 4875,
+      "label": "CA(4875;4,22,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "6f67000d3ddb55a50865d9e578da7faebfc76f595a277633cdc56614e7446cb0",
+      "canonical_sha256": "6f67000d3ddb55a50865d9e578da7faebfc76f595a277633cdc56614e7446cb0",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -75,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 4950,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, F11x5xC2-PGL25 orbit)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:35.097Z",
+      "url": "/api/v1/arrays/sub_21f3912a75e47f3acfef4993.json",
+      "download_url": "/api/v1/arrays/sub_21f3912a75e47f3acfef4993/download",
+      "filename": "CA_4875_4_22_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_4950_4_22_6.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 214500,
+      "check": {
+        "subsets_total": "7315",
+        "subsets_checked": 7315,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:23Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_4875_4_22_6.txt"
+    },
+    {
+      "id": "sub_0582f105828ad1f014651b48",
+      "t": 4,
+      "v": 6,
+      "k": 23,
+      "N": 5474,
+      "label": "CA(5474;4,23,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "161c07cd82c74c74be8a46938fa59f31b213f1139e3306a4d2ac2a4f4d20dff6",
+      "canonical_sha256": "161c07cd82c74c74be8a46938fa59f31b213f1139e3306a4d2ac2a4f4d20dff6",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -106,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 5580,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, F25x6-PSL25 orbit, k=25)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:35.283Z",
+      "url": "/api/v1/arrays/sub_0582f105828ad1f014651b48.json",
+      "download_url": "/api/v1/arrays/sub_0582f105828ad1f014651b48/download",
+      "filename": "CA_5474_4_23_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_5580_4_25_6.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 251804,
+      "check": {
+        "subsets_total": "8855",
+        "subsets_checked": 8855,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:24Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_5474_4_23_6.txt"
+    },
+    {
+      "id": "sub_7e23c0df847a8e274e4c266c",
+      "t": 4,
+      "v": 6,
+      "k": 24,
+      "N": 5506,
+      "label": "CA(5506;4,24,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "9e128bb8b6ace4e0d32d2c7105fda7f1f3f594cef191f1828a034a1755525bd5",
+      "canonical_sha256": "9e128bb8b6ace4e0d32d2c7105fda7f1f3f594cef191f1828a034a1755525bd5",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -74,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 5580,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, F25x6-PSL25 orbit, k=25)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:35.563Z",
+      "url": "/api/v1/arrays/sub_7e23c0df847a8e274e4c266c.json",
+      "download_url": "/api/v1/arrays/sub_7e23c0df847a8e274e4c266c/download",
+      "filename": "CA_5506_4_24_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_5580_4_25_6.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 264288,
+      "check": {
+        "subsets_total": "10626",
+        "subsets_checked": 10626,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:24Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_5506_4_24_6.txt"
+    },
+    {
+      "id": "sub_35adfe124e181030a41037ec",
+      "t": 4,
+      "v": 6,
+      "k": 25,
+      "N": 5534,
+      "label": "CA(5534;4,25,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "faa96192e9c2da04c735afb050cf3b4b9717da53e42bba585b10f0eaa363c205",
+      "canonical_sha256": "faa96192e9c2da04c735afb050cf3b4b9717da53e42bba585b10f0eaa363c205",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -46,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 5580,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, F25x6-PSL25 orbit)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:36.153Z",
+      "url": "/api/v1/arrays/sub_35adfe124e181030a41037ec.json",
+      "download_url": "/api/v1/arrays/sub_35adfe124e181030a41037ec/download",
+      "filename": "CA_5534_4_25_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_5580_4_25_6.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 276700,
+      "check": {
+        "subsets_total": "12650",
+        "subsets_checked": 12650,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:28Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_5534_4_25_6.txt"
+    },
+    {
+      "id": "sub_f7af24c69e42e1dc5b2350bc",
+      "t": 4,
+      "v": 6,
+      "k": 26,
+      "N": 5772,
+      "label": "CA(5772;4,26,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "a5150cc55ed8a5407a0082934b372791900ab3cdd0c99e4ec77b6e703f757879",
+      "canonical_sha256": "a5150cc55ed8a5407a0082934b372791900ab3cdd0c99e4ec77b6e703f757879",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -48,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 5820,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, F25x3+1-PSL25 orbit)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:36.602Z",
+      "url": "/api/v1/arrays/sub_f7af24c69e42e1dc5b2350bc.json",
+      "download_url": "/api/v1/arrays/sub_f7af24c69e42e1dc5b2350bc/download",
+      "filename": "CA_5772_4_26_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_5820_4_26_6.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 300144,
+      "check": {
+        "subsets_total": "14950",
+        "subsets_checked": 14950,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:31Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_5772_4_26_6.txt"
+    },
+    {
+      "id": "sub_242bb1dab32ac4a0a6b596ba",
+      "t": 4,
+      "v": 8,
+      "k": 11,
+      "N": 7036,
+      "label": "CA(7036;4,11,8)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "5a0976cf5063bf00df37d0a0297486f6512d919034a24d3d996bb21602389143",
+      "canonical_sha256": "5a0976cf5063bf00df37d0a0297486f6512d919034a24d3d996bb21602389143",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -20,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 7056,
+        "table_holder": "Justus Jeserigk (ca-tools 2026-12-01, from XunDi Bai 2026 GF(8) Theorem 6.2)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:37.033Z",
+      "url": "/api/v1/arrays/sub_242bb1dab32ac4a0a6b596ba.json",
+      "download_url": "/api/v1/arrays/sub_242bb1dab32ac4a0a6b596ba/download",
+      "filename": "CA_7036_4_11_8.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_7056_4_11_8.txt",
+            "holder": "Justus Jeserigk",
+            "source": "ca-tools 2026-12-01"
+          },
+          {
+            "artifact": "CA_7203_4_11_8.txt",
+            "holder": "XunDi Bai",
+            "source": "polychrome-bai2026 Theorem 6.2"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 154792,
+      "check": {
+        "subsets_total": "330",
+        "subsets_checked": 330,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:34Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_7036_4_11_8.txt"
+    },
+    {
       "id": "sub_3d654c8dc2ca4952daa55a8b",
       "t": 5,
       "v": 2,
@@ -1314,6 +1676,113 @@
       "mirror_file": "arrays-2026-12-10/arrays/CA_1426_5_31_3.txt"
     },
     {
+      "id": "sub_0c7f24823d58dac02d1186a7",
+      "t": 6,
+      "v": 2,
+      "k": 18,
+      "N": 246,
+      "label": "CA(246;6,18,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "32bd9ff492a6d3c324a83cdb34dfbf857c0b85c5b1ba450b664566c3b352df99",
+      "canonical_sha256": "32bd9ff492a6d3c324a83cdb34dfbf857c0b85c5b1ba450b664566c3b352df99",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -2,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 248,
+        "table_holder": "Scott Swingle (ca-tools swingle-ca-reductions-2026-12, from Christopher Smolen CA_255_6_18_2.txt)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:12.422Z",
+      "url": "/api/v1/arrays/sub_0c7f24823d58dac02d1186a7.json",
+      "download_url": "/api/v1/arrays/sub_0c7f24823d58dac02d1186a7/download",
+      "filename": "CA_246_6_18_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_248_6_18_2.txt",
+            "holder": "Scott Swingle",
+            "source": "ca-tools swingle-ca-reductions-2026-12"
+          },
+          {
+            "artifact": "CA_255_6_18_2.txt",
+            "holder": "Christopher Smolen",
+            "source": "ca-tools smolen-2026-12-t6-orbit-cover"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 8856,
+      "check": {
+        "subsets_total": "18564",
+        "subsets_checked": 18564,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:01Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_246_6_18_2.txt"
+    },
+    {
+      "id": "sub_ce055e3970949603204e284d",
+      "t": 6,
+      "v": 2,
+      "k": 21,
+      "N": 289,
+      "label": "CA(289;6,21,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "9ba68b8544b25a6b597c2265851ed6009e3de74811a0d26271e2bbebe63fbc46",
+      "canonical_sha256": "9ba68b8544b25a6b597c2265851ed6009e3de74811a0d26271e2bbebe63fbc46",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -3,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 292,
+        "table_holder": "Craig Vander Galien (ca-tools vandergalien-orbit-t4-t6-2026-12)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:12.678Z",
+      "url": "/api/v1/arrays/sub_ce055e3970949603204e284d.json",
+      "download_url": "/api/v1/arrays/sub_ce055e3970949603204e284d/download",
+      "filename": "CA_289_6_21_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_292_6_21_2.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools vandergalien-orbit-t4-t6-2026-12"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 12138,
+      "check": {
+        "subsets_total": "54264",
+        "subsets_checked": 54264,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:02Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_289_6_21_2.txt"
+    },
+    {
       "id": "sub_96865c3f28d381a708e7e462",
       "t": 6,
       "v": 2,
@@ -1363,6 +1832,281 @@
         "finished_at": "2026-12-11T17:58:23Z"
       },
       "mirror_file": "arrays-2026-12-10/arrays/CA_313_6_22_2.txt"
+    },
+    {
+      "id": "sub_a9a3b8191b8d5d605ec25286",
+      "t": 6,
+      "v": 2,
+      "k": 23,
+      "N": 345,
+      "label": "CA(345;6,23,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "231800da442fb60ef4ccd96114c56bd9af6e8cd55edf003f4833cfab2b267ba8",
+      "canonical_sha256": "231800da442fb60ef4ccd96114c56bd9af6e8cd55edf003f4833cfab2b267ba8",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -1,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 346,
+        "table_holder": "Christopher Smolen (ca-tools smolen-2026-11-d12sweep)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:12.899Z",
+      "url": "/api/v1/arrays/sub_a9a3b8191b8d5d605ec25286.json",
+      "download_url": "/api/v1/arrays/sub_a9a3b8191b8d5d605ec25286/download",
+      "filename": "CA_345_6_23_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_346_6_23_2.txt",
+            "holder": "Christopher Smolen",
+            "source": "ca-tools smolen-2026-11-d12sweep"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 15870,
+      "check": {
+        "subsets_total": "100947",
+        "subsets_checked": 100947,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:02Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_345_6_23_2.txt"
+    },
+    {
+      "id": "sub_07b1debbf3fa2320f4f0b56a",
+      "t": 6,
+      "v": 2,
+      "k": 27,
+      "N": 399,
+      "label": "CA(399;6,27,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "f786a595bb26e21a8d0fbe7cbc807e31cdd31b9b1f00920b211f06d5c4aa2707",
+      "canonical_sha256": "f786a595bb26e21a8d0fbe7cbc807e31cdd31b9b1f00920b211f06d5c4aa2707",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -1,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 400,
+        "table_holder": "Michael Kuwahara (ca-tools pxawtyy-t6-v2-2026-12)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:13.149Z",
+      "url": "/api/v1/arrays/sub_07b1debbf3fa2320f4f0b56a.json",
+      "download_url": "/api/v1/arrays/sub_07b1debbf3fa2320f4f0b56a/download",
+      "filename": "CA_399_6_27_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_400_6_27_2.txt",
+            "holder": "Michael Kuwahara",
+            "source": "ca-tools pxawtyy-t6-v2-2026-12"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 21546,
+      "check": {
+        "subsets_total": "296010",
+        "subsets_checked": 296010,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:03Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_399_6_27_2.txt"
+    },
+    {
+      "id": "sub_786ba01cbadd9bc300d03d31",
+      "t": 6,
+      "v": 2,
+      "k": 32,
+      "N": 455,
+      "label": "CA(455;6,32,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "73cd22c5956eed969ee969b4763b0b00af4ac8d9b33d7dcb149ca361aa275caa",
+      "canonical_sha256": "73cd22c5956eed969ee969b4763b0b00af4ac8d9b33d7dcb149ca361aa275caa",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -2,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 457,
+        "table_holder": "Craig Vander Galien (ca-tools vandergalien-family-r4-group-2, from Christophe Duvillard and Christopher Smolen)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:13.345Z",
+      "url": "/api/v1/arrays/sub_786ba01cbadd9bc300d03d31.json",
+      "download_url": "/api/v1/arrays/sub_786ba01cbadd9bc300d03d31/download",
+      "filename": "CA_455_6_32_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_457_6_32_2.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools vandergalien-family-r4-group-2"
+          },
+          {
+            "artifact": "CA_458_6_32_2.txt",
+            "holder": "Christophe Duvillard",
+            "source": "ca-tools PR #148"
+          },
+          {
+            "artifact": "CA_436_6_31_2.txt",
+            "holder": "Christopher Smolen",
+            "source": "ca-tools smolen-2026-11-d12sweep"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 29120,
+      "check": {
+        "subsets_total": "906192",
+        "subsets_checked": 906192,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:04Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_455_6_32_2.txt"
+    },
+    {
+      "id": "sub_32daf6f17c25270d84bf14c7",
+      "t": 6,
+      "v": 2,
+      "k": 33,
+      "N": 462,
+      "label": "CA(462;6,33,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "2423b16263b563055686c1d706437d358c93f9ea5826c0bc5f0fcf41325f6cec",
+      "canonical_sha256": "2423b16263b563055686c1d706437d358c93f9ea5826c0bc5f0fcf41325f6cec",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -6,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 468,
+        "table_holder": "Craig Vander Galien (ca-tools vandergalien-family-r4-group-2, from Wagner, Kampel and Simos 2021)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:13.550Z",
+      "url": "/api/v1/arrays/sub_32daf6f17c25270d84bf14c7.json",
+      "download_url": "/api/v1/arrays/sub_32daf6f17c25270d84bf14c7/download",
+      "filename": "CA_462_6_33_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_468_6_33_2.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools vandergalien-family-r4-group-2"
+          },
+          {
+            "artifact": "CA_470_6_33_2.txt",
+            "holder": "Michael Wagner, Ludwig Kampel, Dimitris E. Simos",
+            "source": "WKS 2021"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 30492,
+      "check": {
+        "subsets_total": "1107568",
+        "subsets_checked": 1107568,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:05Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_462_6_33_2.txt"
+    },
+    {
+      "id": "sub_d9ad95f5e216806921e3ab64",
+      "t": 6,
+      "v": 2,
+      "k": 34,
+      "N": 472,
+      "label": "CA(472;6,34,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "64df97da03dbe3d09e48cb798d9e49a926c7698847bf5df2883cc25d08102f01",
+      "canonical_sha256": "64df97da03dbe3d09e48cb798d9e49a926c7698847bf5df2883cc25d08102f01",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -5,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 477,
+        "table_holder": "Craig Vander Galien (ca-tools vandergalien-family-r4-group-2, from Wagner, Kampel and Simos 2021)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:13.758Z",
+      "url": "/api/v1/arrays/sub_d9ad95f5e216806921e3ab64.json",
+      "download_url": "/api/v1/arrays/sub_d9ad95f5e216806921e3ab64/download",
+      "filename": "CA_472_6_34_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_477_6_34_2.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools vandergalien-family-r4-group-2"
+          },
+          {
+            "artifact": "CA_487_6_35_2.txt",
+            "holder": "Michael Wagner, Ludwig Kampel, Dimitris E. Simos",
+            "source": "WKS 2021"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 32096,
+      "check": {
+        "subsets_total": "1344904",
+        "subsets_checked": 1344904,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:46:05Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_472_6_34_2.txt"
     },
     {
       "id": "sub_e119ffca815f45438752c01c",
@@ -1526,6 +2270,57 @@
         "finished_at": "2026-12-11T17:58:22Z"
       },
       "mirror_file": "arrays-2026-12-10/arrays/CA_3949_6_19_3.txt"
+    },
+    {
+      "id": "sub_dcdae2e4a552406da14a2b51",
+      "t": 6,
+      "v": 4,
+      "k": 8,
+      "N": 5248,
+      "label": "CA(5248;6,8,4)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "1f5cfb15627e9e98883342731d594060540e1cb500df804f4fb0617badbe1735",
+      "canonical_sha256": "1f5cfb15627e9e98883342731d594060540e1cb500df804f4fb0617badbe1735",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -84,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 5332,
+        "table_holder": "Craig Vander Galien (ca-tools 2026-12-06, AGL(1,8) x V_4 orbits)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T20:47:36.797Z",
+      "url": "/api/v1/arrays/sub_dcdae2e4a552406da14a2b51.json",
+      "download_url": "/api/v1/arrays/sub_dcdae2e4a552406da14a2b51/download",
+      "filename": "CA_5248_6_8_4.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_5332_6_8_4.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools 2026-12-06"
+          }
+        ],
+        "method": "Cardinality-guided multi-row destroy-and-repair and tabu row-shaving"
+      },
+      "notes": null,
+      "bytes": 83968,
+      "check": {
+        "subsets_total": "28",
+        "subsets_checked": 28,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T20:47:32Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_5248_6_8_4.txt"
     }
   ]
 }
