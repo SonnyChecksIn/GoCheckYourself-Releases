@@ -1,15 +1,17 @@
 {
   "schema_version": "gcy-arrays-mirror-v1",
-  "title": "Covering Array Upper-Bound Collection (24 Live Verified Arrays)",
+  "title": "Covering Array Upper-Bound Collection (29 Live Verified Arrays)",
   "author": "Sonny",
   "site": "https://gocheckyourself.org",
   "live_page": "https://gocheckyourself.org/arrays/",
   "live_collection_api": "https://gocheckyourself.org/api/v1/collections/arrays.json",
-  "mirrored_utc": "2026-12-11T17:51:09.602Z",
-  "table_reference": "ca-tools main@42dafb1 (22 below table, 2 tied since 2026-12-11 PR #240; originally 24/24 below main@9a4b533 on 2026-12-10)",
+  "mirrored_utc": "2026-12-11T17:59:46.107Z",
+  "table_reference": "ca-tools main@42dafb1 (27 below table, 2 tied since 2026-12-11 PR #240; original 24 were 24/24 below main@9a4b533 on 2026-12-10)",
   "evidence_tag": "COMPUTED",
-  "count": 24,
-  "total_rows_below_table": 600,
+  "count": 29,
+  "below_table_count": 27,
+  "tied_table_count": 2,
+  "total_rows_below_table": 761,
   "arrays": [
     {
       "id": "sub_5361be5d0801c36d7e1de330",
@@ -60,10 +62,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:02Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_324_3_34_5.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_5361be5d0801c36d7e1de330",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_5361be5d0801c36d7e1de330.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_5361be5d0801c36d7e1de330/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_324_3_34_5.txt"
     },
     {
       "id": "sub_7e81881b22ca5167eec2ab90",
@@ -113,10 +112,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:11Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_167_4_354_2.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_7e81881b22ca5167eec2ab90",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_7e81881b22ca5167eec2ab90.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_7e81881b22ca5167eec2ab90/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_167_4_354_2.txt"
     },
     {
       "id": "sub_0a7ac4956f9d18d43f8b003b",
@@ -166,10 +162,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:13Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_168_4_358_2.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_0a7ac4956f9d18d43f8b003b",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_0a7ac4956f9d18d43f8b003b.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_0a7ac4956f9d18d43f8b003b/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_168_4_358_2.txt"
     },
     {
       "id": "sub_928ae846312b3b469bc0063d",
@@ -219,10 +212,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:15Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_173_4_382_2.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_928ae846312b3b469bc0063d",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_928ae846312b3b469bc0063d.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_928ae846312b3b469bc0063d/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_173_4_382_2.txt"
     },
     {
       "id": "sub_c74288ac240110a2e7c53c85",
@@ -273,10 +263,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:05:58Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_195_4_14_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_c74288ac240110a2e7c53c85",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_c74288ac240110a2e7c53c85.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_c74288ac240110a2e7c53c85/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_195_4_14_3.txt"
     },
     {
       "id": "sub_1fa892c6c0057d859d55d771",
@@ -327,10 +314,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:05:59Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_214_4_15_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_1fa892c6c0057d859d55d771",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_1fa892c6c0057d859d55d771.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_1fa892c6c0057d859d55d771/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_214_4_15_3.txt"
     },
     {
       "id": "sub_69dddc394c891de9cd5a0a19",
@@ -354,6 +338,19 @@
         "table_holder": "Craig Vander Galien and Eugene Volokitin (PR #240, volokitin-2026-12, opened 2026-12-10T13:08Z, merged 2026-12-11T14:16Z)",
         "table_ref": "main@42dafb1"
       },
+      "table_comparison_history": [
+        {
+          "improves_table": true,
+          "margin": -10,
+          "read_at": "2026-12-10",
+          "table": "ca-tools",
+          "table_N": 271,
+          "table_holder": "Torres-Jimenez & Izquierdo-Marquez",
+          "table_ref": "main@9a4b533"
+        }
+      ],
+      "timeline_receipt_url": "https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md",
+      "timeline_receipt_sha256": "cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f",
       "submitted_by": "sonny",
       "published_at": "2026-12-10T22:06:16.989Z",
       "url": "/api/v1/arrays/sub_69dddc394c891de9cd5a0a19.json",
@@ -382,23 +379,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:05:59Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_261_4_19_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_69dddc394c891de9cd5a0a19",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_69dddc394c891de9cd5a0a19/download",
-      "table_comparison_history": [
-        {
-          "improves_table": true,
-          "margin": -10,
-          "read_at": "2026-12-10",
-          "table": "ca-tools",
-          "table_N": 271,
-          "table_holder": "Torres-Jimenez & Izquierdo-Marquez",
-          "table_ref": "main@9a4b533"
-        }
-      ],
-      "timeline_receipt_url": "https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md",
-      "timeline_receipt_sha256": "cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_261_4_19_3.txt"
     },
     {
       "id": "sub_df752807de1ae83ab9700e37",
@@ -449,10 +430,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:00Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_303_4_28_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_df752807de1ae83ab9700e37",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_df752807de1ae83ab9700e37.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_df752807de1ae83ab9700e37/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_303_4_28_3.txt"
     },
     {
       "id": "sub_a3ba90d93cdb00193bac5707",
@@ -503,10 +481,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:00Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_313_4_29_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_a3ba90d93cdb00193bac5707",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_a3ba90d93cdb00193bac5707.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_a3ba90d93cdb00193bac5707/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_313_4_29_3.txt"
     },
     {
       "id": "sub_d27b2ec198450a3338680605",
@@ -557,10 +532,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:01Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_323_4_30_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d27b2ec198450a3338680605",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d27b2ec198450a3338680605.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d27b2ec198450a3338680605/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_323_4_30_3.txt"
     },
     {
       "id": "sub_1e66d2bf62362ff48ba11e30",
@@ -611,10 +583,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:02Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_336_4_39_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_1e66d2bf62362ff48ba11e30",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_1e66d2bf62362ff48ba11e30.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_1e66d2bf62362ff48ba11e30/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_336_4_39_3.txt"
     },
     {
       "id": "sub_9f65bbd1e9b485580afa0c50",
@@ -665,10 +634,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:03Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_387_4_40_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_9f65bbd1e9b485580afa0c50",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_9f65bbd1e9b485580afa0c50.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_9f65bbd1e9b485580afa0c50/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_387_4_40_3.txt"
     },
     {
       "id": "sub_ccc1691ca1a21e55dc72d998",
@@ -719,10 +685,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:04Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_390_4_45_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_ccc1691ca1a21e55dc72d998",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_ccc1691ca1a21e55dc72d998.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_ccc1691ca1a21e55dc72d998/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_390_4_45_3.txt"
     },
     {
       "id": "sub_28fa7db8213d80be9ccb5235",
@@ -773,10 +736,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:05Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_423_4_46_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_28fa7db8213d80be9ccb5235",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_28fa7db8213d80be9ccb5235.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_28fa7db8213d80be9ccb5235/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_423_4_46_3.txt"
     },
     {
       "id": "sub_d650e3f6f1eff253762f9574",
@@ -827,10 +787,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:05Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_438_4_47_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d650e3f6f1eff253762f9574",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d650e3f6f1eff253762f9574.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d650e3f6f1eff253762f9574/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_438_4_47_3.txt"
     },
     {
       "id": "sub_4cff494c2b32602905c4e119",
@@ -881,10 +838,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:06Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_443_4_51_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_4cff494c2b32602905c4e119",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_4cff494c2b32602905c4e119.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_4cff494c2b32602905c4e119/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_443_4_51_3.txt"
     },
     {
       "id": "sub_fcb68fe7c6f4ceed74a9e4f0",
@@ -935,10 +889,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:06Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_464_4_52_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_fcb68fe7c6f4ceed74a9e4f0",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_fcb68fe7c6f4ceed74a9e4f0.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_fcb68fe7c6f4ceed74a9e4f0/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_464_4_52_3.txt"
     },
     {
       "id": "sub_d8f4b01b041b7962bdebf8c5",
@@ -989,10 +940,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:07Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_480_4_53_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d8f4b01b041b7962bdebf8c5",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8f4b01b041b7962bdebf8c5.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8f4b01b041b7962bdebf8c5/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_480_4_53_3.txt"
     },
     {
       "id": "sub_ecf64c59d03581aff85f49c0",
@@ -1043,10 +991,58 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:08Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_491_4_54_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_ecf64c59d03581aff85f49c0",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_ecf64c59d03581aff85f49c0.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_ecf64c59d03581aff85f49c0/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_491_4_54_3.txt"
+    },
+    {
+      "id": "sub_774d978acd138913453d9c50",
+      "t": 4,
+      "v": 6,
+      "k": 6,
+      "N": 1608,
+      "label": "CA(1608;4,6,6)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "98427c4cf0497e545cde7f95c233ab23d1e8f4a2fabfbb39fa746d4d12e6d711",
+      "canonical_sha256": "98427c4cf0497e545cde7f95c233ab23d1e8f4a2fabfbb39fa746d4d12e6d711",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -4,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 1612,
+        "table_holder": "Li Haoqian (pr-225; prior 1613 Craig Vander Galien pr-179, 1615 Scott Swingle pr-169, 1620 Ferruh Ozbudak & Vladimir N. Potapov pr-102)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T17:58:25.313Z",
+      "url": "/api/v1/arrays/sub_774d978acd138913453d9c50.json",
+      "download_url": "/api/v1/arrays/sub_774d978acd138913453d9c50/download",
+      "filename": "CA_1608_4_6_6.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_1612_4_6_6.txt",
+            "holder": "Li Haoqian; Scott Swingle; Ferruh Ozbudak & Vladimir N. Potapov",
+            "source": "ca-tools PR #225"
+          }
+        ],
+        "method": "Full-unfreeze least-unique-row deletion and single-cell tabu repair (Nayeri-Colbourn-Konjevod 2013; Nurmela 2004) from CA(1612;4,6,6): 1612 -> 1608."
+      },
+      "notes": null,
+      "bytes": 19296,
+      "check": {
+        "subsets_total": "15",
+        "subsets_checked": 15,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T17:58:23Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1608_4_6_6.txt"
     },
     {
       "id": "sub_3d654c8dc2ca4952daa55a8b",
@@ -1070,6 +1066,19 @@
         "table_holder": "Christopher Smolen and Eugene Volokitin (PR #240, volokitin-2026-12, opened 2026-12-10T13:08Z, merged 2026-12-11T14:16Z)",
         "table_ref": "main@42dafb1"
       },
+      "table_comparison_history": [
+        {
+          "improves_table": true,
+          "margin": -4,
+          "read_at": "2026-12-10",
+          "table": "ca-tools",
+          "table_N": 98,
+          "table_holder": "Christopher Smolen",
+          "table_ref": "main@9a4b533"
+        }
+      ],
+      "timeline_receipt_url": "https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md",
+      "timeline_receipt_sha256": "cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f",
       "submitted_by": "sonny",
       "published_at": "2026-12-10T22:06:16.360Z",
       "url": "/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b.json",
@@ -1098,23 +1107,58 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:05:58Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_94_5_17_2.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_3d654c8dc2ca4952daa55a8b",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_3d654c8dc2ca4952daa55a8b/download",
-      "table_comparison_history": [
-        {
-          "improves_table": true,
-          "margin": -4,
-          "read_at": "2026-12-10",
-          "table": "ca-tools",
-          "table_N": 98,
-          "table_holder": "Christopher Smolen",
-          "table_ref": "main@9a4b533"
-        }
-      ],
-      "timeline_receipt_url": "https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md",
-      "timeline_receipt_sha256": "cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_94_5_17_2.txt"
+    },
+    {
+      "id": "sub_33e32874ec573589ce838772",
+      "t": 5,
+      "v": 3,
+      "k": 15,
+      "N": 840,
+      "label": "CA(840;5,15,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "bfbc816b8feef92f944bfff3ff531fb4e95ba99d5751786e353b14cf84bc286e",
+      "canonical_sha256": "bfbc816b8feef92f944bfff3ff531fb4e95ba99d5751786e353b14cf84bc286e",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -2,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 842,
+        "table_holder": "CPHF 3-stage TJ-IM (CITED 842); Craig Vander Galien at k=16 (monotone best VERIFIED 864, pr-176); Charles J. Colbourn at k=15 (exact-k VERIFIED 981)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T17:58:25.512Z",
+      "url": "/api/v1/arrays/sub_33e32874ec573589ce838772.json",
+      "download_url": "/api/v1/arrays/sub_33e32874ec573589ce838772/download",
+      "filename": "CA_840_5_15_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_723_5_14_3.txt",
+            "holder": "Arun Jose",
+            "source": "ca-tools PR #154"
+          }
+        ],
+        "method": "One-column density-guided extension, simulated annealing missing-tuple repair, greedy completion, and multi-seed full-unfreeze tabu row-deletion peeling from CA(723;5,14,3): 723 (k=14) -> 840 (k=15)."
+      },
+      "notes": null,
+      "bytes": 25200,
+      "check": {
+        "subsets_total": "3003",
+        "subsets_checked": 3003,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T17:58:24Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_840_5_15_3.txt"
     },
     {
       "id": "sub_5866d40541df42283d099b50",
@@ -1165,10 +1209,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:09Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_1205_5_26_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_5866d40541df42283d099b50",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_5866d40541df42283d099b50.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_5866d40541df42283d099b50/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1205_5_26_3.txt"
     },
     {
       "id": "sub_d8de57f365459f2ffd1f4f16",
@@ -1219,10 +1260,7 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:09Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_1333_5_27_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_d8de57f365459f2ffd1f4f16",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8de57f365459f2ffd1f4f16.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_d8de57f365459f2ffd1f4f16/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1333_5_27_3.txt"
     },
     {
       "id": "sub_af01d8646926d8723d38dc5a",
@@ -1273,10 +1311,58 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:10Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_1426_5_31_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_af01d8646926d8723d38dc5a",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_af01d8646926d8723d38dc5a.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_af01d8646926d8723d38dc5a/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_1426_5_31_3.txt"
+    },
+    {
+      "id": "sub_96865c3f28d381a708e7e462",
+      "t": 6,
+      "v": 2,
+      "k": 22,
+      "N": 313,
+      "label": "CA(313;6,22,2)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "8e04505bca3112b7d725cca0ae1ef56390e38a7aac3b896efa342748b4cb8666",
+      "canonical_sha256": "8e04505bca3112b7d725cca0ae1ef56390e38a7aac3b896efa342748b4cb8666",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -17,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 330,
+        "table_holder": "Christopher Smolen (VERIFIED 330, smolen-2026-11-d12cyclic) tying SBSTT TJ-AG (CITED 330)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T17:58:25.104Z",
+      "url": "/api/v1/arrays/sub_96865c3f28d381a708e7e462.json",
+      "download_url": "/api/v1/arrays/sub_96865c3f28d381a708e7e462/download",
+      "filename": "CA_313_6_22_2.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_292_6_21_2.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #176"
+          }
+        ],
+        "method": "One-column density-guided extension, simulated annealing missing-tuple repair, greedy completion, and full-unfreeze tabu row-deletion peeling with NCK polish from CA(292;6,21,2): 292 (k=21) -> 313 (k=22)."
+      },
+      "notes": null,
+      "bytes": 13772,
+      "check": {
+        "subsets_total": "74613",
+        "subsets_checked": 74613,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T17:58:23Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_313_6_22_2.txt"
     },
     {
       "id": "sub_e119ffca815f45438752c01c",
@@ -1337,12 +1423,109 @@
         "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
         "finished_at": "2026-12-10T22:06:15Z"
       },
-      "mirror_file": "arrays-2026-12-10/arrays/CA_2423_6_14_3.txt",
-      "live_page_url": "https://gocheckyourself.org/arrays/#sub_e119ffca815f45438752c01c",
-      "live_json_url": "https://gocheckyourself.org/api/v1/arrays/sub_e119ffca815f45438752c01c.json",
-      "live_download_url": "https://gocheckyourself.org/api/v1/arrays/sub_e119ffca815f45438752c01c/download"
+      "mirror_file": "arrays-2026-12-10/arrays/CA_2423_6_14_3.txt"
+    },
+    {
+      "id": "sub_5ba07dfcb08f2b407b13d303",
+      "t": 6,
+      "v": 3,
+      "k": 18,
+      "N": 3524,
+      "label": "CA(3524;6,18,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "ea0db170bb2d43f7214c34d12ac15a222a1c9db1c15075da1631297cacb9b379",
+      "canonical_sha256": "ea0db170bb2d43f7214c34d12ac15a222a1c9db1c15075da1631297cacb9b379",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -126,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 3650,
+        "table_holder": "Craig Vander Galien (pr-176; prior 3819 Christophe Duvillard pr-148, 3839 Charles J. Colbourn)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T17:58:24.706Z",
+      "url": "/api/v1/arrays/sub_5ba07dfcb08f2b407b13d303.json",
+      "download_url": "/api/v1/arrays/sub_5ba07dfcb08f2b407b13d303/download",
+      "filename": "CA_3524_6_18_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_3650_6_18_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #176"
+          }
+        ],
+        "method": "Iterative Nayeri-Colbourn-Konjevod (2013) redundant-cell merging alternating with full-unfreeze least-unique-row deletion and single-cell tabu repair (Nurmela 2004): 3650 -> 3524."
+      },
+      "notes": null,
+      "bytes": 126864,
+      "check": {
+        "subsets_total": "18564",
+        "subsets_checked": 18564,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T17:58:21Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_3524_6_18_3.txt"
+    },
+    {
+      "id": "sub_cef81f5dd4e45dc712e8aa27",
+      "t": 6,
+      "v": 3,
+      "k": 19,
+      "N": 3949,
+      "label": "CA(3949;6,19,3)",
+      "check_class": "exact",
+      "verdict": "covering array (every t-subset checked)",
+      "verified_tier": 2,
+      "array_sha256": "9929ff04aa7f423cca95833d60021eeed5b65734aaca2b3843a9b93a8e219e84",
+      "canonical_sha256": "9929ff04aa7f423cca95833d60021eeed5b65734aaca2b3843a9b93a8e219e84",
+      "table_comparison": {
+        "improves_table": true,
+        "margin": -12,
+        "read_at": "2026-12-11",
+        "table": "ca-tools",
+        "table_N": 3961,
+        "table_holder": "CPHF 3-stage TJ-IM (CITED 3961); Charles J. Colbourn via Aaron Dwyer CA_Database (VERIFIED 4050)",
+        "table_ref": "main@42dafb1"
+      },
+      "submitted_by": "sonny",
+      "published_at": "2026-12-11T17:58:24.917Z",
+      "url": "/api/v1/arrays/sub_cef81f5dd4e45dc712e8aa27.json",
+      "download_url": "/api/v1/arrays/sub_cef81f5dd4e45dc712e8aa27/download",
+      "filename": "CA_3949_6_19_3.txt",
+      "title": null,
+      "credit": {
+        "derived_from": [
+          {
+            "artifact": "CA_3650_6_18_3.txt",
+            "holder": "Craig Vander Galien",
+            "source": "ca-tools PR #176 (via CA_3524_6_18_3)"
+          }
+        ],
+        "method": "One-column density-guided extension, simulated annealing missing-tuple repair, greedy completion, and full-unfreeze tabu row-deletion peeling from CA(3524;6,18,3): 3524 (k=18) -> 3949 (k=19)."
+      },
+      "notes": null,
+      "bytes": 150062,
+      "check": {
+        "subsets_total": "27132",
+        "subsets_checked": 27132,
+        "samples": null,
+        "missing_tuples": 0,
+        "method": "prefix_codes",
+        "planted_controls": "3/3 rejected",
+        "toolchain": "gcy-ca-verify/2.0 (2026-12-10) + ca_cover",
+        "finished_at": "2026-12-11T17:58:22Z"
+      },
+      "mirror_file": "arrays-2026-12-10/arrays/CA_3949_6_19_3.txt"
     }
-  ],
-  "below_table_count": 22,
-  "tied_table_count": 2
+  ]
 }

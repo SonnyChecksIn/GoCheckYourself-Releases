@@ -1,14 +1,14 @@
-# Covering Array Upper-Bound Collection (24 Live Verified Arrays)
+# Covering Array Upper-Bound Collection (29 Live Verified Arrays)
 
 - **Live site page:** [https://gocheckyourself.org/arrays/](https://gocheckyourself.org/arrays/)
 - **Live collection JSON:** [https://gocheckyourself.org/api/v1/collections/arrays.json](https://gocheckyourself.org/api/v1/collections/arrays.json)
 - **Mirror directory:** [`collections/arrays-2026-12-10/`](arrays-2026-12-10/)
 - **Machine-readable manifest:** [`collections/arrays-table.json`](arrays-table.json)
 - **Evidence tag:** `COMPUTED` (every array exhaustively checked across all `t`-column subsets with `0` missing tuples and planted-fault controls rejected; live verification tier 2).
-- **Comparison table:** `ca-tools` `main@42dafb1` (read `2026-12-11`; originally `24/24` below `main@9a4b533` on `2026-12-10`, now **`22` below table** + **`2` tied** since `2026-12-11` PR #240).
+- **Comparison table:** `ca-tools` `main@42dafb1` (read `2026-12-11`; **`27` below table** + **`2` tied** since `2026-12-11` PR #240).
 - **Two-tie timeline receipt (verbatim, SHA-256 `cd5bcd4229fb3d67a30cfc15da1fe76a61c798a093a38f45cde26c4a2c6e9a7f`):** [Live text receipt](https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md)
 
-## Verified Arrays (`24` Total: `22` Below Table / `600` Rows Saved, `2` Tied Since 11 Dec PR #240)
+## Verified Arrays (`29` Total: `27` Below Table / `761` Rows Saved, `2` Tied Since 11 Dec PR #240)
 
 | Array | `t` | `k` | `v` | `N` | Table `N` | Margin | Status / Note | Upstream Credit (Derived From) | Live Page | Mirror File |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|---|
@@ -31,11 +31,16 @@
 | `CA(464; 4, 52, 3)` | 4 | 52 | 3 | **464** | 493 | **-29** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #182 (chained via CA_443_4_51_3)) | [`sub_fcb68fe7c6f4ceed74a9e4f0`](https://gocheckyourself.org/arrays/#sub_fcb68fe7c6f4ceed74a9e4f0) | [`CA_464_4_52_3.txt`](arrays-2026-12-10/arrays/CA_464_4_52_3.txt) |
 | `CA(480; 4, 53, 3)` | 4 | 53 | 3 | **480** | 497 | **-17** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #182 (chained via CA_464_4_52_3)) | [`sub_d8f4b01b041b7962bdebf8c5`](https://gocheckyourself.org/arrays/#sub_d8f4b01b041b7962bdebf8c5) | [`CA_480_4_53_3.txt`](arrays-2026-12-10/arrays/CA_480_4_53_3.txt) |
 | `CA(491; 4, 54, 3)` | 4 | 54 | 3 | **491** | 498 | **-7** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #182 (chained via CA_480_4_53_3)) | [`sub_ecf64c59d03581aff85f49c0`](https://gocheckyourself.org/arrays/#sub_ecf64c59d03581aff85f49c0) | [`CA_491_4_54_3.txt`](arrays-2026-12-10/arrays/CA_491_4_54_3.txt) |
+| `CA(1608; 4, 6, 6)` | 4 | 6 | 6 | **1608** | 1612 | **-4** | Below table (`main@42dafb1`) | Li Haoqian; Scott Swingle; Ferruh Ozbudak & Vladimir N. Potapov (ca-tools PR #225) | [`sub_774d978acd138913453d9c50`](https://gocheckyourself.org/arrays/#sub_774d978acd138913453d9c50) | [`CA_1608_4_6_6.txt`](arrays-2026-12-10/arrays/CA_1608_4_6_6.txt) |
 | `CA(94; 5, 17, 2)` | 5 | 17 | 2 | **94** | 94 | 0 (tied) | Beat the table as read 10 Dec; tied since 11 Dec (PR #240) ([Timeline receipt](https://gocheckyourself.org/arrays/timeline-receipt-2026-12-11.md)) | Christopher Smolen (ca-tools) | [`sub_3d654c8dc2ca4952daa55a8b`](https://gocheckyourself.org/arrays/#sub_3d654c8dc2ca4952daa55a8b) | [`CA_94_5_17_2.txt`](arrays-2026-12-10/arrays/CA_94_5_17_2.txt) |
+| `CA(840; 5, 15, 3)` | 5 | 15 | 3 | **840** | 842 | **-2** | Below table (`main@42dafb1`) | Arun Jose (ca-tools PR #154) | [`sub_33e32874ec573589ce838772`](https://gocheckyourself.org/arrays/#sub_33e32874ec573589ce838772) | [`CA_840_5_15_3.txt`](arrays-2026-12-10/arrays/CA_840_5_15_3.txt) |
 | `CA(1205; 5, 26, 3)` | 5 | 26 | 3 | **1205** | 1353 | **-148** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #182) | [`sub_5866d40541df42283d099b50`](https://gocheckyourself.org/arrays/#sub_5866d40541df42283d099b50) | [`CA_1205_5_26_3.txt`](arrays-2026-12-10/arrays/CA_1205_5_26_3.txt) |
 | `CA(1333; 5, 27, 3)` | 5 | 27 | 3 | **1333** | 1392 | **-59** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #182 (chained via CA_1205_5_26_3)) | [`sub_d8de57f365459f2ffd1f4f16`](https://gocheckyourself.org/arrays/#sub_d8de57f365459f2ffd1f4f16) | [`CA_1333_5_27_3.txt`](arrays-2026-12-10/arrays/CA_1333_5_27_3.txt) |
 | `CA(1426; 5, 31, 3)` | 5 | 31 | 3 | **1426** | 1488 | **-62** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #182) | [`sub_af01d8646926d8723d38dc5a`](https://gocheckyourself.org/arrays/#sub_af01d8646926d8723d38dc5a) | [`CA_1426_5_31_3.txt`](arrays-2026-12-10/arrays/CA_1426_5_31_3.txt) |
+| `CA(313; 6, 22, 2)` | 6 | 22 | 2 | **313** | 330 | **-17** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #176) | [`sub_96865c3f28d381a708e7e462`](https://gocheckyourself.org/arrays/#sub_96865c3f28d381a708e7e462) | [`CA_313_6_22_2.txt`](arrays-2026-12-10/arrays/CA_313_6_22_2.txt) |
 | `CA(2423; 6, 14, 3)` | 6 | 14 | 3 | **2423** | 2431 | **-8** | Below table (`main@42dafb1`) | Scott Swingle (ca-tools PR #169); Willy Nilsson (ca-tools PR #143); Christopher Smolen (ca-tools) | [`sub_e119ffca815f45438752c01c`](https://gocheckyourself.org/arrays/#sub_e119ffca815f45438752c01c) | [`CA_2423_6_14_3.txt`](arrays-2026-12-10/arrays/CA_2423_6_14_3.txt) |
+| `CA(3524; 6, 18, 3)` | 6 | 18 | 3 | **3524** | 3650 | **-126** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #176) | [`sub_5ba07dfcb08f2b407b13d303`](https://gocheckyourself.org/arrays/#sub_5ba07dfcb08f2b407b13d303) | [`CA_3524_6_18_3.txt`](arrays-2026-12-10/arrays/CA_3524_6_18_3.txt) |
+| `CA(3949; 6, 19, 3)` | 6 | 19 | 3 | **3949** | 3961 | **-12** | Below table (`main@42dafb1`) | Craig Vander Galien (ca-tools PR #176 (via CA_3524_6_18_3)) | [`sub_cef81f5dd4e45dc712e8aa27`](https://gocheckyourself.org/arrays/#sub_cef81f5dd4e45dc712e8aa27) | [`CA_3949_6_19_3.txt`](arrays-2026-12-10/arrays/CA_3949_6_19_3.txt) |
 
 ## Offline Replay
 
